@@ -1,0 +1,98 @@
+﻿CLASS Lcom/play_integrity/android/j; super Ljava/lang/Object; src 
+  FIELD public a Lcom/play_integrity/android/h;
+  FIELD public b Lcom/play_integrity/android/q;
+
+  METHOD public constructor <init> ()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0000: return-void            
+
+  METHOD public static synthetic d (Lcom/play_integrity/android/b$e; Lcom/play_integrity/android/b$d;)LK5/E;
+      0000: invoke-static          v0, v1, Lcom/play_integrity/android/j;->e(Lcom/play_integrity/android/b$e; Lcom/play_integrity/android/b$d;)LK5/E;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static final e (Lcom/play_integrity/android/b$e; Lcom/play_integrity/android/b$d;)LK5/E;
+      0000: const-string           v0, "it"
+      0000: invoke-static          v2, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: if-eqz                 v1, +005h
+      0000: invoke-interface       v1, v2, Lcom/play_integrity/android/b$e;->success(Ljava/lang/Object;)V
+      0000: sget-object            v1, LK5/E;->a LK5/E;
+      0000: return-object          v1
+
+  METHOD public a (Ljava/lang/String; Lb6/l;)V
+      0000: const-string           v0, "cloudProjectNumber"
+      0000: invoke-static          v2, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: const-string           v0, "callback"
+      0000: invoke-static          v3, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: iget-object            v0, v1, Lcom/play_integrity/android/j;->b Lcom/play_integrity/android/q;
+      0000: if-nez                 v0, +008h
+      0000: const-string           v0, "standardPlayIntegrity"
+      0000: invoke-static          v0, Lkotlin/jvm/internal/o;->v(Ljava/lang/String;)V
+      0000: const/4                v0, 0
+      0000: invoke-virtual         v0, v2, v3, Lcom/play_integrity/android/q;->o(Ljava/lang/String; Lb6/l;)V
+      0000: return-void            
+
+  METHOD public b (Ljava/lang/String; Lcom/play_integrity/android/b$e;)V
+      0000: const-string           v0, "nonce"
+      0000: invoke-static          v3, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: iget-object            v0, v2, Lcom/play_integrity/android/j;->a Lcom/play_integrity/android/h;
+      0000: if-nez                 v0, +008h
+      0000: const-string           v0, "playIntegrity"
+      0000: invoke-static          v0, Lkotlin/jvm/internal/o;->v(Ljava/lang/String;)V
+      0000: const/4                v0, 0
+      0000: new-instance           v1, Lcom/play_integrity/android/i;
+      0000: invoke-direct          v1, v4, Lcom/play_integrity/android/i;-><init>(Lcom/play_integrity/android/b$e;)V
+      0000: invoke-virtual         v0, v3, v1, Lcom/play_integrity/android/h;->k(Ljava/lang/String; Lb6/l;)V
+      0000: return-void            
+
+  METHOD public c (Ljava/lang/String; Lb6/l;)V
+      0000: const-string           v0, "requestHash"
+      0000: invoke-static          v2, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: const-string           v0, "callback"
+      0000: invoke-static          v3, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: iget-object            v0, v1, Lcom/play_integrity/android/j;->b Lcom/play_integrity/android/q;
+      0000: if-nez                 v0, +008h
+      0000: const-string           v0, "standardPlayIntegrity"
+      0000: invoke-static          v0, Lkotlin/jvm/internal/o;->v(Ljava/lang/String;)V
+      0000: const/4                v0, 0
+      0000: invoke-virtual         v0, v2, v3, Lcom/play_integrity/android/q;->g(Ljava/lang/String; Lb6/l;)V
+      0000: return-void            
+
+  METHOD public onAttachedToEngine (LR4/a$b;)V
+      0000: const-string           v0, "flutterPluginBinding"
+      0000: invoke-static          v8, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: invoke-virtual         v8, LR4/a$b;->b()LW4/c;
+      0000: move-result-object     v0
+      0000: invoke-static          v0, v7, Lcom/play_integrity/android/d;->c(LW4/c; Lcom/play_integrity/android/b$b;)V
+      0000: sget-object            v1, Lcom/play_integrity/android/w;->Z0 Lcom/play_integrity/android/w$a;
+      0000: invoke-virtual         v8, LR4/a$b;->b()LW4/c;
+      0000: move-result-object     v2
+      0000: const-string           v0, "getBinaryMessenger(...)"
+      0000: invoke-static          v2, v0, Lkotlin/jvm/internal/o;->d(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: const/4                v5, 4
+      0000: const/4                v6, 0
+      0000: const/4                v4, 0
+      0000: move-object            v3, v7
+      0000: invoke-static/range    v1 ... v6, Lcom/play_integrity/android/w$a;->i(Lcom/play_integrity/android/w$a; LW4/c; Lcom/play_integrity/android/w; Ljava/lang/String; I Ljava/lang/Object;)V
+      0000: new-instance           v0, Lcom/play_integrity/android/h;
+      0000: invoke-virtual         v8, LR4/a$b;->a()Landroid/content/Context;
+      0000: move-result-object     v1
+      0000: invoke-direct          v0, v1, Lcom/play_integrity/android/h;-><init>(Landroid/content/Context;)V
+      0000: iput-object            v0, v7, Lcom/play_integrity/android/j;->a Lcom/play_integrity/android/h;
+      0000: new-instance           v0, Lcom/play_integrity/android/q;
+      0000: invoke-virtual         v8, LR4/a$b;->a()Landroid/content/Context;
+      0000: move-result-object     v8
+      0000: const-string           v1, "getApplicationContext(...)"
+      0000: invoke-static          v8, v1, Lkotlin/jvm/internal/o;->d(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: invoke-direct          v0, v8, Lcom/play_integrity/android/q;-><init>(Landroid/content/Context;)V
+      0000: iput-object            v0, v7, Lcom/play_integrity/android/j;->b Lcom/play_integrity/android/q;
+      0000: return-void            
+
+  METHOD public onDetachedFromEngine (LR4/a$b;)V
+      0000: const-string           v0, "binding"
+      0000: invoke-static          v2, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: invoke-virtual         v2, LR4/a$b;->b()LW4/c;
+      0000: move-result-object     v2
+      0000: const/4                v0, 0
+      0000: invoke-static          v2, v0, Lcom/play_integrity/android/d;->c(LW4/c; Lcom/play_integrity/android/b$b;)V
+      0000: return-void            

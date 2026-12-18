@@ -1,0 +1,63 @@
+﻿METHOD public constructor <init> ()V
+   strs: []
+   calls: []
+METHOD public static synthetic a (LO1/s; Landroid/content/Context; LW4/k$d; Ljava/lang/String;)V
+   strs: []
+   calls: []
+METHOD public static synthetic b (Landroid/content/Context;)Ljava/lang/String;
+   strs: []
+   calls: []
+METHOD public static synthetic k (Landroid/content/Context;)Ljava/lang/String;
+   strs: ['"did not found GAID... sorry"', '""']
+   calls: []
+METHOD public final c (Landroid/content/Context; LW4/k$d;)V
+   strs: []
+   calls: []
+METHOD public final d ()Ljava/lang/String;
+   strs: ['"android_id"']
+   calls: []
+METHOD public final e (Landroid/content/Context; LW4/k$d;)V
+   strs: ['"screenWidth"', '"screenHeight"', '"frontCameraInfo"', '"deviceRam"']
+   calls: []
+METHOD public final f (Landroid/content/Context; LW4/k$d;)V
+   strs: ['"privateDnsMode"', '"privateDnsHostname"', '"networkCountryIso"', '"dataRoaming"', '"timeZone"']
+   calls: []
+METHOD public final g (Landroid/content/Context; LW4/k$d;)V
+   strs: ['"deviceModel"', '"equipmentManufacturer"', '"screenInfo"', '"frontCameraInfo"', '"internalStorageCapacity"', '"kernelInfo"', '"osVersion"', '"userAgentString"', '"0"', '"systemRootDirectories"', '"timezoneInfo"', '"hourFormat"', '"dateFormat"', '"autoTimeSync"', '"autoTimezoneSelection"', '"timeOfScreenLocking"', '"wifiAvailableNotificationOn"', '"wifiSleepPolicy"', '"locationInformation"', '"lockPatterEnable"', '"lockPatterVisible"', '"phoneUnlockingVibration"', '"inputMethods"', '"systemLanguage"', '"deviceRooted"', '"fontSize"', '"typefaceList"', '"userPackages"', '"systemPackages"', '"ringtoneList"']
+   calls: []
+METHOD public final h (Landroid/content/Context; Ljava/util/List;)Ljava/util/List;
+   strs: ['"accessibility"', '"com.used.aoe"', '"com.android.systemui.accessibility.accessibilitymenu"', '"com.google.android.marvin.talkback"', '"com.google.android.apps.accessibility.voiceaccess"', '"com.google.android.apps.accessibility.soundamplifier"', '"com.google.android.apps.accessibility.livecaption"', '"com.google.audio.hearing.visualization.accessibility.scribe"', '"com.google.android.accessibility.soundnotification"', '"com.google.android.accessibility.reader"', '"com.google.android.apps.translate"', '"com.android.systemui"', '"com.android.settings"', '"com.google.android.permissioncontroller"', '"com.google.android.accessibility.hearingaid"', '"com.google.android.accessibility.switchaccess"', '"com.google.android.gms"', '"com.android.bluetooth"', '"com.android.nfc"', '"com.android.wifi"', '"com.motorola.motoai"', '"com.motorola.assistant"', '"com.motorola.mototag"', '"com.miui.securitycenter"', '"com.miui.accessibility"', '"com.miui.voiceassist"', '"com.xiaomi.aiasst.service"', '"com.miui.msa.global"', '"com.microsoft.appmanager"', '"com.microsoft.yourphone"']
+   calls: []
+METHOD public final i (Ljava/lang/String;)Ljava/lang/String;
+   strs: ['""']
+   calls: []
+METHOD public final j (Ljava/util/List;)Ljava/util/List;
+   strs: []
+   calls: []
+METHOD public final synthetic l (Landroid/content/Context; LW4/k$d; Ljava/lang/String;)V
+   strs: ['"localIPAddress"', '"batteryStatus"', '"carrierName"', '"imsiNumber"', '"bundleIdentifier"', '"networkMode"', '"advertisementId"', '"wifiStrength"', '"imeiNumber"']
+   calls: []
+METHOD public final m (Landroid/content/Context;)Z
+   strs: ['"android.settings.MANAGE_APPLICATIONS_SETTINGS"']
+   calls: []
+METHOD public onAttachedToActivity (LS4/c;)V
+   strs: []
+   calls: []
+METHOD public onAttachedToEngine (LR4/a$b;)V
+   strs: ['"com.bkash.plugin_hardware/plugin_hardware"']
+   calls: []
+METHOD public onDetachedFromActivity ()V
+   strs: []
+   calls: []
+METHOD public onDetachedFromActivityForConfigChanges ()V
+   strs: []
+   calls: []
+METHOD public onDetachedFromEngine (LR4/a$b;)V
+   strs: []
+   calls: []
+METHOD public onMethodCall (LW4/j; LW4/k$d;)V
+   strs: ['"getCameraInfo"', '"getPlatformVersion"', '"getSimSerial"', '"getCustomDnsPreventionInfo"', '"getAndroidId"', '"getSignature"', '"isRecognitionAvailable"', '"getInstallIntegrityInfo"', '"isEmulator"', '"openDeviceAppList"', '"getAndroidHardwareInfo"', '"getChecksum"', '"getUntrustedAccessibilityServicePackages"', '"getSoFilesInfo"', '"getSourceInfo"', '"isVPNConnected"', '"getCustomFingerPrintInfo"', '""', '"initiatingPackageName"', '"installingPackageName"', '"originatingPackageName"', '"installerPackageName"', '"whitelist"']
+   calls: []
+METHOD public onReattachedToActivityForConfigChanges (LS4/c;)V
+   strs: []
+   calls: []

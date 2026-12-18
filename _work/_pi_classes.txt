@@ -1,0 +1,105 @@
+﻿=== CLASS Lcom/play_integrity/android/a;
+=== CLASS Lcom/play_integrity/android/b$a;
+  M <clinit> ()V
+    strs: ['v1, "updatePlayStore"', 'v1, "enablePlayStore"', 'v1, "signInToPlayStore"', 'v1, "enablePlayServices"', 'v1, "genericError"']
+    calls: []
+=== CLASS Lcom/play_integrity/android/b$b;
+=== CLASS Lcom/play_integrity/android/b$c;
+=== CLASS Lcom/play_integrity/android/b$d$a;
+=== CLASS Lcom/play_integrity/android/b$d;
+  M a (Ljava/util/Map;)Lcom/play_integrity/android/b$d;
+    strs: ['v1, "token"']
+    calls: []
+  M d ()Ljava/util/Map;
+    strs: ['v1, "token"']
+    calls: []
+=== CLASS Lcom/play_integrity/android/b$e;
+=== CLASS Lcom/play_integrity/android/b;
+=== CLASS Lcom/play_integrity/android/c;
+=== CLASS Lcom/play_integrity/android/d$a;
+=== CLASS Lcom/play_integrity/android/d;
+  M b (Lcom/play_integrity/android/b$b; Ljava/lang/Object; LW4/a$e;)V
+    strs: ['v3, "nonceArg unexpectedly null."', 'v3, "error"']
+    calls: []
+  M c (LW4/c; Lcom/play_integrity/android/b$b;)V
+    strs: ['v1, "dev.flutter.pigeon.HostInitiatedApi.requestPlayIntegrityToken"']
+    calls: []
+=== CLASS Lcom/play_integrity/android/e;
+  M invoke (Ljava/lang/Object;)Ljava/lang/Object;
+    strs: []
+    calls: ['a(Lb6/l; Lcom/play_integrity/android/h; Lcom/google/android/play/core/']
+=== CLASS Lcom/play_integrity/android/f;
+=== CLASS Lcom/play_integrity/android/g;
+=== CLASS Lcom/play_integrity/android/h$a;
+=== CLASS Lcom/play_integrity/android/h$b;
+=== CLASS Lcom/play_integrity/android/h$c;
+=== CLASS Lcom/play_integrity/android/h;
+  M a (Lb6/l; Lcom/play_integrity/android/h; Lcom/google/android/play/core/integrity/IntegrityTokenResponse;)LK5/E;
+    strs: []
+    calls: ['g(Lb6/l; Lcom/play_integrity/android/h; Lcom/google/android/play/core/']
+  M g (Lb6/l; Lcom/play_integrity/android/h; Lcom/google/android/play/core/integrity/IntegrityTokenResponse;)LK5/E;
+    strs: []
+    calls: ['token()Ljava/lang/String;']
+  M i (I Lb6/l; Lcom/play_integrity/android/h; Lcom/google/android/gms/tasks/Task; J Ljava/lang/Exception;)V
+    strs: []
+    calls: ['getErrorCode()I', 'getErrorCode()I', 'getErrorCode()I', 'getErrorCode()I', 'getErrorCode()I', 'getErrorCode()I', 'getErrorCode()I', 'getErrorCode()I', 'getErrorCode()I']
+  M k (Ljava/lang/String; Lb6/l;)V
+    strs: ['v0, "nonce"', 'v0, "tokenOrExceptionCallback"', 'v0, "requestIntegrityToken(...)"']
+    calls: ['create(Landroid/content/Context;)Lcom/google/android/play/core/integri', 'builder()Lcom/google/android/play/core/integrity/IntegrityTokenRequest', 'setNonce(Ljava/lang/String;)Lcom/google/android/play/core/integrity/In', 'build()Lcom/google/android/play/core/integrity/IntegrityTokenRequest;', 'requestIntegrityToken(Lcom/google/android/play/core/integrity/Integrit']
+=== CLASS Lcom/play_integrity/android/i;
+=== CLASS Lcom/play_integrity/android/w;
+=== CLASS Lcom/play_integrity/android/j;
+  M a (Ljava/lang/String; Lb6/l;)V
+    strs: ['v0, "cloudProjectNumber"', 'v0, "standardPlayIntegrity"']
+    calls: []
+  M b (Ljava/lang/String; Lcom/play_integrity/android/b$e;)V
+    strs: ['v0, "nonce"', 'v0, "playIntegrity"']
+    calls: []
+  M c (Ljava/lang/String; Lb6/l;)V
+    strs: ['v0, "requestHash"', 'v0, "standardPlayIntegrity"']
+    calls: []
+=== CLASS Lcom/play_integrity/android/k;
+  M invoke (Ljava/lang/Object;)Ljava/lang/Object;
+    strs: []
+    calls: ['f(Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/']
+=== CLASS Lcom/play_integrity/android/l;
+=== CLASS Lcom/play_integrity/android/m;
+=== CLASS Lcom/play_integrity/android/n;
+  M invoke (Ljava/lang/Object;)Ljava/lang/Object;
+    strs: []
+    calls: ['e(Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/']
+=== CLASS Lcom/play_integrity/android/o;
+=== CLASS Lcom/play_integrity/android/p;
+=== CLASS Lcom/play_integrity/android/q;
+  M e (Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/integrity/StandardIntegrityManager$StandardIntegrityTokenProvider;)LK5/E;
+    strs: []
+    calls: ['p(Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/']
+  M f (Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/integrity/StandardIntegrityManager$StandardIntegrityToken;)LK5/E;
+    strs: []
+    calls: ['h(Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/']
+  M h (Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/integrity/StandardIntegrityManager$StandardIntegrityToken;)LK5/E;
+    strs: []
+    calls: ['k(Lcom/google/android/play/core/integrity/StandardIntegrityManager$Sta']
+  M p (Lcom/play_integrity/android/q; Lb6/l; Lcom/google/android/play/core/integrity/StandardIntegrityManager$StandardIntegrityTokenProvider;)LK5/E;
+    strs: []
+    calls: ['m(Lcom/google/android/play/core/integrity/StandardIntegrityManager$Sta']
+  M g (Ljava/lang/String; Lb6/l;)V
+    strs: ['v0, "requestHash"', 'v0, "integrityTokenProvider"']
+    calls: ['builder()Lcom/google/android/play/core/integrity/StandardIntegrityMana', 'setRequestHash(Ljava/lang/String;)Lcom/google/android/play/core/integr', 'build()Lcom/google/android/play/core/integrity/StandardIntegrityManage', 'request(Lcom/google/android/play/core/integrity/StandardIntegrityManag']
+  M k (Lcom/google/android/play/core/integrity/StandardIntegrityManager$StandardIntegrityToken; Lb6/l;)V
+    strs: []
+    calls: ['token()Ljava/lang/String;']
+  M o (Ljava/lang/String; Lb6/l;)V
+    strs: ['v0, "cloudProjectNumber"', 'v1, "createStandard(...)"']
+    calls: ['createStandard(Landroid/content/Context;)Lcom/google/android/play/core', 'builder()Lcom/google/android/play/core/integrity/StandardIntegrityMana', 'setCloudProjectNumber(J)Lcom/google/android/play/core/integrity/Standa', 'build()Lcom/google/android/play/core/integrity/StandardIntegrityManage', 'prepareIntegrityToken(Lcom/google/android/play/core/integrity/Standard']
+=== CLASS Lcom/play_integrity/android/r;
+=== CLASS Lcom/play_integrity/android/s;
+=== CLASS Lcom/play_integrity/android/t;
+=== CLASS Lcom/play_integrity/android/u;
+=== CLASS Lcom/play_integrity/android/v;
+=== CLASS Lcom/play_integrity/android/w$a;
+  M h (LW4/c; Lcom/play_integrity/android/w; Ljava/lang/String;)V
+    strs: ['v2, "dev.flutter.pigeon.play_integrity_platform_interface.StandardPlayIntegrityHostApi.initStandardIntegrityTokenProvider"', 'v3, "dev.flutter.pigeon.play_integrity_platform_interface.StandardPlayIntegrityHostApi.generateStandardIntegrityToken"']
+    calls: []
+=== CLASS Lcom/play_integrity/android/x;
+=== CLASS Lcom/play_integrity/android/y;

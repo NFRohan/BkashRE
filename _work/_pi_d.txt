@@ -1,0 +1,48 @@
+﻿CLASS Lcom/play_integrity/android/d; super Ljava/lang/Object; src 
+
+  METHOD public static a ()LW4/i;
+      0000: sget-object            v0, Lcom/play_integrity/android/b$c;->d Lcom/play_integrity/android/b$c;
+      0000: return-object          v0
+
+  METHOD public static synthetic b (Lcom/play_integrity/android/b$b; Ljava/lang/Object; LW4/a$e;)V
+      0000: new-instance           v0, Ljava/util/HashMap;
+      0000: invoke-direct          v0, Ljava/util/HashMap;-><init>()V
+      0000: check-cast             v3, Ljava/util/ArrayList;
+      0000: const/4                v1, 0
+      0000: invoke-virtual         v3, v1, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+      0000: move-result-object     v3
+      0000: check-cast             v3, Ljava/lang/String;
+      0000: if-eqz                 v3, +00fh
+      0000: new-instance           v1, Lcom/play_integrity/android/d$a;
+      0000: invoke-direct          v1, v0, v4, Lcom/play_integrity/android/d$a;-><init>(Ljava/util/Map; LW4/a$e;)V
+      0000: invoke-interface       v2, v3, v1, Lcom/play_integrity/android/b$b;->b(Ljava/lang/String; Lcom/play_integrity/android/b$e;)V
+      0000: goto                   +19h
+      0000: move-exception         v2
+      0000: goto                   +bh
+      0000: move-exception         v2
+      0000: goto                   +9h
+      0000: new-instance           v2, Ljava/lang/NullPointerException;
+      0000: const-string           v3, "nonceArg unexpectedly null."
+      0000: invoke-direct          v2, v3, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+      0000: throw                  v2
+      0000: const-string           v3, "error"
+      0000: invoke-static          v2, Lcom/play_integrity/android/b;->a(Ljava/lang/Throwable;)Ljava/util/Map;
+      0000: move-result-object     v2
+      0000: invoke-interface       v0, v3, v2, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+      0000: invoke-interface       v4, v0, LW4/a$e;->a(Ljava/lang/Object;)V
+      0000: return-void            
+
+  METHOD public static c (LW4/c; Lcom/play_integrity/android/b$b;)V
+      0000: new-instance           v0, LW4/a;
+      0000: const-string           v1, "dev.flutter.pigeon.HostInitiatedApi.requestPlayIntegrityToken"
+      0000: invoke-static          Lcom/play_integrity/android/d;->a()LW4/i;
+      0000: move-result-object     v2
+      0000: invoke-direct          v0, v3, v1, v2, LW4/a;-><init>(LW4/c; Ljava/lang/String; LW4/i;)V
+      0000: if-eqz                 v4, +00bh
+      0000: new-instance           v3, Lcom/play_integrity/android/c;
+      0000: invoke-direct          v3, v4, Lcom/play_integrity/android/c;-><init>(Lcom/play_integrity/android/b$b;)V
+      0000: invoke-virtual         v0, v3, LW4/a;->e(LW4/a$d;)V
+      0000: goto                   +5h
+      0000: const/4                v3, 0
+      0000: invoke-virtual         v0, v3, LW4/a;->e(LW4/a$d;)V
+      0000: return-void            

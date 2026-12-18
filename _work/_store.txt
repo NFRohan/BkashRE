@@ -1,0 +1,157 @@
+﻿  0x976f0c: stp      x29, x30, [x15, #-0x10]!                    
+  0x976f10: mov      x29, x15                                    
+  0x976f14: sub      x15, x15, #0x18                             
+  0x976f18: mov      x0, x1                                      
+  0x976f1c: stur     x1, [x29, #-8]                              
+  0x976f20: ldr      x16, [x26, #0x48]                           
+  0x976f24: cmp      x15, x16                                    
+  0x976f28: b.ls     #0x976ffc                                   
+  0x976f2c: mov      x1, x22                                     
+  0x976f30: mov      x2, #0x1c                                   
+  0x976f34: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x976f38: add      x16, x27, #0x25, lsl #12                    
+  0x976f3c: ldr      x16, [x16, #0x378]                            <<< [pp+0x25378] String: "userIdentityNumber"
+  0x976f40: stur     w16, [x0, #0xf]                             
+  0x976f44: ldur     x1, [x29, #-8]                              
+  0x976f48: ldur     w2, [x1, #0xb]                              
+  0x976f4c: add      x2, x2, x28, lsl #32                        
+  0x976f50: stur     w2, [x0, #0x13]                             
+  0x976f54: add      x16, x27, #0x23, lsl #12                    
+  0x976f58: ldr      x16, [x16, #0x6d0]                            <<< [pp+0x236d0] String: "simSerial"
+  0x976f5c: stur     w16, [x0, #0x17]                            
+  0x976f60: ldur     w2, [x1, #0xf]                              
+  0x976f64: add      x2, x2, x28, lsl #32                        
+  0x976f68: stur     w2, [x0, #0x1b]                             
+  0x976f6c: add      x16, x27, #0x2c, lsl #12                    
+  0x976f70: ldr      x16, [x16, #0xd60]                            <<< [pp+0x2cd60] String: "userFingerPrintId"
+  0x976f74: stur     w16, [x0, #0x1f]                            
+  0x976f78: ldur     w2, [x1, #0x13]                             
+  0x976f7c: add      x2, x2, x28, lsl #32                        
+  0x976f80: stur     w2, [x0, #0x23]                             
+  0x976f84: add      x16, x27, #0x23, lsl #12                    
+  0x976f88: ldr      x16, [x16, #0x520]                            <<< [pp+0x23520] String: "countryCode"
+  0x976f8c: stur     w16, [x0, #0x27]                            
+  0x976f90: ldur     w2, [x1, #0x17]                             
+  0x976f94: add      x2, x2, x28, lsl #32                        
+  0x976f98: stur     w2, [x0, #0x2b]                             
+  0x976f9c: add      x16, x27, #0x25, lsl #12                    
+  0x976fa0: ldr      x16, [x16, #0x648]                            <<< [pp+0x25648] String: "accessToken"
+  0x976fa4: stur     w16, [x0, #0x2f]                            
+  0x976fa8: ldur     w2, [x1, #0x1b]                             
+  0x976fac: add      x2, x2, x28, lsl #32                        
+  0x976fb0: stur     w2, [x0, #0x33]                             
+  0x976fb4: add      x16, x27, #0x25, lsl #12                    
+  0x976fb8: ldr      x16, [x16, #0x660]                            <<< [pp+0x25660] String: "encryptedAccessToken"
+  0x976fbc: stur     w16, [x0, #0x37]                            
+  0x976fc0: ldur     w2, [x1, #0x1f]                             
+  0x976fc4: add      x2, x2, x28, lsl #32                        
+  0x976fc8: stur     w2, [x0, #0x3b]                             
+  0x976fcc: add      x16, x27, #0x14, lsl #12                    
+  0x976fd0: ldr      x16, [x16, #0xf70]                            <<< [pp+0x14f70] String: "active"
+  0x976fd4: stur     w16, [x0, #0x3f]                            
+  0x976fd8: ldur     w2, [x1, #0x23]                             
+  0x976fdc: add      x2, x2, x28, lsl #32                        
+  0x976fe0: stur     w2, [x0, #0x43]                             
+  0x976fe4: ldr      x16, [x27, #0x1fe0]                           <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0x976fe8: stp      x0, x16, [x15]                              
+  0x976fec: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0x976ff0: mov      x15, x29                                    
+  0x976ff4: ldp      x29, x30, [x15], #0x10                      
+  0x976ff8: ret                                                  
+  0x976ffc: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x977000: b        #0x976f2c                                   
+  0x977004: stp      x29, x30, [x15, #-0x10]!                    
+  0x977008: mov      x29, x15                                    
+  0x97700c: sub      x15, x15, #0x20                             
+  0x977010: mov      x0, x1                                      
+  0x977014: stur     x1, [x29, #-8]                              
+  0x977018: ldr      x16, [x26, #0x48]                           
+  0x97701c: cmp      x15, x16                                    
+  0x977020: b.ls     #0x9770e8                                   
+  0x977024: mov      x1, x22                                     
+  0x977028: mov      x2, #0x10                                   
+  0x97702c: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x977030: mov      x2, x0                                      
+  0x977034: stur     x2, [x29, #-0x10]                           
+  0x977038: add      x16, x27, #0x25, lsl #12                    
+  0x97703c: ldr      x16, [x16, #0x378]                            <<< [pp+0x25378] String: "userIdentityNumber"
+  0x977040: stur     w16, [x2, #0xf]                             
+  0x977044: ldur     x1, [x29, #-8]                              
+  0x977048: ldur     w0, [x1, #0xb]                              
+  0x97704c: add      x0, x0, x28, lsl #32                        
+  0x977050: stur     w0, [x2, #0x13]                             
+  0x977054: add      x16, x27, #0x23, lsl #12                    
+  0x977058: ldr      x16, [x16, #0x6d0]                            <<< [pp+0x236d0] String: "simSerial"
+  0x97705c: stur     w16, [x2, #0x17]                            
+  0x977060: ldur     w0, [x1, #0xf]                              
+  0x977064: add      x0, x0, x28, lsl #32                        
+  0x977068: stur     w0, [x2, #0x1b]                             
+  0x97706c: add      x16, x27, #0x2c, lsl #12                    
+  0x977070: ldr      x16, [x16, #0xd60]                            <<< [pp+0x2cd60] String: "userFingerPrintId"
+  0x977074: stur     w16, [x2, #0x1f]                            
+  0x977078: ldur     w0, [x1, #0x13]                             
+  0x97707c: add      x0, x0, x28, lsl #32                        
+  0x977080: stur     w0, [x2, #0x23]                             
+  0x977084: add      x16, x27, #0x23, lsl #12                    
+  0x977088: ldr      x16, [x16, #0x520]                            <<< [pp+0x23520] String: "countryCode"
+  0x97708c: stur     w16, [x2, #0x27]                            
+  0x977090: ldur     x0, [x1, #-1]                               
+  0x977094: ubfx     x0, x0, #0xc, #0x14                         
+  0x977098: mov      x30, x0                                     
+  0x97709c: ldr      x30, [x21, x30, lsl #3]                     
+  0x9770a0: blr      x30                                         
+  0x9770a4: ldur     x1, [x29, #-0x10]                           
+  0x9770a8: add      x25, x1, #0x2b                              
+  0x9770ac: str      w0, [x25]                                   
+  0x9770b0: tbz      w0, #0, #0x9770cc                           
+  0x9770b4: ldurb    w16, [x1, #-1]                              
+  0x9770b8: ldurb    w17, [x0, #-1]                              
+  0x9770bc: and      x16, x17, x16, lsr #2                       
+  0x9770c0: tst      x16, x28, lsr #32                           
+  0x9770c4: b.eq     #0x9770cc                                   
+  0x9770c8: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0x9770cc: ldr      x16, [x27, #0x1fe0]                           <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0x9770d0: ldur     x30, [x29, #-0x10]                          
+  0x9770d4: stp      x30, x16, [x15]                             
+  0x9770d8: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0x9770dc: mov      x15, x29                                    
+  0x9770e0: ldp      x29, x30, [x15], #0x10                      
+  0x9770e4: ret                                                  
+  0x9770e8: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x9770ec: b        #0x977024                                   
+  0x9770f0: stp      x29, x30, [x15, #-0x10]!                    
+  0x9770f4: mov      x29, x15                                    
+  0x9770f8: ldr      x16, [x26, #0x48]                           
+  0x9770fc: cmp      x15, x16                                    
+  0x977100: b.ls     #0x977148                                   
+  0x977104: ldur     w0, [x1, #0x2b]                             
+  0x977108: add      x0, x0, x28, lsl #32                        
+  0x97710c: cmp      w0, w22                                     
+  0x977110: b.ne     #0x977124                                   
+  0x977114: ldur     w0, [x1, #0x13]                             
+  0x977118: add      x0, x0, x28, lsl #32                        
+  0x97711c: mov      x1, x0                                      
+  0x977120: b        #0x977128                                   
+  0x977124: mov      x1, x0                                      
+  0x977128: ldur     x0, [x1, #-1]                               
+  0x97712c: ubfx     x0, x0, #0xc, #0x14                         
+  0x977130: sub      x30, x0, #0xfc6                             
+  0x977134: ldr      x30, [x21, x30, lsl #3]                     
+  0x977138: blr      x30                                         
+  0x97713c: mov      x15, x29                                    
+  0x977140: ldp      x29, x30, [x15], #0x10                      
+  0x977144: ret                                                  
+  0x977148: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x97714c: b        #0x977104                                   
+  0x977150: stp      x29, x30, [x15, #-0x10]!                    
+  0x977154: mov      x29, x15                                    
+  0x977158: sub      x15, x15, #0x18                             
+  0x97715c: mov      x2, x1                                      
+  0x977160: stur     x1, [x29, #-8]                              
+  0x977164: ldr      x16, [x26, #0x48]                           
+  0x977168: cmp      x15, x16                                    
+  0x97716c: b.ls     #0x97723c                                   
+  0x977170: ldur     w0, [x2, #0x2b]                             
+  0x977174: add      x0, x0, x28, lsl #32                        
+  0x977178: cmp      w0, w22                                     
+  0x97717c: b.ne     #0x977190                                   

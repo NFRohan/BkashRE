@@ -1,0 +1,199 @@
+﻿  METHOD public final c (Landroid/content/Context; LW4/k$d;)V
+      0000: new-instance           v0, LO1/q;
+      0000: invoke-direct          v0, v3, LO1/q;-><init>(Landroid/content/Context;)V
+      0000: invoke-static          v0, Lu5/d;->c(Ljava/util/concurrent/Callable;)Lu5/d;
+      0000: move-result-object     v0
+      0000: invoke-static          LD5/a;->a()Lu5/g;
+      0000: move-result-object     v1
+      0000: invoke-virtual         v0, v1, Lu5/d;->i(Lu5/g;)Lu5/d;
+      0000: move-result-object     v0
+      0000: invoke-static          LD5/a;->a()Lu5/g;
+      0000: move-result-object     v1
+      0000: invoke-virtual         v0, v1, Lu5/d;->d(Lu5/g;)Lu5/d;
+      0000: move-result-object     v0
+      0000: new-instance           v1, LO1/r;
+      0000: invoke-direct          v1, v2, v3, v4, LO1/r;-><init>(LO1/s; Landroid/content/Context; LW4/k$d;)V
+      0000: invoke-virtual         v0, v1, Lu5/d;->f(Lx5/c;)Lv5/c;
+      0000: return-void            
+
+========
+  METHOD public final m (Landroid/content/Context;)Z
+      0000: new-instance           v0, Landroid/content/Intent;
+      0000: const-string           v1, "android.settings.MANAGE_APPLICATIONS_SETTINGS"
+      0000: invoke-direct          v0, v1, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+      0000: invoke-virtual         v3, v0, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+      0000: const/4                v3, 1
+      0000: return                 v3
+      0000: move-exception         v3
+      0000: invoke-virtual         v3, Ljava/lang/Throwable;->printStackTrace()V
+      0000: const/4                v3, 0
+      0000: return                 v3
+
+========
+  METHOD public onMethodCall (LW4/j; LW4/k$d;)V
+      0000: iget-object            v0, v4, LW4/j;->a Ljava/lang/String;
+      0000: invoke-virtual         v0, Ljava/lang/String;->hashCode()I
+      0000: const/4                v1, -1
+      0000: invoke-virtual         v0, Ljava/lang/String;->hashCode()I
+      0000: move-result            v2
+      0000: sparse-switch          v2, +00001bch
+      0000: goto/16                +0d7h
+      0000: const-string           v2, "getCameraInfo"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +0cdh
+      0000: const/16               v1, 16
+      0000: goto/16                +0c9h
+      0000: const-string           v2, "getPlatformVersion"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +0bfh
+      0000: const/16               v1, 15
+      0000: goto/16                +0bbh
+      0000: const-string           v2, "getSimSerial"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +0b1h
+      0000: const/16               v1, 14
+      0000: goto/16                +0adh
+      0000: const-string           v2, "getCustomDnsPreventionInfo"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +0a3h
+      0000: const/16               v1, 13
+      0000: goto/16                +09fh
+      0000: const-string           v2, "getAndroidId"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +095h
+      0000: const/16               v1, 12
+      0000: goto/16                +091h
+      0000: const-string           v2, "getSignature"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +087h
+      0000: const/16               v1, 11
+      0000: goto/16                +083h
+      0000: const-string           v2, "isRecognitionAvailable"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +079h
+      0000: const/16               v1, 10
+      0000: goto/16                +075h
+      0000: const-string           v2, "getInstallIntegrityInfo"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +06bh
+      0000: const/16               v1, 9
+      0000: goto/16                +067h
+      0000: const-string           v2, "isEmulator"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +004h
+      0000: goto/16                +05dh
+      0000: const/16               v1, 8
+      0000: goto/16                +059h
+      0000: const-string           v2, "openDeviceAppList"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +4fh
+      0000: const/4                v1, 7
+      0000: goto                   +4dh
+      0000: const-string           v2, "getAndroidHardwareInfo"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +44h
+      0000: const/4                v1, 6
+      0000: goto                   +42h
+      0000: const-string           v2, "getChecksum"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +39h
+      0000: const/4                v1, 5
+      0000: goto                   +37h
+      0000: const-string           v2, "getUntrustedAccessibilityServicePackages"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +2eh
+      0000: const/4                v1, 4
+      0000: goto                   +2ch
+      0000: const-string           v2, "getSoFilesInfo"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +23h
+      0000: const/4                v1, 3
+      0000: goto                   +21h
+      0000: const-string           v2, "getSourceInfo"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +18h
+      0000: const/4                v1, 2
+      0000: goto                   +16h
+      0000: const-string           v2, "isVPNConnected"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +dh
+      0000: const/4                v1, 1
+      0000: goto                   +bh
+      0000: const-string           v2, "getCustomFingerPrintInfo"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +2h
+      0000: const/4                v1, 0
+      0000: packed-switch          v1, +0000128h
+      0000: invoke-interface       v5, LW4/k$d;->notImplemented()V
+      0000: goto/16                +0dbh
+      0000: iget-object            v4, v3, LO1/s;->a Landroid/app/Activity;
+      0000: invoke-virtual         v3, v4, v5, LO1/s;->e(Landroid/content/Context; LW4/k$d;)V
+      0000: goto/16                +0d4h
+      0000: const-string           v4, ""
+      0000: invoke-interface       v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+      0000: goto/16                +0cdh
+      0000: iget-object            v4, v3, LO1/s;->a Landroid/app/Activity;
+      0000: invoke-static          v4, LO1/i;->B(Landroid/content/Context;)Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: invoke-interface       v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+      0000: goto/16                +0c2h
+      0000: iget-object            v4, v3, LO1/s;->a Landroid/app/Activity;
+      0000: invoke-virtual         v3, v4, v5, LO1/s;->f(Landroid/content/Context; LW4/k$d;)V
+      0000: goto/16                +0bbh
+      0000: invoke-virtual         v3, LO1/s;->d()Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: invoke-interface       v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+      0000: goto/16                +0b2h
+      0000: iget-object            v4, v3, LO1/s;->a Landroid/app/Activity;
+      0000: invoke-static          v4, LO1/f;->e(Landroid/content/Context;)Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: invoke-interface       v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+      0000: goto/16                +0a7h
+      0000: iget-object            v4, v3, LO1/s;->a Landroid/app/Activity;
+      0000: invoke-static          v4, Landroid/speech/SpeechRecognizer;->isRecognitionAvailable(Landroid/content/Context;)Z
+      0000: move-result            v4
+      0000: invoke-static          v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+      0000: move-result-object     v4
+      0000: invoke-interface       v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+      0000: goto/16                +098h
+      0000: iget-object            v4, v3, LO1/s;->a Landroid/app/Activity;
+      0000: invoke-static          v4, LO1/o;->a(Landroid/content/Context;)LO1/p;
+      0000: move-result-object     v4
+      0000: new-instance           v0, Ljava/util/HashMap;
+      0000: invoke-direct          v0, Ljava/util/HashMap;-><init>()V
+      0000: invoke-virtual         v4, LO1/p;->a()Ljava/lang/String;
+      0000: move-result-object    
+========

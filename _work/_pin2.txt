@@ -1,0 +1,148 @@
+﻿  0x1be3510: ldur     w1, [x0, #0x13]                             
+  0x1be3514: mov      x4, x1                                      
+  0x1be3518: stur     x1, [x29, #-0xc8]                           
+  0x1be351c: bl       #0x1e2f068                                  
+  0x1be3520: mov      x4, x0                                      
+  0x1be3524: ldur     x0, [x29, #-0xc8]                           
+  0x1be3528: stur     x4, [x29, #-0xe0]                           
+  0x1be352c: sbfx     x5, x0, #1, #0x1f                           
+  0x1be3530: stur     x5, [x29, #-0xd8]                           
+  0x1be3534: tbz      x5, #0x3f, #0x1be354c                       
+  0x1be3538: mov      x2, x0                                      
+  0x1be353c: mov      x3, x5                                      
+  0x1be3540: mov      x1, #0                                      
+  0x1be3544: ldr      x4, [x27, #0x360]                             <<< [pp+0x360] List(5) [0, 0x3, 0, 0x3, Null]
+  0x1be3548: bl       #0x8e93e0                                   
+  0x1be354c: ldur     x2, [x29, #-0xd8]                           
+  0x1be3550: cbnz     x2, #0x1be355c                              
+  0x1be3554: ldur     x20, [x29, #-0xe0]                          
+  0x1be3558: b        #0x1be3688                                  
+  0x1be355c: ldur     x0, [x29, #-0xc8]                           
+  0x1be3560: cmp      w0, #0x800                                  
+  0x1be3564: b.ge     #0x1be3638                                  
+  0x1be3568: ldur     x1, [x29, #-0xd0]                           
+  0x1be356c: ldur     x20, [x29, #-0xe0]                          
+  0x1be3570: mov      x3, x0                                      
+  0x1be3574: add      x2, x1, #0x17                               
+  0x1be3578: add      x0, x20, #0x17                              
+  0x1be357c: cbz      x3, #0x1be3634                              
+  0x1be3580: cmp      x0, x2                                      
+  0x1be3584: b.ls     #0x1be35ec                                  
+  0x1be3588: sxtw     x3, w3                                      
+  0x1be358c: add      x16, x2, x3, asr #1                         
+  0x1be3590: cmp      x0, x16                                     
+  0x1be3594: b.hs     #0x1be35ec                                  
+  0x1be3598: mov      x2, x16                                     
+  0x1be359c: add      x0, x0, x3, asr #1                          
+  0x1be35a0: tbz      w3, #4, #0x1be35ac                          
+  0x1be35a4: ldr      x16, [x2, #-8]!                             
+  0x1be35a8: str      x16, [x0, #-8]!                             
+  0x1be35ac: tbz      w3, #3, #0x1be35b8                          
+  0x1be35b0: ldr      w16, [x2, #-4]!                             
+  0x1be35b4: str      w16, [x0, #-4]!                             
+  0x1be35b8: tbz      w3, #2, #0x1be35c4                          
+  0x1be35bc: ldrh     w16, [x2, #-2]!                             
+  0x1be35c0: strh     w16, [x0, #-2]!                             
+  0x1be35c4: tbz      w3, #1, #0x1be35d0                          
+  0x1be35c8: ldrb     w16, [x2, #-1]!                             
+  0x1be35cc: strb     w16, [x0, #-1]!                             
+  0x1be35d0: ands     w3, w3, #0xffffffe1                         
+  0x1be35d4: b.eq     #0x1be3634                                  
+  0x1be35d8: ldp      x16, x17, [x2, #-0x10]!                     
+  0x1be35dc: stp      x16, x17, [x0, #-0x10]!                     
+  0x1be35e0: subs     w3, w3, #0x20                               
+  0x1be35e4: b.ne     #0x1be35d8                                  
+  0x1be35e8: b        #0x1be3634                                  
+  0x1be35ec: tbz      w3, #4, #0x1be35f8                          
+  0x1be35f0: ldr      x16, [x2], #8                               
+  0x1be35f4: str      x16, [x0], #8                               
+  0x1be35f8: tbz      w3, #3, #0x1be3604                          
+  0x1be35fc: ldr      w16, [x2], #4                               
+  0x1be3600: str      w16, [x0], #4                               
+  0x1be3604: tbz      w3, #2, #0x1be3610                          
+  0x1be3608: ldrh     w16, [x2], #2                               
+  0x1be360c: strh     w16, [x0], #2                               
+  0x1be3610: tbz      w3, #1, #0x1be361c                          
+  0x1be3614: ldrb     w16, [x2], #1                               
+  0x1be3618: strb     w16, [x0], #1                               
+  0x1be361c: ands     w3, w3, #0xffffffe1                         
+  0x1be3620: b.eq     #0x1be3634                                  
+  0x1be3624: ldp      x16, x17, [x2], #0x10                       
+  0x1be3628: stp      x16, x17, [x0], #0x10                       
+  0x1be362c: subs     w3, w3, #0x20                               
+  0x1be3630: b.ne     #0x1be3624                                  
+  0x1be3634: b        #0x1be3688                                  
+  0x1be3638: ldur     x1, [x29, #-0xd0]                           
+  0x1be363c: ldur     x20, [x29, #-0xe0]                          
+  0x1be3640: ldur     x0, [x20, #7]                               
+  0x1be3644: ldur     x3, [x1, #7]                                
+  0x1be3648: mov      x1, x26                                     
+  0x1be364c: ldr      x9, [x1, #0x880]                            
+  0x1be3650: mov      x1, x3                                      
+  0x1be3654: mov      x17, x29                                    
+  0x1be3658: str      x29, [x15, #-8]!                            
+  0x1be365c: mov      x29, x15                                    
+  0x1be3660: and      x15, x15, #0xfffffffffffffff0               
+  0x1be3664: mov      x19, sp                                     
+  0x1be3668: mov      sp, x15                                     
+  0x1be366c: str      x9, [x26, #0x6b0]                           
+  0x1be3670: blr      x9                                          
+  0x1be3674: mov      x16, #8                                     
+  0x1be3678: str      x16, [x26, #0x6b0]                          
+  0x1be367c: mov      sp, x19                                     
+  0x1be3680: mov      x15, x29                                    
+  0x1be3684: ldr      x29, [x15], #8                              
+  0x1be3688: ldur     x3, [x29, #-0xb0]                           
+  0x1be368c: ldur     x1, [x29, #-0xb8]                           
+  0x1be3690: ldur     x2, [x29, #-0xc0]                           
+  0x1be3694: mov      x0, x20                                     
+  0x1be3698: stur     w0, [x2, #7]                                
+  0x1be369c: ldurb    w16, [x2, #-1]                              
+  0x1be36a0: ldurb    w17, [x0, #-1]                              
+  0x1be36a4: and      x16, x17, x16, lsr #2                       
+  0x1be36a8: tst      x16, x28, lsr #32                           
+  0x1be36ac: b.eq     #0x1be36b4                                  
+  0x1be36b0: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0x1be36b4: bl       #0x1be4a98                                  
+  0x1be36b8: stur     x0, [x29, #-0xc8]                           
+  0x1be36bc: bl       #0x1be4a2c                                  
+  0x1be36c0: mov      x1, x0                                      
+  0x1be36c4: ldur     x2, [x29, #-0xc0]                           
+  0x1be36c8: add      x3, x27, #0x1a, lsl #12                     
+  0x1be36cc: ldr      x3, [x3, #0xcc8]                              <<< [pp+0x1acc8] Obj!vVc@12ded41 : {
+  0x1be36d0: stur     x0, [x29, #-0xd0]                           
+  0x1be36d4: bl       #0x9d5518                                   
+  0x1be36d8: ldur     x0, [x29, #-0xd0]                           
+  0x1be36dc: ldur     x1, [x29, #-0xc8]                           
+  0x1be36e0: stur     w0, [x1, #7]                                
+  0x1be36e4: ldurb    w16, [x1, #-1]                              
+  0x1be36e8: ldurb    w17, [x0, #-1]                              
+  0x1be36ec: and      x16, x17, x16, lsr #2                       
+  0x1be36f0: tst      x16, x28, lsr #32                           
+  0x1be36f4: b.eq     #0x1be36fc                                  
+  0x1be36f8: bl       #0x1e2da74                                    ; WriteBarrierWrappersStub
+  0x1be36fc: bl       #0x1be3764                                  
+  0x1be3700: mov      x1, x0                                      
+  0x1be3704: ldur     x0, [x29, #-0xb0]                           
+  0x1be3708: stur     x1, [x29, #-0xd0]                           
+  0x1be370c: stur     w0, [x1, #7]                                
+  0x1be3710: bl       #0x1be3758                                  
+  0x1be3714: mov      x1, x0                                      
+  0x1be3718: ldur     x0, [x29, #-0xb8]                           
+  0x1be371c: stur     w0, [x1, #7]                                
+  0x1be3720: mov      x2, x1                                      
+  0x1be3724: ldur     x1, [x29, #-0xc8]                           
+  0x1be3728: ldur     x3, [x29, #-0xd0]                           
+  0x1be372c: bl       #0x9d5460                                   
+  0x1be3730: mov      x15, x29                                    
+  0x1be3734: ldp      x29, x30, [x15], #0x10                      
+  0x1be3738: ret                                                  
+  0x1be373c: sub      x15, x29, #0xe8                             
+  0x1be3740: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1be3744: mov      x15, x29                                    
+  0x1be3748: ldp      x29, x30, [x15], #0x10                      
+  0x1be374c: ret                                                  
+  0x1be3750: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1be3754: b        #0x1be3484                                  
+  0x1be3758: mov      x2, #0x911c                                 
+  0x1be375c: movk     x2, #0x2a0, lsl #16                         

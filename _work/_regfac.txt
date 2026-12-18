@@ -1,0 +1,146 @@
+﻿  0x1239268: stp      x29, x30, [x15, #-0x10]!                    
+  0x123926c: mov      x29, x15                                    
+  0x1239270: sub      x15, x15, #0x28                             
+  0x1239274: mov      x0, x1                                      
+  0x1239278: stur     x1, [x29, #-8]                              
+  0x123927c: ldr      x16, [x26, #0x48]                           
+  0x1239280: cmp      x15, x16                                    
+  0x1239284: b.ls     #0x1239498                                  
+  0x1239288: mov      x1, x0                                      
+  0x123928c: bl       #0x1239e0c                                  
+  0x1239290: ldr      x0, [x26, #0x78]                            
+  0x1239294: ldr      x0, [x0, #0x2b80]                           
+  0x1239298: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x123929c: cmp      w0, w16                                     
+  0x12392a0: b.eq     #0x12394a0                                  
+  0x12392a4: ldr      x0, [x26, #0x78]                            
+  0x12392a8: ldr      x0, [x0, #0x5618]                           
+  0x12392ac: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x12392b0: cmp      w0, w16                                     
+  0x12392b4: b.ne     #0x12392c4                                  
+  0x12392b8: add      x2, x27, #0x51, lsl #12                     
+  0x12392bc: ldr      x2, [x2, #0xba8]                              <<< [pp+0x51ba8] Field <SBf._Hhi@7770389797>: static late (offset: 0x2b0c)
+  0x12392c0: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x12392c4: stur     x0, [x29, #-0x10]                           
+  0x12392c8: bl       #0x1c17e14                                  
+  0x12392cc: mov      x1, x0                                      
+  0x12392d0: ldur     x0, [x29, #-0x10]                           
+  0x12392d4: stur     w0, [x1, #7]                                
+  0x12392d8: bl       #0xad44b8                                   
+  0x12392dc: ldr      x0, [x26, #0x78]                            
+  0x12392e0: ldr      x0, [x0, #0x13a0]                           
+  0x12392e4: cmp      w0, w22                                     
+  0x12392e8: b.eq     #0x12394ac                                  
+  0x12392ec: ldur     w2, [x0, #0xf3]                             
+  0x12392f0: add      x2, x2, x28, lsl #32                        
+  0x12392f4: stur     x2, [x29, #-0x10]                           
+  0x12392f8: ldur     w0, [x2, #0xb]                              
+  0x12392fc: ldur     w1, [x2, #0xf]                              
+  0x1239300: add      x1, x1, x28, lsl #32                        
+  0x1239304: ldur     w3, [x1, #0xb]                              
+  0x1239308: sbfx     x4, x0, #1, #0x1f                           
+  0x123930c: stur     x4, [x29, #-0x18]                           
+  0x1239310: sbfx     x0, x3, #1, #0x1f                           
+  0x1239314: cmp      x4, x0                                      
+  0x1239318: b.ne     #0x1239324                                  
+  0x123931c: mov      x1, x2                                      
+  0x1239320: bl       #0x8e8fe4                                   
+  0x1239324: ldur     x3, [x29, #-8]                              
+  0x1239328: ldur     x0, [x29, #-0x10]                           
+  0x123932c: ldur     x2, [x29, #-0x18]                           
+  0x1239330: add      x1, x2, #1                                  
+  0x1239334: lsl      x4, x1, #1                                  
+  0x1239338: stur     w4, [x0, #0xb]                              
+  0x123933c: ldur     w1, [x0, #0xf]                              
+  0x1239340: add      x1, x1, x28, lsl #32                        
+  0x1239344: mov      x0, x3                                      
+  0x1239348: add      x25, x1, x2, lsl #2                         
+  0x123934c: add      x25, x25, #0xf                              
+  0x1239350: str      w0, [x25]                                   
+  0x1239354: tbz      w0, #0, #0x1239370                          
+  0x1239358: ldurb    w16, [x1, #-1]                              
+  0x123935c: ldurb    w17, [x0, #-1]                              
+  0x1239360: and      x16, x17, x16, lsr #2                       
+  0x1239364: tst      x16, x28, lsr #32                           
+  0x1239368: b.eq     #0x1239370                                  
+  0x123936c: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0x1239370: ldr      x0, [x26, #0x78]                            
+  0x1239374: ldr      x0, [x0, #0x2b58]                           
+  0x1239378: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x123937c: cmp      w0, w16                                     
+  0x1239380: b.ne     #0x1239390                                  
+  0x1239384: add      x2, x27, #8, lsl #12                        
+  0x1239388: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x123938c: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1239390: add      x16, x27, #9, lsl #12                       
+  0x1239394: ldr      x16, [x16, #0x3d8]                            <<< [pp+0x93d8] TypeArguments: <mzb>
+  0x1239398: stp      x0, x16, [x15]                              
+  0x123939c: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x12393a0: bl       #0xabdad8                                   
+  0x12393a4: ldur     x2, [x29, #-8]                              
+  0x12393a8: stur     w0, [x2, #0x4b]                             
+  0x12393ac: ldurb    w16, [x2, #-1]                              
+  0x12393b0: ldurb    w17, [x0, #-1]                              
+  0x12393b4: and      x16, x17, x16, lsr #2                       
+  0x12393b8: tst      x16, x28, lsr #32                           
+  0x12393bc: b.eq     #0x12393c4                                  
+  0x12393c0: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0x12393c4: add      x1, x27, #0x67, lsl #12                     
+  0x12393c8: ldr      x1, [x1, #0x620]                              <<< [pp+0x67620] TypeArguments: <qvb, pvb, qvb>
+  0x12393cc: bl       #0x1d78574                                  
+  0x12393d0: mov      x1, x0                                      
+  0x12393d4: add      x2, x27, #0x67, lsl #12                     
+  0x12393d8: ldr      x2, [x2, #0x628]                              <<< [pp+0x67628] Obj!Bra@12e6db1 : {
+  0x12393dc: stur     x0, [x29, #-0x10]                           
+  0x12393e0: bl       #0x12347b8                                  
+  0x12393e4: ldur     x1, [x29, #-0x10]                           
+  0x12393e8: bl       #0x1239cf0                                  
+  0x12393ec: ldur     x0, [x29, #-0x10]                           
+  0x12393f0: ldur     x2, [x29, #-8]                              
+  0x12393f4: stur     w0, [x2, #0x4f]                             
+  0x12393f8: ldurb    w16, [x2, #-1]                              
+  0x12393fc: ldurb    w17, [x0, #-1]                              
+  0x1239400: and      x16, x17, x16, lsr #2                       
+  0x1239404: tst      x16, x28, lsr #32                           
+  0x1239408: b.eq     #0x1239410                                  
+  0x123940c: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0x1239410: add      x1, x27, #0x67, lsl #12                     
+  0x1239414: ldr      x1, [x1, #0x5f0]                              <<< [pp+0x675f0] TypeArguments: <uub>
+  0x1239418: bl       #0x1d78568                                  
+  0x123941c: mov      x1, x0                                      
+  0x1239420: stur     x0, [x29, #-0x10]                           
+  0x1239424: bl       #0x1239c70                                  
+  0x1239428: ldur     x0, [x29, #-0x10]                           
+  0x123942c: ldur     x2, [x29, #-8]                              
+  0x1239430: stur     w0, [x2, #0x53]                             
+  0x1239434: ldurb    w16, [x2, #-1]                              
+  0x1239438: ldurb    w17, [x0, #-1]                              
+  0x123943c: and      x16, x17, x16, lsr #2                       
+  0x1239440: tst      x16, x28, lsr #32                           
+  0x1239444: b.eq     #0x123944c                                  
+  0x1239448: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0x123944c: mov      x1, x2                                      
+  0x1239450: bl       #0x1239af8                                  
+  0x1239454: ldur     x2, [x29, #-8]                              
+  0x1239458: add      x1, x27, #0x67, lsl #12                     
+  0x123945c: ldr      x1, [x1, #0x630]                              <<< [pp+0x67630] AnonymousClosure: (0x1239fec), of [yAD] _Rwb
+  0x1239460: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1239464: ldur     x2, [x29, #-8]                              
+  0x1239468: add      x1, x27, #0x67, lsl #12                     
+  0x123946c: ldr      x1, [x1, #0x638]                              <<< [pp+0x67638] AnonymousClosure: (0x1239e7c), of [yAD] _Rwb
+  0x1239470: stur     x0, [x29, #-0x10]                           
+  0x1239474: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1239478: ldur     x1, [x29, #-8]                              
+  0x123947c: ldur     x2, [x29, #-0x10]                           
+  0x1239480: mov      x3, x0                                      
+  0x1239484: bl       #0x12394b0                                  
+  0x1239488: mov      x0, x22                                     
+  0x123948c: mov      x15, x29                                    
+  0x1239490: ldp      x29, x30, [x15], #0x10                      
+  0x1239494: ret                                                  
+  0x1239498: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x123949c: b        #0x1239288                                  
+  0x12394a0: add      x9, x27, #0xa, lsl #12                      
+  0x12394a4: ldr      x9, [x9, #0xef0]                              <<< [pp+0xaef0] Field <FO.value>: static late (offset: 0x15c0)
+  0x12394a8: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x12394ac: bl       #0x1e2fb14                                    ; NullCastErrorSharedWithoutFPURegsStub

@@ -1,0 +1,251 @@
+﻿  0xa36134: stp      x29, x30, [x15, #-0x10]!                    
+  0xa36138: mov      x29, x15                                    
+  0xa3613c: sub      x15, x15, #0x18                             
+  0xa36140: mov      x0, x1                                      
+  0xa36144: stur     x1, [x29, #-8]                              
+  0xa36148: ldr      x16, [x26, #0x48]                           
+  0xa3614c: cmp      x15, x16                                    
+  0xa36150: b.ls     #0xa361dc                                   
+  0xa36154: mov      x1, x22                                     
+  0xa36158: mov      x2, #0x10                                   
+  0xa3615c: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xa36160: add      x16, x27, #0x25, lsl #12                    
+  0xa36164: ldr      x16, [x16, #0x378]                            <<< [pp+0x25378] String: "userIdentityNumber"
+  0xa36168: stur     w16, [x0, #0xf]                             
+  0xa3616c: ldur     x1, [x29, #-8]                              
+  0xa36170: ldur     w2, [x1, #0xb]                              
+  0xa36174: add      x2, x2, x28, lsl #32                        
+  0xa36178: stur     w2, [x0, #0x13]                             
+  0xa3617c: add      x16, x27, #0x23, lsl #12                    
+  0xa36180: ldr      x16, [x16, #0x6d0]                            <<< [pp+0x236d0] String: "simSerial"
+  0xa36184: stur     w16, [x0, #0x17]                            
+  0xa36188: ldur     w2, [x1, #0xf]                              
+  0xa3618c: add      x2, x2, x28, lsl #32                        
+  0xa36190: stur     w2, [x0, #0x1b]                             
+  0xa36194: add      x16, x27, #0x2c, lsl #12                    
+  0xa36198: ldr      x16, [x16, #0xd60]                            <<< [pp+0x2cd60] String: "userFingerPrintId"
+  0xa3619c: stur     w16, [x0, #0x1f]                            
+  0xa361a0: ldur     w2, [x1, #0x13]                             
+  0xa361a4: add      x2, x2, x28, lsl #32                        
+  0xa361a8: stur     w2, [x0, #0x23]                             
+  0xa361ac: add      x16, x27, #0x23, lsl #12                    
+  0xa361b0: ldr      x16, [x16, #0x520]                            <<< [pp+0x23520] String: "countryCode"
+  0xa361b4: stur     w16, [x0, #0x27]                            
+  0xa361b8: ldur     w2, [x1, #0x17]                             
+  0xa361bc: add      x2, x2, x28, lsl #32                        
+  0xa361c0: stur     w2, [x0, #0x2b]                             
+  0xa361c4: ldr      x16, [x27, #0x1fe0]                           <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0xa361c8: stp      x0, x16, [x15]                              
+  0xa361cc: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xa361d0: mov      x15, x29                                    
+  0xa361d4: ldp      x29, x30, [x15], #0x10                      
+  0xa361d8: ret                                                  
+  0xa361dc: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xa361e0: b        #0xa36154                                   
+  0xa361e4: stp      x29, x30, [x15, #-0x10]!                    
+  0xa361e8: mov      x29, x15                                    
+  0xa361ec: sub      x15, x15, #0x30                             
+  0xa361f0: mov      x0, x1                                      
+  0xa361f4: stur     x1, [x29, #-8]                              
+  0xa361f8: ldr      x16, [x26, #0x48]                           
+  0xa361fc: cmp      x15, x16                                    
+  0xa36200: b.ls     #0xa365a0                                   
+  0xa36204: mov      x1, x22                                     
+  0xa36208: mov      x2, #0x1c                                   
+  0xa3620c: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xa36210: stur     x0, [x29, #-0x10]                           
+  0xa36214: add      x16, x27, #0x16, lsl #12                    
+  0xa36218: ldr      x16, [x16, #0xba8]                            <<< [pp+0x16ba8] String: "status"
+  0xa3621c: stur     w16, [x0, #0xf]                             
+  0xa36220: ldur     x3, [x29, #-8]                              
+  0xa36224: ldur     w2, [x3, #0xb]                              
+  0xa36228: add      x2, x2, x28, lsl #32                        
+  0xa3622c: add      x1, x27, #0x3d, lsl #12                     
+  0xa36230: ldr      x1, [x1, #0x8a0]                              <<< [pp+0x3d8a0] Map<bDa, String>(4) {
+  0xa36234: bl       #0x1b2a3f8                                  
+  0xa36238: ldur     x1, [x29, #-0x10]                           
+  0xa3623c: add      x25, x1, #0x13                              
+  0xa36240: str      w0, [x25]                                   
+  0xa36244: tbz      w0, #0, #0xa36260                           
+  0xa36248: ldurb    w16, [x1, #-1]                              
+  0xa3624c: ldurb    w17, [x0, #-1]                              
+  0xa36250: and      x16, x17, x16, lsr #2                       
+  0xa36254: tst      x16, x28, lsr #32                           
+  0xa36258: b.eq     #0xa36260                                   
+  0xa3625c: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xa36260: ldur     x0, [x29, #-0x10]                           
+  0xa36264: add      x16, x27, #0x3d, lsl #12                    
+  0xa36268: ldr      x16, [x16, #0x8a8]                            <<< [pp+0x3d8a8] String: "stepDataList"
+  0xa3626c: stur     w16, [x0, #0x17]                            
+  0xa36270: ldur     x3, [x29, #-8]                              
+  0xa36274: ldur     w4, [x3, #0xf]                              
+  0xa36278: add      x4, x4, x28, lsl #32                        
+  0xa3627c: stur     x4, [x29, #-0x18]                           
+  0xa36280: cmp      w4, w22                                     
+  0xa36284: b.ne     #0xa36298                                   
+  0xa36288: mov      x4, x3                                      
+  0xa3628c: mov      x3, x0                                      
+  0xa36290: mov      x0, x22                                     
+  0xa36294: b        #0xa362ec                                   
+  0xa36298: add      x1, x27, #0x4b, lsl #12                     
+  0xa3629c: ldr      x1, [x1, #0x2c8]                              <<< [pp+0x4b2c8] AnonymousClosure: static (0xa36670), of [SAC] 
+  0xa362a0: mov      x2, x22                                     
+  0xa362a4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xa362a8: ldr      x16, [x27, #0xb8]                             <<< [pp+0xb8] TypeArguments: <Map<String, dynamic>>
+  0xa362ac: ldur     x30, [x29, #-0x18]                          
+  0xa362b0: stp      x30, x16, [x15, #8]                         
+  0xa362b4: str      x0, [x15]                                   
+  0xa362b8: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0xa362bc: bl       #0x1bab39c                                  
+  0xa362c0: ldur     x1, [x0, #-1]                               
+  0xa362c4: ubfx     x1, x1, #0xc, #0x14                         
+  0xa362c8: mov      x16, x0                                     
+  0xa362cc: mov      x0, x1                                      
+  0xa362d0: mov      x1, x16                                     
+  0xa362d4: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0xa362d8: mov      x30, x0                                     
+  0xa362dc: ldr      x30, [x21, x30, lsl #3]                     
+  0xa362e0: blr      x30                                         
+  0xa362e4: ldur     x4, [x29, #-8]                              
+  0xa362e8: ldur     x3, [x29, #-0x10]                           
+  0xa362ec: mov      x1, x3                                      
+  0xa362f0: add      x25, x1, #0x1b                              
+  0xa362f4: str      w0, [x25]                                   
+  0xa362f8: tbz      w0, #0, #0xa36314                           
+  0xa362fc: ldurb    w16, [x1, #-1]                              
+  0xa36300: ldurb    w17, [x0, #-1]                              
+  0xa36304: and      x16, x17, x16, lsr #2                       
+  0xa36308: tst      x16, x28, lsr #32                           
+  0xa3630c: b.eq     #0xa36314                                   
+  0xa36310: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xa36314: add      x16, x27, #0x3d, lsl #12                    
+  0xa36318: ldr      x16, [x16, #0x8d0]                            <<< [pp+0x3d8d0] String: "communicationText"
+  0xa3631c: stur     w16, [x3, #0x1f]                            
+  0xa36320: ldur     w0, [x4, #0x13]                             
+  0xa36324: add      x0, x0, x28, lsl #32                        
+  0xa36328: stur     x0, [x29, #-0x18]                           
+  0xa3632c: cmp      w0, w22                                     
+  0xa36330: b.ne     #0xa3633c                                   
+  0xa36334: mov      x0, x22                                     
+  0xa36338: b        #0xa36390                                   
+  0xa3633c: add      x1, x27, #0x4b, lsl #12                     
+  0xa36340: ldr      x1, [x1, #0x2d0]                              <<< [pp+0x4b2d0] AnonymousClosure: static (0x8ef2ec), of [YID] 
+  0xa36344: mov      x2, x22                                     
+  0xa36348: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xa3634c: ldr      x16, [x27, #0xb8]                             <<< [pp+0xb8] TypeArguments: <Map<String, dynamic>>
+  0xa36350: ldur     x30, [x29, #-0x18]                          
+  0xa36354: stp      x30, x16, [x15, #8]                         
+  0xa36358: str      x0, [x15]                                   
+  0xa3635c: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0xa36360: bl       #0x1bab39c                                  
+  0xa36364: ldur     x1, [x0, #-1]                               
+  0xa36368: ubfx     x1, x1, #0xc, #0x14                         
+  0xa3636c: mov      x16, x0                                     
+  0xa36370: mov      x0, x1                                      
+  0xa36374: mov      x1, x16                                     
+  0xa36378: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0xa3637c: mov      x30, x0                                     
+  0xa36380: ldr      x30, [x21, x30, lsl #3]                     
+  0xa36384: blr      x30                                         
+  0xa36388: ldur     x4, [x29, #-8]                              
+  0xa3638c: ldur     x3, [x29, #-0x10]                           
+  0xa36390: mov      x1, x3                                      
+  0xa36394: add      x25, x1, #0x23                              
+  0xa36398: str      w0, [x25]                                   
+  0xa3639c: tbz      w0, #0, #0xa363b8                           
+  0xa363a0: ldurb    w16, [x1, #-1]                              
+  0xa363a4: ldurb    w17, [x0, #-1]                              
+  0xa363a8: and      x16, x17, x16, lsr #2                       
+  0xa363ac: tst      x16, x28, lsr #32                           
+  0xa363b0: b.eq     #0xa363b8                                   
+  0xa363b4: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xa363b8: add      x16, x27, #0x23, lsl #12                    
+  0xa363bc: ldr      x16, [x16, #0x760]                            <<< [pp+0x23760] String: "autoScrollingIntervalSeconds"
+  0xa363c0: stur     w16, [x3, #0x27]                            
+  0xa363c4: ldur     w0, [x4, #0x17]                             
+  0xa363c8: add      x0, x0, x28, lsl #32                        
+  0xa363cc: mov      x1, x3                                      
+  0xa363d0: add      x25, x1, #0x2b                              
+  0xa363d4: str      w0, [x25]                                   
+  0xa363d8: tbz      w0, #0, #0xa363f4                           
+  0xa363dc: ldurb    w16, [x1, #-1]                              
+  0xa363e0: ldurb    w17, [x0, #-1]                              
+  0xa363e4: and      x16, x17, x16, lsr #2                       
+  0xa363e8: tst      x16, x28, lsr #32                           
+  0xa363ec: b.eq     #0xa363f4                                   
+  0xa363f0: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xa363f4: add      x16, x27, #0x23, lsl #12                    
+  0xa363f8: ldr      x16, [x16, #0x740]                            <<< [pp+0x23740] String: "imageContents"
+  0xa363fc: stur     w16, [x3, #0x2f]                            
+  0xa36400: ldur     w0, [x4, #0x1b]                             
+  0xa36404: add      x0, x0, x28, lsl #32                        
+  0xa36408: stur     x0, [x29, #-0x18]                           
+  0xa3640c: cmp      w0, w22                                     
+  0xa36410: b.ne     #0xa3641c                                   
+  0xa36414: mov      x0, x22                                     
+  0xa36418: b        #0xa36470                                   
+  0xa3641c: add      x1, x27, #0x4b, lsl #12                     
+  0xa36420: ldr      x1, [x1, #0x2d8]                              <<< [pp+0x4b2d8] AnonymousClosure: static (0xa365a8), of [SAC] 
+  0xa36424: mov      x2, x22                                     
+  0xa36428: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xa3642c: ldr      x16, [x27, #0xb8]                             <<< [pp+0xb8] TypeArguments: <Map<String, dynamic>>
+  0xa36430: ldur     x30, [x29, #-0x18]                          
+  0xa36434: stp      x30, x16, [x15, #8]                         
+  0xa36438: str      x0, [x15]                                   
+  0xa3643c: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0xa36440: bl       #0x1bab39c                                  
+  0xa36444: ldur     x1, [x0, #-1]                               
+  0xa36448: ubfx     x1, x1, #0xc, #0x14                         
+  0xa3644c: mov      x16, x0                                     
+  0xa36450: mov      x0, x1                                      
+  0xa36454: mov      x1, x16                                     
+  0xa36458: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0xa3645c: mov      x30, x0                                     
+  0xa36460: ldr      x30, [x21, x30, lsl #3]                     
+  0xa36464: blr      x30                                         
+  0xa36468: ldur     x4, [x29, #-8]                              
+  0xa3646c: ldur     x3, [x29, #-0x10]                           
+  0xa36470: mov      x1, x3                                      
+  0xa36474: add      x25, x1, #0x33                              
+  0xa36478: str      w0, [x25]                                   
+  0xa3647c: tbz      w0, #0, #0xa36498                           
+  0xa36480: ldurb    w16, [x1, #-1]                              
+  0xa36484: ldurb    w17, [x0, #-1]                              
+  0xa36488: and      x16, x17, x16, lsr #2                       
+  0xa3648c: tst      x16, x28, lsr #32                           
+  0xa36490: b.eq     #0xa36498                                   
+  0xa36494: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xa36498: add      x16, x27, #0xc, lsl #12                     
+  0xa3649c: ldr      x16, [x16, #0xb88]                            <<< [pp+0xcb88] String: "ctaButtonText"
+  0xa364a0: stur     w16, [x3, #0x37]                            
+  0xa364a4: ldur     w0, [x4, #0x1f]                             
+  0xa364a8: add      x0, x0, x28, lsl #32                        
+  0xa364ac: stur     x0, [x29, #-0x18]                           
+  0xa364b0: cmp      w0, w22                                     
+  0xa364b4: b.ne     #0xa364c8                                   
+  0xa364b8: mov      x2, x3                                      
+  0xa364bc: mov      x3, x4                                      
+  0xa364c0: mov      x0, x22                                     
+  0xa364c4: b        #0xa3651c                                   
+  0xa364c8: add      x1, x27, #0x4b, lsl #12                     
+  0xa364cc: ldr      x1, [x1, #0x2e0]                              <<< [pp+0x4b2e0] AnonymousClosure: static (0x8ef2ec), of [YID] 
+  0xa364d0: mov      x2, x22                                     
+  0xa364d4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xa364d8: ldr      x16, [x27, #0xb8]                             <<< [pp+0xb8] TypeArguments: <Map<String, dynamic>>
+  0xa364dc: ldur     x30, [x29, #-0x18]                          
+  0xa364e0: stp      x30, x16, [x15, #8]                         
+  0xa364e4: str      x0, [x15]                                   
+  0xa364e8: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0xa364ec: bl       #0x1bab39c                                  
+  0xa364f0: ldur     x1, [x0, #-1]                               
+  0xa364f4: ubfx     x1, x1, #0xc, #0x14                         
+  0xa364f8: mov      x16, x0                                     
+  0xa364fc: mov      x0, x1                                      
+  0xa36500: mov      x1, x16                                     
+  0xa36504: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0xa36508: mov      x30, x0                                     
+  0xa3650c: ldr      x30, [x21, x30, lsl #3]                     
+  0xa36510: blr      x30                                         
+  0xa36514: ldur     x3, [x29, #-8]                              
+  0xa36518: ldur     x2, [x29, #-0x10]                           
+  0xa3651c: mov      x1, x2                                      

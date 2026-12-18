@@ -1,0 +1,11 @@
+start 2026-12-17T01:07:41 duration 420s
+01:07:43  Back | Eng
+বাং | Log In | to your bKash account | Account Number | +88 | <num> | bKash PIN | |
+Enter bKash PIN | Forgot PIN? Try PIN Reset | login_proceed_button_next | <digits> | <digits> | <digits> | <digits> | <digits> | <digits> | <digits> | <digits> | <digits> | <digits>
+01:07:56  
+01:08:01  Nayeem Fardin | Tap for Balance | Send Money | Mobile Recharge | Cash Out | Payment | Add Money | Pay Bill | Savings | Pay Later | Loan | Insurance | bKash to Bank | Education Fee | see_more | Quick Features | Me GP | Dot Internet | GAZI ENTERPRISE | My Offers | Coupons | Rewards | Home | My bKash | Scan QR | 3
+Inbox
+01:08:04  Nayeem Fardin | ৳3,313.24 | Send Money | Mobile Recharge | Cash Out | Payment | Add Money | Pay Bill | Savings | Pay Later | Loan | Insurance | bKash to Bank | Education Fee | see_more | Quick Features | Me GP | Dot Internet | GAZI ENTERPRISE | My Offers | Coupons | Rewards | Home | My bKash | Scan QR | 3
+Inbox
+01:08:07  Nayeem Fardin | Tap for Balance | Send Money | Mobile Recharge | Cash Out | Payment | Add Money | Pay Bill | Savings | Pay Later | Loan | Insurance | bKash to Bank | Education Fee | see_more | Quick Features | Me GP | Dot Internet | GAZI ENTERPRISE | My Offers | Coupons | Rewards | Home | My bKash | Scan QR | 3
+Inbox

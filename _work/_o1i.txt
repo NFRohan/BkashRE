@@ -1,0 +1,904 @@
+﻿CLASS LO1/i; super Ljava/lang/Object; src 
+
+  METHOD public static A (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-virtual         v0, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+      0000: move-result-object     v0
+      0000: invoke-virtual         v0, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+      0000: move-result-object     v0
+      0000: iget                   v0, v0, Landroid/util/DisplayMetrics;->widthPixels I
+      0000: invoke-static          v0, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static B (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-static          v0, LO1/i;->C(Landroid/content/Context;)Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static C (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "android.permission.READ_PHONE_STATE"
+      0000: invoke-static          v2, v0, Landroidx/core/content/ContextCompat;->a(Landroid/content/Context; Ljava/lang/String;)I
+      0000: move-result            v0
+      0000: const-string           v1, ""
+      0000: if-nez                 v0, +030h
+      0000: invoke-virtual         v2, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+      0000: move-result-object     v2
+      0000: const-string           v0, "telephony_subscription_service"
+      0000: invoke-virtual         v2, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v2
+      0000: check-cast             v2, Landroid/telephony/SubscriptionManager;
+      0000: if-nez                 v2, +003h
+      0000: return-object          v1
+      0000: const/4                v0, 0
+      0000: invoke-virtual         v2, v0, Landroid/telephony/SubscriptionManager;->getActiveSubscriptionInfoForSimSlotIndex(I)Landroid/telephony/SubscriptionInfo;
+      0000: move-result-object     v0
+      0000: if-eqz                 v0, +00bh
+      0000: invoke-virtual         v0, Landroid/telephony/SubscriptionInfo;->getSubscriptionId()I
+      0000: move-result            v2
+      0000: invoke-static          v2, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: goto                   +10h
+      0000: const/4                v0, 1
+      0000: invoke-virtual         v2, v0, Landroid/telephony/SubscriptionManager;->getActiveSubscriptionInfoForSimSlotIndex(I)Landroid/telephony/SubscriptionInfo;
+      0000: move-result-object     v2
+      0000: if-eqz                 v2, +00ah
+      0000: invoke-virtual         v2, Landroid/telephony/SubscriptionInfo;->getSubscriptionId()I
+      0000: move-result            v2
+      0000: invoke-static          v2, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: return-object          v1
+
+  METHOD public static D ()Ljava/lang/String;
+      0000: invoke-static          Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+      0000: move-result-object     v0
+      0000: invoke-virtual         v0, Ljava/util/Locale;->getLanguage()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static E (Landroid/content/ContentResolver;)Ljava/lang/String;
+      0000: const-string           v0, "screen_off_timeout"
+      0000: invoke-static          v1, v0, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver; Ljava/lang/String;)I
+      0000: move-result            v1
+      0000: div-int/lit16          v1, v1, 1000
+      0000: invoke-static          v1, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: return-object          v1
+      0000: move-exception         v1
+      0000: invoke-virtual         v1, Ljava/lang/Throwable;->printStackTrace()V
+      0000: const-string           v1, "0"
+      0000: return-object          v1
+
+  METHOD public static F ()Ljava/lang/String;
+      0000: invoke-static          Ljava/util/TimeZone;->getDefault()Ljava/util/TimeZone;
+      0000: move-result-object     v0
+      0000: invoke-virtual         v0, Ljava/util/TimeZone;->getID()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: if-eqz                 v0, +00bh
+      0000: invoke-static          Ljava/util/TimeZone;->getDefault()Ljava/util/TimeZone;
+      0000: move-result-object     v0
+      0000: invoke-virtual         v0, Ljava/util/TimeZone;->getID()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+      0000: const-string           v0, ""
+      0000: return-object          v0
+
+  METHOD public static G ()Ljava/util/List;
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0000: invoke-direct          v0, Ljava/util/ArrayList;-><init>()V
+      0000: sget-object            v1, Landroid/graphics/Typeface;->DEFAULT Landroid/graphics/Typeface;
+      0000: const/4                v2, 0
+      0000: invoke-static          v1, v2, Landroid/graphics/Typeface;->create(Landroid/graphics/Typeface; I)Landroid/graphics/Typeface;
+      0000: move-result-object     v1
+      0000: const-class            v2, Landroid/graphics/Typeface;
+      0000: const-string           v3, "sSystemFontMap"
+      0000: invoke-virtual         v2, v3, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+      0000: move-result-object     v2
+      0000: const/4                v3, 1
+      0000: invoke-virtual         v2, v3, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+      0000: invoke-virtual         v2, v1, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Ljava/util/Map;
+      0000: new-instance           v2, Ljava/util/ArrayList;
+      0000: invoke-interface       v1, Ljava/util/Map;->keySet()Ljava/util/Set;
+      0000: move-result-object     v1
+      0000: invoke-direct          v2, v1, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+      0000: move-object            v0, v2
+      0000: goto                   +5h
+      0000: move-exception         v1
+      0000: invoke-virtual         v1, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+      0000: return-object          v0
+
+  METHOD public static H ()Ljava/lang/String;
+      0000: invoke-static          LO1/i;->G()Ljava/util/List;
+      0000: move-result-object     v0
+      0000: invoke-static          v0, LO1/i;->k(Ljava/util/List;)Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static I (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-static          v0, Landroid/webkit/WebSettings;->getDefaultUserAgent(Landroid/content/Context;)Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static J (Landroid/content/Context;)Ljava/util/List;
+      0000: const-string           v0, "location"
+      0000: invoke-virtual         v1, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Landroid/location/LocationManager;
+      0000: invoke-virtual         v1, Landroid/location/LocationManager;->getAllProviders()Ljava/util/List;
+      0000: move-result-object     v0
+      0000: if-eqz                 v0, +007h
+      0000: invoke-virtual         v1, Landroid/location/LocationManager;->getAllProviders()Ljava/util/List;
+      0000: move-result-object     v1
+      0000: return-object          v1
+      0000: new-instance           v1, Ljava/util/ArrayList;
+      0000: invoke-direct          v1, Ljava/util/ArrayList;-><init>()V
+      0000: return-object          v1
+      0000: new-instance           v1, Ljava/util/ArrayList;
+      0000: invoke-direct          v1, Ljava/util/ArrayList;-><init>()V
+      0000: return-object          v1
+
+  METHOD public static K (Landroid/content/ContentResolver;)Ljava/lang/String;
+      0000: const-string           v0, "wifi_sleep_policy"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$Global;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +005h
+      0000: const-string           v2, "WIFI_SLEEP_POLICY_NEVER_WHILE_PLUGGED"
+      0000: return-object          v2
+      0000: const/4                v0, 2
+      0000: if-ne                  v2, v0, +005h
+      0000: const-string           v2, "WIFI_SLEEP_POLICY_NEVER"
+      0000: return-object          v2
+      0000: const-string           v2, "WIFI_SLEEP_POLICY_DEFAULT"
+      0000: return-object          v2
+
+  METHOD public static L (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "wifi"
+      0000: invoke-virtual         v1, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Landroid/net/wifi/WifiManager;
+      0000: invoke-virtual         v1, Landroid/net/wifi/WifiManager;->getConnectionInfo()Landroid/net/wifi/WifiInfo;
+      0000: move-result-object     v1
+      0000: invoke-virtual         v1, Landroid/net/wifi/WifiInfo;->getRssi()I
+      0000: move-result            v1
+      0000: const/4                v0, 5
+      0000: invoke-static          v1, v0, Landroid/net/wifi/WifiManager;->calculateSignalLevel(I I)I
+      0000: move-result            v1
+      0000: invoke-static          v1, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: return-object          v1
+
+  METHOD public static M (Landroid/content/ContentResolver;)Z
+      0000: const-string           v0, "auto_time"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$Global;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +003h
+      0000: move                   v1, v0
+      0000: return                 v1
+
+  METHOD public static N (Landroid/content/ContentResolver;)Z
+      0000: const-string           v0, "auto_time_zone"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$Global;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +003h
+      0000: move                   v1, v0
+      0000: return                 v1
+
+  METHOD public static O (Landroid/content/ContentResolver;)Z
+      0000: const-string           v0, "accelerometer_rotation"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +003h
+      0000: move                   v1, v0
+      0000: return                 v1
+
+  METHOD public static P (Landroid/content/Context;)Z
+      0000: const-string           v0, "phone"
+      0000: invoke-virtual         v2, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v2
+      0000: check-cast             v2, Landroid/telephony/TelephonyManager;
+      0000: if-nez                 v2, +004h
+      0000: const/4                v2, 0
+      0000: return                 v2
+      0000: sget                   v0, Landroid/os/Build$VERSION;->SDK_INT I
+      0000: const/16               v1, 29
+      0000: if-lt                  v0, v1, +007h
+      0000: invoke-static          v2, LO1/g;->a(Landroid/telephony/TelephonyManager;)Z
+      0000: move-result            v2
+      0000: return                 v2
+      0000: invoke-virtual         v2, Landroid/telephony/TelephonyManager;->isNetworkRoaming()Z
+      0000: move-result            v2
+      0000: return                 v2
+
+  METHOD public static Q ()Z
+      0000: sget-object            v0, Landroid/os/Build;->TAGS Ljava/lang/String;
+      0000: const/4                v1, 1
+      0000: if-eqz                 v0, +00bh
+      0000: const-string           v2, "test-keys"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, +003h
+      0000: return                 v1
+      0000: const-string           v10, "/data/local/su"
+      0000: const-string           v11, "/su/bin/su"
+      0000: const-string           v2, "/system/app/Superuser.apk"
+      0000: const-string           v3, "/sbin/su"
+      0000: const-string           v4, "/system/bin/su"
+      0000: const-string           v5, "/system/xbin/su"
+      0000: const-string           v6, "/data/local/xbin/su"
+      0000: const-string           v7, "/data/local/bin/su"
+      0000: const-string           v8, "/system/sd/xbin/su"
+      0000: const-string           v9, "/system/bin/failsafe/su"
+      0000: filled-new-array/range v2 ... v11, [Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: const/4                v2, 0
+      0000: move                   v3, v2
+      0000: move                   v4, v3
+      0000: const/16               v5, 10
+      0000: if-ge                  v3, v5, +013h
+      0000: aget-object            v5, v0, v3
+      0000: new-instance           v6, Ljava/io/File;
+      0000: invoke-direct          v6, v5, Ljava/io/File;-><init>(Ljava/lang/String;)V
+      0000: invoke-virtual         v6, Ljava/io/File;->exists()Z
+      0000: move-result            v5
+      0000: if-eqz                 v5, +003h
+      0000: move                   v4, v1
+      0000: add-int/lit8           v3, v3, 1
+      0000: goto                   -14h
+      0000: if-eqz                 v4, +003h
+      0000: return                 v1
+      0000: const/4                v0, 0
+      0000: invoke-static          Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
+      0000: move-result-object     v3
+      0000: const-string           v4, "/system/xbin/which"
+      0000: const-string           v5, "su"
+      0000: filled-new-array       v4, v5, [Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: invoke-virtual         v3, v4, Ljava/lang/Runtime;->exec([Ljava/lang/String;)Ljava/lang/Process;
+      0000: move-result-object     v0
+      0000: new-instance           v3, Ljava/io/BufferedReader;
+      0000: new-instance           v4, Ljava/io/InputStreamReader;
+      0000: invoke-virtual         v0, Ljava/lang/Process;->getInputStream()Ljava/io/InputStream;
+      0000: move-result-object     v5
+      0000: invoke-direct          v4, v5, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;)V
+      0000: invoke-direct          v3, v4, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
+      0000: invoke-virtual         v3, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: if-eqz                 v4, +003h
+      0000: goto                   +2h
+      0000: move                   v1, v2
+      0000: invoke-virtual         v3, Ljava/io/BufferedReader;->close()V
+      0000: invoke-virtual         v0, Ljava/lang/Process;->destroy()V
+      0000: move                   v2, v1
+      0000: goto                   +10h
+      0000: move-exception         v1
+      0000: invoke-virtual         v3, Ljava/io/BufferedReader;->close()V
+      0000: goto                   +5h
+      0000: move-exception         v3
+      0000: invoke-virtual         v1, v3, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+      0000: throw                  v1
+      0000: if-eqz                 v0, +005h
+      0000: invoke-virtual         v0, Ljava/lang/Process;->destroy()V
+      0000: return                 v2
+
+  METHOD public static R (Landroid/content/Context;)Z
+      0000: const-string           v0, "keyguard"
+      0000: invoke-virtual         v1, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Landroid/app/KeyguardManager;
+      0000: invoke-virtual         v1, Landroid/app/KeyguardManager;->isKeyguardSecure()Z
+      0000: move-result            v1
+      0000: return                 v1
+
+  METHOD public static S (Landroid/content/ContentResolver;)Z
+      0000: const/4                v0, 0
+      0000: return                 v0
+
+  METHOD public static T (Landroid/content/ContentResolver;)Z
+      0000: const/4                v0, 0
+      0000: return                 v0
+
+  METHOD public static U (Landroid/content/ContentResolver;)Z
+      0000: const-string           v0, "show_password"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +003h
+      0000: move                   v1, v0
+      0000: return                 v1
+
+  METHOD public static V (Landroid/content/ContentResolver;)Z
+      0000: const-string           v0, "sound_effects_enabled"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +003h
+      0000: move                   v1, v0
+      0000: return                 v1
+
+  METHOD public static W (Landroid/content/ContentResolver;)Z
+      0000: const-string           v0, "wifi_networks_available_notification_on"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$Global;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +003h
+      0000: move                   v1, v0
+      0000: return                 v1
+
+  METHOD public static a (F F)F
+      0000: mul-float/2addr        v0, v1
+      0000: const/high16           v1, 1232732160
+      0000: div-float/2addr        v0, v1
+      0000: return                 v0
+
+  METHOD public static b (Landroid/content/Context;)Ljava/lang/String;
+      0000: new-instance           v0, Landroid/content/IntentFilter;
+      0000: const-string           v1, "android.intent.action.BATTERY_CHANGED"
+      0000: invoke-direct          v0, v1, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
+      0000: const/4                v1, 0
+      0000: invoke-virtual         v2, v1, v0, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver; Landroid/content/IntentFilter;)Landroid/content/Intent;
+      0000: move-result-object     v2
+      0000: const-string           v0, "level"
+      0000: const/4                v1, -1
+      0000: invoke-virtual         v2, v0, v1, Landroid/content/Intent;->getIntExtra(Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: invoke-static          v2, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+      0000: move-result-object     v2
+      0000: invoke-virtual         v2, Ljava/lang/Integer;->toString()Ljava/lang/String;
+      0000: move-result-object     v2
+      0000: return-object          v2
+
+  METHOD public static c (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-virtual         v0, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static d (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, ""
+      0000: const-string           v1, "camera"
+      0000: invoke-virtual         v4, v1, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v4
+      0000: check-cast             v4, Landroid/hardware/camera2/CameraManager;
+      0000: invoke-virtual         v4, Landroid/hardware/camera2/CameraManager;->getCameraIdList()[Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: const/4                v2, 1
+      0000: aget-object            v1, v1, v2
+      0000: invoke-virtual         v4, v1, Landroid/hardware/camera2/CameraManager;->getCameraCharacteristics(Ljava/lang/String;)Landroid/hardware/camera2/CameraCharacteristics;
+      0000: move-result-object     v4
+      0000: new-instance           v1, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v1, Ljava/lang/StringBuilder;-><init>()V
+      0000: invoke-virtual         v1, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: sget-object            v2, Landroid/hardware/camera2/CameraCharacteristics;->SENSOR_INFO_PIXEL_ARRAY_SIZE Landroid/hardware/camera2/CameraCharacteristics$Key;
+      0000: invoke-virtual         v4, v2, Landroid/hardware/camera2/CameraCharacteristics;->get(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
+      0000: move-result-object     v3
+      0000: check-cast             v3, Landroid/util/Size;
+      0000: invoke-virtual         v3, Landroid/util/Size;->getWidth()I
+      0000: move-result            v3
+      0000: int-to-float           v3, v3
+      0000: invoke-virtual         v4, v2, Landroid/hardware/camera2/CameraCharacteristics;->get(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
+      0000: move-result-object     v4
+      0000: check-cast             v4, Landroid/util/Size;
+      0000: invoke-virtual         v4, Landroid/util/Size;->getHeight()I
+      0000: move-result            v4
+      0000: int-to-float           v4, v4
+      0000: invoke-static          v3, v4, LO1/i;->a(F F)F
+      0000: move-result            v4
+      0000: invoke-virtual         v1, v4, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v1, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: return-object          v4
+      0000: return-object          v0
+
+  METHOD public static e (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "phone"
+      0000: invoke-virtual         v1, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Landroid/telephony/TelephonyManager;
+      0000: invoke-virtual         v1, Landroid/telephony/TelephonyManager;->getNetworkOperatorName()Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: return-object          v1
+
+  METHOD public static f (Landroid/content/Context;)Ljava/lang/String;
+      0000: new-instance           v0, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      0000: invoke-static          v6, Landroid/app/WallpaperManager;->getInstance(Landroid/content/Context;)Landroid/app/WallpaperManager;
+      0000: move-result-object     v1
+      0000: const-string           v2, "android.permission.READ_EXTERNAL_STORAGE"
+      0000: invoke-static          v6, v2, Landroidx/core/content/ContextCompat;->a(Landroid/content/Context; Ljava/lang/String;)I
+      0000: move-result            v6
+      0000: if-nez                 v6, +06fh
+      0000: invoke-virtual         v1, Landroid/app/WallpaperManager;->getDrawable()Landroid/graphics/drawable/Drawable;
+      0000: move-result-object     v6
+      0000: if-nez                 v6, +005h
+      0000: const-string           v6, ""
+      0000: return-object          v6
+      0000: const-string           v1, "Level: "
+      0000: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, Landroid/graphics/drawable/Drawable;->getLevel()I
+      0000: move-result            v1
+      0000: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: const-string           v1, "; "
+      0000: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, Landroid/graphics/drawable/Drawable;->getState()[I
+      0000: move-result-object     v2
+      0000: array-length           v3, v2
+      0000: if-lez                 v3, +024h
+      0000: const-string           v3, "States: "
+      0000: invoke-virtual         v0, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: array-length           v3, v2
+      0000: const/4                v4, 0
+      0000: if-ge                  v4, v3, +00fh
+      0000: aget                   v5, v2, v4
+      0000: invoke-virtual         v0, v5, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: const-string           v5, ","
+      0000: invoke-virtual         v0, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: add-int/lit8           v4, v4, 1
+      0000: goto                   -eh
+      0000: invoke-virtual         v0, Ljava/lang/StringBuilder;->length()I
+      0000: move-result            v2
+      0000: add-int/lit8           v2, v2, -1
+      0000: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->deleteCharAt(I)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: const-string           v2, "IntrinsicHeight: "
+      0000: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+      0000: move-result            v2
+      0000: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: const-string           v2, "IntrinsicWidth: "
+      0000: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+      0000: move-result            v2
+      0000: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: const-string           v1, "Opacity: "
+      0000: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, Landroid/graphics/drawable/Drawable;->getOpacity()I
+      0000: move-result            v6
+      0000: invoke-virtual         v0, v6, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v6
+      0000: return-object          v6
+
+  METHOD public static g (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-static          v1, Landroid/text/format/DateFormat;->getDateFormat(Landroid/content/Context;)Ljava/text/DateFormat;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Ljava/text/SimpleDateFormat;
+      0000: invoke-virtual         v1, Ljava/text/SimpleDateFormat;->toPattern()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: if-nez                 v0, +005h
+      0000: const-string           v1, "dd/MM/yyyy"
+      0000: goto                   +5h
+      0000: invoke-virtual         v1, Ljava/text/SimpleDateFormat;->toPattern()Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: return-object          v1
+
+  METHOD public static h ()Ljava/lang/String;
+      0000: sget-object            v0, Landroid/os/Build;->MODEL Ljava/lang/String;
+      0000: if-eqz                 v0, +003h
+      0000: return-object          v0
+      0000: const-string           v0, ""
+      0000: return-object          v0
+
+  METHOD public static i (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "activity"
+      0000: invoke-virtual         v4, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v4
+      0000: check-cast             v4, Landroid/app/ActivityManager;
+      0000: new-instance           v0, Landroid/app/ActivityManager$MemoryInfo;
+      0000: invoke-direct          v0, Landroid/app/ActivityManager$MemoryInfo;-><init>()V
+      0000: invoke-virtual         v4, v0, Landroid/app/ActivityManager;->getMemoryInfo(Landroid/app/ActivityManager$MemoryInfo;)V
+      0000: iget-wide              v0, v0, Landroid/app/ActivityManager$MemoryInfo;->totalMem J
+      0000: const-wide/32          v2, 1048576
+      0000: div-long/2addr         v0, v2
+      0000: invoke-static          v0, v1, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: return-object          v4
+
+  METHOD public static j (Landroid/content/ContentResolver;)Ljava/lang/String;
+      0000: const-string           v0, "font_scale"
+      0000: invoke-static          v1, v0, Landroid/provider/Settings$System;->getString(Landroid/content/ContentResolver; Ljava/lang/String;)Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: if-nez                 v1, +004h
+      0000: const-string           v1, ""
+      0000: return-object          v1
+
+  METHOD public static k (Ljava/util/List;)Ljava/lang/String;
+      0000: invoke-interface       v8, Ljava/util/List;->isEmpty()Z
+      0000: move-result            v0
+      0000: const-string           v1, ""
+      0000: if-eqz                 v0, +003h
+      0000: return-object          v1
+      0000: new-instance           v0, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      0000: invoke-interface       v8, Ljava/util/List;->iterator()Ljava/util/Iterator;
+      0000: move-result-object     v2
+      0000: invoke-interface       v2, Ljava/util/Iterator;->hasNext()Z
+      0000: move-result            v3
+      0000: if-eqz                 v3, +00ch
+      0000: invoke-interface       v2, Ljava/util/Iterator;->next()Ljava/lang/Object;
+      0000: move-result-object     v3
+      0000: check-cast             v3, Ljava/lang/String;
+      0000: invoke-virtual         v0, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: goto                   -fh
+      0000: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: const-string           v2, "SHA-256"
+      0000: invoke-static          v2, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+      0000: move-result-object     v2
+      0000: invoke-virtual         v0, Ljava/lang/String;->getBytes()[B
+      0000: move-result-object     v0
+      0000: invoke-virtual         v2, v0, Ljava/security/MessageDigest;->digest([B)[B
+      0000: move-result-object     v0
+      0000: new-instance           v2, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v2, Ljava/lang/StringBuilder;-><init>()V
+      0000: array-length           v3, v0
+      0000: const/4                v4, 0
+      0000: if-ge                  v4, v3, +01ch
+      0000: aget-byte              v5, v0, v4
+      0000: and-int/lit16          v5, v5, 255
+      0000: invoke-static          v5, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+      0000: move-result-object     v5
+      0000: invoke-virtual         v5, Ljava/lang/String;->length()I
+      0000: move-result            v6
+      0000: const/4                v7, 1
+      0000: if-ne                  v6, v7, +007h
+      0000: const/16               v6, 48
+      0000: invoke-virtual         v2, v6, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: add-int/lit8           v4, v4, 1
+      0000: goto                   -1bh
+      0000: new-instance           v0, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      0000: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+      0000: const-string           v2, "_"
+      0000: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-interface       v8, Ljava/util/List;->size()I
+      0000: move-result            v8
+      0000: invoke-virtual         v0, v8, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v8
+      0000: return-object          v8
+      0000: return-object          v1
+
+  METHOD public static l (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-static          v0, Landroid/text/format/DateFormat;->is24HourFormat(Landroid/content/Context;)Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, +005h
+      0000: const-string           v0, "24hr"
+      0000: goto                   +3h
+      0000: const-string           v0, "12hr"
+      0000: return-object          v0
+
+  METHOD public static m (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "phone"
+      0000: invoke-virtual         v4, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v0
+      0000: check-cast             v0, Landroid/telephony/TelephonyManager;
+      0000: sget                   v1, Landroid/os/Build$VERSION;->SDK_INT I
+      0000: const/16               v2, 29
+      0000: const-string           v3, ""
+      0000: if-lt                  v1, v2, +003h
+      0000: return-object          v3
+      0000: const/16               v2, 26
+      0000: if-lt                  v1, v2, +007h
+      0000: invoke-static          v0, LO1/h;->a(Landroid/telephony/TelephonyManager;)Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: return-object          v4
+      0000: const-string           v1, "android.permission.READ_PHONE_STATE"
+      0000: invoke-static          v4, v1, Landroidx/core/content/ContextCompat;->a(Landroid/content/Context; Ljava/lang/String;)I
+      0000: move-result            v4
+      0000: const/4                v1, -1
+      0000: if-ne                  v4, v1, +003h
+      0000: return-object          v3
+      0000: invoke-virtual         v0, Landroid/telephony/TelephonyManager;->getDeviceId()Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: return-object          v4
+
+  METHOD public static n ()Ljava/lang/String;
+      0000: const-string           v0, ""
+      0000: invoke-static          Landroid/os/Environment;->getDataDirectory()Ljava/io/File;
+      0000: move-result-object     v1
+      0000: invoke-virtual         v1, Ljava/io/File;->getTotalSpace()J
+      0000: move-result-wide       v1
+      0000: long-to-double         v1, v1
+      0000: const-wide             v3, 4696837146684686336
+      0000: div-double/2addr       v1, v3
+      0000: new-instance           v3, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v3, Ljava/lang/StringBuilder;-><init>()V
+      0000: invoke-virtual         v3, v1, v2, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v3, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v3, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static o ()Ljava/lang/String;
+      0000: const-string           v0, ""
+      0000: const-string           v1, "os.version"
+      0000: invoke-static          v1, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+      0000: move-result-object     v2
+      0000: if-eqz                 v2, +006h
+      0000: invoke-static          v1, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+
+  METHOD public static p ()Ljava/lang/String;
+      0000: invoke-static          Ljava/net/NetworkInterface;->getNetworkInterfaces()Ljava/util/Enumeration;
+      0000: move-result-object     v0
+      0000: invoke-interface       v0, Ljava/util/Enumeration;->hasMoreElements()Z
+      0000: move-result            v1
+      0000: if-eqz                 v1, +058h
+      0000: invoke-interface       v0, Ljava/util/Enumeration;->nextElement()Ljava/lang/Object;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Ljava/net/NetworkInterface;
+      0000: invoke-virtual         v1, Ljava/net/NetworkInterface;->getInetAddresses()Ljava/util/Enumeration;
+      0000: move-result-object     v1
+      0000: invoke-interface       v1, Ljava/util/Enumeration;->hasMoreElements()Z
+      0000: move-result            v2
+      0000: if-eqz                 v2, -014h
+      0000: invoke-interface       v1, Ljava/util/Enumeration;->nextElement()Ljava/lang/Object;
+      0000: move-result-object     v2
+      0000: check-cast             v2, Ljava/net/InetAddress;
+      0000: invoke-virtual         v2, Ljava/net/InetAddress;->isLoopbackAddress()Z
+      0000: move-result            v3
+      0000: if-nez                 v3, -010h
+      0000: invoke-virtual         v2, Ljava/net/InetAddress;->hashCode()I
+      0000: move-result            v0
+      0000: sget-object            v1, Ljava/util/Locale;->US Ljava/util/Locale;
+      0000: const-string           v2, "%d.%d.%d.%d"
+      0000: and-int/lit16          v3, v0, 255
+      0000: invoke-static          v3, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+      0000: move-result-object     v3
+      0000: shr-int/lit8           v4, v0, 8
+      0000: and-int/lit16          v4, v4, 255
+      0000: invoke-static          v4, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+      0000: move-result-object     v4
+      0000: shr-int/lit8           v5, v0, 16
+      0000: and-int/lit16          v5, v5, 255
+      0000: invoke-static          v5, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+      0000: move-result-object     v5
+      0000: shr-int/lit8           v0, v0, 24
+      0000: and-int/lit16          v0, v0, 255
+      0000: invoke-static          v0, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+      0000: move-result-object     v0
+      0000: const/4                v6, 4
+      0000: new-array              v6, v6, [Ljava/lang/Object;
+      0000: const/4                v7, 0
+      0000: aput-object            v3, v6, v7
+      0000: const/4                v3, 1
+      0000: aput-object            v4, v6, v3
+      0000: const/4                v3, 2
+      0000: aput-object            v5, v6, v3
+      0000: const/4                v3, 3
+      0000: aput-object            v0, v6, v3
+      0000: invoke-static          v1, v2, v6, Ljava/lang/String;->format(Ljava/util/Locale; Ljava/lang/String; [Ljava/lang/Object;)Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: return-object          v0
+      0000: const/4                v0, 0
+      0000: return-object          v0
+
+  METHOD public static q ()Ljava/lang/String;
+      0000: sget-object            v0, Landroid/os/Build;->MANUFACTURER Ljava/lang/String;
+      0000: if-eqz                 v0, +003h
+      0000: return-object          v0
+      0000: const-string           v0, ""
+      0000: return-object          v0
+
+  METHOD public static r (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "phone"
+      0000: invoke-virtual         v1, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v1
+      0000: check-cast             v1, Landroid/telephony/TelephonyManager;
+      0000: const-string           v0, ""
+      0000: if-nez                 v1, +003h
+      0000: return-object          v0
+      0000: invoke-virtual         v1, Landroid/telephony/TelephonyManager;->getNetworkCountryIso()Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: if-nez                 v1, +003h
+      0000: goto                   +2h
+      0000: move-object            v0, v1
+      0000: return-object          v0
+
+  METHOD public static s (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "connectivity"
+      0000: invoke-virtual         v7, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v0
+      0000: check-cast             v0, Landroid/net/ConnectivityManager;
+      0000: sget                   v1, Landroid/os/Build$VERSION;->SDK_INT I
+      0000: const/16               v2, 23
+      0000: const/4                v3, 0
+      0000: const-string           v4, "WIFI"
+      0000: const/4                v5, 1
+      0000: const-string           v6, "-"
+      0000: if-le                  v1, v2, +03dh
+      0000: invoke-virtual         v0, Landroid/net/ConnectivityManager;->getActiveNetwork()Landroid/net/Network;
+      0000: move-result-object     v1
+      0000: if-nez                 v1, +003h
+      0000: return-object          v6
+      0000: invoke-virtual         v0, v1, Landroid/net/ConnectivityManager;->getNetworkCapabilities(Landroid/net/Network;)Landroid/net/NetworkCapabilities;
+      0000: move-result-object     v0
+      0000: if-nez                 v0, +005h
+      0000: const-string           v7, "NETWORK_IS_UNKNOWN"
+      0000: return-object          v7
+      0000: invoke-virtual         v0, v5, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+      0000: move-result            v1
+      0000: if-eqz                 v1, +003h
+      0000: return-object          v4
+      0000: const/4                v1, 0
+      0000: invoke-virtual         v0, v1, Landroid/net/NetworkCapabilities;->hasTransport(I)Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, +01eh
+      0000: const-string           v0, "android.permission.READ_PHONE_STATE"
+      0000: invoke-static          v7, v0, Landroidx/core/content/ContextCompat;->a(Landroid/content/Context; Ljava/lang/String;)I
+      0000: move-result            v0
+      0000: if-nez                 v0, +013h
+      0000: const-string           v0, "phone"
+      0000: invoke-virtual         v7, v0, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+      0000: move-result-object     v7
+      0000: check-cast             v7, Landroid/telephony/TelephonyManager;
+      0000: invoke-static          v7, Lcom/alibaba/ariver/commonability/network/jsapi/a;->a(Landroid/telephony/TelephonyManager;)I
+      0000: move-result            v7
+      0000: invoke-static          v7, LO1/i;->t(I)Ljava/lang/String;
+      0000: move-result-object     v7
+      0000: return-object          v7
+      0000: const-string           v7, "3G"
+      0000: return-object          v7
+      0000: return-object          v3
+      0000: invoke-virtual         v0, Landroid/net/ConnectivityManager;->getActiveNetworkInfo()Landroid/net/NetworkInfo;
+      0000: move-result-object     v7
+      0000: if-eqz                 v7, +01ch
+      0000: invoke-virtual         v7, Landroid/net/NetworkInfo;->isConnected()Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +003h
+      0000: goto                   +14h
+      0000: invoke-virtual         v7, Landroid/net/NetworkInfo;->getType()I
+      0000: move-result            v0
+      0000: if-ne                  v0, v5, +003h
+      0000: return-object          v4
+      0000: if-nez                 v0, +00bh
+      0000: invoke-virtual         v7, Landroid/net/NetworkInfo;->getSubtype()I
+      0000: move-result            v7
+      0000: invoke-static          v7, LO1/i;->t(I)Ljava/lang/String;
+      0000: move-result-object     v7
+      0000: return-object          v7
+      0000: return-object          v3
+      0000: return-object          v6
+
+  METHOD public static t (I)Ljava/lang/String;
+      0000: packed-switch          v0, +000000eh
+      0000: const/4                v0, 0
+      0000: return-object          v0
+      0000: const-string           v0, "4G"
+      0000: return-object          v0
+      0000: const-string           v0, "3G"
+      0000: return-object          v0
+      0000: const-string           v0, "2G"
+      0000: return-object          v0
+      0000: packed-switch-payload  1 2 3 4 5 6 7 8 9 a b c d e f 10 11 12 13
+
+  METHOD public static u ()Ljava/lang/String;
+      0000: sget-object            v0, Landroid/os/Build$VERSION;->RELEASE Ljava/lang/String;
+      0000: if-eqz                 v0, +003h
+      0000: return-object          v0
+      0000: const-string           v0, ""
+      0000: return-object          v0
+
+  METHOD public static v (Landroid/content/ContentResolver;)Ljava/lang/String;
+      0000: sget                   v0, Landroid/os/Build$VERSION;->SDK_INT I
+      0000: const/16               v1, 28
+      0000: const-string           v2, ""
+      0000: if-ge                  v0, v1, +003h
+      0000: return-object          v2
+      0000: const-string           v0, "private_dns_specifier"
+      0000: invoke-static          v3, v0, Landroid/provider/Settings$Global;->getString(Landroid/content/ContentResolver; Ljava/lang/String;)Ljava/lang/String;
+      0000: move-result-object     v3
+      0000: if-nez                 v3, +003h
+      0000: goto                   +2h
+      0000: move-object            v2, v3
+      0000: return-object          v2
+
+  METHOD public static w (Landroid/content/ContentResolver;)Ljava/lang/String;
+      0000: sget                   v0, Landroid/os/Build$VERSION;->SDK_INT I
+      0000: const/16               v1, 28
+      0000: const-string           v2, "off"
+      0000: if-ge                  v0, v1, +003h
+      0000: return-object          v2
+      0000: const-string           v0, "private_dns_mode"
+      0000: invoke-static          v3, v0, Landroid/provider/Settings$Global;->getString(Landroid/content/ContentResolver; Ljava/lang/String;)Ljava/lang/String;
+      0000: move-result-object     v3
+      0000: if-nez                 v3, +003h
+      0000: goto                   +2h
+      0000: move-object            v2, v3
+      0000: return-object          v2
+
+  METHOD public static x (Landroid/content/ContentResolver;)Ljava/lang/String;
+      0000: const-string           v0, "screen_brightness_mode"
+      0000: const/4                v1, 0
+      0000: invoke-static          v2, v0, v1, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v2
+      0000: const/4                v0, 1
+      0000: if-ne                  v2, v0, +005h
+      0000: const-string           v2, "SCREEN_BRIGHTNESS_MODE_AUTOMATIC"
+      0000: return-object          v2
+      0000: const-string           v2, "SCREEN_BRIGHTNESS_MODE_MANUAL"
+      0000: return-object          v2
+
+  METHOD public static y (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-virtual         v3, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+      0000: move-result-object     v0
+      0000: invoke-virtual         v0, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+      0000: move-result-object     v0
+      0000: iget                   v0, v0, Landroid/util/DisplayMetrics;->heightPixels I
+      0000: check-cast             v3, Landroid/app/Activity;
+      0000: new-instance           v1, Landroid/util/DisplayMetrics;
+      0000: invoke-direct          v1, Landroid/util/DisplayMetrics;-><init>()V
+      0000: invoke-virtual         v3, Landroid/app/Activity;->getWindowManager()Landroid/view/WindowManager;
+      0000: move-result-object     v2
+      0000: invoke-interface       v2, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+      0000: move-result-object     v2
+      0000: invoke-virtual         v2, v1, Landroid/view/Display;->getMetrics(Landroid/util/DisplayMetrics;)V
+      0000: iget                   v2, v1, Landroid/util/DisplayMetrics;->heightPixels I
+      0000: invoke-virtual         v3, Landroid/app/Activity;->getWindowManager()Landroid/view/WindowManager;
+      0000: move-result-object     v3
+      0000: invoke-interface       v3, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+      0000: move-result-object     v3
+      0000: invoke-virtual         v3, v1, Landroid/view/Display;->getRealMetrics(Landroid/util/DisplayMetrics;)V
+      0000: iget                   v3, v1, Landroid/util/DisplayMetrics;->heightPixels I
+      0000: if-le                  v3, v2, +004h
+      0000: sub-int/2addr          v3, v2
+      0000: goto                   +2h
+      0000: const/4                v3, 0
+      0000: add-int/2addr          v0, v3
+      0000: invoke-static          v0, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+      0000: move-result-object     v3
+      0000: return-object          v3
+
+  METHOD public static z (Landroid/content/Context;)Ljava/lang/String;
+      0000: invoke-virtual         v4, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+      0000: move-result-object     v0
+      0000: invoke-virtual         v0, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+      0000: move-result-object     v0
+      0000: iget                   v1, v0, Landroid/util/DisplayMetrics;->heightPixels I
+      0000: iget                   v0, v0, Landroid/util/DisplayMetrics;->widthPixels I
+      0000: check-cast             v4, Landroid/app/Activity;
+      0000: new-instance           v2, Landroid/util/DisplayMetrics;
+      0000: invoke-direct          v2, Landroid/util/DisplayMetrics;-><init>()V
+      0000: invoke-virtual         v4, Landroid/app/Activity;->getWindowManager()Landroid/view/WindowManager;
+      0000: move-result-object     v3
+      0000: invoke-interface       v3, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+      0000: move-result-object     v3
+      0000: invoke-virtual         v3, v2, Landroid/view/Display;->getMetrics(Landroid/util/DisplayMetrics;)V
+      0000: iget                   v3, v2, Landroid/util/DisplayMetrics;->heightPixels I
+      0000: invoke-virtual         v4, Landroid/app/Activity;->getWindowManager()Landroid/view/WindowManager;
+      0000: move-result-object     v4
+      0000: invoke-interface       v4, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+      0000: move-result-object     v4
+      0000: invoke-virtual         v4, v2, Landroid/view/Display;->getRealMetrics(Landroid/util/DisplayMetrics;)V
+      0000: iget                   v4, v2, Landroid/util/DisplayMetrics;->heightPixels I
+      0000: if-le                  v4, v3, +004h
+      0000: sub-int/2addr          v4, v3
+      0000: goto                   +2h
+      0000: const/4                v4, 0
+      0000: add-int/2addr          v1, v4
+      0000: new-instance           v4, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v4, Ljava/lang/StringBuilder;-><init>()V
+      0000: const-string           v2, "height:"
+      0000: invoke-virtual         v4, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v4, v1, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: const-string           v1, ";width:"
+      0000: invoke-virtual         v4, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v4, v0, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v4, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: return-object          v4

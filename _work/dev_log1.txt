@@ -1,0 +1,316 @@
+﻿--------- beginning of main
+12-17 01:04:49.147 I/ash.customerapp(10726): Using generational CollectorTypeCC GC.
+12-17 01:04:49.155 D/nativeloader(10726): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-17 01:04:49.156 D/ActivityThread(10726): setConscryptValidator
+12-17 01:04:49.156 D/ActivityThread(10726): setConscryptValidator - put
+12-17 01:04:49.170 D/ApplicationLoaders(10726): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-17 01:04:49.170 D/ApplicationLoaders(10726): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-17 01:04:49.190 W/ash.customerapp(10726): Failed to find entry 'classes.dex': Entry not found
+12-17 01:04:49.191 W/ash.customerapp(10726): Failed to find entry 'classes.dex': Entry not found
+12-17 01:04:49.191 W/ash.customerapp(10726): Failed to find entry 'classes.dex': Entry not found
+12-17 01:04:49.191 D/nativeloader(10726): Configuring clns-9 for other apk /data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk:/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.arm64_v8a.apk:/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.en.apk:/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.xxhdpi.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/lib/arm64:/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk!/lib/arm64-v8a:/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.arm64_v8a.apk!/lib/arm64-v8a:/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.en.apk!/lib/arm64-v8a:/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj
+12-17 01:04:49.197 V/GraphicsEnvironment(10726): Currently set values for:
+12-17 01:04:49.197 V/GraphicsEnvironment(10726):   angle_gl_driver_selection_pkgs=[]
+12-17 01:04:49.197 V/GraphicsEnvironment(10726):   angle_gl_driver_selection_values=[]
+12-17 01:04:49.197 V/GraphicsEnvironment(10726): com.bKash.customerapp is not listed in per-application setting
+12-17 01:04:49.197 V/GraphicsEnvironment(10726): ANGLE allowlist from config: 
+12-17 01:04:49.197 V/GraphicsEnvironment(10726): com.bKash.customerapp is not listed in ANGLE allowlist or settings, returning default
+12-17 01:04:49.198 V/GraphicsEnvironment(10726): App is not on the allowlist for updatable production driver.
+12-17 01:04:49.225 D/nativeloader(10726): Load /data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/lib/arm64/libdatastore_shared_counter.so using class loader ns clns-9 (caller=/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk!classes3.dex): ok
+12-17 01:04:49.225 W/System  (10726): ClassLoader referenced unknown path: 
+12-17 01:04:49.225 D/nativeloader(10726): Configuring clns-10 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~3Yq8f3pQiP4FGPCGiPWLRw==/com.google.android.gms-MWygrZi5VuDP3Ni2S-Uhww==/lib/arm64:/data/app/~~3Yq8f3pQiP4FGPCGiPWLRw==/com.google.android.gms-MWygrZi5VuDP3Ni2S-Uhww==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-17 01:04:49.226 E/ashmem  (10726): Pinning is deprecated since Android Q. Please use trim or other methods.
+--------- beginning of system
+12-17 01:04:49.281 D/ActivityThread(10726): com.bKash.customerapp will use render engine as VK
+12-17 01:04:49.281 D/HWUI    (10726): HWUI - treat SMPTE_170M as sRGB
+12-17 01:04:49.284 I/DisplayManager(10726): Choreographer implicitly registered for the refresh rate.
+12-17 01:04:49.285 E/ash.customerapp(10726): No package ID 6b found for resource ID 0x6b0b0013.
+12-17 01:04:49.285 I/FA      (10726): App measurement initialized, version: 198006
+12-17 01:04:49.285 I/FA      (10726): To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-17 01:04:49.286 I/FA      (10726): To enable faster debug mode event logging run:
+12-17 01:04:49.286 I/FA      (10726):   adb shell setprop debug.firebase.analytics.app com.bKash.customerapp
+12-17 01:04:49.288 D/HWUI    (10726): CacheManager constructor. deviceInfo=(1080, 1920)
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): QUALCOMM build                   : c62cb5db3a, I2ae86c79d4
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): Build Date                       : 09/12/25
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): OpenGL ES Shader Compiler Version: EV031.35.01.12
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): Local Branch                     : 
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.UM.9.14.11.00.00.571.148
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): Remote Branch                    : NONE
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): Reconstruct Branch               : NOTHING
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): Build Config                     : S P 10.0.7 AArch64
+12-17 01:04:49.290 I/AdrenoGLES-0(10726): Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+12-17 01:04:49.301 D/CompatChangeReporter(10726): Compat change id reported: 377864165; UID 10296; state: ENABLED
+12-17 01:04:49.302 D/DesktopModeFlags(10726): Toggle override initialized to: OVERRIDE_UNSET
+12-17 01:04:49.304 I/DecorView(10726): setWindowBackground: isPopOver=false color=ff010102 d=android.graphics.drawable.LayerDrawable@d46c9fd
+12-17 01:04:49.310 I/AdrenoGLES-0(10726): PFP: 0x016dc094, ME: 0x00000000
+12-17 01:04:49.321 D/nativeloader(10726): Load /data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/lib/arm64/libflutter.so using class loader ns clns-9 (caller=/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk!classes2.dex): ok
+12-17 01:04:49.322 W/JobInfo (10726): Job 'com.bKash.customerapp/android.a.a.a.a#1943' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-17 01:04:49.345 D/vulkan  (10726): searching for layers in '/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/lib/arm64'
+12-17 01:04:49.345 D/vulkan  (10726): searching for layers in '/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk!/lib/arm64-v8a'
+12-17 01:04:49.345 D/vulkan  (10726): searching for layers in '/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.arm64_v8a.apk!/lib/arm64-v8a'
+12-17 01:04:49.351 D/vulkan  (10726): searching for layers in '/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.en.apk!/lib/arm64-v8a'
+12-17 01:04:49.351 D/vulkan  (10726): searching for layers in '/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/split_config.xxhdpi.apk!/lib/arm64-v8a'
+12-17 01:04:49.355 I/AdrenoVK-0(10726): ===== BEGIN DUMP OF OVERRIDDEN SETTINGS =====
+12-17 01:04:49.355 I/AdrenoVK-0(10726): ===== END DUMP OF OVERRIDDEN SETTINGS =====
+12-17 01:04:49.355 I/AdrenoVK-0(10726): QUALCOMM build          : c62cb5db3a, I2ae86c79d4
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Build Date              : 09/12/25
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Shader Compiler Version : EV031.35.01.12
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Local Branch            : 
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Remote Branch           : refs/tags/AU_LINUX_ANDROID_LA.UM.9.14.11.00.00.571.148
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Remote Branch           : NONE
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Reconstruct Branch      : NOTHING
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Build Config            : S P 10.0.7 AArch64
+12-17 01:04:49.355 I/AdrenoVK-0(10726): Driver Path             : /vendor/lib64/hw/vulkan.adreno.so
+12-17 01:04:49.363 I/flutter (10726): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-17 01:04:49.370 D/AudioSystem(10726): onNewService: media.audio_policy service obtained 0xb400006eef6e0c60
+12-17 01:04:49.370 D/AudioSystem(10726): getService: checking for service media.audio_policy: 0xb400006eef6e0c60
+12-17 01:04:49.380 D/nativeloader(10726): Load /data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/lib/arm64/librive_native.so using class loader ns clns-9 (caller=/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk): ok
+12-17 01:04:49.391 D/SurfaceView(10726): 83756588 updateSurface: has no frame
+12-17 01:04:49.391 D/SurfaceView(10726): 83756588 updateSurface: has no frame
+12-17 01:04:49.392 I/FA      (10726): Tag Manager is not found and thus will not be used
+12-17 01:04:49.396 D/ViewRootImpl(10726): desktopMode is false
+12-17 01:04:49.399 I/ViewRootImpl(10726): dVRR is disabled
+12-17 01:04:49.399 D/HardwareRenderer(10726): onDisplayChanged. displayId=0 current wxh=1080x2340 mLargest wxh=0x0
+12-17 01:04:49.399 D/HardwareRenderer(10726): Set largestWidth and largestHeight as logical resolution. (1080x2340)
+12-17 01:04:49.399 D/HWUI    (10726): setMaxSurfaceArea requested wxh=(1080,2340) requestedSurfaceArea(2527200) mMaxSurfaceArea(2073600)
+12-17 01:04:49.400 D/NativeCustomFrequencyManager(10726): [NativeCFMS] BpCustomFrequencyManager::BpCustomFrequencyManager()
+12-17 01:04:49.407 D/InputTransport(10726): Input channel constructed: '1cb47d9', fd=169
+12-17 01:04:49.407 I/InsetsController(10726): onStateChanged: host=com.bKash.customerapp/com.bKash.customerapp.MainActivity, from=android.view.ViewRootImpl.onInsetsStateChanged:3026, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2340), mDisplayCutout=DisplayCutout{insets=Rect(0, 99 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(505, 0 - 575, 99), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={3.0} cutoutSpec={M 0,0 M 0,29 a 35,35 0 1,0 0,70 a 35,35 0 1,0 0,-70 Z} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=108, center=Point(108, 108)}, RoundedCorner{position=TopRight, radius=108, center=Point(972, 108)}, RoundedCorner{position=BottomRight, radius=108, center=Point(972, 2232)}, RoundedCorner{position=BottomLeft, radius=108, center=Point(108, 2232)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2340), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(948, 0 - 1080, 99) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {e9bf0001 mType=navigationBars mFrame=[0,2295][1080,2340] mVisible=true mFlags=SUPPRESS_SCRIM mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {e9bf0004 mType=systemGestures mFrame=[0,0][90,2340] mVisible=true mFlags= mSideHint=LEFT mBoundingRects=null}, InsetsSource: {e9bf0005 mType=mandatorySystemGestures mFrame=[0,2244][1080,2340] mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {e9bf0006 mType=tappableElement mFrame=[0,0][0,0] mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {e9bf0024 mType=systemGestures mFrame=[990,0][1080,2340] mVisible=true mFlags= mSideHint=RIGHT mBoundingRects=null}, InsetsSource: {3 mType=ime mFrame=[0,0][0,0] mVisible=false mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,99] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {720a0000 mType=statusBars mFrame=[0,0][1080,99] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {720a0005 mType=mandatorySystemGestures mFrame=[0,0][1080,135] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {720a0006 mType=tappableElement mFrame=[0,0][1080,99] mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+12-17 01:04:49.408 I/VRI[MainActivity]@5f640a7(10726): synced displayState. AttachInfo displayState=2
+12-17 01:04:49.408 I/VRI[MainActivity]@5f640a7(10726): setView = com.android.internal.policy.DecorView@5ecd1dd IsHRR=false mFlingFrameRateChange=0 TM=true
+12-17 01:04:49.408 I/IDS_TAG (10726): Starting IDS observe window
+12-17 01:04:49.408 I/IDS_TAG (10726): Getting Shared Preference for com.example.first.flutter.bkash.bkashnext.MainApplication@2bbf42e uid = 10296
+12-17 01:04:49.411 I/IDS_TAG (10726): App com.example.first.flutter.bkash.bkashnext.MainApplication@2bbf42e being boosted by IDS
+12-17 01:04:49.413 I/IDS_TAG (10726): Closing IDS observe window
+12-17 01:04:49.413 I/IDS_TAG (10726): Getting Shared Preference for com.example.first.flutter.bkash.bkashnext.MainApplication@2bbf42e uid = 10296
+12-17 01:04:49.416 I/WindowExtensionsImpl(10726): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+12-17 01:04:49.420 I/SV[83756588 MainActivity](10726): onWindowVisibilityChanged(0) true io.flutter.embedding.android.FlutterSurfaceView{4fe062c V.E...... ......I. 0,0-0,0} of VRI[MainActivity]@5f640a7
+12-17 01:04:49.420 D/SurfaceView(10726): 83756588 updateSurface: has no frame
+12-17 01:04:49.466 E/BufferQueueProducer(10726): Unable to open libpenguin.so: dlopen failed: library "libpenguin.so" not found.
+12-17 01:04:49.466 E/ash.customerapp(10726): Unable to open libpenguin.so: dlopen failed: library "libpenguin.so" not found.
+12-17 01:04:49.467 W/libc    (10726): Access denied finding property "vendor.display.enable_optimal_refresh_rate"
+12-17 01:04:49.467 I/BufferQueueProducer(10726): [](id:29e600000000,api:0,p:0,c:10726) setDequeueTimeout:2077252342
+12-17 01:04:49.467 I/BLASTBufferQueue_Java(10726): new BLASTBufferQueue, mName= VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3585 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 android.view.Choreographer.doCallbacks:1367 android.view.Choreographer.doFrame:1292 android.view.Choreographer$FrameDisplayEventReceiver.run:1870 
+12-17 01:04:49.467 I/BLASTBufferQueue_Java(10726): update, w= 1080 h= 2340 mName = VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 sc.mNativeObject= 0xb400006e7f649210 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3590 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+12-17 01:04:49.468 W/libc    (10726): Access denied finding property "vendor.display.enable_optimal_refresh_rate"
+12-17 01:04:49.468 I/VRI[MainActivity]@5f640a7(10726): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)0 dur=8 res=0x3 s={true 0xb400006ebf67fb90} ch=true seqId=0
+12-17 01:04:49.468 I/VRI[MainActivity]@5f640a7(10726): performConfigurationChange setNightDimText nightDimLevel=0
+12-17 01:04:49.468 D/VRI[MainActivity]@5f640a7(10726): mThreadedRenderer.initialize() mSurface={isValid=true 0xb400006ebf67fb90} hwInitialized=true
+12-17 01:04:49.469 D/SurfaceView(10726): 83756588 updateSurface: has no frame
+12-17 01:04:49.469 I/SV[83756588 MainActivity](10726): windowStopped(false) true io.flutter.embedding.android.FlutterSurfaceView{4fe062c V.E...... ......ID 0,0-1080,2340} of VRI[MainActivity]@5f640a7
+12-17 01:04:49.469 D/SurfaceView(10726): 83756588 updateSurface: has no frame
+12-17 01:04:49.469 D/VRI[MainActivity]@5f640a7(10726): reportNextDraw android.view.ViewRootImpl.performTraversals:5443 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 
+12-17 01:04:49.469 I/SurfaceView(10726): 83756588 Changes: creating=true format=true size=true visible=true alpha=false hint=false left=true top=true z=false attached=true lifecycleStrategy=false
+12-17 01:04:49.470 W/libc    (10726): Access denied finding property "vendor.display.enable_optimal_refresh_rate"
+12-17 01:04:49.470 I/BufferQueueProducer(10726): [](id:29e600000001,api:0,p:0,c:10726) setDequeueTimeout:2077252342
+12-17 01:04:49.502 I/BLASTBufferQueue_Java(10726): new BLASTBufferQueue, mName= 4fe062c SurfaceView[com.bKash.customerapp/com.bKash.customerapp.MainActivity]@0 mNativeObject= 0xb400006fef791480 caller= android.view.SurfaceView.createBlastSurfaceControls:1781 android.view.SurfaceView.updateSurface:1450 android.view.SurfaceView.lambda$new$0:280 android.view.SurfaceView.$r8$lambda$NfZyM_TG8F8lqzaOVZ7noREFjzU:0 android.view.SurfaceView$$ExternalSyntheticLambda1.onPreDraw:0 android.view.ViewTreeObserver.dispatchOnPreDraw:1229 android.view.ViewRootImpl.performTraversals:5448 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+12-17 01:04:49.502 I/BLASTBufferQueue_Java(10726): update, w= 1080 h= 2340 mName = 4fe062c SurfaceView[com.bKash.customerapp/com.bKash.customerapp.MainActivity]@0 mNativeObject= 0xb400006fef791480 sc.mNativeObject= 0xb400006e7f647050 format= 4 caller= android.view.SurfaceView.createBlastSurfaceControls:1782 android.view.SurfaceView.updateSurface:1450 android.view.SurfaceView.lambda$new$0:280 android.view.SurfaceView.$r8$lambda$NfZyM_TG8F8lqzaOVZ7noREFjzU:0 android.view.SurfaceView$$ExternalSyntheticLambda1.onPreDraw:0 android.view.ViewTreeObserver.dispatchOnPreDraw:1229 
+12-17 01:04:49.502 I/SurfaceView(10726): 83756588 Cur surface: Surface(name=null mNativeObject=0)/@0x619234c
+12-17 01:04:49.502 D/SurfaceComposerClient(10726): setCornerRadius ## 4fe062c SurfaceView[com.bKash.customerapp/com.bKash.customerapp.MainActivity]@0#141588 cornerRadius=0.000000
+12-17 01:04:49.502 I/SV[83756588 MainActivity](10726): pST: sr = Rect(0, 0 - 1080, 2340) sw = 1080 sh = 2340
+12-17 01:04:49.503 D/SurfaceView(10726): 83756588 performSurfaceTransaction RenderWorker position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+12-17 01:04:49.503 W/libc    (10726): Access denied finding property "vendor.display.enable_optimal_refresh_rate"
+12-17 01:04:49.503 I/SV[83756588 MainActivity](10726): updateSurface: mVisible = true mSurface.isValid() = true
+12-17 01:04:49.503 I/SV[83756588 MainActivity](10726): updateSurface: mSurfaceCreated = false surfaceChanged = true visibleChanged = true
+12-17 01:04:49.503 I/SurfaceView(10726): 83756588 visibleChanged -- surfaceCreated
+12-17 01:04:49.503 I/SV[83756588 MainActivity](10726): surfaceCreated 1 #8 io.flutter.embedding.android.FlutterSurfaceView{4fe062c V.E...... ......ID 0,0-1080,2340}
+12-17 01:04:49.503 E/qdgralloc(10726): GetGpuPixelFormat: No map for format: 0x38
+12-17 01:04:49.503 E/AdrenoUtils(10726): <validate_memory_layout_input_parmas:1970>: Unknown Format 0
+12-17 01:04:49.503 E/AdrenoUtils(10726): <adreno_init_memory_layout:4720>: Memory Layout input parameter validation failed!
+12-17 01:04:49.503 E/qdgralloc(10726): GetGpuResourceSizeAndDimensions Graphics metadata init failed
+12-17 01:04:49.503 E/Gralloc4(10726): isSupported(1, 1, 56, 1, ...) failed with 1
+12-17 01:04:49.504 E/GraphicBufferAllocator(10726): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 1
+12-17 01:04:49.504 E/AHardwareBuffer(10726): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -1), handle=0x0
+12-17 01:04:49.504 E/qdgralloc(10726): GetGpuPixelFormat: No map for format: 0x3b
+12-17 01:04:49.504 E/AdrenoUtils(10726): <validate_memory_layout_input_parmas:1970>: Unknown Format 0
+12-17 01:04:49.504 E/AdrenoUtils(10726): <adreno_init_memory_layout:4720>: Memory Layout input parameter validation failed!
+12-17 01:04:49.504 E/qdgralloc(10726): GetGpuResourceSizeAndDimensions Graphics metadata init failed
+12-17 01:04:49.504 E/Gralloc4(10726): isSupported(1, 1, 59, 1, ...) failed with 1
+12-17 01:04:49.504 E/GraphicBufferAllocator(10726): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 1
+12-17 01:04:49.504 E/AHardwareBuffer(10726): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -1), handle=0x0
+12-17 01:04:49.504 E/qdgralloc(10726): GetGpuPixelFormat: No map for format: 0x38
+12-17 01:04:49.504 E/AdrenoUtils(10726): <validate_memory_layout_input_parmas:1970>: Unknown Format 0
+12-17 01:04:49.504 E/AdrenoUtils(10726): <adreno_init_memory_layout:4720>: Memory Layout input parameter validation failed!
+12-17 01:04:49.504 E/qdgralloc(10726): GetGpuResourceSizeAndDimensions Graphics metadata init failed
+12-17 01:04:49.504 E/Gralloc4(10726): isSupported(1, 1, 56, 1, ...) failed with 1
+12-17 01:04:49.504 E/GraphicBufferAllocator(10726): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 1
+12-17 01:04:49.504 E/AHardwareBuffer(10726): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -1), handle=0x0
+12-17 01:04:49.504 E/qdgralloc(10726): GetGpuPixelFormat: No map for format: 0x3b
+12-17 01:04:49.504 E/AdrenoUtils(10726): <validate_memory_layout_input_parmas:1970>: Unknown Format 0
+12-17 01:04:49.504 E/AdrenoUtils(10726): <adreno_init_memory_layout:4720>: Memory Layout input parameter validation failed!
+12-17 01:04:49.504 E/qdgralloc(10726): GetGpuResourceSizeAndDimensions Graphics metadata init failed
+12-17 01:04:49.504 E/Gralloc4(10726): isSupported(1, 1, 59, 1, ...) failed with 1
+12-17 01:04:49.504 E/GraphicBufferAllocator(10726): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 1
+12-17 01:04:49.504 E/AHardwareBuffer(10726): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -1), handle=0x0
+12-17 01:04:49.530 I/SurfaceView(10726): 83756588 surfaceChanged -- format=4 w=1080 h=2340
+12-17 01:04:49.530 I/SV[83756588 MainActivity](10726): surfaceChanged (1080,2340) 1 #8 io.flutter.embedding.android.FlutterSurfaceView{4fe062c V.E...... ......ID 0,0-1080,2340}
+12-17 01:04:49.530 I/SurfaceView(10726): 83756588 surfaceRedrawNeeded
+12-17 01:04:49.530 V/SurfaceView(10726): Layout: x=0 y=0 w=1080 h=2340, frame=Rect(0, 0 - 1080, 2340)
+12-17 01:04:49.530 D/VRI[MainActivity]@5f640a7(10726): Canceling draw. cancelDueToPreDrawListener=true cancelDueToSync=false
+12-17 01:04:49.533 D/HWUI    (10726): HWUI - treat SMPTE_170M as sRGB
+12-17 01:04:49.542 I/InsetsSourceConsumer(10726): applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.bKash.customerapp/com.bKash.customerapp.MainActivity
+12-17 01:04:49.543 I/InsetsSourceConsumer(10726): applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.bKash.customerapp/com.bKash.customerapp.MainActivity
+12-17 01:04:49.544 D/WindowLayoutComponentImpl(10726): Register WindowLayoutInfoListener on Context=com.bKash.customerapp.MainActivity@91e3d53, of which baseContext=android.app.ContextImpl@25b2838
+12-17 01:04:49.713 I/AdrenoVK-0(10726): QUALCOMM build          : c62cb5db3a, I2ae86c79d4
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Build Date              : 09/12/25
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Shader Compiler Version : EV031.35.01.12
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Local Branch            : 
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Remote Branch           : refs/tags/AU_LINUX_ANDROID_LA.UM.9.14.11.00.00.571.148
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Remote Branch           : NONE
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Reconstruct Branch      : NOTHING
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Build Config            : S P 10.0.7 AArch64
+12-17 01:04:49.713 I/AdrenoVK-0(10726): Driver Path             : /vendor/lib64/hw/vulkan.adreno.so
+12-17 01:04:49.721 I/flutter (10726): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+12-17 01:04:49.767 I/CameraManagerGlobal(10726): Connecting to camera service
+12-17 01:04:49.769 D/VendorTagDescriptor(10726): addVendorDescriptor: vendor tag id 14172875900359437128 added
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 0 facing CAMERA_FACING_BACK state now CAMERA_STATE_CLOSED for client com.whatsapp API Level 1 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 1 facing CAMERA_FACING_FRONT state now CAMERA_STATE_CLOSED for client com.sec.android.app.camera API Level 2 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 2 facing CAMERA_FACING_BACK state now CAMERA_STATE_CLOSED for client android.system API Level 2 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 20 facing CAMERA_FACING_BACK state now CAMERA_STATE_CLOSED for client com.sec.android.app.camera API Level 2 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 21 facing CAMERA_FACING_BACK state now CAMERA_STATE_CLOSED for client com.sec.android.app.camera API Level 2 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 23 facing CAMERA_FACING_BACK state now CAMERA_STATE_CLOSED for client android.system API Level 2 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 3 facing CAMERA_FACING_FRONT state now CAMERA_STATE_CLOSED for client android.system API Level 2 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 4 facing CAMERA_FACING_FRONT state now CAMERA_STATE_CLOSED for client android.system API Level 2 User Id 0Device Id 0
+12-17 01:04:49.772 I/CameraManagerGlobal(10726): Camera 52 facing CAMERA_FACING_BACK state now CAMERA_STATE_CLOSED for client android.system API Level 2 User Id 0Device Id 0
+12-17 01:04:49.793 E/IAPConnect(10726): check class [com.alibaba.wireless.security.open.SecurityGuardManager] error: java.lang.ClassNotFoundException: com.alibaba.wireless.security.open.SecurityGuardManager
+12-17 01:04:49.800 W/ash.customerapp(10726): Method java.lang.String com.iap.ac.android.loglite.log.BehaviorLog.g() failed lock verification and will run slower.
+12-17 01:04:49.800 W/ash.customerapp(10726): Common causes for lock verification issues are non-optimized dex code
+12-17 01:04:49.800 W/ash.customerapp(10726): and incorrect proguard optimizations.
+12-17 01:04:49.803 I/BLASTBufferQueue(10726): [4fe062c SurfaceView[com.bKash.customerapp/com.bKash.customerapp.MainActivity]@0#1](f:0,a:0,s:0) onFrameAvailable the first frame is available
+12-17 01:04:49.803 I/SurfaceComposerClient(10726): apply transaction with the first frame. layerId: 141589, bufferData(ID: 46067819216910, frameNumber: 1)
+12-17 01:04:49.810 D/nativeloader(10726): Load /data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/lib/arm64/libsecurity_lite.so using class loader ns clns-9 (caller=/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk!classes2.dex): ok
+12-17 01:04:49.816 I/WebViewFactory(10726): Loading com.google.android.webview version 159.0.8154.58 (code 815405803)
+12-17 01:04:49.818 V/ResourcesManager(10726): The following library key has been added: ResourcesKey{ mHash=7197d527 mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~6BnXchD3dkE896VhhdIIyA==/com.google.android.webview-z7umPw-E8N6eSzaYkue29Q==/base.apk,/system/framework/android.test.base.jar] mDisplayId=0 mOverrideConfig=v36 mCompatInfo={480dpi always-compat} mLoaders=[]}
+12-17 01:04:49.819 D/ApplicationLoaders(10726): Returning zygote-cached class loader: /system/framework/android.test.base.jar
+12-17 01:04:49.819 D/ApplicationLoaders(10726): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-17 01:04:49.822 W/ash.customerapp(10726): Method void com.iap.ac.android.loglite.log.AntEvent.i() failed lock verification and will run slower.
+12-17 01:04:49.825 D/nativeloader(10726): Configuring clns-11 for other apk /data/app/~~6BnXchD3dkE896VhhdIIyA==/com.google.android.webview-z7umPw-E8N6eSzaYkue29Q==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~6BnXchD3dkE896VhhdIIyA==/com.google.android.webview-z7umPw-E8N6eSzaYkue29Q==/lib/arm64:/data/app/~~6BnXchD3dkE896VhhdIIyA==/com.google.android.webview-z7umPw-E8N6eSzaYkue29Q==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-17 01:04:49.827 I/SurfaceView(10726): 83756588 finishedDrawing
+12-17 01:04:49.829 I/BLASTBufferQueue_Java(10726): update, w= 1080 h= 2340 mName = VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 sc.mNativeObject= 0xb400006e7f66e350 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+12-17 01:04:49.830 I/VRI[MainActivity]@5f640a7(10726): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)0 dur=1 res=0x1 s={true 0xb400006ebf67fb90} ch=false seqId=0
+12-17 01:04:49.830 I/VRI[MainActivity]@5f640a7(10726): updateBoundsLayer: t=android.view.SurfaceControl$Transaction@4389ea7 sc=Surface(name=Bounds for - com.bKash.customerapp/com.bKash.customerapp.MainActivity@0)/@0x89c9f54 frame=1
+12-17 01:04:49.830 D/VRI[MainActivity]@5f640a7(10726): reportNextDraw android.view.ViewRootImpl.performTraversals:5443 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 android.view.Choreographer$CallbackRecord.run:1910 
+12-17 01:04:49.830 D/VRI[MainActivity]@5f640a7(10726): Setup new sync=wmsSync-VRI[MainActivity]@5f640a7#1
+12-17 01:04:49.830 I/VRI[MainActivity]@5f640a7(10726): Creating new active sync group VRI[MainActivity]@5f640a7#2
+12-17 01:04:49.838 D/VRI[MainActivity]@5f640a7(10726): Draw frame after cancel
+12-17 01:04:49.838 D/VRI[MainActivity]@5f640a7(10726): registerCallbacksForSync syncBuffer=false
+12-17 01:04:49.839 D/SurfaceView(10726): 83756588 updateSurfacePosition RenderWorker, frameNr = 1, position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+12-17 01:04:49.839 I/SV[83756588 MainActivity](10726): uSP: rtp = Rect(0, 0 - 1080, 2340) rtsw = 1080 rtsh = 2340
+12-17 01:04:49.839 I/SV[83756588 MainActivity](10726): onSSPAndSRT: pl = 0 pt = 0 sx = 1.0 sy = 1.0
+12-17 01:04:49.839 I/SV[83756588 MainActivity](10726): aOrMT: VRI[MainActivity]@5f640a7 t = android.view.SurfaceControl$Transaction@7a02df9 fN = 1 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:1932 android.graphics.RenderNode$CompositePositionUpdateListener.positionChanged:401 
+12-17 01:04:49.839 I/VRI[MainActivity]@5f640a7(10726): mWNT: t=0xb400006e5f68e050 mBlastBufferQueue=0xb400006fef78f460 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SurfaceView.applyOrMergeTransaction:1863 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:1932 
+12-17 01:04:49.841 D/VRI[MainActivity]@5f640a7(10726): Received frameDrawingCallback syncResult=0 frameNum=1.
+12-17 01:04:49.842 I/VRI[MainActivity]@5f640a7(10726): mWNT: t=0xb400006e5f69a0d0 mBlastBufferQueue=0xb400006fef78f460 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$12.onFrameDraw:15441 android.view.ThreadedRenderer$1.onFrameDraw:718 <bottom of call stack> 
+12-17 01:04:49.842 I/VRI[MainActivity]@5f640a7(10726): Setting up sync and frameCommitCallback
+12-17 01:04:49.846 I/BLASTBufferQueue(10726): [VRI[MainActivity]@5f640a7#0](f:0,a:0,s:0) onFrameAvailable the first frame is available
+12-17 01:04:49.846 I/SurfaceComposerClient(10726): apply transaction with the first frame. layerId: 141584, bufferData(ID: 46067819216915, frameNumber: 1)
+12-17 01:04:49.846 I/VRI[MainActivity]@5f640a7(10726): Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true
+12-17 01:04:49.847 D/HWUI    (10726): CFMS:: SetUp Pid : 10726    Tid : 10777
+12-17 01:04:49.848 D/VRI[MainActivity]@5f640a7(10726): reportDrawFinished seqId=0
+12-17 01:04:49.854 I/cr_WVCFactoryProvider(10726): version=159.0.8154.58 (815405803) minSdkVersion=29 multiprocess=true packageId=2 splits=config.arm64_v8a,config.en,config.xxhdpi
+12-17 01:04:49.862 I/BLASTBufferQueue_Java(10726): update, w= 1080 h= 2340 mName = VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 sc.mNativeObject= 0xb400006e7f66e350 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+12-17 01:04:49.862 I/VRI[MainActivity]@5f640a7(10726): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=true req=(1080,2340)0 dur=0 res=0x0 s={true 0xb400006ebf67fb90} ch=false seqId=0
+12-17 01:04:49.862 I/VRI[MainActivity]@5f640a7(10726): updateBoundsLayer: t=android.view.SurfaceControl$Transaction@4389ea7 sc=Surface(name=Bounds for - com.bKash.customerapp/com.bKash.customerapp.MainActivity@0)/@0x89c9f54 frame=2
+12-17 01:04:49.862 I/VRI[MainActivity]@5f640a7(10726): registerCallbackForPendingTransactions
+12-17 01:04:49.864 I/VRI[MainActivity]@5f640a7(10726): mWNT: t=0xb400006e5f68e750 mBlastBufferQueue=0xb400006fef78f460 fn= 2 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$10.onFrameDraw:6536 android.view.ViewRootImpl$4.onFrameDraw:2489 android.view.ThreadedRenderer$1.onFrameDraw:718 
+12-17 01:04:49.865 I/BLASTBufferQueue_Java(10726): applyPendingTransactions, mName= VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 frameNumber= 2 caller= android.view.ViewRootImpl$10.lambda$onFrameDraw$0:6550 android.view.ViewRootImpl$10.$r8$lambda$9Asgene6-vG9RkigzOD8vEb0AKc:0 android.view.ViewRootImpl$10$$ExternalSyntheticLambda0.onFrameCommit:0 android.view.ThreadedRenderer$1.lambda$onFrameDraw$0:730 android.view.ThreadedRenderer$1$$ExternalSyntheticLambda0.onFrameCommit:0 <bottom of call stack> 
+12-17 01:04:49.879 D/nativeloader(10726): Load /data/app/~~6BnXchD3dkE896VhhdIIyA==/com.google.android.webview-z7umPw-E8N6eSzaYkue29Q==/base.apk!/lib/arm64-v8a/libwebviewchromium.so using class loader ns clns-11 (caller=/data/app/~~6BnXchD3dkE896VhhdIIyA==/com.google.android.webview-z7umPw-E8N6eSzaYkue29Q==/base.apk): ok
+12-17 01:04:49.891 D/nativeloader(10726): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-11 (caller=/data/app/~~6BnXchD3dkE896VhhdIIyA==/com.google.android.webview-z7umPw-E8N6eSzaYkue29Q==/base.apk): ok
+12-17 01:04:49.901 I/cr_LibraryLoader(10726): Successfully loaded native library
+12-17 01:04:49.902 I/cr_CachingUmaRecorder(10726): Flushed 45 samples from 20 histograms, 0 samples were dropped.
+12-17 01:04:49.902 I/cr_ChildProcLH(10726): ScopedServiceBindingBatch.tryActivate: false
+12-17 01:04:49.903 I/cr_CombinedPProvider(10726): #registerProvider() provider:WV.oj@8cf8e11 isPolicyCacheEnabled:false policyProvidersSize:0
+12-17 01:04:49.903 I/cr_PolicyProvider(10726): #setManagerAndSource() 0
+12-17 01:04:49.904 I/cr_DisplayManager(10726): Is Display Topology available: false
+12-17 01:04:49.906 I/cr_policy(10726): registerReceiver succeeded after 3ms
+12-17 01:04:49.914 I/cr_CombinedPProvider(10726): #linkNativeInternal() 1
+12-17 01:04:49.914 I/cr_AppResProvider(10726): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-17 01:04:49.914 I/cr_PolicyProvider(10726): #notifySettingsAvailable() 0
+12-17 01:04:49.914 I/cr_CombinedPProvider(10726): #onSettingsAvailable() 0
+12-17 01:04:49.914 I/cr_CombinedPProvider(10726): #flushPolicies()
+12-17 01:04:49.950 D/ConnectivityManager(10726): StackLog: [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4698)] [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4867)] [android.net.ConnectivityManager.registerDefaultNetworkCallbackForUid(ConnectivityManager.java:5427)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5395)] [WV.lk1.h(chromium-SystemWebViewGoogle6432.aab-stable-815405803:27)] [WV.kk1.f(chromium-SystemWebViewGoogle6432.aab-stable-815405803:81)] [WV.kk1.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:1)] [org.chromium.android_webview.AwContentsLifecycleNotifier.onFirstWebViewCreated(chromium-SystemWebViewGoogle6432.aab-stable-815405803:19)] [J.N.OJ(Native Method)] [org.chromium.android_webview.AwContents.<init>(chromium-SystemWebViewGoogle6432.aab-stable-815405803:760)] [WV.cm.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:35)] [com.android.webview.chromium.h.run(chromium-SystemWebViewGoogle6432.aab-stable-815405803:132)] [WV.a03.run(chromium-SystemWebViewGoogle6432.aab-stable-815405803:13)] [org.chromium.base.task.PostTask.d(chromium-SystemWebViewGoogle6432.aab-stable-815405803:18)] [WV.b03.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:18)] [com.android.webview.chromium.WebViewChromiumFactoryProvider.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:7)] [com.android.webview.chromium.WebViewChromium.init(chromium-SystemWebViewGoogle6432.aab-stable-815405803:159)] [android.webkit.WebView.<init>(WebView.java:447)] [android.webkit.WebView.<init>(WebView.java:367)] [android.webkit.WebView.<init>(WebView.java:349)] [android.webkit.WebView.<init>(WebView.java:336)] [android.webkit.WebView.<init>(WebView.java:326)] [com.alipay.plus.android.miniprogram.engine.webview.AndroidWebView$WebViewEx.<init>(SourceFile:3)] [com.alipay.plus.android.miniprogram.engine.webview.AndroidWebView.<init>(SourceFile:16)] [com.alipay.plus.android.miniprogram.engine.render.WebViewFactory.createWebView(SourceFile:50)] [com.alipay.plus.android.miniprogram.engine.preload.MiniRenderNgPreLoadJob$1.run(SourceFile:24)]
+12-17 01:04:49.954 D/ConnectivityManager(10726): StackLog: [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4698)] [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4867)] [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4873)] [android.net.ConnectivityManager.registerNetworkCallback(ConnectivityManager.java:5288)] [WV.lk1.i(chromium-SystemWebViewGoogle6432.aab-stable-815405803:81)] [WV.kk1.f(chromium-SystemWebViewGoogle6432.aab-stable-815405803:106)] [WV.kk1.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:1)] [org.chromium.android_webview.AwContentsLifecycleNotifier.onFirstWebViewCreated(chromium-SystemWebViewGoogle6432.aab-stable-815405803:19)] [J.N.OJ(Native Method)] [org.chromium.android_webview.AwContents.<init>(chromium-SystemWebViewGoogle6432.aab-stable-815405803:760)] [WV.cm.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:35)] [com.android.webview.chromium.h.run(chromium-SystemWebViewGoogle6432.aab-stable-815405803:132)] [WV.a03.run(chromium-SystemWebViewGoogle6432.aab-stable-815405803:13)] [org.chromium.base.task.PostTask.d(chromium-SystemWebViewGoogle6432.aab-stable-815405803:18)] [WV.b03.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:18)] [com.android.webview.chromium.WebViewChromiumFactoryProvider.a(chromium-SystemWebViewGoogle6432.aab-stable-815405803:7)] [com.android.webview.chromium.WebViewChromium.init(chromium-SystemWebViewGoogle6432.aab-stable-815405803:159)] [android.webkit.WebView.<init>(WebView.java:447)] [android.webkit.WebView.<init>(WebView.java:367)] [android.webkit.WebView.<init>(WebView.java:349)] [android.webkit.WebView.<init>(WebView.java:336)] [android.webkit.WebView.<init>(WebView.java:326)] [com.alipay.plus.android.miniprogram.engine.webview.AndroidWebView$WebViewEx.<init>(SourceFile:3)] [com.alipay.plus.android.miniprogram.engine.webview.AndroidWebView.<init>(SourceFile:16)] [com.alipay.plus.android.miniprogram.engine.render.WebViewFactory.createWebView(SourceFile:50)] [com.alipay.plus.android.miniprogram.engine.preload.MiniRenderNgPreLoadJob$1.run(SourceFile:24)]
+12-17 01:04:49.971 W/cr_media(10726): BLUETOOTH_CONNECT permission is missing.
+12-17 01:04:49.971 W/cr_media(10726): getBluetoothAdapter() requires BLUETOOTH permission
+12-17 01:04:49.971 W/cr_media(10726): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-17 01:04:49.982 I/cr_AppResProvider(10726): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-17 01:04:49.983 I/cr_PolicyProvider(10726): #notifySettingsAvailable() 0
+12-17 01:04:49.983 I/cr_CombinedPProvider(10726): #onSettingsAvailable() 0
+12-17 01:04:49.983 I/cr_CombinedPProvider(10726): #flushPolicies()
+12-17 01:04:49.983 I/CameraManager(10726): registerAvailabilityCallback: Is device callback = false
+12-17 01:04:49.983 I/CameraManagerGlobal(10726): postSingleUpdate device: camera id 0 status STATUS_PRESENT
+12-17 01:04:49.983 I/CameraManagerGlobal(10726): postSingleUpdate device: camera id 1 status STATUS_PRESENT
+12-17 01:04:49.983 I/CameraManagerGlobal(10726): postSingleUpdate device: camera id 2 status STATUS_PRESENT
+12-17 01:04:49.983 I/CameraManagerGlobal(10726): postSingleUpdate device: camera id 3 status STATUS_PRESENT
+12-17 01:04:49.990 D/VRI[MainActivity]@5f640a7(10726): mThreadedRenderer.initializeIfNeeded()#2 mSurface={isValid=true 0xb400006ebf67fb90}
+12-17 01:04:49.990 D/InputMethodManagerUtils(10726): startInputInner - Id : 0
+12-17 01:04:49.990 I/InputMethodManager(10726): startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+12-17 01:04:49.996 I/System.out(10726): referrer -> isFirstLaunch -> first launch : false
+12-17 01:04:50.002 I/InputMethodManager(10726): handleMessage: setImeVisibility visible=false
+12-17 01:04:50.002 D/InsetsController(10726): hide(ime(), fromIme=false)
+12-17 01:04:50.002 I/ImeTracker(10726): com.bKash.customerapp:ab3055b9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-17 01:04:50.002 D/InputTransport(10726): Input channel constructed: 'ClientS', fd=319
+12-17 01:04:50.093 W/AudioCapabilities(10726): Unsupported mediaType audio/x-ape
+12-17 01:04:50.093 W/AudioCapabilities(10726): Unsupported mediaType audio/evrc
+12-17 01:04:50.093 W/AudioCapabilities(10726): Unsupported mediaType audio/evrc
+12-17 01:04:50.093 W/AudioCapabilities(10726): Unsupported mediaType audio/x-ima
+12-17 01:04:50.093 W/AudioCapabilities(10726): Unsupported mediaType audio/mpeg-L1
+12-17 01:04:50.094 W/AudioCapabilities(10726): Unsupported mediaType audio/mpeg-L2
+12-17 01:04:50.094 W/AudioCapabilities(10726): Unsupported mediaType audio/qcelp
+12-17 01:04:50.094 W/AudioCapabilities(10726): Unsupported mediaType audio/qcelp
+12-17 01:04:50.094 W/VideoCapabilities(10726): Unsupported mime video/wvc1
+12-17 01:04:50.094 W/VideoCapabilities(10726): Unsupported mime video/x-ms-wmv
+12-17 01:04:50.105 W/VideoCapabilities(10726): Unsupported mime image/vnd.android.heic
+12-17 01:04:50.121 W/AudioCapabilities(10726): Unsupported mime audio/x-ape
+12-17 01:04:50.122 W/AudioCapabilities(10726): Unsupported mime audio/evrc
+12-17 01:04:50.122 W/AudioCapabilities(10726): Unsupported mime audio/evrc
+12-17 01:04:50.122 W/AudioCapabilities(10726): Unsupported mime audio/x-ima
+12-17 01:04:50.122 W/AudioCapabilities(10726): Unsupported mime audio/mpeg-L1
+12-17 01:04:50.122 W/AudioCapabilities(10726): Unsupported mime audio/mpeg-L2
+12-17 01:04:50.122 W/AudioCapabilities(10726): Unsupported mime audio/qcelp
+12-17 01:04:50.122 W/AudioCapabilities(10726): Unsupported mime audio/qcelp
+12-17 01:04:50.124 W/VideoCapabilities(10726): Unsupported mime video/wvc1
+12-17 01:04:50.124 W/VideoCapabilities(10726): Unsupported mime video/wvc1
+12-17 01:04:50.126 W/VideoCapabilities(10726): Unsupported mime video/x-ms-wmv
+12-17 01:04:50.130 W/VideoCapabilities(10726): Unsupported mime image/vnd.android.heic
+12-17 01:04:50.130 W/VideoCapabilities(10726): Unsupported mime image/vnd.android.heic
+12-17 01:04:51.900 D/ConnectivityManager(10726): StackLog: [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4698)] [android.net.ConnectivityManager.sendRequestForNetwork(ConnectivityManager.java:4867)] [android.net.ConnectivityManager.registerDefaultNetworkCallbackForUid(ConnectivityManager.java:5427)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5395)] [android.net.ConnectivityManager.registerDefaultNetworkCallback(ConnectivityManager.java:5369)] [androidx.work.impl.constraints.k.a(SourceFile:1)] [dev.fluttercommunity.plus.connectivity.ConnectivityBroadcastReceiver.onListen(SourceFile:24)] [W4.d$c.d(SourceFile:54)] [W4.d$c.a(SourceFile:23)] [O4.c.l(SourceFile:19)] [O4.c.m(SourceFile:42)] [O4.c.i(SourceFile:1)] [O4.b.run(SourceFile:1)]
+12-17 01:04:51.923 I/BLASTBufferQueue_Java(10726): update, w= 1080 h= 2340 mName = VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 sc.mNativeObject= 0xb400006e7f66e350 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+12-17 01:04:51.923 I/VRI[MainActivity]@5f640a7(10726): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=true req=(1080,2340)0 dur=0 res=0x0 s={true 0xb400006ebf67fb90} ch=false seqId=0
+12-17 01:04:51.924 I/VRI[MainActivity]@5f640a7(10726): updateBoundsLayer: t=android.view.SurfaceControl$Transaction@4389ea7 sc=Surface(name=Bounds for - com.bKash.customerapp/com.bKash.customerapp.MainActivity@0)/@0x89c9f54 frame=4
+12-17 01:04:51.924 I/VRI[MainActivity]@5f640a7(10726): registerCallbackForPendingTransactions
+12-17 01:04:51.925 I/VRI[MainActivity]@5f640a7(10726): mWNT: t=0xb400006e5f6e3390 mBlastBufferQueue=0xb400006fef78f460 fn= 4 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$10.onFrameDraw:6536 android.view.ViewRootImpl$4.onFrameDraw:2489 android.view.ThreadedRenderer$1.onFrameDraw:718 
+12-17 01:04:52.030 D/nativeloader(10726): Load /data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/lib/arm64/libtoolChecker.so using class loader ns clns-9 (caller=/data/app/~~p0FJqSk-6yLkxp1CAxCKSA==/com.bKash.customerapp-4jZgPUXOHgiFNj2Mguv9qA==/base.apk!classes3.dex): ok
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /data/local/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /data/local/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /data/local/xbin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /sbin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /su/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /system/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /system/bin/.ext/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /system/bin/failsafe/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /system/sd/xbin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /system/usr/we-need-root/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /system/xbin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /cache/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /data/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /dev/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /product/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /apex/com.android.runtime/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /apex/com.android.art/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /apex/com.android.virt/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /system_ext/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /odm/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /vendor/bin/su Absent :(
+12-17 01:04:52.031 I/RootBeer(10726): LOOKING FOR BINARY: /vendor/xbin/su Absent :(
+12-17 01:04:52.042 I/BLASTBufferQueue_Java(10726): update, w= 1080 h= 2340 mName = VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 sc.mNativeObject= 0xb400006e7f66e350 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3574 android.view.ViewRootImpl.relayoutWindow:11685 android.view.ViewRootImpl.performTraversals:4804 android.view.ViewRootImpl.doTraversal:3924 android.view.ViewRootImpl$TraversalRunnable.run:12903 android.view.Choreographer$CallbackRecord.run:1901 
+12-17 01:04:52.042 I/VRI[MainActivity]@5f640a7(10726): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=true req=(1080,2340)0 dur=0 res=0x0 s={true 0xb400006ebf67fb90} ch=false seqId=0
+12-17 01:04:52.043 I/VRI[MainActivity]@5f640a7(10726): updateBoundsLayer: t=android.view.SurfaceControl$Transaction@4389ea7 sc=Surface(name=Bounds for - com.bKash.customerapp/com.bKash.customerapp.MainActivity@0)/@0x89c9f54 frame=5
+12-17 01:04:52.043 I/VRI[MainActivity]@5f640a7(10726): registerCallbackForPendingTransactions
+12-17 01:04:52.043 I/VRI[MainActivity]@5f640a7(10726): mWNT: t=0xb400006e5f6e4190 mBlastBufferQueue=0xb400006fef78f460 fn= 5 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$10.onFrameDraw:6536 android.view.ViewRootImpl$4.onFrameDraw:2489 android.view.ThreadedRenderer$1.onFrameDraw:718 
+12-17 01:04:52.043 I/BLASTBufferQueue_Java(10726): applyPendingTransactions, mName= VRI[MainActivity]@5f640a7 mNativeObject= 0xb400006fef78f460 frameNumber= 5 caller= android.view.ViewRootImpl$10.lambda$onFrameDraw$0:6550 android.view.ViewRootImpl$10.$r8$lambda$9Asgene6-vG9RkigzOD8vEb0AKc:0 android.view.ViewRootImpl$10$$ExternalSyntheticLambda0.onFrameCommit:0 android.view.ThreadedRenderer$1.lambda$onFrameDraw$0:730 android.view.ThreadedRenderer$1$$ExternalSyntheticLambda0.onFrameCommit:0 <bottom of call stack> 
+12-17 01:04:52.045 W/Settings(10726): Setting development_settings_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+12-17 01:04:56.672 I/VRI[MainActivity]@5f640a7(10726): ViewPostIme pointer 0
+12-17 01:04:56.673 I/VRI[MainActivity]@5f640a7(10726): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@5f640a7
+12-17 01:04:56.753 I/VRI[MainActivity]@5f640a7(10726): ViewPostIme pointer 1
+12-17 01:04:59.753 I/VRI[MainActivity]@5f640a7(10726): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@5f640a7

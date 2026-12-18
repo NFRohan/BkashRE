@@ -1,0 +1,512 @@
+﻿  0xab7200: stp      x29, x30, [x15, #-0x10]!                    
+  0xab7204: mov      x29, x15                                    
+  0xab7208: sub      x15, x15, #0x38                             
+  0xab720c: mov      x3, x1                                      
+  0xab7210: stur     x1, [x29, #-8]                              
+  0xab7214: ldr      x16, [x26, #0x48]                           
+  0xab7218: cmp      x15, x16                                    
+  0xab721c: b.ls     #0xab75ec                                   
+  0xab7220: ldur     x0, [x3, #-1]                               
+  0xab7224: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7228: mov      x1, x3                                      
+  0xab722c: add      x2, x27, #0x23, lsl #12                     
+  0xab7230: ldr      x2, [x2, #0x6d0]                              <<< [pp+0x236d0] String: "simSerial"
+  0xab7234: mov      x30, x0                                     
+  0xab7238: ldr      x30, [x21, x30, lsl #3]                     
+  0xab723c: blr      x30                                         
+  0xab7240: mov      x3, x0                                      
+  0xab7244: mov      x2, x22                                     
+  0xab7248: mov      x1, x22                                     
+  0xab724c: stur     x3, [x29, #-0x10]                           
+  0xab7250: mov      x4, #0x3c                                   
+  0xab7254: tbz      w0, #0, #0xab7260                           
+  0xab7258: ldur     x4, [x0, #-1]                               
+  0xab725c: ubfx     x4, x4, #0xc, #0x14                         
+  0xab7260: sub      x4, x4, #0x5e                               
+  0xab7264: cmp      x4, #1                                      
+  0xab7268: b.ls     #0xab727c                                   
+  0xab726c: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xab7270: add      x3, x27, #0x25, lsl #12                     
+  0xab7274: ldr      x3, [x3, #0x2b8]                              <<< [pp+0x252b8] Null
+  0xab7278: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xab727c: ldur     x0, [x29, #-0x10]                           
+  0xab7280: cmp      w0, w22                                     
+  0xab7284: b.ne     #0xab7290                                   
+  0xab7288: ldr      x4, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0xab728c: b        #0xab7294                                   
+  0xab7290: mov      x4, x0                                      
+  0xab7294: ldur     x3, [x29, #-8]                              
+  0xab7298: stur     x4, [x29, #-0x10]                           
+  0xab729c: ldur     x0, [x3, #-1]                               
+  0xab72a0: ubfx     x0, x0, #0xc, #0x14                         
+  0xab72a4: mov      x1, x3                                      
+  0xab72a8: add      x2, x27, #0x25, lsl #12                     
+  0xab72ac: ldr      x2, [x2, #0x2c8]                              <<< [pp+0x252c8] String: "fingerprintId"
+  0xab72b0: mov      x30, x0                                     
+  0xab72b4: ldr      x30, [x21, x30, lsl #3]                     
+  0xab72b8: blr      x30                                         
+  0xab72bc: mov      x3, x0                                      
+  0xab72c0: mov      x2, x22                                     
+  0xab72c4: mov      x1, x22                                     
+  0xab72c8: stur     x3, [x29, #-0x18]                           
+  0xab72cc: mov      x4, #0x3c                                   
+  0xab72d0: tbz      w0, #0, #0xab72dc                           
+  0xab72d4: ldur     x4, [x0, #-1]                               
+  0xab72d8: ubfx     x4, x4, #0xc, #0x14                         
+  0xab72dc: sub      x4, x4, #0x5e                               
+  0xab72e0: cmp      x4, #1                                      
+  0xab72e4: b.ls     #0xab72f8                                   
+  0xab72e8: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xab72ec: add      x3, x27, #0x25, lsl #12                     
+  0xab72f0: ldr      x3, [x3, #0x2d0]                              <<< [pp+0x252d0] Null
+  0xab72f4: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xab72f8: ldur     x0, [x29, #-0x18]                           
+  0xab72fc: cmp      w0, w22                                     
+  0xab7300: b.ne     #0xab730c                                   
+  0xab7304: ldr      x4, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0xab7308: b        #0xab7310                                   
+  0xab730c: mov      x4, x0                                      
+  0xab7310: ldur     x3, [x29, #-8]                              
+  0xab7314: stur     x4, [x29, #-0x18]                           
+  0xab7318: ldur     x0, [x3, #-1]                               
+  0xab731c: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7320: mov      x1, x3                                      
+  0xab7324: add      x2, x27, #0x25, lsl #12                     
+  0xab7328: ldr      x2, [x2, #0x2e0]                              <<< [pp+0x252e0] String: "wallet"
+  0xab732c: mov      x30, x0                                     
+  0xab7330: ldr      x30, [x21, x30, lsl #3]                     
+  0xab7334: blr      x30                                         
+  0xab7338: mov      x3, x0                                      
+  0xab733c: mov      x2, x22                                     
+  0xab7340: mov      x1, x22                                     
+  0xab7344: stur     x3, [x29, #-0x20]                           
+  0xab7348: mov      x4, #0x3c                                   
+  0xab734c: tbz      w0, #0, #0xab7358                           
+  0xab7350: ldur     x4, [x0, #-1]                               
+  0xab7354: ubfx     x4, x4, #0xc, #0x14                         
+  0xab7358: sub      x4, x4, #0x5e                               
+  0xab735c: cmp      x4, #1                                      
+  0xab7360: b.ls     #0xab7374                                   
+  0xab7364: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xab7368: add      x3, x27, #0x25, lsl #12                     
+  0xab736c: ldr      x3, [x3, #0x2e8]                              <<< [pp+0x252e8] Null
+  0xab7370: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xab7374: ldur     x0, [x29, #-0x20]                           
+  0xab7378: cmp      w0, w22                                     
+  0xab737c: b.ne     #0xab7388                                   
+  0xab7380: ldr      x4, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0xab7384: b        #0xab738c                                   
+  0xab7388: mov      x4, x0                                      
+  0xab738c: ldur     x3, [x29, #-8]                              
+  0xab7390: stur     x4, [x29, #-0x20]                           
+  0xab7394: ldur     x0, [x3, #-1]                               
+  0xab7398: ubfx     x0, x0, #0xc, #0x14                         
+  0xab739c: mov      x1, x3                                      
+  0xab73a0: add      x2, x27, #0x25, lsl #12                     
+  0xab73a4: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x252f8] String: "loggedIn"
+  0xab73a8: mov      x30, x0                                     
+  0xab73ac: ldr      x30, [x21, x30, lsl #3]                     
+  0xab73b0: blr      x30                                         
+  0xab73b4: mov      x3, x0                                      
+  0xab73b8: mov      x2, x22                                     
+  0xab73bc: mov      x1, x22                                     
+  0xab73c0: stur     x3, [x29, #-0x28]                           
+  0xab73c4: mov      x4, #0x3c                                   
+  0xab73c8: tbz      w0, #0, #0xab73d4                           
+  0xab73cc: ldur     x4, [x0, #-1]                               
+  0xab73d0: ubfx     x4, x4, #0xc, #0x14                         
+  0xab73d4: cmp      x4, #0x3f                                   
+  0xab73d8: b.eq     #0xab73ec                                   
+  0xab73dc: ldr      x8, [x27, #0x78f0]                            <<< [pp+0x78f0] Type: bool?
+  0xab73e0: add      x3, x27, #0x25, lsl #12                     
+  0xab73e4: ldr      x3, [x3, #0x300]                              <<< [pp+0x25300] Null
+  0xab73e8: bl       #0x1bbe3d8                                    ; IsType_bool?_Stub
+  0xab73ec: ldur     x0, [x29, #-0x28]                           
+  0xab73f0: cmp      w0, w22                                     
+  0xab73f4: b.ne     #0xab7400                                   
+  0xab73f8: add      x4, x22, #0x30                              
+  0xab73fc: b        #0xab7404                                   
+  0xab7400: mov      x4, x0                                      
+  0xab7404: ldur     x3, [x29, #-8]                              
+  0xab7408: stur     x4, [x29, #-0x28]                           
+  0xab740c: ldur     x0, [x3, #-1]                               
+  0xab7410: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7414: mov      x1, x3                                      
+  0xab7418: add      x2, x27, #0x25, lsl #12                     
+  0xab741c: ldr      x2, [x2, #0x310]                              <<< [pp+0x25310] String: "user"
+  0xab7420: mov      x30, x0                                     
+  0xab7424: ldr      x30, [x21, x30, lsl #3]                     
+  0xab7428: blr      x30                                         
+  0xab742c: cmp      w0, w22                                     
+  0xab7430: b.ne     #0xab743c                                   
+  0xab7434: mov      x4, x22                                     
+  0xab7438: b        #0xab748c                                   
+  0xab743c: ldur     x3, [x29, #-8]                              
+  0xab7440: ldur     x0, [x3, #-1]                               
+  0xab7444: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7448: mov      x1, x3                                      
+  0xab744c: add      x2, x27, #0x25, lsl #12                     
+  0xab7450: ldr      x2, [x2, #0x310]                              <<< [pp+0x25310] String: "user"
+  0xab7454: mov      x30, x0                                     
+  0xab7458: ldr      x30, [x21, x30, lsl #3]                     
+  0xab745c: blr      x30                                         
+  0xab7460: mov      x3, x0                                      
+  0xab7464: mov      x2, x22                                     
+  0xab7468: mov      x1, x22                                     
+  0xab746c: stur     x3, [x29, #-0x30]                           
+  0xab7470: ldr      x8, [x27, #0x2df0]                            <<< [pp+0x2df0] Type: Map<String, dynamic>
+  0xab7474: add      x3, x27, #0x25, lsl #12                     
+  0xab7478: ldr      x3, [x3, #0x318]                              <<< [pp+0x25318] Null
+  0xab747c: bl       #0x1bb6cec                                    ; IsType_Map<String, dynamic>_Stub
+  0xab7480: ldur     x1, [x29, #-0x30]                           
+  0xab7484: bl       #0xab77a4                                   
+  0xab7488: mov      x4, x0                                      
+  0xab748c: ldur     x3, [x29, #-8]                              
+  0xab7490: stur     x4, [x29, #-0x30]                           
+  0xab7494: ldur     x0, [x3, #-1]                               
+  0xab7498: ubfx     x0, x0, #0xc, #0x14                         
+  0xab749c: mov      x1, x3                                      
+  0xab74a0: add      x2, x27, #0x25, lsl #12                     
+  0xab74a4: ldr      x2, [x2, #0x328]                              <<< [pp+0x25328] String: "userLocation"
+  0xab74a8: mov      x30, x0                                     
+  0xab74ac: ldr      x30, [x21, x30, lsl #3]                     
+  0xab74b0: blr      x30                                         
+  0xab74b4: cmp      w0, w22                                     
+  0xab74b8: b.ne     #0xab74c4                                   
+  0xab74bc: mov      x3, x22                                     
+  0xab74c0: b        #0xab7514                                   
+  0xab74c4: ldur     x3, [x29, #-8]                              
+  0xab74c8: ldur     x0, [x3, #-1]                               
+  0xab74cc: ubfx     x0, x0, #0xc, #0x14                         
+  0xab74d0: mov      x1, x3                                      
+  0xab74d4: add      x2, x27, #0x25, lsl #12                     
+  0xab74d8: ldr      x2, [x2, #0x328]                              <<< [pp+0x25328] String: "userLocation"
+  0xab74dc: mov      x30, x0                                     
+  0xab74e0: ldr      x30, [x21, x30, lsl #3]                     
+  0xab74e4: blr      x30                                         
+  0xab74e8: mov      x3, x0                                      
+  0xab74ec: mov      x2, x22                                     
+  0xab74f0: mov      x1, x22                                     
+  0xab74f4: stur     x3, [x29, #-0x38]                           
+  0xab74f8: ldr      x8, [x27, #0x2df0]                            <<< [pp+0x2df0] Type: Map<String, dynamic>
+  0xab74fc: add      x3, x27, #0x25, lsl #12                     
+  0xab7500: ldr      x3, [x3, #0x330]                              <<< [pp+0x25330] Null
+  0xab7504: bl       #0x1bb6cec                                    ; IsType_Map<String, dynamic>_Stub
+  0xab7508: ldur     x1, [x29, #-0x38]                           
+  0xab750c: bl       #0xab75f4                                   
+  0xab7510: mov      x3, x0                                      
+  0xab7514: ldur     x1, [x29, #-8]                              
+  0xab7518: stur     x3, [x29, #-0x38]                           
+  0xab751c: ldur     x0, [x1, #-1]                               
+  0xab7520: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7524: add      x2, x27, #0x25, lsl #12                     
+  0xab7528: ldr      x2, [x2, #0x340]                              <<< [pp+0x25340] String: "isUserStatusChanged"
+  0xab752c: mov      x30, x0                                     
+  0xab7530: ldr      x30, [x21, x30, lsl #3]                     
+  0xab7534: blr      x30                                         
+  0xab7538: mov      x3, x0                                      
+  0xab753c: mov      x2, x22                                     
+  0xab7540: mov      x1, x22                                     
+  0xab7544: stur     x3, [x29, #-8]                              
+  0xab7548: mov      x4, #0x3c                                   
+  0xab754c: tbz      w0, #0, #0xab7558                           
+  0xab7550: ldur     x4, [x0, #-1]                               
+  0xab7554: ubfx     x4, x4, #0xc, #0x14                         
+  0xab7558: cmp      x4, #0x3f                                   
+  0xab755c: b.eq     #0xab7570                                   
+  0xab7560: ldr      x8, [x27, #0x78f0]                            <<< [pp+0x78f0] Type: bool?
+  0xab7564: add      x3, x27, #0x25, lsl #12                     
+  0xab7568: ldr      x3, [x3, #0x348]                              <<< [pp+0x25348] Null
+  0xab756c: bl       #0x1bbe3d8                                    ; IsType_bool?_Stub
+  0xab7570: ldur     x0, [x29, #-8]                              
+  0xab7574: cmp      w0, w22                                     
+  0xab7578: b.ne     #0xab7584                                   
+  0xab757c: add      x6, x22, #0x30                              
+  0xab7580: b        #0xab7588                                   
+  0xab7584: mov      x6, x0                                      
+  0xab7588: ldur     x5, [x29, #-0x10]                           
+  0xab758c: ldur     x4, [x29, #-0x18]                           
+  0xab7590: ldur     x3, [x29, #-0x20]                           
+  0xab7594: ldur     x2, [x29, #-0x28]                           
+  0xab7598: ldur     x1, [x29, #-0x30]                           
+  0xab759c: ldur     x0, [x29, #-0x38]                           
+  0xab75a0: stur     x6, [x29, #-8]                              
+  0xab75a4: bl       #0x1bda1f8                                  
+  0xab75a8: ldur     x1, [x29, #-0x10]                           
+  0xab75ac: stur     w1, [x0, #7]                                
+  0xab75b0: ldur     x1, [x29, #-0x18]                           
+  0xab75b4: stur     w1, [x0, #0xb]                              
+  0xab75b8: ldur     x1, [x29, #-0x20]                           
+  0xab75bc: stur     w1, [x0, #0xf]                              
+  0xab75c0: ldur     x1, [x29, #-0x28]                           
+  0xab75c4: stur     w1, [x0, #0x13]                             
+  0xab75c8: ldur     x1, [x29, #-0x30]                           
+  0xab75cc: stur     w1, [x0, #0x17]                             
+  0xab75d0: ldur     x1, [x29, #-0x38]                           
+  0xab75d4: stur     w1, [x0, #0x1b]                             
+  0xab75d8: ldur     x1, [x29, #-8]                              
+  0xab75dc: stur     w1, [x0, #0x1f]                             
+  0xab75e0: mov      x15, x29                                    
+  0xab75e4: ldp      x29, x30, [x15], #0x10                      
+  0xab75e8: ret                                                  
+  0xab75ec: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xab75f0: b        #0xab7220                                   
+  0xab75f4: stp      x29, x30, [x15, #-0x10]!                    
+  0xab75f8: mov      x29, x15                                    
+  0xab75fc: ldr      x16, [x26, #0x48]                           
+  0xab7600: cmp      x15, x16                                    
+  0xab7604: b.ls     #0xab7618                                   
+  0xab7608: bl       #0xab7620                                   
+  0xab760c: mov      x15, x29                                    
+  0xab7610: ldp      x29, x30, [x15], #0x10                      
+  0xab7614: ret                                                  
+  0xab7618: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xab761c: b        #0xab7608                                   
+  0xab7620: stp      x29, x30, [x15, #-0x10]!                    
+  0xab7624: mov      x29, x15                                    
+  0xab7628: sub      x15, x15, #0x18                             
+  0xab762c: mov      x3, x1                                      
+  0xab7630: stur     x1, [x29, #-8]                              
+  0xab7634: ldr      x16, [x26, #0x48]                           
+  0xab7638: cmp      x15, x16                                    
+  0xab763c: b.ls     #0xab779c                                   
+  0xab7640: ldur     x0, [x3, #-1]                               
+  0xab7644: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7648: mov      x1, x3                                      
+  0xab764c: add      x2, x27, #0x22, lsl #12                     
+  0xab7650: ldr      x2, [x2, #0x6f8]                              <<< [pp+0x226f8] String: "latitude"
+  0xab7654: mov      x30, x0                                     
+  0xab7658: ldr      x30, [x21, x30, lsl #3]                     
+  0xab765c: blr      x30                                         
+  0xab7660: mov      x3, x0                                      
+  0xab7664: mov      x2, x22                                     
+  0xab7668: mov      x1, x22                                     
+  0xab766c: stur     x3, [x29, #-0x10]                           
+  0xab7670: tbz      w0, #0, #0xab769c                           
+  0xab7674: ldur     x4, [x0, #-1]                               
+  0xab7678: ubfx     x4, x4, #0xc, #0x14                         
+  0xab767c: sub      x4, x4, #0x3c                               
+  0xab7680: cmp      x4, #2                                      
+  0xab7684: b.ls     #0xab769c                                   
+  0xab7688: add      x8, x27, #0xb, lsl #12                      
+  0xab768c: ldr      x8, [x8, #0xe88]                              <<< [pp+0xbe88] Type: num?
+  0xab7690: add      x3, x27, #0x25, lsl #12                     
+  0xab7694: ldr      x3, [x3, #0x358]                              <<< [pp+0x25358] Null
+  0xab7698: bl       #0x1e2d264                                    ; DefaultNullableTypeTestStub
+  0xab769c: ldur     x0, [x29, #-0x10]                           
+  0xab76a0: cmp      w0, w22                                     
+  0xab76a4: b.ne     #0xab76b0                                   
+  0xab76a8: mov      x3, x22                                     
+  0xab76ac: b        #0xab76d8                                   
+  0xab76b0: mov      x1, #0x3c                                   
+  0xab76b4: tbz      w0, #0, #0xab76c0                           
+  0xab76b8: ldur     x1, [x0, #-1]                               
+  0xab76bc: ubfx     x1, x1, #0xc, #0x14                         
+  0xab76c0: str      x0, [x15]                                   
+  0xab76c4: mov      x0, x1                                      
+  0xab76c8: sub      x30, x0, #0xfff                             
+  0xab76cc: ldr      x30, [x21, x30, lsl #3]                     
+  0xab76d0: blr      x30                                         
+  0xab76d4: mov      x3, x0                                      
+  0xab76d8: ldur     x1, [x29, #-8]                              
+  0xab76dc: stur     x3, [x29, #-0x10]                           
+  0xab76e0: ldur     x0, [x1, #-1]                               
+  0xab76e4: ubfx     x0, x0, #0xc, #0x14                         
+  0xab76e8: add      x2, x27, #0x22, lsl #12                     
+  0xab76ec: ldr      x2, [x2, #0x700]                              <<< [pp+0x22700] String: "longitude"
+  0xab76f0: mov      x30, x0                                     
+  0xab76f4: ldr      x30, [x21, x30, lsl #3]                     
+  0xab76f8: blr      x30                                         
+  0xab76fc: mov      x3, x0                                      
+  0xab7700: mov      x2, x22                                     
+  0xab7704: mov      x1, x22                                     
+  0xab7708: stur     x3, [x29, #-8]                              
+  0xab770c: tbz      w0, #0, #0xab7738                           
+  0xab7710: ldur     x4, [x0, #-1]                               
+  0xab7714: ubfx     x4, x4, #0xc, #0x14                         
+  0xab7718: sub      x4, x4, #0x3c                               
+  0xab771c: cmp      x4, #2                                      
+  0xab7720: b.ls     #0xab7738                                   
+  0xab7724: add      x8, x27, #0xb, lsl #12                      
+  0xab7728: ldr      x8, [x8, #0xe88]                              <<< [pp+0xbe88] Type: num?
+  0xab772c: add      x3, x27, #0x25, lsl #12                     
+  0xab7730: ldr      x3, [x3, #0x368]                              <<< [pp+0x25368] Null
+  0xab7734: bl       #0x1e2d264                                    ; DefaultNullableTypeTestStub
+  0xab7738: ldur     x0, [x29, #-8]                              
+  0xab773c: cmp      w0, w22                                     
+  0xab7740: b.ne     #0xab774c                                   
+  0xab7744: mov      x1, x22                                     
+  0xab7748: b        #0xab7774                                   
+  0xab774c: mov      x1, #0x3c                                   
+  0xab7750: tbz      w0, #0, #0xab775c                           
+  0xab7754: ldur     x1, [x0, #-1]                               
+  0xab7758: ubfx     x1, x1, #0xc, #0x14                         
+  0xab775c: str      x0, [x15]                                   
+  0xab7760: mov      x0, x1                                      
+  0xab7764: sub      x30, x0, #0xfff                             
+  0xab7768: ldr      x30, [x21, x30, lsl #3]                     
+  0xab776c: blr      x30                                         
+  0xab7770: mov      x1, x0                                      
+  0xab7774: ldur     x0, [x29, #-0x10]                           
+  0xab7778: stur     x1, [x29, #-8]                              
+  0xab777c: bl       #0x1c11d68                                  
+  0xab7780: ldur     x1, [x29, #-0x10]                           
+  0xab7784: stur     w1, [x0, #7]                                
+  0xab7788: ldur     x1, [x29, #-8]                              
+  0xab778c: stur     w1, [x0, #0xb]                              
+  0xab7790: mov      x15, x29                                    
+  0xab7794: ldp      x29, x30, [x15], #0x10                      
+  0xab7798: ret                                                  
+  0xab779c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xab77a0: b        #0xab7640                                   
+  0xab77a4: stp      x29, x30, [x15, #-0x10]!                    
+  0xab77a8: mov      x29, x15                                    
+  0xab77ac: ldr      x16, [x26, #0x48]                           
+  0xab77b0: cmp      x15, x16                                    
+  0xab77b4: b.ls     #0xab77c8                                   
+  0xab77b8: bl       #0xab77d0                                   
+  0xab77bc: mov      x15, x29                                    
+  0xab77c0: ldp      x29, x30, [x15], #0x10                      
+  0xab77c4: ret                                                  
+  0xab77c8: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xab77cc: b        #0xab77b8                                   
+  0xab77d0: stp      x29, x30, [x15, #-0x10]!                    
+  0xab77d4: mov      x29, x15                                    
+  0xab77d8: sub      x15, x15, #0xc0                             
+  0xab77dc: mov      x3, x1                                      
+  0xab77e0: stur     x1, [x29, #-8]                              
+  0xab77e4: ldr      x16, [x26, #0x48]                           
+  0xab77e8: cmp      x15, x16                                    
+  0xab77ec: b.ls     #0xab82ec                                   
+  0xab77f0: ldur     x0, [x3, #-1]                               
+  0xab77f4: ubfx     x0, x0, #0xc, #0x14                         
+  0xab77f8: mov      x1, x3                                      
+  0xab77fc: add      x2, x27, #0x25, lsl #12                     
+  0xab7800: ldr      x2, [x2, #0x378]                              <<< [pp+0x25378] String: "userIdentityNumber"
+  0xab7804: mov      x30, x0                                     
+  0xab7808: ldr      x30, [x21, x30, lsl #3]                     
+  0xab780c: blr      x30                                         
+  0xab7810: mov      x3, x0                                      
+  0xab7814: mov      x2, x22                                     
+  0xab7818: mov      x1, x22                                     
+  0xab781c: stur     x3, [x29, #-0x10]                           
+  0xab7820: mov      x4, #0x3c                                   
+  0xab7824: tbz      w0, #0, #0xab7830                           
+  0xab7828: ldur     x4, [x0, #-1]                               
+  0xab782c: ubfx     x4, x4, #0xc, #0x14                         
+  0xab7830: sub      x4, x4, #0x5e                               
+  0xab7834: cmp      x4, #1                                      
+  0xab7838: b.ls     #0xab784c                                   
+  0xab783c: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xab7840: add      x3, x27, #0x25, lsl #12                     
+  0xab7844: ldr      x3, [x3, #0x380]                              <<< [pp+0x25380] Null
+  0xab7848: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xab784c: ldur     x3, [x29, #-8]                              
+  0xab7850: ldur     x0, [x3, #-1]                               
+  0xab7854: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7858: mov      x1, x3                                      
+  0xab785c: add      x2, x27, #0x25, lsl #12                     
+  0xab7860: ldr      x2, [x2, #0x390]                              <<< [pp+0x25390] String: "firstName"
+  0xab7864: mov      x30, x0                                     
+  0xab7868: ldr      x30, [x21, x30, lsl #3]                     
+  0xab786c: blr      x30                                         
+  0xab7870: mov      x3, x0                                      
+  0xab7874: mov      x2, x22                                     
+  0xab7878: mov      x1, x22                                     
+  0xab787c: stur     x3, [x29, #-0x18]                           
+  0xab7880: mov      x4, #0x3c                                   
+  0xab7884: tbz      w0, #0, #0xab7890                           
+  0xab7888: ldur     x4, [x0, #-1]                               
+  0xab788c: ubfx     x4, x4, #0xc, #0x14                         
+  0xab7890: sub      x4, x4, #0x5e                               
+  0xab7894: cmp      x4, #1                                      
+  0xab7898: b.ls     #0xab78ac                                   
+  0xab789c: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xab78a0: add      x3, x27, #0x25, lsl #12                     
+  0xab78a4: ldr      x3, [x3, #0x398]                              <<< [pp+0x25398] Null
+  0xab78a8: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xab78ac: ldur     x3, [x29, #-8]                              
+  0xab78b0: ldur     x0, [x3, #-1]                               
+  0xab78b4: ubfx     x0, x0, #0xc, #0x14                         
+  0xab78b8: mov      x1, x3                                      
+  0xab78bc: add      x2, x27, #0x25, lsl #12                     
+  0xab78c0: ldr      x2, [x2, #0x3a8]                              <<< [pp+0x253a8] String: "lastName"
+  0xab78c4: mov      x30, x0                                     
+  0xab78c8: ldr      x30, [x21, x30, lsl #3]                     
+  0xab78cc: blr      x30                                         
+  0xab78d0: mov      x3, x0                                      
+  0xab78d4: mov      x2, x22                                     
+  0xab78d8: mov      x1, x22                                     
+  0xab78dc: stur     x3, [x29, #-0x20]                           
+  0xab78e0: mov      x4, #0x3c                                   
+  0xab78e4: tbz      w0, #0, #0xab78f0                           
+  0xab78e8: ldur     x4, [x0, #-1]                               
+  0xab78ec: ubfx     x4, x4, #0xc, #0x14                         
+  0xab78f0: sub      x4, x4, #0x5e                               
+  0xab78f4: cmp      x4, #1                                      
+  0xab78f8: b.ls     #0xab790c                                   
+  0xab78fc: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xab7900: add      x3, x27, #0x25, lsl #12                     
+  0xab7904: ldr      x3, [x3, #0x3b0]                              <<< [pp+0x253b0] Null
+  0xab7908: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xab790c: ldur     x3, [x29, #-8]                              
+  0xab7910: ldur     x0, [x3, #-1]                               
+  0xab7914: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7918: mov      x1, x3                                      
+  0xab791c: add      x2, x27, #0x25, lsl #12                     
+  0xab7920: ldr      x2, [x2, #0x3c0]                              <<< [pp+0x253c0] String: "preferredLanguage"
+  0xab7924: mov      x30, x0                                     
+  0xab7928: ldr      x30, [x21, x30, lsl #3]                     
+  0xab792c: blr      x30                                         
+  0xab7930: add      x16, x27, #0x24, lsl #12                    
+  0xab7934: ldr      x16, [x16, #0x140]                            <<< [pp+0x24140] TypeArguments: <FWb, String>
+  0xab7938: add      x30, x27, #0x24, lsl #12                    
+  0xab793c: ldr      x30, [x30, #0x148]                            <<< [pp+0x24148] Map<FWb, String>(2) {
+  0xab7940: stp      x30, x16, [x15, #8]                         
+  0xab7944: str      x0, [x15]                                   
+  0xab7948: ldr      x4, [x27, #0x1530]                            <<< [pp+0x1530] List(5) [0x2, 0x2, 0x2, 0x2, Null]
+  0xab794c: bl       #0x9c73a0                                   
+  0xab7950: cmp      w0, w22                                     
+  0xab7954: b.ne     #0xab7964                                   
+  0xab7958: add      x4, x27, #0x10, lsl #12                     
+  0xab795c: ldr      x4, [x4, #0x610]                              <<< [pp+0x10610] Obj!FWb@12e37c1 : {
+  0xab7960: b        #0xab7968                                   
+  0xab7964: mov      x4, x0                                      
+  0xab7968: ldur     x3, [x29, #-8]                              
+  0xab796c: stur     x4, [x29, #-0x28]                           
+  0xab7970: ldur     x0, [x3, #-1]                               
+  0xab7974: ubfx     x0, x0, #0xc, #0x14                         
+  0xab7978: mov      x1, x3                                      
+  0xab797c: add      x2, x27, #0x25, lsl #12                     
+  0xab7980: ldr      x2, [x2, #0x3c8]                              <<< [pp+0x253c8] String: "privacyEnabled"
+  0xab7984: mov      x30, x0                                     
+  0xab7988: ldr      x30, [x21, x30, lsl #3]                     
+  0xab798c: blr      x30                                         
+  0xab7990: mov      x3, x0                                      
+  0xab7994: mov      x2, x22                                     
+  0xab7998: mov      x1, x22                                     
+  0xab799c: stur     x3, [x29, #-0x30]                           
+  0xab79a0: mov      x4, #0x3c                                   
+  0xab79a4: tbz      w0, #0, #0xab79b0                           
+  0xab79a8: ldur     x4, [x0, #-1]                               
+  0xab79ac: ubfx     x4, x4, #0xc, #0x14                         
+  0xab79b0: cmp      x4, #0x3f                                   
+  0xab79b4: b.eq     #0xab79c8                                   
+  0xab79b8: ldr      x8, [x27, #0x78f0]                            <<< [pp+0x78f0] Type: bool?
+  0xab79bc: add      x3, x27, #0x25, lsl #12                     
+  0xab79c0: ldr      x3, [x3, #0x3d0]                              <<< [pp+0x253d0] Null
+  0xab79c4: bl       #0x1bbe3d8                                    ; IsType_bool?_Stub
+  0xab79c8: ldur     x3, [x29, #-8]                              
+  0xab79cc: ldur     x0, [x3, #-1]                               
+  0xab79d0: ubfx     x0, x0, #0xc, #0x14                         
+  0xab79d4: mov      x1, x3                                      
+  0xab79d8: add      x2, x27, #0x25, lsl #12                     
+  0xab79dc: ldr      x2, [x2, #0x3e0]                              <<< [pp+0x253e0] String: "pushNotificationEnabled"
+  0xab79e0: mov      x30, x0                                     
+  0xab79e4: ldr      x30, [x21, x30, lsl #3]                     
+  0xab79e8: blr      x30                                         
+  0xab79ec: mov      x3, x0                                      
+  0xab79f0: mov      x2, x22                                     
+  0xab79f4: mov      x1, x22                                     
+  0xab79f8: stur     x3, [x29, #-0x38]                           
+  0xab79fc: mov      x4, #0x3c                                   

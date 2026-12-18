@@ -1,0 +1,268 @@
+﻿  0xdca600: ldr      x16, [x16, #0x58]                         
+  0xdca604: stp      x0, x16, [x15]                            
+  0xdca608: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca60c: bl       #0xabdad8                                 
+  0xdca610: stur     x0, [x29, #-0x10]                         
+  0xdca614: ldr      x1, [x26, #0x78]                          
+  0xdca618: ldr      x1, [x1, #0x2b58]                         
+  0xdca61c: add      x16, x27, #0xa, lsl #12                   
+  0xdca620: ldr      x16, [x16, #0xd20]                          <<< ; [pp+0xad20] TypeArguments: <Lu>
+  0xdca624: stp      x1, x16, [x15]                            
+  0xdca628: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca62c: bl       #0xabdad8                                 
+  0xdca630: mov      x3, x0                                    
+  0xdca634: ldur     x2, [x29, #-8]                            
+  0xdca638: add      x1, x27, #0x28, lsl #12                   
+  0xdca63c: ldr      x1, [x1, #0x3c8]                            <<< ; [pp+0x283c8] String: "settings/update"
+  0xdca640: stur     w1, [x2, #0xb]                            
+  0xdca644: ldur     x0, [x29, #-0x10]                         
+  0xdca648: stur     w0, [x2, #0xf]                            
+  0xdca64c: ldurb    w16, [x2, #-1]                            
+  0xdca650: ldurb    w17, [x0, #-1]                            
+  0xdca654: and      x16, x17, x16, lsr #2                     
+  0xdca658: tst      x16, x28, lsr #32                         
+  0xdca65c: b.eq     #0xdca664                                 
+  0xdca660: bl       #0x1e2da94                                
+  0xdca664: mov      x0, x3                                    
+  0xdca668: stur     w0, [x2, #0x13]                           
+  0xdca66c: tbz      w0, #0, #0xdca688                         
+  0xdca670: ldurb    w16, [x2, #-1]                            
+  0xdca674: ldurb    w17, [x0, #-1]                            
+  0xdca678: and      x16, x17, x16, lsr #2                     
+  0xdca67c: tst      x16, x28, lsr #32                         
+  0xdca680: b.eq     #0xdca688                                 
+  0xdca684: bl       #0x1e2da94                                
+  0xdca688: mov      x0, x22                                   
+  0xdca68c: mov      x15, x29                                  
+  0xdca690: ldp      x29, x30, [x15], #0x10                    
+  0xdca694: ret                                                
+  0xdca698: bl       #0x1e2f48c                                
+  0xdca69c: b        #0xdca5dc                                 
+  0xdca6a0: stp      x29, x30, [x15, #-0x10]!                  
+  0xdca6a4: mov      x29, x15                                  
+  0xdca6a8: bl       #0x1cad228                                
+  0xdca6ac: mov      x15, x29                                  
+  0xdca6b0: ldp      x29, x30, [x15], #0x10                    
+  0xdca6b4: ret                                                
+  0xdca6b8: stp      x29, x30, [x15, #-0x10]!                  
+  0xdca6bc: mov      x29, x15                                  
+  0xdca6c0: sub      x15, x15, #8                              
+  0xdca6c4: ldr      x16, [x26, #0x48]                         
+  0xdca6c8: cmp      x15, x16                                  
+  0xdca6cc: b.ls     #0xdca6f8                                 
+  0xdca6d0: add      x1, x27, #0x28, lsl #12                   
+  0xdca6d4: ldr      x1, [x1, #0x3d0]                            <<< ; [pp+0x283d0] TypeArguments: <dU, QR, vF>
+  0xdca6d8: bl       #0x1cad234                                
+  0xdca6dc: mov      x1, x0                                    
+  0xdca6e0: stur     x0, [x29, #-8]                            
+  0xdca6e4: bl       #0xdca700                                 
+  0xdca6e8: ldur     x0, [x29, #-8]                            
+  0xdca6ec: mov      x15, x29                                  
+  0xdca6f0: ldp      x29, x30, [x15], #0x10                    
+  0xdca6f4: ret                                                
+  0xdca6f8: bl       #0x1e2f48c                                
+  0xdca6fc: b        #0xdca6d0                                 
+  0xdca700: stp      x29, x30, [x15, #-0x10]!                  
+  0xdca704: mov      x29, x15                                  
+  0xdca708: sub      x15, x15, #0x20                           
+  0xdca70c: stur     x1, [x29, #-8]                            
+  0xdca710: ldr      x16, [x26, #0x48]                         
+  0xdca714: cmp      x15, x16                                  
+  0xdca718: b.ls     #0xdca7d8                                 
+  0xdca71c: ldr      x0, [x26, #0x78]                          
+  0xdca720: ldr      x0, [x0, #0x2b58]                         
+  0xdca724: ldr      x16, [x27, #0x40]                          ; [pp+0x40] Sentinel
+  0xdca728: cmp      w0, w16                                   
+  0xdca72c: b.ne     #0xdca73c                                 
+  0xdca730: add      x2, x27, #8, lsl #12                      
+  0xdca734: ldr      x2, [x2, #0x2f8]                            <<< ; [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xdca738: bl       #0x1e2d534                                
+  0xdca73c: add      x16, x27, #9, lsl #12                     
+  0xdca740: ldr      x16, [x16, #0x58]                           <<< ; [pp+0x9058] TypeArguments: <Ju>
+  0xdca744: stp      x0, x16, [x15]                            
+  0xdca748: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca74c: bl       #0xabdad8                                 
+  0xdca750: stur     x0, [x29, #-0x10]                         
+  0xdca754: ldr      x1, [x26, #0x78]                          
+  0xdca758: ldr      x1, [x1, #0x2b58]                          ; [pp+0x2ab58] UnlinkedCall: Null
+  0xdca75c: add      x16, x27, #0xa, lsl #12                   
+  0xdca760: ldr      x16, [x16, #0xd20]                          <<< ; [pp+0xad20] TypeArguments: <Lu>
+  0xdca764: stp      x1, x16, [x15]                            
+  0xdca768: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca76c: bl       #0xabdad8                                 
+  0xdca770: mov      x3, x0                                    
+  0xdca774: ldur     x2, [x29, #-8]                            
+  0xdca778: add      x1, x27, #0x28, lsl #12                   
+  0xdca77c: ldr      x1, [x1, #0x3d8]                            <<< ; [pp+0x283d8] String: "auth/logout"
+  0xdca780: stur     w1, [x2, #0xb]                            
+  0xdca784: ldur     x0, [x29, #-0x10]                         
+  0xdca788: stur     w0, [x2, #0xf]                            
+  0xdca78c: ldurb    w16, [x2, #-1]                            
+  0xdca790: ldurb    w17, [x0, #-1]                            
+  0xdca794: and      x16, x17, x16, lsr #2                     
+  0xdca798: tst      x16, x28, lsr #32                         
+  0xdca79c: b.eq     #0xdca7a4                                 
+  0xdca7a0: bl       #0x1e2da94                                
+  0xdca7a4: mov      x0, x3                                    
+  0xdca7a8: stur     w0, [x2, #0x13]                           
+  0xdca7ac: tbz      w0, #0, #0xdca7c8                         
+  0xdca7b0: ldurb    w16, [x2, #-1]                            
+  0xdca7b4: ldurb    w17, [x0, #-1]                            
+  0xdca7b8: and      x16, x17, x16, lsr #2                     
+  0xdca7bc: tst      x16, x28, lsr #32                         
+  0xdca7c0: b.eq     #0xdca7c8                                 
+  0xdca7c4: bl       #0x1e2da94                                
+  0xdca7c8: mov      x0, x22                                   
+  0xdca7cc: mov      x15, x29                                  
+  0xdca7d0: ldp      x29, x30, [x15], #0x10                    
+  0xdca7d4: ret                                                
+  0xdca7d8: bl       #0x1e2f48c                                
+  0xdca7dc: b        #0xdca71c                                 
+  0xdca7e0: stp      x29, x30, [x15, #-0x10]!                  
+  0xdca7e4: mov      x29, x15                                  
+  0xdca7e8: sub      x15, x15, #8                              
+  0xdca7ec: ldr      x16, [x26, #0x48]                         
+  0xdca7f0: cmp      x15, x16                                  
+  0xdca7f4: b.ls     #0xdca820                                 
+  0xdca7f8: add      x1, x27, #0x28, lsl #12                   
+  0xdca7fc: ldr      x1, [x1, #0x3e0]                            <<< ; [pp+0x283e0] TypeArguments: <kG, zR, vF>
+  0xdca800: bl       #0x1cad240                                
+  0xdca804: mov      x1, x0                                    
+  0xdca808: stur     x0, [x29, #-8]                            
+  0xdca80c: bl       #0xdca828                                 
+  0xdca810: ldur     x0, [x29, #-8]                            
+  0xdca814: mov      x15, x29                                  
+  0xdca818: ldp      x29, x30, [x15], #0x10                    
+  0xdca81c: ret                                                
+  0xdca820: bl       #0x1e2f48c                                
+  0xdca824: b        #0xdca7f8                                 
+  0xdca828: stp      x29, x30, [x15, #-0x10]!                  
+  0xdca82c: mov      x29, x15                                  
+  0xdca830: sub      x15, x15, #0x20                           
+  0xdca834: stur     x1, [x29, #-8]                            
+  0xdca838: ldr      x16, [x26, #0x48]                         
+  0xdca83c: cmp      x15, x16                                  
+  0xdca840: b.ls     #0xdca900                                 
+  0xdca844: ldr      x0, [x26, #0x78]                          
+  0xdca848: ldr      x0, [x0, #0x2b58]                         
+  0xdca84c: ldr      x16, [x27, #0x40]                          ; [pp+0x40] Sentinel
+  0xdca850: cmp      w0, w16                                   
+  0xdca854: b.ne     #0xdca864                                 
+  0xdca858: add      x2, x27, #8, lsl #12                      
+  0xdca85c: ldr      x2, [x2, #0x2f8]                            <<< ; [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xdca860: bl       #0x1e2d534                                
+  0xdca864: add      x16, x27, #9, lsl #12                     
+  0xdca868: ldr      x16, [x16, #0x58]                           <<< ; [pp+0x9058] TypeArguments: <Ju>
+  0xdca86c: stp      x0, x16, [x15]                            
+  0xdca870: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca874: bl       #0xabdad8                                 
+  0xdca878: stur     x0, [x29, #-0x10]                         
+  0xdca87c: ldr      x1, [x26, #0x78]                          
+  0xdca880: ldr      x1, [x1, #0x2b58]                          ; [pp+0x2ab58] UnlinkedCall: Null
+  0xdca884: add      x16, x27, #0xa, lsl #12                   
+  0xdca888: ldr      x16, [x16, #0xd20]                          <<< ; [pp+0xad20] TypeArguments: <Lu>
+  0xdca88c: stp      x1, x16, [x15]                            
+  0xdca890: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca894: bl       #0xabdad8                                 
+  0xdca898: mov      x3, x0                                    
+  0xdca89c: ldur     x2, [x29, #-8]                            
+  0xdca8a0: add      x1, x27, #0x28, lsl #12                   
+  0xdca8a4: ldr      x1, [x1, #0x3e8]                            <<< ; [pp+0x283e8] String: "reg/login"
+  0xdca8a8: stur     w1, [x2, #0xb]                            
+  0xdca8ac: ldur     x0, [x29, #-0x10]                         
+  0xdca8b0: stur     w0, [x2, #0xf]                            
+  0xdca8b4: ldurb    w16, [x2, #-1]                            
+  0xdca8b8: ldurb    w17, [x0, #-1]                            
+  0xdca8bc: and      x16, x17, x16, lsr #2                     
+  0xdca8c0: tst      x16, x28, lsr #32                         
+  0xdca8c4: b.eq     #0xdca8cc                                 
+  0xdca8c8: bl       #0x1e2da94                                
+  0xdca8cc: mov      x0, x3                                    
+  0xdca8d0: stur     w0, [x2, #0x13]                           
+  0xdca8d4: tbz      w0, #0, #0xdca8f0                         
+  0xdca8d8: ldurb    w16, [x2, #-1]                            
+  0xdca8dc: ldurb    w17, [x0, #-1]                            
+  0xdca8e0: and      x16, x17, x16, lsr #2                     
+  0xdca8e4: tst      x16, x28, lsr #32                         
+  0xdca8e8: b.eq     #0xdca8f0                                 
+  0xdca8ec: bl       #0x1e2da94                                
+  0xdca8f0: mov      x0, x22                                   
+  0xdca8f4: mov      x15, x29                                  
+  0xdca8f8: ldp      x29, x30, [x15], #0x10                    
+  0xdca8fc: ret                                                
+  0xdca900: bl       #0x1e2f48c                                
+  0xdca904: b        #0xdca844                                 
+  0xdca908: stp      x29, x30, [x15, #-0x10]!                  
+  0xdca90c: mov      x29, x15                                  
+  0xdca910: sub      x15, x15, #8                              
+  0xdca914: ldr      x16, [x26, #0x48]                         
+  0xdca918: cmp      x15, x16                                  
+  0xdca91c: b.ls     #0xdca948                                 
+  0xdca920: add      x1, x27, #0x28, lsl #12                   
+  0xdca924: ldr      x1, [x1, #0x3e0]                            <<< ; [pp+0x283e0] TypeArguments: <kG, zR, vF>
+  0xdca928: bl       #0x1cad24c                                
+  0xdca92c: mov      x1, x0                                    
+  0xdca930: stur     x0, [x29, #-8]                            
+  0xdca934: bl       #0xdca950                                 
+  0xdca938: ldur     x0, [x29, #-8]                            
+  0xdca93c: mov      x15, x29                                  
+  0xdca940: ldp      x29, x30, [x15], #0x10                    
+  0xdca944: ret                                                
+  0xdca948: bl       #0x1e2f48c                                
+  0xdca94c: b        #0xdca920                                 
+  0xdca950: stp      x29, x30, [x15, #-0x10]!                  
+  0xdca954: mov      x29, x15                                  
+  0xdca958: sub      x15, x15, #0x20                           
+  0xdca95c: stur     x1, [x29, #-8]                            
+  0xdca960: ldr      x16, [x26, #0x48]                         
+  0xdca964: cmp      x15, x16                                  
+  0xdca968: b.ls     #0xdcaa28                                 
+  0xdca96c: ldr      x0, [x26, #0x78]                          
+  0xdca970: ldr      x0, [x0, #0x2b58]                         
+  0xdca974: ldr      x16, [x27, #0x40]                          ; [pp+0x40] Sentinel
+  0xdca978: cmp      w0, w16                                   
+  0xdca97c: b.ne     #0xdca98c                                 
+  0xdca980: add      x2, x27, #8, lsl #12                      
+  0xdca984: ldr      x2, [x2, #0x2f8]                            <<< ; [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xdca988: bl       #0x1e2d534                                
+  0xdca98c: add      x16, x27, #9, lsl #12                     
+  0xdca990: ldr      x16, [x16, #0x58]                           <<< ; [pp+0x9058] TypeArguments: <Ju>
+  0xdca994: stp      x0, x16, [x15]                            
+  0xdca998: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca99c: bl       #0xabdad8                                 
+  0xdca9a0: stur     x0, [x29, #-0x10]                         
+  0xdca9a4: ldr      x1, [x26, #0x78]                          
+  0xdca9a8: ldr      x1, [x1, #0x2b58]                          ; [pp+0x2ab58] UnlinkedCall: Null
+  0xdca9ac: add      x16, x27, #0xa, lsl #12                   
+  0xdca9b0: ldr      x16, [x16, #0xd20]                          <<< ; [pp+0xad20] TypeArguments: <Lu>
+  0xdca9b4: stp      x1, x16, [x15]                            
+  0xdca9b8: ldr      x4, [x27, #0x680]                          ; [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdca9bc: bl       #0xabdad8                                 
+  0xdca9c0: mov      x3, x0                                    
+  0xdca9c4: ldur     x2, [x29, #-8]                            
+  0xdca9c8: add      x1, x27, #0x28, lsl #12                   
+  0xdca9cc: ldr      x1, [x1, #0x3f0]                            <<< ; [pp+0x283f0] String: "auth/login"
+  0xdca9d0: stur     w1, [x2, #0xb]                            
+  0xdca9d4: ldur     x0, [x29, #-0x10]                         
+  0xdca9d8: stur     w0, [x2, #0xf]                            
+  0xdca9dc: ldurb    w16, [x2, #-1]                            
+  0xdca9e0: ldurb    w17, [x0, #-1]                            
+  0xdca9e4: and      x16, x17, x16, lsr #2                     
+  0xdca9e8: tst      x16, x28, lsr #32                         
+  0xdca9ec: b.eq     #0xdca9f4                                 
+  0xdca9f0: bl       #0x1e2da94                                
+  0xdca9f4: mov      x0, x3                                    
+  0xdca9f8: stur     w0, [x2, #0x13]                           
+  0xdca9fc: tbz      w0, #0, #0xdcaa18                         
+  0xdcaa00: ldurb    w16, [x2, #-1]                            
+  0xdcaa04: ldurb    w17, [x0, #-1]                            
+  0xdcaa08: and      x16, x17, x16, lsr #2                     
+  0xdcaa0c: tst      x16, x28, lsr #32                         
+  0xdcaa10: b.eq     #0xdcaa18                                 
+  0xdcaa14: bl       #0x1e2da94                                
+  0xdcaa18: mov      x0, x22                                   
+  0xdcaa1c: mov      x15, x29                                  
+  0xdcaa20: ldp      x29, x30, [x15], #0x10                    
+  0xdcaa24: ret                                                
+  0xdcaa28: bl       #0x1e2f48c                                
+  0xdcaa2c: b        #0xdca96c                                 

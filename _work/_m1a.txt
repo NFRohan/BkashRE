@@ -1,0 +1,94 @@
+﻿CLASS Lm1/a; super Ljava/lang/Object; src 
+  FIELD public a Landroid/content/Context;
+  FIELD public b LW4/k;
+
+  METHOD public constructor <init> ()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0000: return-void            
+
+  METHOD public final a ()Z
+      0000: iget-object            v0, v3, Lm1/a;->a Landroid/content/Context;
+      0000: if-nez                 v0, +008h
+      0000: const-string           v0, "context"
+      0000: invoke-static          v0, Lkotlin/jvm/internal/o;->v(Ljava/lang/String;)V
+      0000: const/4                v0, 0
+      0000: invoke-virtual         v0, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+      0000: move-result-object     v0
+      0000: const-string           v1, "development_settings_enabled"
+      0000: const/4                v2, 0
+      0000: invoke-static          v0, v1, v2, Landroid/provider/Settings$Secure;->getInt(Landroid/content/ContentResolver; Ljava/lang/String; I)I
+      0000: move-result            v0
+      0000: if-eqz                 v0, +003h
+      0000: const/4                v2, 1
+      0000: return                 v2
+
+  METHOD public onAttachedToEngine (LR4/a$b;)V
+      0000: const-string           v0, "binding"
+      0000: invoke-static          v4, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: new-instance           v0, LW4/k;
+      0000: invoke-virtual         v4, LR4/a$b;->b()LW4/c;
+      0000: move-result-object     v1
+      0000: const-string           v2, "flutter_jailbreak_detection"
+      0000: invoke-direct          v0, v1, v2, LW4/k;-><init>(LW4/c; Ljava/lang/String;)V
+      0000: iput-object            v0, v3, Lm1/a;->b LW4/k;
+      0000: invoke-virtual         v4, LR4/a$b;->a()Landroid/content/Context;
+      0000: move-result-object     v4
+      0000: const-string           v0, "getApplicationContext(...)"
+      0000: invoke-static          v4, v0, Lkotlin/jvm/internal/o;->d(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: iput-object            v4, v3, Lm1/a;->a Landroid/content/Context;
+      0000: iget-object            v4, v3, Lm1/a;->b LW4/k;
+      0000: if-nez                 v4, +008h
+      0000: const-string           v4, "channel"
+      0000: invoke-static          v4, Lkotlin/jvm/internal/o;->v(Ljava/lang/String;)V
+      0000: const/4                v4, 0
+      0000: invoke-virtual         v4, v3, LW4/k;->e(LW4/k$c;)V
+      0000: return-void            
+
+  METHOD public onDetachedFromEngine (LR4/a$b;)V
+      0000: const-string           v0, "binding"
+      0000: invoke-static          v2, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: iget-object            v2, v1, Lm1/a;->b LW4/k;
+      0000: const/4                v0, 0
+      0000: if-nez                 v2, +008h
+      0000: const-string           v2, "channel"
+      0000: invoke-static          v2, Lkotlin/jvm/internal/o;->v(Ljava/lang/String;)V
+      0000: move-object            v2, v0
+      0000: invoke-virtual         v2, v0, LW4/k;->e(LW4/k$c;)V
+      0000: return-void            
+
+  METHOD public onMethodCall (LW4/j; LW4/k$d;)V
+      0000: const-string           v0, "call"
+      0000: invoke-static          v3, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: const-string           v0, "result"
+      0000: invoke-static          v4, v0, Lkotlin/jvm/internal/o;->e(Ljava/lang/Object; Ljava/lang/String;)V
+      0000: iget-object            v0, v3, LW4/j;->a Ljava/lang/String;
+      0000: const-string           v1, "jailbroken"
+      0000: invoke-virtual         v0, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, +01dh
+      0000: new-instance           v3, Lm4/b;
+      0000: iget-object            v0, v2, Lm1/a;->a Landroid/content/Context;
+      0000: if-nez                 v0, +008h
+      0000: const-string           v0, "context"
+      0000: invoke-static          v0, Lkotlin/jvm/internal/o;->v(Ljava/lang/String;)V
+      0000: const/4                v0, 0
+      0000: invoke-direct          v3, v0, Lm4/b;-><init>(Landroid/content/Context;)V
+      0000: invoke-virtual         v3, Lm4/b;->n()Z
+      0000: move-result            v3
+      0000: invoke-static          v3, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+      0000: move-result-object     v3
+      0000: invoke-interface       v4, v3, LW4/k$d;->success(Ljava/lang/Object;)V
+      0000: goto                   +1ah
+      0000: iget-object            v3, v3, LW4/j;->a Ljava/lang/String;
+      0000: const-string           v0, "developerMode"
+      0000: invoke-virtual         v3, v0, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v3
+      0000: if-eqz                 v3, +00eh
+      0000: invoke-virtual         v2, Lm1/a;->a()Z
+      0000: move-result            v3
+      0000: invoke-static          v3, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+      0000: move-result-object     v3
+      0000: invoke-interface       v4, v3, LW4/k$d;->success(Ljava/lang/Object;)V
+      0000: goto                   +4h
+      0000: invoke-interface       v4, LW4/k$d;->notImplemented()V
+      0000: return-void            

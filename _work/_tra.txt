@@ -1,0 +1,121 @@
+﻿  0x9bad9c: stp      x29, x30, [x15, #-0x10]!                    
+  0x9bada0: mov      x29, x15                                    
+  0x9bada4: ldr      x16, [x26, #0x48]                           
+  0x9bada8: cmp      x15, x16                                    
+  0x9badac: b.ls     #0x9bae00                                   
+  0x9badb0: ldur     w0, [x1, #0x2b]                             
+  0x9badb4: add      x0, x0, x28, lsl #32                        
+  0x9badb8: cmp      w0, w22                                     
+  0x9badbc: b.ne     #0x9badd0                                   
+  0x9badc0: ldur     w0, [x1, #0x13]                             
+  0x9badc4: add      x0, x0, x28, lsl #32                        
+  0x9badc8: mov      x1, x0                                      
+  0x9badcc: b        #0x9badd4                                   
+  0x9badd0: mov      x1, x0                                      
+  0x9badd4: ldur     x0, [x1, #-1]                               
+  0x9badd8: ubfx     x0, x0, #0xc, #0x14                         
+  0x9baddc: mov      x30, x0                                     
+  0x9bade0: ldr      x30, [x21, x30, lsl #3]                     
+  0x9bade4: blr      x30                                         
+  0x9bade8: ldur     w1, [x0, #0x1f]                             
+  0x9badec: add      x1, x1, x28, lsl #32                        
+  0x9badf0: mov      x0, x1                                      
+  0x9badf4: mov      x15, x29                                    
+  0x9badf8: ldp      x29, x30, [x15], #0x10                      
+  0x9badfc: ret                                                  
+  0x9bae00: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x9bae04: b        #0x9badb0                                   
+  0x9bae08: stp      x29, x30, [x15, #-0x10]!                    
+  0x9bae0c: mov      x29, x15                                    
+  0x9bae10: sub      x15, x15, #0x48                             
+  0x9bae14: ldur     w0, [x4, #0x13]                             
+  0x9bae18: sub      x1, x0, #4                                  
+  0x9bae1c: add      x2, x29, w1, sxtw #2                        
+  0x9bae20: ldr      x2, [x2, #0x18]                             
+  0x9bae24: add      x3, x29, w1, sxtw #2                        
+  0x9bae28: ldr      x3, [x3, #0x10]                             
+  0x9bae2c: stur     x3, [x29, #-0x20]                           
+  0x9bae30: ldur     w1, [x4, #0x1f]                             
+  0x9bae34: add      x1, x1, x28, lsl #32                        
+  0x9bae38: add      x16, x27, #0xb, lsl #12                     
+  0x9bae3c: ldr      x16, [x16, #0x278]                            <<< [pp+0xb278] String: "gSm"
+  0x9bae40: cmp      w1, w16                                     
+  0x9bae44: b.ne     #0x9bae64                                   
+  0x9bae48: ldur     w1, [x4, #0x23]                             
+  0x9bae4c: add      x1, x1, x28, lsl #32                        
+  0x9bae50: sub      w5, w0, w1                                  
+  0x9bae54: add      x0, x29, w5, sxtw #2                        
+  0x9bae58: ldr      x0, [x0, #8]                                
+  0x9bae5c: mov      x5, x0                                      
+  0x9bae60: b        #0x9bae68                                   
+  0x9bae64: mov      x5, x22                                     
+  0x9bae68: stur     x5, [x29, #-0x18]                           
+  0x9bae6c: ldur     w0, [x4, #0xf]                              
+  0x9bae70: cbnz     w0, #0x9bae7c                               
+  0x9bae74: mov      x4, x22                                     
+  0x9bae78: b        #0x9bae8c                                   
+  0x9bae7c: ldur     w0, [x4, #0x17]                             
+  0x9bae80: add      x1, x29, w0, sxtw #2                        
+  0x9bae84: ldr      x1, [x1, #0x10]                             
+  0x9bae88: mov      x4, x1                                      
+  0x9bae8c: stur     x4, [x29, #-0x10]                           
+  0x9bae90: ldr      x16, [x26, #0x48]                           
+  0x9bae94: cmp      x15, x16                                    
+  0x9bae98: b.ls     #0x9baef0                                   
+  0x9bae9c: ldur     w6, [x2, #7]                                
+  0x9baea0: add      x6, x6, x28, lsl #32                        
+  0x9baea4: stur     x6, [x29, #-8]                              
+  0x9baea8: ldur     x0, [x2, #-1]                               
+  0x9baeac: ubfx     x0, x0, #0xc, #0x14                         
+  0x9baeb0: mov      x1, x2                                      
+  0x9baeb4: sub      x30, x0, #0xff1                             
+  0x9baeb8: ldr      x30, [x21, x30, lsl #3]                     
+  0x9baebc: blr      x30                                         
+  0x9baec0: ldur     x16, [x29, #-0x10]                          
+  0x9baec4: ldur     x30, [x29, #-8]                             
+  0x9baec8: stp      x30, x16, [x15, #0x18]                      
+  0x9baecc: ldur     x1, [x29, #-0x20]                           
+  0x9baed0: ldur     x16, [x29, #-0x18]                          
+  0x9baed4: stp      x16, x1, [x15, #8]                          
+  0x9baed8: str      x0, [x15]                                   
+  0x9baedc: ldr      x4, [x27, #0x5b0]                             <<< [pp+0x5b0] List(5) [0x1, 0x4, 0x4, 0x4, Null]
+  0x9baee0: bl       #0x1bdc988                                  
+  0x9baee4: mov      x15, x29                                    
+  0x9baee8: ldp      x29, x30, [x15], #0x10                      
+  0x9baeec: ret                                                  
+  0x9baef0: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x9baef4: b        #0x9bae9c                                   
+  0x9baef8: stp      x29, x30, [x15, #-0x10]!                    
+  0x9baefc: mov      x29, x15                                    
+  0x9baf00: sub      x15, x15, #0x20                             
+  0x9baf04: mov      x5, x1                                      
+  0x9baf08: mov      x3, x2                                      
+  0x9baf0c: stur     x1, [x29, #-0x18]                           
+  0x9baf10: stur     x2, [x29, #-0x20]                           
+  0x9baf14: ldur     w0, [x4, #0x13]                             
+  0x9baf18: ldur     w1, [x4, #0x1f]                             
+  0x9baf1c: add      x1, x1, x28, lsl #32                        
+  0x9baf20: add      x16, x27, #0xb, lsl #12                     
+  0x9baf24: ldr      x16, [x16, #0x2a8]                            <<< [pp+0xb2a8] String: "Vj"
+  0x9baf28: cmp      w1, w16                                     
+  0x9baf2c: b.ne     #0x9baf4c                                   
+  0x9baf30: ldur     w1, [x4, #0x23]                             
+  0x9baf34: add      x1, x1, x28, lsl #32                        
+  0x9baf38: sub      w2, w0, w1                                  
+  0x9baf3c: add      x0, x29, w2, sxtw #2                        
+  0x9baf40: ldr      x0, [x0, #8]                                
+  0x9baf44: mov      x4, x0                                      
+  0x9baf48: b        #0x9baf50                                   
+  0x9baf4c: mov      x4, x22                                     
+  0x9baf50: stur     x4, [x29, #-0x10]                           
+  0x9baf54: ldr      x16, [x26, #0x48]                           
+  0x9baf58: cmp      x15, x16                                    
+  0x9baf5c: b.ls     #0x9bb068                                   
+  0x9baf60: ldur     w6, [x5, #7]                                
+  0x9baf64: add      x6, x6, x28, lsl #32                        
+  0x9baf68: mov      x0, x4                                      
+  0x9baf6c: mov      x2, x6                                      
+  0x9baf70: stur     x6, [x29, #-8]                              
+  0x9baf74: mov      x1, x22                                     
+  0x9baf78: cmp      w0, w22                                     
+  0x9baf7c: b.eq     #0x9bafa8                                   

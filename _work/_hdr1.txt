@@ -1,0 +1,84 @@
+﻿  0x1d766b0: stp      x29, x30, [x15, #-0x10]!                    
+  0x1d766b4: mov      x29, x15                                    
+  0x1d766b8: sub      x15, x15, #0x88                             
+  0x1d766bc: stur     x22, [x29, #-8]                             
+  0x1d766c0: stur     x1, [x29, #-0x60]                           
+  0x1d766c4: ldr      x16, [x26, #0x48]                           
+  0x1d766c8: cmp      x15, x16                                    
+  0x1d766cc: b.ls     #0x1d767f4                                  
+  0x1d766d0: ldr      x0, [x27, #0x508]                             <<< [pp+0x508] TypeArguments: <String?>
+  0x1d766d4: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1d766d8: ldur     x1, [x29, #-0x60]                           
+  0x1d766dc: bl       #0x1e26518                                  
+  0x1d766e0: mov      x1, x0                                      
+  0x1d766e4: stur     x1, [x29, #-0x68]                           
+  0x1d766e8: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1d766ec: ldur     x0, [x29, #-0x60]                           
+  0x1d766f0: mov      x1, x22                                     
+  0x1d766f4: mov      x2, #4                                      
+  0x1d766f8: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1d766fc: stur     x0, [x29, #-0x68]                           
+  0x1d76700: add      x16, x27, #8, lsl #12                       
+  0x1d76704: ldr      x16, [x16, #0x610]                            <<< [pp+0x8610] String: "appName"
+  0x1d76708: stur     w16, [x0, #0xf]                             
+  0x1d7670c: ldur     x1, [x29, #-0x60]                           
+  0x1d76710: ldur     w2, [x1, #7]                                
+  0x1d76714: add      x2, x2, x28, lsl #32                        
+  0x1d76718: cmp      w2, w22                                     
+  0x1d7671c: b.ne     #0x1d76728                                  
+  0x1d76720: bl       #0xaa7ecc                                   
+  0x1d76724: b        #0x1d7672c                                  
+  0x1d76728: mov      x0, x2                                      
+  0x1d7672c: ldur     w1, [x0, #7]                                
+  0x1d76730: add      x1, x1, x28, lsl #32                        
+  0x1d76734: ldur     w0, [x1, #7]                                
+  0x1d76738: add      x0, x0, x28, lsl #32                        
+  0x1d7673c: ldur     x1, [x29, #-0x68]                           
+  0x1d76740: add      x25, x1, #0x13                              
+  0x1d76744: str      w0, [x25]                                   
+  0x1d76748: tbz      w0, #0, #0x1d76764                          
+  0x1d7674c: ldurb    w16, [x1, #-1]                              
+  0x1d76750: ldurb    w17, [x0, #-1]                              
+  0x1d76754: and      x16, x17, x16, lsr #2                       
+  0x1d76758: tst      x16, x28, lsr #32                           
+  0x1d7675c: b.eq     #0x1d76764                                  
+  0x1d76760: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0x1d76764: add      x16, x27, #0xa, lsl #12                     
+  0x1d76768: ldr      x16, [x16, #0xe88]                            <<< [pp+0xae88] TypeArguments: <String, String>
+  0x1d7676c: ldur     x30, [x29, #-0x68]                          
+  0x1d76770: stp      x30, x16, [x15]                             
+  0x1d76774: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0x1d76778: add      x16, x27, #0xa, lsl #12                     
+  0x1d7677c: ldr      x16, [x16, #0xe88]                            <<< [pp+0xae88] TypeArguments: <String, String>
+  0x1d76780: add      x30, x27, #0x22, lsl #12                    
+  0x1d76784: ldr      x30, [x30, #0x338]                            <<< [pp+0x22338] Obj!MethodChannel@12a96c1 : {
+  0x1d76788: stp      x30, x16, [x15, #0x10]                      
+  0x1d7678c: add      x16, x27, #0x67, lsl #12                    
+  0x1d76790: ldr      x16, [x16, #0x7c0]                            <<< [pp+0x677c0] String: "Messaging#getToken"
+  0x1d76794: stp      x0, x16, [x15]                              
+  0x1d76798: ldr      x4, [x27, #0x3150]                            <<< [pp+0x3150] List(5) [0x2, 0x3, 0x3, 0x3, Null]
+  0x1d7679c: bl       #0x1bd93c4                                  
+  0x1d767a0: mov      x1, x0                                      
+  0x1d767a4: stur     x1, [x29, #-0x68]                           
+  0x1d767a8: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1d767ac: mov      x3, x0                                      
+  0x1d767b0: stur     x3, [x29, #-0x68]                           
+  0x1d767b4: cmp      w3, w22                                     
+  0x1d767b8: b.eq     #0x1d767fc                                  
+  0x1d767bc: ldur     x0, [x3, #-1]                               
+  0x1d767c0: ubfx     x0, x0, #0xc, #0x14                         
+  0x1d767c4: mov      x1, x3                                      
+  0x1d767c8: add      x2, x27, #0x13, lsl #12                     
+  0x1d767cc: ldr      x2, [x2, #0x6b0]                              <<< [pp+0x136b0] String: "token"
+  0x1d767d0: mov      x30, x0                                     
+  0x1d767d4: ldr      x30, [x21, x30, lsl #3]                     
+  0x1d767d8: blr      x30                                         
+  0x1d767dc: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1d767e0: sub      x15, x29, #0x88                             
+  0x1d767e4: mov      x2, x1                                      
+  0x1d767e8: mov      x1, x0                                      
+  0x1d767ec: bl       #0xcd4b98                                   
+  0x1d767f0: brk      #0                                          
+  0x1d767f4: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1d767f8: b        #0x1d766d0                                  
+  0x1d767fc: bl       #0x1e2fb14                                    ; NullCastErrorSharedWithoutFPURegsStub

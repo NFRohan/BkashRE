@@ -1,0 +1,734 @@
+﻿  0xdd5888: stp      x29, x30, [x15, #-0x10]!                    
+  0xdd588c: mov      x29, x15                                    
+  0xdd5890: sub      x15, x15, #0x20                             
+  0xdd5894: ldr      x16, [x26, #0x48]                           
+  0xdd5898: cmp      x15, x16                                    
+  0xdd589c: b.ls     #0xdd7724                                   
+  0xdd58a0: add      x16, x27, #0x2b, lsl #12                    
+  0xdd58a4: ldr      x16, [x16, #0xd70]                            <<< [pp+0x2bd70] TypeArguments: <String, (dynamic this, iSd) => Twd>
+  0xdd58a8: ldr      x30, [x26, #0xa0]                           
+  0xdd58ac: stp      x30, x16, [x15]                             
+  0xdd58b0: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xdd58b4: stur     x0, [x29, #-8]                              
+  0xdd58b8: add      x16, x27, #0x2b, lsl #12                    
+  0xdd58bc: ldr      x16, [x16, #0xd78]                            <<< [pp+0x2bd78] String: "/daily-bonus"
+  0xdd58c0: str      x16, [x15]                                  
+  0xdd58c4: bl       #0x1ddcecc                                  
+  0xdd58c8: add      x1, x27, #0x2b, lsl #12                     
+  0xdd58cc: ldr      x1, [x1, #0xd80]                              <<< [pp+0x2bd80] AnonymousClosure: static (0xddaac4), of [pzC] ZO
+  0xdd58d0: mov      x2, x22                                     
+  0xdd58d4: stur     x0, [x29, #-0x10]                           
+  0xdd58d8: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd58dc: ldur     x1, [x29, #-8]                              
+  0xdd58e0: mov      x3, x0                                      
+  0xdd58e4: ldur     x5, [x29, #-0x10]                           
+  0xdd58e8: add      x2, x27, #0x2b, lsl #12                     
+  0xdd58ec: ldr      x2, [x2, #0xd78]                              <<< [pp+0x2bd78] String: "/daily-bonus"
+  0xdd58f0: bl       #0x1bab9ec                                  
+  0xdd58f4: add      x16, x27, #0x2b, lsl #12                    
+  0xdd58f8: ldr      x16, [x16, #0xd88]                            <<< [pp+0x2bd88] String: "/daily-bonus-waiting-page"
+  0xdd58fc: str      x16, [x15]                                  
+  0xdd5900: bl       #0x1ddcecc                                  
+  0xdd5904: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5908: ldr      x1, [x1, #0xd90]                              <<< [pp+0x2bd90] AnonymousClosure: static (0xddaa28), of [pzC] ZO
+  0xdd590c: mov      x2, x22                                     
+  0xdd5910: stur     x0, [x29, #-0x10]                           
+  0xdd5914: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5918: ldur     x1, [x29, #-8]                              
+  0xdd591c: mov      x3, x0                                      
+  0xdd5920: ldur     x5, [x29, #-0x10]                           
+  0xdd5924: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5928: ldr      x2, [x2, #0xd88]                              <<< [pp+0x2bd88] String: "/daily-bonus-waiting-page"
+  0xdd592c: bl       #0x1bab9ec                                  
+  0xdd5930: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5934: ldr      x16, [x16, #0xd98]                            <<< [pp+0x2bd98] String: "/all-offers"
+  0xdd5938: str      x16, [x15]                                  
+  0xdd593c: bl       #0x1ddcecc                                  
+  0xdd5940: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5944: ldr      x1, [x1, #0xda0]                              <<< [pp+0x2bda0] AnonymousClosure: static (0xddaa10), of [pzC] ZO
+  0xdd5948: mov      x2, x22                                     
+  0xdd594c: stur     x0, [x29, #-0x10]                           
+  0xdd5950: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5954: ldur     x1, [x29, #-8]                              
+  0xdd5958: mov      x3, x0                                      
+  0xdd595c: ldur     x5, [x29, #-0x10]                           
+  0xdd5960: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5964: ldr      x2, [x2, #0xd98]                              <<< [pp+0x2bd98] String: "/all-offers"
+  0xdd5968: bl       #0x1bab9ec                                  
+  0xdd596c: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5970: ldr      x16, [x16, #0xda8]                            <<< [pp+0x2bda8] String: "/my_challenges"
+  0xdd5974: str      x16, [x15]                                  
+  0xdd5978: bl       #0x1ddcecc                                  
+  0xdd597c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5980: ldr      x1, [x1, #0xdb0]                              <<< [pp+0x2bdb0] AnonymousClosure: static (0xdda9f8), of [pzC] ZO
+  0xdd5984: mov      x2, x22                                     
+  0xdd5988: stur     x0, [x29, #-0x10]                           
+  0xdd598c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5990: ldur     x1, [x29, #-8]                              
+  0xdd5994: mov      x3, x0                                      
+  0xdd5998: ldur     x5, [x29, #-0x10]                           
+  0xdd599c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd59a0: ldr      x2, [x2, #0xda8]                              <<< [pp+0x2bda8] String: "/my_challenges"
+  0xdd59a4: bl       #0x1bab9ec                                  
+  0xdd59a8: add      x16, x27, #0x2b, lsl #12                    
+  0xdd59ac: ldr      x16, [x16, #0xdb8]                            <<< [pp+0x2bdb8] String: "/send_money"
+  0xdd59b0: str      x16, [x15]                                  
+  0xdd59b4: bl       #0x1ddcecc                                  
+  0xdd59b8: add      x1, x27, #0x2b, lsl #12                     
+  0xdd59bc: ldr      x1, [x1, #0xdc0]                              <<< [pp+0x2bdc0] AnonymousClosure: static (0xdda9e0), of [pzC] ZO
+  0xdd59c0: mov      x2, x22                                     
+  0xdd59c4: stur     x0, [x29, #-0x10]                           
+  0xdd59c8: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd59cc: ldur     x1, [x29, #-8]                              
+  0xdd59d0: mov      x3, x0                                      
+  0xdd59d4: ldur     x5, [x29, #-0x10]                           
+  0xdd59d8: add      x2, x27, #0x2b, lsl #12                     
+  0xdd59dc: ldr      x2, [x2, #0xdb8]                              <<< [pp+0x2bdb8] String: "/send_money"
+  0xdd59e0: bl       #0x1bab9ec                                  
+  0xdd59e4: add      x16, x27, #0x2b, lsl #12                    
+  0xdd59e8: ldr      x16, [x16, #0xdc8]                            <<< [pp+0x2bdc8] String: "gift-category-hub-page"
+  0xdd59ec: str      x16, [x15]                                  
+  0xdd59f0: bl       #0x1ddcecc                                  
+  0xdd59f4: add      x1, x27, #0x2b, lsl #12                     
+  0xdd59f8: ldr      x1, [x1, #0xdd0]                              <<< [pp+0x2bdd0] AnonymousClosure: static (0xdda944), of [pzC] ZO
+  0xdd59fc: mov      x2, x22                                     
+  0xdd5a00: stur     x0, [x29, #-0x10]                           
+  0xdd5a04: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5a08: ldur     x1, [x29, #-8]                              
+  0xdd5a0c: mov      x3, x0                                      
+  0xdd5a10: ldur     x5, [x29, #-0x10]                           
+  0xdd5a14: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5a18: ldr      x2, [x2, #0xdc8]                              <<< [pp+0x2bdc8] String: "gift-category-hub-page"
+  0xdd5a1c: bl       #0x1bab9ec                                  
+  0xdd5a20: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5a24: ldr      x16, [x16, #0xdd8]                            <<< [pp+0x2bdd8] String: "/send_money/amount_view/"
+  0xdd5a28: str      x16, [x15]                                  
+  0xdd5a2c: bl       #0x1ddcecc                                  
+  0xdd5a30: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5a34: ldr      x1, [x1, #0xde0]                              <<< [pp+0x2bde0] AnonymousClosure: static (0xdda828), of [pzC] ZO
+  0xdd5a38: mov      x2, x22                                     
+  0xdd5a3c: stur     x0, [x29, #-0x10]                           
+  0xdd5a40: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5a44: ldur     x1, [x29, #-8]                              
+  0xdd5a48: mov      x3, x0                                      
+  0xdd5a4c: ldur     x5, [x29, #-0x10]                           
+  0xdd5a50: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5a54: ldr      x2, [x2, #0xdd8]                              <<< [pp+0x2bdd8] String: "/send_money/amount_view/"
+  0xdd5a58: bl       #0x1bab9ec                                  
+  0xdd5a5c: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5a60: ldr      x16, [x16, #0xde8]                            <<< [pp+0x2bde8] String: "/send-money/pin_view"
+  0xdd5a64: str      x16, [x15]                                  
+  0xdd5a68: bl       #0x1ddcecc                                  
+  0xdd5a6c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5a70: ldr      x1, [x1, #0xdf0]                              <<< [pp+0x2bdf0] AnonymousClosure: static (0xdda758), of [pzC] ZO
+  0xdd5a74: mov      x2, x22                                     
+  0xdd5a78: stur     x0, [x29, #-0x10]                           
+  0xdd5a7c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5a80: ldur     x1, [x29, #-8]                              
+  0xdd5a84: mov      x3, x0                                      
+  0xdd5a88: ldur     x5, [x29, #-0x10]                           
+  0xdd5a8c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5a90: ldr      x2, [x2, #0xde8]                              <<< [pp+0x2bde8] String: "/send-money/pin_view"
+  0xdd5a94: bl       #0x1bab9ec                                  
+  0xdd5a98: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5a9c: ldr      x16, [x16, #0xdf8]                            <<< [pp+0x2bdf8] String: "/atm-cashout"
+  0xdd5aa0: str      x16, [x15]                                  
+  0xdd5aa4: bl       #0x1ddcecc                                  
+  0xdd5aa8: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5aac: ldr      x1, [x1, #0xe00]                              <<< [pp+0x2be00] AnonymousClosure: static (0xdda738), of [pzC] ZO
+  0xdd5ab0: mov      x2, x22                                     
+  0xdd5ab4: stur     x0, [x29, #-0x10]                           
+  0xdd5ab8: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5abc: ldur     x1, [x29, #-8]                              
+  0xdd5ac0: mov      x3, x0                                      
+  0xdd5ac4: ldur     x5, [x29, #-0x10]                           
+  0xdd5ac8: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5acc: ldr      x2, [x2, #0xdf8]                              <<< [pp+0x2bdf8] String: "/atm-cashout"
+  0xdd5ad0: bl       #0x1bab9ec                                  
+  0xdd5ad4: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5ad8: ldr      x16, [x16, #0xe08]                            <<< [pp+0x2be08] String: "/atm-guideline"
+  0xdd5adc: str      x16, [x15]                                  
+  0xdd5ae0: bl       #0x1ddcecc                                  
+  0xdd5ae4: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5ae8: ldr      x1, [x1, #0xe10]                              <<< [pp+0x2be10] AnonymousClosure: static (0xdda5fc), of [pzC] ZO
+  0xdd5aec: mov      x2, x22                                     
+  0xdd5af0: stur     x0, [x29, #-0x10]                           
+  0xdd5af4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5af8: ldur     x1, [x29, #-8]                              
+  0xdd5afc: mov      x3, x0                                      
+  0xdd5b00: ldur     x5, [x29, #-0x10]                           
+  0xdd5b04: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5b08: ldr      x2, [x2, #0xe08]                              <<< [pp+0x2be08] String: "/atm-guideline"
+  0xdd5b0c: bl       #0x1bab9ec                                  
+  0xdd5b10: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5b14: ldr      x16, [x16, #0xe18]                            <<< [pp+0x2be18] String: "/cashout"
+  0xdd5b18: str      x16, [x15]                                  
+  0xdd5b1c: bl       #0x1ddcecc                                  
+  0xdd5b20: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5b24: ldr      x1, [x1, #0xe20]                              <<< [pp+0x2be20] AnonymousClosure: static (0xdda5b8), of [pzC] ZO
+  0xdd5b28: mov      x2, x22                                     
+  0xdd5b2c: stur     x0, [x29, #-0x10]                           
+  0xdd5b30: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5b34: ldur     x1, [x29, #-8]                              
+  0xdd5b38: mov      x3, x0                                      
+  0xdd5b3c: ldur     x5, [x29, #-0x10]                           
+  0xdd5b40: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5b44: ldr      x2, [x2, #0xe18]                              <<< [pp+0x2be18] String: "/cashout"
+  0xdd5b48: bl       #0x1bab9ec                                  
+  0xdd5b4c: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5b50: ldr      x16, [x16, #0xe28]                            <<< [pp+0x2be28] String: "/cashout/amount_view/"
+  0xdd5b54: str      x16, [x15]                                  
+  0xdd5b58: bl       #0x1ddcecc                                  
+  0xdd5b5c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5b60: ldr      x1, [x1, #0xe30]                              <<< [pp+0x2be30] AnonymousClosure: static (0xdda574), of [pzC] ZO
+  0xdd5b64: mov      x2, x22                                     
+  0xdd5b68: stur     x0, [x29, #-0x10]                           
+  0xdd5b6c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5b70: ldur     x1, [x29, #-8]                              
+  0xdd5b74: mov      x3, x0                                      
+  0xdd5b78: ldur     x5, [x29, #-0x10]                           
+  0xdd5b7c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5b80: ldr      x2, [x2, #0xe28]                              <<< [pp+0x2be28] String: "/cashout/amount_view/"
+  0xdd5b84: bl       #0x1bab9ec                                  
+  0xdd5b88: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5b8c: ldr      x16, [x16, #0xe38]                            <<< [pp+0x2be38] String: "/cashout/save_agent"
+  0xdd5b90: str      x16, [x15]                                  
+  0xdd5b94: bl       #0x1ddcecc                                  
+  0xdd5b98: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5b9c: ldr      x1, [x1, #0xe40]                              <<< [pp+0x2be40] AnonymousClosure: static (0xdda540), of [pzC] ZO
+  0xdd5ba0: mov      x2, x22                                     
+  0xdd5ba4: stur     x0, [x29, #-0x10]                           
+  0xdd5ba8: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5bac: ldur     x1, [x29, #-8]                              
+  0xdd5bb0: mov      x3, x0                                      
+  0xdd5bb4: ldur     x5, [x29, #-0x10]                           
+  0xdd5bb8: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5bbc: ldr      x2, [x2, #0xe38]                              <<< [pp+0x2be38] String: "/cashout/save_agent"
+  0xdd5bc0: bl       #0x1bab9ec                                  
+  0xdd5bc4: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5bc8: ldr      x16, [x16, #0xe48]                            <<< [pp+0x2be48] String: "/paybill/receipt-token-home-view"
+  0xdd5bcc: str      x16, [x15]                                  
+  0xdd5bd0: bl       #0x1ddcecc                                  
+  0xdd5bd4: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5bd8: ldr      x1, [x1, #0xe50]                              <<< [pp+0x2be50] AnonymousClosure: static (0xdda528), of [pzC] ZO
+  0xdd5bdc: mov      x2, x22                                     
+  0xdd5be0: stur     x0, [x29, #-0x10]                           
+  0xdd5be4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5be8: ldur     x1, [x29, #-8]                              
+  0xdd5bec: mov      x3, x0                                      
+  0xdd5bf0: ldur     x5, [x29, #-0x10]                           
+  0xdd5bf4: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5bf8: ldr      x2, [x2, #0xe48]                              <<< [pp+0x2be48] String: "/paybill/receipt-token-home-view"
+  0xdd5bfc: bl       #0x1bab9ec                                  
+  0xdd5c00: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5c04: ldr      x16, [x16, #0xe58]                            <<< [pp+0x2be58] String: "/education_receipt_view"
+  0xdd5c08: str      x16, [x15]                                  
+  0xdd5c0c: bl       #0x1ddcecc                                  
+  0xdd5c10: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5c14: ldr      x1, [x1, #0xe60]                              <<< [pp+0x2be60] AnonymousClosure: static (0xdda510), of [pzC] ZO
+  0xdd5c18: mov      x2, x22                                     
+  0xdd5c1c: stur     x0, [x29, #-0x10]                           
+  0xdd5c20: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5c24: ldur     x1, [x29, #-8]                              
+  0xdd5c28: mov      x3, x0                                      
+  0xdd5c2c: ldur     x5, [x29, #-0x10]                           
+  0xdd5c30: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5c34: ldr      x2, [x2, #0xe58]                              <<< [pp+0x2be58] String: "/education_receipt_view"
+  0xdd5c38: bl       #0x1bab9ec                                  
+  0xdd5c3c: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5c40: ldr      x16, [x16, #0xe68]                            <<< [pp+0x2be68] String: "/cashout/pin_view"
+  0xdd5c44: str      x16, [x15]                                  
+  0xdd5c48: bl       #0x1ddcecc                                  
+  0xdd5c4c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5c50: ldr      x1, [x1, #0xe70]                              <<< [pp+0x2be70] AnonymousClosure: static (0xdda450), of [pzC] ZO
+  0xdd5c54: mov      x2, x22                                     
+  0xdd5c58: stur     x0, [x29, #-0x10]                           
+  0xdd5c5c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5c60: ldur     x1, [x29, #-8]                              
+  0xdd5c64: mov      x3, x0                                      
+  0xdd5c68: ldur     x5, [x29, #-0x10]                           
+  0xdd5c6c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5c70: ldr      x2, [x2, #0xe68]                              <<< [pp+0x2be68] String: "/cashout/pin_view"
+  0xdd5c74: bl       #0x1bab9ec                                  
+  0xdd5c78: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5c7c: ldr      x16, [x16, #0xe78]                            <<< [pp+0x2be78] String: "/mobile_recharge"
+  0xdd5c80: str      x16, [x15]                                  
+  0xdd5c84: bl       #0x1ddcecc                                  
+  0xdd5c88: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5c8c: ldr      x1, [x1, #0xe80]                              <<< [pp+0x2be80] AnonymousClosure: static (0xdda438), of [pzC] ZO
+  0xdd5c90: mov      x2, x22                                     
+  0xdd5c94: stur     x0, [x29, #-0x10]                           
+  0xdd5c98: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5c9c: ldur     x1, [x29, #-8]                              
+  0xdd5ca0: mov      x3, x0                                      
+  0xdd5ca4: ldur     x5, [x29, #-0x10]                           
+  0xdd5ca8: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5cac: ldr      x2, [x2, #0xe78]                              <<< [pp+0x2be78] String: "/mobile_recharge"
+  0xdd5cb0: bl       #0x1bab9ec                                  
+  0xdd5cb4: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5cb8: ldr      x16, [x16, #0xe88]                            <<< [pp+0x2be88] String: "/mobile_recharge/amount_view"
+  0xdd5cbc: str      x16, [x15]                                  
+  0xdd5cc0: bl       #0x1ddcecc                                  
+  0xdd5cc4: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5cc8: ldr      x1, [x1, #0xe90]                              <<< [pp+0x2be90] AnonymousClosure: static (0xdda420), of [pzC] ZO
+  0xdd5ccc: mov      x2, x22                                     
+  0xdd5cd0: stur     x0, [x29, #-0x10]                           
+  0xdd5cd4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5cd8: ldur     x1, [x29, #-8]                              
+  0xdd5cdc: mov      x3, x0                                      
+  0xdd5ce0: ldur     x5, [x29, #-0x10]                           
+  0xdd5ce4: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5ce8: ldr      x2, [x2, #0xe88]                              <<< [pp+0x2be88] String: "/mobile_recharge/amount_view"
+  0xdd5cec: bl       #0x1bab9ec                                  
+  0xdd5cf0: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5cf4: ldr      x16, [x16, #0xe98]                            <<< [pp+0x2be98] String: "/paybill"
+  0xdd5cf8: str      x16, [x15]                                  
+  0xdd5cfc: bl       #0x1ddcecc                                  
+  0xdd5d00: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5d04: ldr      x1, [x1, #0xea0]                              <<< [pp+0x2bea0] AnonymousClosure: static (0xdda3fc), of [pzC] ZO
+  0xdd5d08: mov      x2, x22                                     
+  0xdd5d0c: stur     x0, [x29, #-0x10]                           
+  0xdd5d10: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5d14: ldur     x1, [x29, #-8]                              
+  0xdd5d18: mov      x3, x0                                      
+  0xdd5d1c: ldur     x5, [x29, #-0x10]                           
+  0xdd5d20: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5d24: ldr      x2, [x2, #0xe98]                              <<< [pp+0x2be98] String: "/paybill"
+  0xdd5d28: bl       #0x1bab9ec                                  
+  0xdd5d2c: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5d30: ldr      x16, [x16, #0xea8]                            <<< [pp+0x2bea8] String: "/education"
+  0xdd5d34: str      x16, [x15]                                  
+  0xdd5d38: bl       #0x1ddcecc                                  
+  0xdd5d3c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5d40: ldr      x1, [x1, #0xeb0]                              <<< [pp+0x2beb0] AnonymousClosure: static (0xdda3d8), of [pzC] ZO
+  0xdd5d44: mov      x2, x22                                     
+  0xdd5d48: stur     x0, [x29, #-0x10]                           
+  0xdd5d4c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5d50: ldur     x1, [x29, #-8]                              
+  0xdd5d54: mov      x3, x0                                      
+  0xdd5d58: ldur     x5, [x29, #-0x10]                           
+  0xdd5d5c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5d60: ldr      x2, [x2, #0xea8]                              <<< [pp+0x2bea8] String: "/education"
+  0xdd5d64: bl       #0x1bab9ec                                  
+  0xdd5d68: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5d6c: ldr      x16, [x16, #0xeb8]                            <<< [pp+0x2beb8] String: "/paybill-rpp"
+  0xdd5d70: str      x16, [x15]                                  
+  0xdd5d74: bl       #0x1ddcecc                                  
+  0xdd5d78: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5d7c: ldr      x1, [x1, #0xec0]                              <<< [pp+0x2bec0] AnonymousClosure: static (0xdda3b4), of [pzC] ZO
+  0xdd5d80: mov      x2, x22                                     
+  0xdd5d84: stur     x0, [x29, #-0x10]                           
+  0xdd5d88: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5d8c: ldur     x1, [x29, #-8]                              
+  0xdd5d90: mov      x3, x0                                      
+  0xdd5d94: ldur     x5, [x29, #-0x10]                           
+  0xdd5d98: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5d9c: ldr      x2, [x2, #0xeb8]                              <<< [pp+0x2beb8] String: "/paybill-rpp"
+  0xdd5da0: bl       #0x1bab9ec                                  
+  0xdd5da4: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5da8: ldr      x16, [x16, #0xec8]                            <<< [pp+0x2bec8] String: "/education/explore-category-details"
+  0xdd5dac: str      x16, [x15]                                  
+  0xdd5db0: bl       #0x1ddcecc                                  
+  0xdd5db4: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5db8: ldr      x1, [x1, #0xed0]                              <<< [pp+0x2bed0] AnonymousClosure: static (0xdda39c), of [pzC] ZO
+  0xdd5dbc: mov      x2, x22                                     
+  0xdd5dc0: stur     x0, [x29, #-0x10]                           
+  0xdd5dc4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5dc8: ldur     x1, [x29, #-8]                              
+  0xdd5dcc: mov      x3, x0                                      
+  0xdd5dd0: ldur     x5, [x29, #-0x10]                           
+  0xdd5dd4: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5dd8: ldr      x2, [x2, #0xec8]                              <<< [pp+0x2bec8] String: "/education/explore-category-details"
+  0xdd5ddc: bl       #0x1bab9ec                                  
+  0xdd5de0: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5de4: ldr      x16, [x16, #0xed8]                            <<< [pp+0x2bed8] String: "/payment"
+  0xdd5de8: str      x16, [x15]                                  
+  0xdd5dec: bl       #0x1ddcecc                                  
+  0xdd5df0: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5df4: ldr      x1, [x1, #0xee0]                              <<< [pp+0x2bee0] AnonymousClosure: static (0xdda358), of [pzC] ZO
+  0xdd5df8: mov      x2, x22                                     
+  0xdd5dfc: stur     x0, [x29, #-0x10]                           
+  0xdd5e00: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5e04: ldur     x1, [x29, #-8]                              
+  0xdd5e08: mov      x3, x0                                      
+  0xdd5e0c: ldur     x5, [x29, #-0x10]                           
+  0xdd5e10: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5e14: ldr      x2, [x2, #0xed8]                              <<< [pp+0x2bed8] String: "/payment"
+  0xdd5e18: bl       #0x1bab9ec                                  
+  0xdd5e1c: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5e20: ldr      x16, [x16, #0xee8]                            <<< [pp+0x2bee8] String: "/payment/amount_view"
+  0xdd5e24: str      x16, [x15]                                  
+  0xdd5e28: bl       #0x1ddcecc                                  
+  0xdd5e2c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5e30: ldr      x1, [x1, #0xef0]                              <<< [pp+0x2bef0] AnonymousClosure: static (0xdda290), of [pzC] ZO
+  0xdd5e34: mov      x2, x22                                     
+  0xdd5e38: stur     x0, [x29, #-0x10]                           
+  0xdd5e3c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5e40: ldur     x1, [x29, #-8]                              
+  0xdd5e44: mov      x3, x0                                      
+  0xdd5e48: ldur     x5, [x29, #-0x10]                           
+  0xdd5e4c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5e50: ldr      x2, [x2, #0xee8]                              <<< [pp+0x2bee8] String: "/payment/amount_view"
+  0xdd5e54: bl       #0x1bab9ec                                  
+  0xdd5e58: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5e5c: ldr      x16, [x16, #0xef8]                            <<< [pp+0x2bef8] String: "/face_verification"
+  0xdd5e60: str      x16, [x15]                                  
+  0xdd5e64: bl       #0x1ddcecc                                  
+  0xdd5e68: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5e6c: ldr      x1, [x1, #0xf00]                              <<< [pp+0x2bf00] AnonymousClosure: static (0xdda1f4), of [pzC] ZO
+  0xdd5e70: mov      x2, x22                                     
+  0xdd5e74: stur     x0, [x29, #-0x10]                           
+  0xdd5e78: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5e7c: ldur     x1, [x29, #-8]                              
+  0xdd5e80: mov      x3, x0                                      
+  0xdd5e84: ldur     x5, [x29, #-0x10]                           
+  0xdd5e88: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5e8c: ldr      x2, [x2, #0xef8]                              <<< [pp+0x2bef8] String: "/face_verification"
+  0xdd5e90: bl       #0x1bab9ec                                  
+  0xdd5e94: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5e98: ldr      x16, [x16, #0xf08]                            <<< [pp+0x2bf08] String: "/invoice_pdf_view"
+  0xdd5e9c: str      x16, [x15]                                  
+  0xdd5ea0: bl       #0x1ddcecc                                  
+  0xdd5ea4: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5ea8: ldr      x1, [x1, #0xf10]                              <<< [pp+0x2bf10] AnonymousClosure: static (0xdda174), of [pzC] ZO
+  0xdd5eac: mov      x2, x22                                     
+  0xdd5eb0: stur     x0, [x29, #-0x10]                           
+  0xdd5eb4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5eb8: ldur     x1, [x29, #-8]                              
+  0xdd5ebc: mov      x3, x0                                      
+  0xdd5ec0: ldur     x5, [x29, #-0x10]                           
+  0xdd5ec4: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5ec8: ldr      x2, [x2, #0xf08]                              <<< [pp+0x2bf08] String: "/invoice_pdf_view"
+  0xdd5ecc: bl       #0x1bab9ec                                  
+  0xdd5ed0: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5ed4: ldr      x16, [x16, #0xf18]                            <<< [pp+0x2bf18] String: "/payment/pin_view"
+  0xdd5ed8: str      x16, [x15]                                  
+  0xdd5edc: bl       #0x1ddcecc                                  
+  0xdd5ee0: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5ee4: ldr      x1, [x1, #0xf20]                              <<< [pp+0x2bf20] AnonymousClosure: static (0xdda0d8), of [pzC] ZO
+  0xdd5ee8: mov      x2, x22                                     
+  0xdd5eec: stur     x0, [x29, #-0x10]                           
+  0xdd5ef0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5ef4: ldur     x1, [x29, #-8]                              
+  0xdd5ef8: mov      x3, x0                                      
+  0xdd5efc: ldur     x5, [x29, #-0x10]                           
+  0xdd5f00: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5f04: ldr      x2, [x2, #0xf18]                              <<< [pp+0x2bf18] String: "/payment/pin_view"
+  0xdd5f08: bl       #0x1bab9ec                                  
+  0xdd5f0c: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5f10: ldr      x16, [x16, #0xf28]                            <<< [pp+0x2bf28] String: "/statement"
+  0xdd5f14: str      x16, [x15]                                  
+  0xdd5f18: bl       #0x1ddcecc                                  
+  0xdd5f1c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5f20: ldr      x1, [x1, #0xf30]                              <<< [pp+0x2bf30] AnonymousClosure: static (0xdda0c0), of [pzC] ZO
+  0xdd5f24: mov      x2, x22                                     
+  0xdd5f28: stur     x0, [x29, #-0x10]                           
+  0xdd5f2c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5f30: ldur     x1, [x29, #-8]                              
+  0xdd5f34: mov      x3, x0                                      
+  0xdd5f38: ldur     x5, [x29, #-0x10]                           
+  0xdd5f3c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5f40: ldr      x2, [x2, #0xf28]                              <<< [pp+0x2bf28] String: "/statement"
+  0xdd5f44: bl       #0x1bab9ec                                  
+  0xdd5f48: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5f4c: ldr      x16, [x16, #0xf38]                            <<< [pp+0x2bf38] String: "/statement-request-page"
+  0xdd5f50: str      x16, [x15]                                  
+  0xdd5f54: bl       #0x1ddcecc                                  
+  0xdd5f58: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5f5c: ldr      x1, [x1, #0xf40]                              <<< [pp+0x2bf40] AnonymousClosure: static (0xdda0a8), of [pzC] ZO
+  0xdd5f60: mov      x2, x22                                     
+  0xdd5f64: stur     x0, [x29, #-0x10]                           
+  0xdd5f68: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5f6c: ldur     x1, [x29, #-8]                              
+  0xdd5f70: mov      x3, x0                                      
+  0xdd5f74: ldur     x5, [x29, #-0x10]                           
+  0xdd5f78: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5f7c: ldr      x2, [x2, #0xf38]                              <<< [pp+0x2bf38] String: "/statement-request-page"
+  0xdd5f80: bl       #0x1bab9ec                                  
+  0xdd5f84: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5f88: ldr      x16, [x16, #0xf48]                            <<< [pp+0x2bf48] String: "request-statement-duration-selection-page"
+  0xdd5f8c: str      x16, [x15]                                  
+  0xdd5f90: bl       #0x1ddcecc                                  
+  0xdd5f94: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5f98: ldr      x1, [x1, #0xf50]                              <<< [pp+0x2bf50] AnonymousClosure: static (0xdda008), of [pzC] ZO
+  0xdd5f9c: mov      x2, x22                                     
+  0xdd5fa0: stur     x0, [x29, #-0x10]                           
+  0xdd5fa4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5fa8: ldur     x1, [x29, #-8]                              
+  0xdd5fac: mov      x3, x0                                      
+  0xdd5fb0: ldur     x5, [x29, #-0x10]                           
+  0xdd5fb4: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5fb8: ldr      x2, [x2, #0xf48]                              <<< [pp+0x2bf48] String: "request-statement-duration-selection-page"
+  0xdd5fbc: bl       #0x1bab9ec                                  
+  0xdd5fc0: add      x16, x27, #0x2b, lsl #12                    
+  0xdd5fc4: ldr      x16, [x16, #0xf58]                            <<< [pp+0x2bf58] String: "/limit"
+  0xdd5fc8: str      x16, [x15]                                  
+  0xdd5fcc: bl       #0x1ddcecc                                  
+  0xdd5fd0: add      x1, x27, #0x2b, lsl #12                     
+  0xdd5fd4: ldr      x1, [x1, #0xf60]                              <<< [pp+0x2bf60] AnonymousClosure: static (0xdd9ff0), of [pzC] ZO
+  0xdd5fd8: mov      x2, x22                                     
+  0xdd5fdc: stur     x0, [x29, #-0x10]                           
+  0xdd5fe0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd5fe4: ldur     x1, [x29, #-8]                              
+  0xdd5fe8: mov      x3, x0                                      
+  0xdd5fec: ldur     x5, [x29, #-0x10]                           
+  0xdd5ff0: add      x2, x27, #0x2b, lsl #12                     
+  0xdd5ff4: ldr      x2, [x2, #0xf58]                              <<< [pp+0x2bf58] String: "/limit"
+  0xdd5ff8: bl       #0x1bab9ec                                  
+  0xdd5ffc: add      x16, x27, #0x2b, lsl #12                    
+  0xdd6000: ldr      x16, [x16, #0xf68]                            <<< [pp+0x2bf68] String: "/onboardingPage"
+  0xdd6004: str      x16, [x15]                                  
+  0xdd6008: bl       #0x1ddcecc                                  
+  0xdd600c: add      x1, x27, #0x2b, lsl #12                     
+  0xdd6010: ldr      x1, [x1, #0xf70]                              <<< [pp+0x2bf70] AnonymousClosure: static (0xdd9fd8), of [pzC] ZO
+  0xdd6014: mov      x2, x22                                     
+  0xdd6018: stur     x0, [x29, #-0x10]                           
+  0xdd601c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd6020: ldur     x1, [x29, #-8]                              
+  0xdd6024: mov      x3, x0                                      
+  0xdd6028: ldur     x5, [x29, #-0x10]                           
+  0xdd602c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd6030: ldr      x2, [x2, #0xf68]                              <<< [pp+0x2bf68] String: "/onboardingPage"
+  0xdd6034: bl       #0x1bab9ec                                  
+  0xdd6038: add      x16, x27, #0x2b, lsl #12                    
+  0xdd603c: ldr      x16, [x16, #0xf78]                            <<< [pp+0x2bf78] String: "/onboardingPage/otp"
+  0xdd6040: str      x16, [x15]                                  
+  0xdd6044: bl       #0x1ddcecc                                  
+  0xdd6048: add      x1, x27, #0x2b, lsl #12                     
+  0xdd604c: ldr      x1, [x1, #0xf80]                              <<< [pp+0x2bf80] AnonymousClosure: static (0xdd9fb4), of [pzC] ZO
+  0xdd6050: mov      x2, x22                                     
+  0xdd6054: stur     x0, [x29, #-0x10]                           
+  0xdd6058: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd605c: ldur     x1, [x29, #-8]                              
+  0xdd6060: mov      x3, x0                                      
+  0xdd6064: ldur     x5, [x29, #-0x10]                           
+  0xdd6068: add      x2, x27, #0x2b, lsl #12                     
+  0xdd606c: ldr      x2, [x2, #0xf78]                              <<< [pp+0x2bf78] String: "/onboardingPage/otp"
+  0xdd6070: bl       #0x1bab9ec                                  
+  0xdd6074: add      x16, x27, #0x2b, lsl #12                    
+  0xdd6078: ldr      x16, [x16, #0xf88]                            <<< [pp+0x2bf88] String: "/onboardingPage/pin"
+  0xdd607c: str      x16, [x15]                                  
+  0xdd6080: bl       #0x1ddcecc                                  
+  0xdd6084: add      x1, x27, #0x2b, lsl #12                     
+  0xdd6088: ldr      x1, [x1, #0xf90]                              <<< [pp+0x2bf90] AnonymousClosure: static (0xdd9f9c), of [pzC] ZO
+  0xdd608c: mov      x2, x22                                     
+  0xdd6090: stur     x0, [x29, #-0x10]                           
+  0xdd6094: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd6098: ldur     x1, [x29, #-8]                              
+  0xdd609c: mov      x3, x0                                      
+  0xdd60a0: ldur     x5, [x29, #-0x10]                           
+  0xdd60a4: add      x2, x27, #0x2b, lsl #12                     
+  0xdd60a8: ldr      x2, [x2, #0xf88]                              <<< [pp+0x2bf88] String: "/onboardingPage/pin"
+  0xdd60ac: bl       #0x1bab9ec                                  
+  0xdd60b0: add      x16, x27, #0x2b, lsl #12                    
+  0xdd60b4: ldr      x16, [x16, #0xf98]                            <<< [pp+0x2bf98] String: "/onboardingPage/login"
+  0xdd60b8: str      x16, [x15]                                  
+  0xdd60bc: bl       #0x1ddcecc                                  
+  0xdd60c0: add      x1, x27, #0x2b, lsl #12                     
+  0xdd60c4: ldr      x1, [x1, #0xfa0]                              <<< [pp+0x2bfa0] AnonymousClosure: static (0xdd9f84), of [pzC] ZO
+  0xdd60c8: mov      x2, x22                                     
+  0xdd60cc: stur     x0, [x29, #-0x10]                           
+  0xdd60d0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd60d4: ldur     x1, [x29, #-8]                              
+  0xdd60d8: mov      x3, x0                                      
+  0xdd60dc: ldur     x5, [x29, #-0x10]                           
+  0xdd60e0: add      x2, x27, #0x2b, lsl #12                     
+  0xdd60e4: ldr      x2, [x2, #0xf98]                              <<< [pp+0x2bf98] String: "/onboardingPage/login"
+  0xdd60e8: bl       #0x1bab9ec                                  
+  0xdd60ec: add      x16, x27, #0x2b, lsl #12                    
+  0xdd60f0: ldr      x16, [x16, #0xfa8]                            <<< [pp+0x2bfa8] String: "/msisdnSwitchPage"
+  0xdd60f4: str      x16, [x15]                                  
+  0xdd60f8: bl       #0x1ddcecc                                  
+  0xdd60fc: add      x1, x27, #0x2b, lsl #12                     
+  0xdd6100: ldr      x1, [x1, #0xfb0]                              <<< [pp+0x2bfb0] AnonymousClosure: static (0xdd9f6c), of [pzC] ZO
+  0xdd6104: mov      x2, x22                                     
+  0xdd6108: stur     x0, [x29, #-0x10]                           
+  0xdd610c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd6110: ldur     x1, [x29, #-8]                              
+  0xdd6114: mov      x3, x0                                      
+  0xdd6118: ldur     x5, [x29, #-0x10]                           
+  0xdd611c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd6120: ldr      x2, [x2, #0xfa8]                              <<< [pp+0x2bfa8] String: "/msisdnSwitchPage"
+  0xdd6124: bl       #0x1bab9ec                                  
+  0xdd6128: add      x16, x27, #0x2b, lsl #12                    
+  0xdd612c: ldr      x16, [x16, #0xfb8]                            <<< [pp+0x2bfb8] String: "/msisdnSwitchNewNumberPage"
+  0xdd6130: str      x16, [x15]                                  
+  0xdd6134: bl       #0x1ddcecc                                  
+  0xdd6138: add      x1, x27, #0x2b, lsl #12                     
+  0xdd613c: ldr      x1, [x1, #0xfc0]                              <<< [pp+0x2bfc0] AnonymousClosure: static (0xdd9f54), of [pzC] ZO
+  0xdd6140: mov      x2, x22                                     
+  0xdd6144: stur     x0, [x29, #-0x10]                           
+  0xdd6148: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd614c: ldur     x1, [x29, #-8]                              
+  0xdd6150: mov      x3, x0                                      
+  0xdd6154: ldur     x5, [x29, #-0x10]                           
+  0xdd6158: add      x2, x27, #0x2b, lsl #12                     
+  0xdd615c: ldr      x2, [x2, #0xfb8]                              <<< [pp+0x2bfb8] String: "/msisdnSwitchNewNumberPage"
+  0xdd6160: bl       #0x1bab9ec                                  
+  0xdd6164: add      x16, x27, #0x2b, lsl #12                    
+  0xdd6168: ldr      x16, [x16, #0xfc8]                            <<< [pp+0x2bfc8] String: "/onboardingPage/user_info"
+  0xdd616c: str      x16, [x15]                                  
+  0xdd6170: bl       #0x1ddcecc                                  
+  0xdd6174: add      x1, x27, #0x2b, lsl #12                     
+  0xdd6178: ldr      x1, [x1, #0xfd0]                              <<< [pp+0x2bfd0] AnonymousClosure: static (0xdd9f3c), of [pzC] ZO
+  0xdd617c: mov      x2, x22                                     
+  0xdd6180: stur     x0, [x29, #-0x10]                           
+  0xdd6184: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd6188: ldur     x1, [x29, #-8]                              
+  0xdd618c: mov      x3, x0                                      
+  0xdd6190: ldur     x5, [x29, #-0x10]                           
+  0xdd6194: add      x2, x27, #0x2b, lsl #12                     
+  0xdd6198: ldr      x2, [x2, #0xfc8]                              <<< [pp+0x2bfc8] String: "/onboardingPage/user_info"
+  0xdd619c: bl       #0x1bab9ec                                  
+  0xdd61a0: add      x16, x27, #0x2b, lsl #12                    
+  0xdd61a4: ldr      x16, [x16, #0xfd8]                            <<< [pp+0x2bfd8] String: "/onboardingPage/user_image"
+  0xdd61a8: str      x16, [x15]                                  
+  0xdd61ac: bl       #0x1ddcecc                                  
+  0xdd61b0: add      x1, x27, #0x2b, lsl #12                     
+  0xdd61b4: ldr      x1, [x1, #0xfe0]                              <<< [pp+0x2bfe0] AnonymousClosure: static (0xdd9f24), of [pzC] ZO
+  0xdd61b8: mov      x2, x22                                     
+  0xdd61bc: stur     x0, [x29, #-0x10]                           
+  0xdd61c0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd61c4: ldur     x1, [x29, #-8]                              
+  0xdd61c8: mov      x3, x0                                      
+  0xdd61cc: ldur     x5, [x29, #-0x10]                           
+  0xdd61d0: add      x2, x27, #0x2b, lsl #12                     
+  0xdd61d4: ldr      x2, [x2, #0xfd8]                              <<< [pp+0x2bfd8] String: "/onboardingPage/user_image"
+  0xdd61d8: bl       #0x1bab9ec                                  
+  0xdd61dc: add      x16, x27, #0x2b, lsl #12                    
+  0xdd61e0: ldr      x16, [x16, #0xfe8]                            <<< [pp+0x2bfe8] String: "/webview"
+  0xdd61e4: str      x16, [x15]                                  
+  0xdd61e8: bl       #0x1ddcecc                                  
+  0xdd61ec: add      x1, x27, #0x2b, lsl #12                     
+  0xdd61f0: ldr      x1, [x1, #0xff0]                              <<< [pp+0x2bff0] AnonymousClosure: static (0xdd9f0c), of [pzC] ZO
+  0xdd61f4: mov      x2, x22                                     
+  0xdd61f8: stur     x0, [x29, #-0x10]                           
+  0xdd61fc: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd6200: ldur     x1, [x29, #-8]                              
+  0xdd6204: mov      x3, x0                                      
+  0xdd6208: ldur     x5, [x29, #-0x10]                           
+  0xdd620c: add      x2, x27, #0x2b, lsl #12                     
+  0xdd6210: ldr      x2, [x2, #0xfe8]                              <<< [pp+0x2bfe8] String: "/webview"
+  0xdd6214: bl       #0x1bab9ec                                  
+  0xdd6218: add      x16, x27, #0x2b, lsl #12                    
+  0xdd621c: ldr      x16, [x16, #0xff8]                            <<< [pp+0x2bff8] String: "/referafriend"
+  0xdd6220: str      x16, [x15]                                  
+  0xdd6224: bl       #0x1ddcecc                                  
+  0xdd6228: add      x1, x27, #0x2c, lsl #12                     
+  0xdd622c: ldr      x1, [x1]                                      <<< [pp+0x2c000] AnonymousClosure: static (0xdd9ef4), of [pzC] ZO
+  0xdd6230: mov      x2, x22                                     
+  0xdd6234: stur     x0, [x29, #-0x10]                           
+  0xdd6238: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd623c: ldur     x1, [x29, #-8]                              
+  0xdd6240: mov      x3, x0                                      
+  0xdd6244: ldur     x5, [x29, #-0x10]                           
+  0xdd6248: add      x2, x27, #0x2b, lsl #12                     
+  0xdd624c: ldr      x2, [x2, #0xff8]                              <<< [pp+0x2bff8] String: "/referafriend"
+  0xdd6250: bl       #0x1bab9ec                                  
+  0xdd6254: add      x16, x27, #0x2c, lsl #12                    
+  0xdd6258: ldr      x16, [x16, #8]                                <<< [pp+0x2c008] String: "/selfRegistration/agreement"
+  0xdd625c: str      x16, [x15]                                  
+  0xdd6260: bl       #0x1ddcecc                                  
+  0xdd6264: add      x1, x27, #0x2c, lsl #12                     
+  0xdd6268: ldr      x1, [x1, #0x10]                               <<< [pp+0x2c010] AnonymousClosure: static (0xdd9edc), of [pzC] ZO
+  0xdd626c: mov      x2, x22                                     
+  0xdd6270: stur     x0, [x29, #-0x10]                           
+  0xdd6274: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd6278: ldur     x1, [x29, #-8]                              
+  0xdd627c: mov      x3, x0                                      
+  0xdd6280: ldur     x5, [x29, #-0x10]                           
+  0xdd6284: add      x2, x27, #0x2c, lsl #12                     
+  0xdd6288: ldr      x2, [x2, #8]                                  <<< [pp+0x2c008] String: "/selfRegistration/agreement"
+  0xdd628c: bl       #0x1bab9ec                                  
+  0xdd6290: add      x16, x27, #0x2c, lsl #12                    
+  0xdd6294: ldr      x16, [x16, #0x18]                             <<< [pp+0x2c018] String: "/settings"
+  0xdd6298: str      x16, [x15]                                  
+  0xdd629c: bl       #0x1ddcecc                                  
+  0xdd62a0: add      x1, x27, #0x2c, lsl #12                     
+  0xdd62a4: ldr      x1, [x1, #0x20]                               <<< [pp+0x2c020] AnonymousClosure: static (0xdd9ec4), of [pzC] ZO
+  0xdd62a8: mov      x2, x22                                     
+  0xdd62ac: stur     x0, [x29, #-0x10]                           
+  0xdd62b0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd62b4: ldur     x1, [x29, #-8]                              
+  0xdd62b8: mov      x3, x0                                      
+  0xdd62bc: ldur     x5, [x29, #-0x10]                           
+  0xdd62c0: add      x2, x27, #0x2c, lsl #12                     
+  0xdd62c4: ldr      x2, [x2, #0x18]                               <<< [pp+0x2c018] String: "/settings"
+  0xdd62c8: bl       #0x1bab9ec                                  
+  0xdd62cc: add      x16, x27, #0x2c, lsl #12                    
+  0xdd62d0: ldr      x16, [x16, #0x28]                             <<< [pp+0x2c028] String: "/settings/change_name"
+  0xdd62d4: str      x16, [x15]                                  
+  0xdd62d8: bl       #0x1ddcecc                                  
+  0xdd62dc: add      x1, x27, #0x2c, lsl #12                     
+  0xdd62e0: ldr      x1, [x1, #0x30]                               <<< [pp+0x2c030] AnonymousClosure: static (0xdd9eac), of [pzC] ZO
+  0xdd62e4: mov      x2, x22                                     
+  0xdd62e8: stur     x0, [x29, #-0x10]                           
+  0xdd62ec: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd62f0: ldur     x1, [x29, #-8]                              
+  0xdd62f4: mov      x3, x0                                      
+  0xdd62f8: ldur     x5, [x29, #-0x10]                           
+  0xdd62fc: add      x2, x27, #0x2c, lsl #12                     
+  0xdd6300: ldr      x2, [x2, #0x28]                               <<< [pp+0x2c028] String: "/settings/change_name"
+  0xdd6304: bl       #0x1bab9ec                                  
+  0xdd6308: add      x16, x27, #0x2c, lsl #12                    
+  0xdd630c: ldr      x16, [x16, #0x38]                             <<< [pp+0x2c038] String: "/settings/change_picture"
+  0xdd6310: str      x16, [x15]                                  
+  0xdd6314: bl       #0x1ddcecc                                  
+  0xdd6318: add      x1, x27, #0x2c, lsl #12                     
+  0xdd631c: ldr      x1, [x1, #0x40]                               <<< [pp+0x2c040] AnonymousClosure: static (0xdd9e94), of [pzC] ZO
+  0xdd6320: mov      x2, x22                                     
+  0xdd6324: stur     x0, [x29, #-0x10]                           
+  0xdd6328: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd632c: ldur     x1, [x29, #-8]                              
+  0xdd6330: mov      x3, x0                                      
+  0xdd6334: ldur     x5, [x29, #-0x10]                           
+  0xdd6338: add      x2, x27, #0x2c, lsl #12                     
+  0xdd633c: ldr      x2, [x2, #0x38]                               <<< [pp+0x2c038] String: "/settings/change_picture"
+  0xdd6340: bl       #0x1bab9ec                                  
+  0xdd6344: add      x16, x27, #0x2c, lsl #12                    
+  0xdd6348: ldr      x16, [x16, #0x48]                             <<< [pp+0x2c048] String: "/mobile_recharge/pin_view"
+  0xdd634c: str      x16, [x15]                                  
+  0xdd6350: bl       #0x1ddcecc                                  
+  0xdd6354: add      x1, x27, #0x2c, lsl #12                     
+  0xdd6358: ldr      x1, [x1, #0x50]                               <<< [pp+0x2c050] AnonymousClosure: static (0xdd9cf8), of [pzC] ZO
+  0xdd635c: mov      x2, x22                                     
+  0xdd6360: stur     x0, [x29, #-0x10]                           
+  0xdd6364: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd6368: ldur     x1, [x29, #-8]                              
+  0xdd636c: mov      x3, x0                                      
+  0xdd6370: ldur     x5, [x29, #-0x10]                           
+  0xdd6374: add      x2, x27, #0x2c, lsl #12                     
+  0xdd6378: ldr      x2, [x2, #0x48]                               <<< [pp+0x2c048] String: "/mobile_recharge/pin_view"
+  0xdd637c: bl       #0x1bab9ec                                  
+  0xdd6380: add      x16, x27, #0x2c, lsl #12                    
+  0xdd6384: ldr      x16, [x16, #0x58]                             <<< [pp+0x2c058] String: "/quiz/tnc-page"
+  0xdd6388: str      x16, [x15]                                  
+  0xdd638c: bl       #0x1ddcecc                                  
+  0xdd6390: add      x1, x27, #0x2c, lsl #12                     
+  0xdd6394: ldr      x1, [x1, #0x60]                               <<< [pp+0x2c060] AnonymousClosure: static (0xdd9ce0), of [pzC] ZO
+  0xdd6398: mov      x2, x22                                     
+  0xdd639c: stur     x0, [x29, #-0x10]                           
+  0xdd63a0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd63a4: ldur     x1, [x29, #-8]                              
+  0xdd63a8: mov      x3, x0                                      
+  0xdd63ac: ldur     x5, [x29, #-0x10]                           
+  0xdd63b0: add      x2, x27, #0x2c, lsl #12                     
+  0xdd63b4: ldr      x2, [x2, #0x58]                               <<< [pp+0x2c058] String: "/quiz/tnc-page"
+  0xdd63b8: bl       #0x1bab9ec                                  
+  0xdd63bc: add      x16, x27, #0x2c, lsl #12                    
+  0xdd63c0: ldr      x16, [x16, #0x68]                             <<< [pp+0x2c068] String: "/quiz/questions"
+  0xdd63c4: str      x16, [x15]                                  
+  0xdd63c8: bl       #0x1ddcecc                                  
+  0xdd63cc: add      x1, x27, #0x2c, lsl #12                     
+  0xdd63d0: ldr      x1, [x1, #0x70]                               <<< [pp+0x2c070] AnonymousClosure: static (0xdd9cc8), of [pzC] ZO
+  0xdd63d4: mov      x2, x22                                     
+  0xdd63d8: stur     x0, [x29, #-0x10]                           
+  0xdd63dc: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xdd63e0: ldur     x1, [x29, #-8]                              
+  0xdd63e4: mov      x3, x0                                      
+  0xdd63e8: ldur     x5, [x29, #-0x10]                           
+  0xdd63ec: add      x2, x27, #0x2c, lsl #12                     
+  0xdd63f0: ldr      x2, [x2, #0x68]                               <<< [pp+0x2c068] String: "/quiz/questions"
+  0xdd63f4: bl       #0x1bab9ec                                  
+  0xdd63f8: add      x16, x27, #0x2c, lsl #12                    
+  0xdd63fc: ldr      x16, [x16, #0x78]                             <<< [pp+0x2c078] String: "/quiz/result"

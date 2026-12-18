@@ -1,0 +1,395 @@
+﻿  0xd00f74: stp      x29, x30, [x15, #-0x10]!                    
+  0xd00f78: mov      x29, x15                                    
+  0xd00f7c: sub      x15, x15, #0x90                             
+  0xd00f80: stur     x2, [x29, #-8]                              
+  0xd00f84: mov      x16, x3                                     
+  0xd00f88: mov      x3, x2                                      
+  0xd00f8c: mov      x2, x16                                     
+  0xd00f90: mov      x0, x5                                      
+  0xd00f94: stur     x2, [x29, #-0x10]                           
+  0xd00f98: stur     x5, [x29, #-0x18]                           
+  0xd00f9c: ldr      x16, [x26, #0x48]                           
+  0xd00fa0: cmp      x15, x16                                    
+  0xd00fa4: b.ls     #0xd0158c                                   
+  0xd00fa8: mov      x1, x0                                      
+  0xd00fac: bl       #0x1ba0eac                                  
+  0xd00fb0: ldur     w1, [x0, #0xb]                              
+  0xd00fb4: add      x1, x1, x28, lsl #32                        
+  0xd00fb8: ldur     w0, [x1, #0x13]                             
+  0xd00fbc: stur     x0, [x29, #-0x80]                           
+  0xd00fc0: cmp      w0, #0x40                                   
+  0xd00fc4: b.ne     #0xd01504                                   
+  0xd00fc8: ldur     x1, [x29, #-0x18]                           
+  0xd00fcc: bl       #0xd03180                                   
+  0xd00fd0: mov      x4, #8                                      
+  0xd00fd4: stur     x0, [x29, #-0x20]                           
+  0xd00fd8: bl       #0x1e2ecb4                                  
+  0xd00fdc: mov      x1, x0                                      
+  0xd00fe0: mov      x3, x0                                      
+  0xd00fe4: ldur     x5, [x29, #-0x20]                           
+  0xd00fe8: mov      x2, #0                                      
+  0xd00fec: stur     x0, [x29, #-0x28]                           
+  0xd00ff0: bl       #0xd02520                                   
+  0xd00ff4: ldur     x0, [x29, #-0x28]                           
+  0xd00ff8: ldur     w1, [x0, #0x17]                             
+  0xd00ffc: and      w2, w1, #0xff                               
+  0xd01000: lsl      w3, w2, #0x18                               
+  0xd01004: lsr      w2, w1, #8                                  
+  0xd01008: and      w4, w2, #0xff                               
+  0xd0100c: lsl      w2, w4, #0x10                               
+  0xd01010: and      w4, w2, #0xffffff                           
+  0xd01014: ubfx     x3, x3, #0, #0x20                           
+  0xd01018: ubfx     x4, x4, #0, #0x20                           
+  0xd0101c: orr      x2, x3, x4                                  
+  0xd01020: lsr      w3, w1, #0x10                               
+  0xd01024: and      w4, w3, #0xff                               
+  0xd01028: lsl      w3, w4, #8                                  
+  0xd0102c: and      w4, w3, #0xffff                             
+  0xd01030: ubfx     x4, x4, #0, #0x20                           
+  0xd01034: orr      x3, x2, x4                                  
+  0xd01038: lsr      w2, w1, #0x18                               
+  0xd0103c: and      w1, w2, #0xff                               
+  0xd01040: ubfx     x1, x1, #0, #0x20                           
+  0xd01044: orr      x2, x3, x1                                  
+  0xd01048: ubfx     x2, x2, #0, #0x20                           
+  0xd0104c: stur     w2, [x0, #0x17]                             
+  0xd01050: ldur     w1, [x0, #0x1b]                             
+  0xd01054: and      w2, w1, #0xff                               
+  0xd01058: lsl      w3, w2, #0x18                               
+  0xd0105c: lsr      w2, w1, #8                                  
+  0xd01060: and      w4, w2, #0xff                               
+  0xd01064: lsl      w2, w4, #0x10                               
+  0xd01068: and      w4, w2, #0xffffff                           
+  0xd0106c: ubfx     x3, x3, #0, #0x20                           
+  0xd01070: ubfx     x4, x4, #0, #0x20                           
+  0xd01074: orr      x2, x3, x4                                  
+  0xd01078: lsr      w3, w1, #0x10                               
+  0xd0107c: and      w4, w3, #0xff                               
+  0xd01080: lsl      w3, w4, #8                                  
+  0xd01084: and      w4, w3, #0xffff                             
+  0xd01088: ubfx     x4, x4, #0, #0x20                           
+  0xd0108c: orr      x3, x2, x4                                  
+  0xd01090: lsr      w2, w1, #0x18                               
+  0xd01094: and      w1, w2, #0xff                               
+  0xd01098: ubfx     x1, x1, #0, #0x20                           
+  0xd0109c: orr      x2, x3, x1                                  
+  0xd010a0: ubfx     x2, x2, #0, #0x20                           
+  0xd010a4: stur     w2, [x0, #0x1b]                             
+  0xd010a8: ldur     w1, [x0, #0x1f]                             
+  0xd010ac: and      w2, w1, #0xff                               
+  0xd010b0: lsl      w3, w2, #0x18                               
+  0xd010b4: lsr      w2, w1, #8                                  
+  0xd010b8: and      w4, w2, #0xff                               
+  0xd010bc: lsl      w2, w4, #0x10                               
+  0xd010c0: and      w4, w2, #0xffffff                           
+  0xd010c4: ubfx     x3, x3, #0, #0x20                           
+  0xd010c8: ubfx     x4, x4, #0, #0x20                           
+  0xd010cc: orr      x2, x3, x4                                  
+  0xd010d0: lsr      w3, w1, #0x10                               
+  0xd010d4: and      w4, w3, #0xff                               
+  0xd010d8: lsl      w3, w4, #8                                  
+  0xd010dc: and      w4, w3, #0xffff                             
+  0xd010e0: ubfx     x4, x4, #0, #0x20                           
+  0xd010e4: orr      x3, x2, x4                                  
+  0xd010e8: lsr      w2, w1, #0x18                               
+  0xd010ec: and      w1, w2, #0xff                               
+  0xd010f0: ubfx     x1, x1, #0, #0x20                           
+  0xd010f4: orr      x2, x3, x1                                  
+  0xd010f8: ubfx     x2, x2, #0, #0x20                           
+  0xd010fc: stur     w2, [x0, #0x1f]                             
+  0xd01100: ldur     w1, [x0, #0x23]                             
+  0xd01104: and      w2, w1, #0xff                               
+  0xd01108: lsl      w3, w2, #0x18                               
+  0xd0110c: lsr      w2, w1, #8                                  
+  0xd01110: and      w4, w2, #0xff                               
+  0xd01114: lsl      w2, w4, #0x10                               
+  0xd01118: and      w4, w2, #0xffffff                           
+  0xd0111c: ubfx     x3, x3, #0, #0x20                           
+  0xd01120: ubfx     x4, x4, #0, #0x20                           
+  0xd01124: orr      x2, x3, x4                                  
+  0xd01128: lsr      w3, w1, #0x10                               
+  0xd0112c: and      w4, w3, #0xff                               
+  0xd01130: lsl      w3, w4, #8                                  
+  0xd01134: and      w4, w3, #0xffff                             
+  0xd01138: ubfx     x4, x4, #0, #0x20                           
+  0xd0113c: orr      x3, x2, x4                                  
+  0xd01140: lsr      w2, w1, #0x18                               
+  0xd01144: and      w1, w2, #0xff                               
+  0xd01148: ubfx     x1, x1, #0, #0x20                           
+  0xd0114c: orr      x2, x3, x1                                  
+  0xd01150: ubfx     x2, x2, #0, #0x20                           
+  0xd01154: stur     w2, [x0, #0x23]                             
+  0xd01158: mov      x1, x0                                      
+  0xd0115c: ldur     x2, [x29, #-0x10]                           
+  0xd01160: bl       #0xd0221c                                   
+  0xd01164: mov      x2, x0                                      
+  0xd01168: stur     x2, [x29, #-0x30]                           
+  0xd0116c: ldur     x0, [x2, #-1]                               
+  0xd01170: ubfx     x0, x0, #0xc, #0x14                         
+  0xd01174: mov      x1, x2                                      
+  0xd01178: sub      x30, x0, #0xdd3                             
+  0xd0117c: ldr      x30, [x21, x30, lsl #3]                     
+  0xd01180: blr      x30                                         
+  0xd01184: mov      x2, x0                                      
+  0xd01188: mov      x1, x22                                     
+  0xd0118c: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xd01190: bl       #0xd02188                                   
+  0xd01194: stur     x0, [x29, #-0x40]                           
+  0xd01198: ldur     w1, [x0, #0x13]                             
+  0xd0119c: mov      x4, x1                                      
+  0xd011a0: stur     x1, [x29, #-0x38]                           
+  0xd011a4: bl       #0x1e2ecb4                                  
+  0xd011a8: mov      x4, x0                                      
+  0xd011ac: ldur     x0, [x29, #-0x38]                           
+  0xd011b0: stur     x4, [x29, #-0x50]                           
+  0xd011b4: sbfx     x5, x0, #1, #0x1f                           
+  0xd011b8: stur     x5, [x29, #-0x48]                           
+  0xd011bc: tbz      x5, #0x3f, #0xd011d4                        
+  0xd011c0: mov      x2, x0                                      
+  0xd011c4: mov      x3, x5                                      
+  0xd011c8: mov      x1, #0                                      
+  0xd011cc: ldr      x4, [x27, #0x360]                             <<< [pp+0x360] List(5) [0, 0x3, 0, 0x3, Null]
+  0xd011d0: bl       #0x8e93e0                                   
+  0xd011d4: ldur     x0, [x29, #-0x48]                           
+  0xd011d8: cbnz     x0, #0xd011e8                               
+  0xd011dc: ldur     x23, [x29, #-0x40]                          
+  0xd011e0: ldur     x20, [x29, #-0x50]                          
+  0xd011e4: b        #0xd012e8                                   
+  0xd011e8: ldur     x1, [x29, #-0x38]                           
+  0xd011ec: cmp      w1, #0x800                                  
+  0xd011f0: b.ge     #0xd01298                                   
+  0xd011f4: ldur     x23, [x29, #-0x40]                          
+  0xd011f8: ldur     x20, [x29, #-0x50]                          
+  0xd011fc: ldur     x0, [x23, #7]                               
+  0xd01200: mov      x3, x1                                      
+  0xd01204: mov      x2, x0                                      
+  0xd01208: add      x1, x20, #0x17                              
+  0xd0120c: cbz      x3, #0xd01294                               
+  0xd01210: cmp      x1, x2                                      
+  0xd01214: b.ls     #0xd01264                                   
+  0xd01218: sxtw     x3, w3                                      
+  0xd0121c: add      x16, x2, x3, lsl #1                         
+  0xd01220: cmp      x1, x16                                     
+  0xd01224: b.hs     #0xd01264                                   
+  0xd01228: mov      x2, x16                                     
+  0xd0122c: add      x1, x1, x3, lsl #1                          
+  0xd01230: tbz      w3, #2, #0xd0123c                           
+  0xd01234: ldr      x16, [x2, #-8]!                             
+  0xd01238: str      x16, [x1, #-8]!                             
+  0xd0123c: tbz      w3, #1, #0xd01248                           
+  0xd01240: ldr      w16, [x2, #-4]!                             
+  0xd01244: str      w16, [x1, #-4]!                             
+  0xd01248: ands     w3, w3, #0xfffffff9                         
+  0xd0124c: b.eq     #0xd01294                                   
+  0xd01250: ldp      x16, x17, [x2, #-0x10]!                     
+  0xd01254: stp      x16, x17, [x1, #-0x10]!                     
+  0xd01258: subs     w3, w3, #8                                  
+  0xd0125c: b.ne     #0xd01250                                   
+  0xd01260: b        #0xd01294                                   
+  0xd01264: tbz      w3, #2, #0xd01270                           
+  0xd01268: ldr      x16, [x2], #8                               
+  0xd0126c: str      x16, [x1], #8                               
+  0xd01270: tbz      w3, #1, #0xd0127c                           
+  0xd01274: ldr      w16, [x2], #4                               
+  0xd01278: str      w16, [x1], #4                               
+  0xd0127c: ands     w3, w3, #0xfffffff9                         
+  0xd01280: b.eq     #0xd01294                                   
+  0xd01284: ldp      x16, x17, [x2], #0x10                       
+  0xd01288: stp      x16, x17, [x1], #0x10                       
+  0xd0128c: subs     w3, w3, #8                                  
+  0xd01290: b.ne     #0xd01284                                   
+  0xd01294: b        #0xd012e8                                   
+  0xd01298: ldur     x23, [x29, #-0x40]                          
+  0xd0129c: ldur     x20, [x29, #-0x50]                          
+  0xd012a0: lsl      x2, x0, #2                                  
+  0xd012a4: ldur     x0, [x20, #7]                               
+  0xd012a8: ldur     x1, [x23, #7]                               
+  0xd012ac: mov      x3, x26                                     
+  0xd012b0: ldr      x9, [x3, #0x880]                            
+  0xd012b4: mov      x17, x29                                    
+  0xd012b8: str      x29, [x15, #-8]!                            
+  0xd012bc: mov      x29, x15                                    
+  0xd012c0: and      x15, x15, #0xfffffffffffffff0               
+  0xd012c4: mov      x19, sp                                     
+  0xd012c8: mov      sp, x15                                     
+  0xd012cc: str      x9, [x26, #0x6b0]                           
+  0xd012d0: blr      x9                                          
+  0xd012d4: mov      x16, #8                                     
+  0xd012d8: str      x16, [x26, #0x6b0]                          
+  0xd012dc: mov      sp, x19                                     
+  0xd012e0: mov      x15, x29                                    
+  0xd012e4: ldr      x29, [x15], #8                              
+  0xd012e8: ldur     x3, [x29, #-8]                              
+  0xd012ec: ldur     x0, [x29, #-0x30]                           
+  0xd012f0: mov      x1, x0                                      
+  0xd012f4: mov      x2, #1                                      
+  0xd012f8: bl       #0xd020bc                                   
+  0xd012fc: ldur     x0, [x29, #-8]                              
+  0xd01300: ldur     w1, [x0, #0x13]                             
+  0xd01304: stur     x1, [x29, #-0x38]                           
+  0xd01308: sbfx     x2, x1, #1, #0x1f                           
+  0xd0130c: stur     x2, [x29, #-0x58]                           
+  0xd01310: add      x3, x2, #0xf                                
+  0xd01314: mov      x4, #0x10                                   
+  0xd01318: sdiv     x5, x3, x4                                  
+  0xd0131c: add      x3, x5, #1                                  
+  0xd01320: lsl      x5, x3, #2                                  
+  0xd01324: stur     x5, [x29, #-0x48]                           
+  0xd01328: lsl      x4, x5, #1                                  
+  0xd0132c: bl       #0x1e2ecb4                                  
+  0xd01330: mov      x4, x0                                      
+  0xd01334: ldur     x0, [x29, #-0x30]                           
+  0xd01338: stur     x4, [x29, #-0x78]                           
+  0xd0133c: ldur     w1, [x0, #0x13]                             
+  0xd01340: sbfx     x6, x1, #1, #0x1f                           
+  0xd01344: stur     x6, [x29, #-0x70]                           
+  0xd01348: sub      x7, x6, #1                                  
+  0xd0134c: stur     x7, [x29, #-0x68]                           
+  0xd01350: mov      x9, #0                                      
+  0xd01354: ldur     x8, [x29, #-0x48]                           
+  0xd01358: stur     x9, [x29, #-0x60]                           
+  0xd0135c: ldr      x16, [x26, #0x48]                           
+  0xd01360: cmp      x15, x16                                    
+  0xd01364: b.ls     #0xd01594                                   
+  0xd01368: cmp      x9, x8                                      
+  0xd0136c: b.ge     #0xd01410                                   
+  0xd01370: mov      x1, x4                                      
+  0xd01374: mov      x2, x9                                      
+  0xd01378: ldur     x3, [x29, #-0x40]                           
+  0xd0137c: ldur     x5, [x29, #-0x20]                           
+  0xd01380: bl       #0xd02520                                   
+  0xd01384: ldur     x4, [x29, #-0x68]                           
+  0xd01388: ldur     x2, [x29, #-0x30]                           
+  0xd0138c: mov      x5, #1                                      
+  0xd01390: mov      x3, #0x100                                  
+  0xd01394: ldr      x16, [x26, #0x48]                           
+  0xd01398: cmp      x15, x16                                    
+  0xd0139c: b.ls     #0xd0159c                                   
+  0xd013a0: cbz      x5, #0xd013f4                               
+  0xd013a4: tbnz     x4, #0x3f, #0xd013f4                        
+  0xd013a8: ldur     x0, [x29, #-0x70]                           
+  0xd013ac: mov      x1, x4                                      
+  0xd013b0: cmp      x1, x0                                      
+  0xd013b4: b.hs     #0xd015a4                                   
+  0xd013b8: ldur     x0, [x2, #7]                                
+  0xd013bc: ldrb     w1, [x0, x4]                                
+  0xd013c0: add      x0, x1, x5                                  
+  0xd013c4: mov      x1, x0                                      
+  0xd013c8: ubfx     x1, x1, #0, #0x20                           
+  0xd013cc: and      w5, w1, #0xff                               
+  0xd013d0: ldurb    w16, [x2, #-1]                              
+  0xd013d4: tbnz     w16, #6, #0xd015a8                          
+  0xd013d8: ubfx     x5, x5, #0, #0x20                           
+  0xd013dc: ldur     x1, [x2, #7]                                
+  0xd013e0: strb     w5, [x1, x4]                                
+  0xd013e4: sdiv     x5, x0, x3                                  
+  0xd013e8: sub      x0, x4, #1                                  
+  0xd013ec: mov      x4, x0                                      
+  0xd013f0: b        #0xd01394                                   
+  0xd013f4: ldur     x0, [x29, #-0x60]                           
+  0xd013f8: add      x9, x0, #4                                  
+  0xd013fc: mov      x0, x2                                      
+  0xd01400: ldur     x7, [x29, #-0x68]                           
+  0xd01404: ldur     x4, [x29, #-0x78]                           
+  0xd01408: ldur     x6, [x29, #-0x70]                           
+  0xd0140c: b        #0xd01354                                   
+  0xd01410: mov      x0, x4                                      
+  0xd01414: bl       #0x1bb7f24                                  
+  0xd01418: mov      x1, x0                                      
+  0xd0141c: ldur     x0, [x29, #-0x78]                           
+  0xd01420: stur     w0, [x1, #7]                                
+  0xd01424: ldur     x16, [x29, #-0x38]                          
+  0xd01428: stp      x16, xzr, [x15]                             
+  0xd0142c: ldr      x4, [x27, #0x32a0]                            <<< [pp+0x32a0] List(5) [0, 0x3, 0x2, 0x3, Null]
+  0xd01430: bl       #0x1b293a0                                  
+  0xd01434: mov      x4, x0                                      
+  0xd01438: stur     x4, [x29, #-0x30]                           
+  0xd0143c: ldur     w0, [x4, #0x13]                             
+  0xd01440: sbfx     x2, x0, #1, #0x1f                           
+  0xd01444: ldur     w3, [x4, #0x17]                             
+  0xd01448: add      x3, x3, x28, lsl #32                        
+  0xd0144c: ldur     w0, [x4, #0x1b]                             
+  0xd01450: sbfx     x5, x0, #1, #0x1f                           
+  0xd01454: ldur     x6, [x29, #-8]                              
+  0xd01458: ldur     x7, [x29, #-0x58]                           
+  0xd0145c: mov      x8, #0                                      
+  0xd01460: ldr      x16, [x26, #0x48]                           
+  0xd01464: cmp      x15, x16                                    
+  0xd01468: b.ls     #0xd015d4                                   
+  0xd0146c: cmp      x8, x7                                      
+  0xd01470: b.ge     #0xd014b0                                   
+  0xd01474: mov      x0, x2                                      
+  0xd01478: mov      x1, x8                                      
+  0xd0147c: cmp      x1, x0                                      
+  0xd01480: b.hs     #0xd015dc                                   
+  0xd01484: ldur     x0, [x4, #7]                                
+  0xd01488: ldrb     w1, [x0, x8]                                
+  0xd0148c: add      x16, x6, x8                                 
+  0xd01490: ldrb     w0, [x16, #0x17]                            
+  0xd01494: eor      x9, x1, x0                                  
+  0xd01498: add      x0, x5, x8                                  
+  0xd0149c: ldur     x1, [x3, #7]                                
+  0xd014a0: strb     w9, [x1, x0]                                
+  0xd014a4: add      x0, x8, #1                                  
+  0xd014a8: mov      x8, x0                                      
+  0xd014ac: b        #0xd01460                                   
+  0xd014b0: ldur     x0, [x29, #-0x10]                           
+  0xd014b4: mov      x2, x4                                      
+  0xd014b8: ldur     x3, [x29, #-0x20]                           
+  0xd014bc: ldur     x5, [x29, #-0x28]                           
+  0xd014c0: ldur     x6, [x29, #-0x50]                           
+  0xd014c4: add      x1, x27, #0x2a, lsl #12                     
+  0xd014c8: ldr      x1, [x1, #0x240]                              <<< [pp+0x2a240] Obj!jIc@12c86f1 : {
+  0xd014cc: bl       #0xd015e0                                   
+  0xd014d0: stur     x0, [x29, #-8]                              
+  0xd014d4: bl       #0x1c644ec                                  
+  0xd014d8: mov      x1, x0                                      
+  0xd014dc: ldur     x0, [x29, #-0x30]                           
+  0xd014e0: stur     w0, [x1, #7]                                
+  0xd014e4: ldur     x0, [x29, #-0x10]                           
+  0xd014e8: stur     w0, [x1, #0xf]                              
+  0xd014ec: ldur     x0, [x29, #-8]                              
+  0xd014f0: stur     w0, [x1, #0xb]                              
+  0xd014f4: mov      x0, x1                                      
+  0xd014f8: mov      x15, x29                                    
+  0xd014fc: ldp      x29, x30, [x15], #0x10                      
+  0xd01500: ret                                                  
+  0xd01504: ldur     x3, [x29, #-0x18]                           
+  0xd01508: mov      x1, x22                                     
+  0xd0150c: mov      x2, #0xa                                    
+  0xd01510: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd01514: add      x16, x27, #0x2a, lsl #12                    
+  0xd01518: ldr      x16, [x16, #0x248]                            <<< [pp+0x2a248] String: "Expected "
+  0xd0151c: stur     w16, [x0, #0xf]                             
+  0xd01520: mov      x16, #0x40                                  
+  0xd01524: stur     w16, [x0, #0x13]                            
+  0xd01528: add      x16, x27, #0x2a, lsl #12                    
+  0xd0152c: ldr      x16, [x16, #0x250]                            <<< [pp+0x2a250] String: " bytes, got "
+  0xd01530: stur     w16, [x0, #0x17]                            
+  0xd01534: ldur     x1, [x29, #-0x80]                           
+  0xd01538: stur     w1, [x0, #0x1b]                             
+  0xd0153c: add      x16, x27, #0x2a, lsl #12                    
+  0xd01540: ldr      x16, [x16, #0x258]                            <<< [pp+0x2a258] String: " bytes"
+  0xd01544: stur     w16, [x0, #0x1f]                            
+  0xd01548: str      x0, [x15]                                   
+  0xd0154c: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0xd01550: stur     x0, [x29, #-8]                              
+  0xd01554: bl       #0x1bb7d88                                    ; AllocateArgumentErrorStub -> ArgumentError (size=0x1c)
+  0xd01558: mov      x1, x0                                      
+  0xd0155c: add      x0, x27, #0x2a, lsl #12                     
+  0xd01560: ldr      x0, [x0, #0x260]                              <<< [pp+0x2a260] String: "secretKeyData"
+  0xd01564: stur     w0, [x1, #0x13]                             
+  0xd01568: ldur     x0, [x29, #-8]                              
+  0xd0156c: stur     w0, [x1, #0x17]                             
+  0xd01570: ldur     x0, [x29, #-0x18]                           
+  0xd01574: stur     w0, [x1, #0xf]                              
+  0xd01578: add      x0, x22, #0x20                              
+  0xd0157c: stur     w0, [x1, #0xb]                              
+  0xd01580: mov      x0, x1                                      
+  0xd01584: bl       #0x1e2d60c                                    ; ThrowStub
+  0xd01588: brk      #0                                          
+  0xd0158c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd01590: b        #0xd00fa8                                   
+  0xd01594: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd01598: b        #0xd01368                                   
+  0xd0159c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub

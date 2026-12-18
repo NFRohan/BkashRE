@@ -1,0 +1,31 @@
+﻿classes.dex | Lm1/a;->onAttachedToEngine(LR4/a$b;)V
+       flutter_jailbreak_detection v2, "flutter_jailbreak_detection"
+classes.dex | Lm1/a;->onMethodCall(LW4/j; LW4/k$d;)V
+       jailbroken v1, "jailbroken"
+       developerMode v0, "developerMode"
+classes2.dex | LO1/s;->onAttachedToEngine(LR4/a$b;)V
+       plugin_hardware v2, "com.bkash.plugin_hardware/plugin_hardware"
+classes2.dex | LO1/s;->onMethodCall(LW4/j; LW4/k$d;)V
+       getSimSerial v2, "getSimSerial"
+       getInstallIntegrityInfo v2, "getInstallIntegrityInfo"
+       isEmulator v2, "isEmulator"
+       getUntrustedAccessibilityServicePackages v2, "getUntrustedAccessibilityServicePackages"
+       isVPNConnected v2, "isVPNConnected"
+       getCustomFingerPrintInfo v2, "getCustomFingerPrintInfo"
+classes2.dex | LP1/i;->e(LP1/n; Lb6/a;)V
+       emitSimInformation v3, "dev.flutter.pigeon.PlatformListenerApi.emitSimInformation"
+classes2.dex | Lio/flutter/plugins/GeneratedPluginRegistrant;->registerWith(Lio/flutter/embedding/engine/a;)V
+       flutter_jailbreak_detection v2, "Error registering plugin flutter_jailbreak_detection, appmire.be.flutterjailbreakdetection.FlutterJailbreakDetectionPlugin"
+       plugin_hardware v2, "Error registering plugin plugin_hardware, com.bkash.plugin_hardware.PluginHardwarePlugin"
+classes3.dex | Lcom/google/firebase/crashlytics/internal/model/AutoCrashlyticsReportEncoder$CrashlyticsReportSessionOperatingSystemEncoder;-><clinit>()V
+       jailbroken v0, "jailbroken"
+classes3.dex | Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_OperatingSystem$Builder;->build()Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$OperatingSystem;
+       jailbroken v1, " jailbroken"
+classes3.dex | Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_OperatingSystem;->toString()Ljava/lang/String;
+       jailbroken v1, ", jailbroken="
+classes3.dex | Lcom/google/firebase/crashlytics/internal/model/AutoValue_StaticSessionData_DeviceData;->toString()Ljava/lang/String;
+       isEmulator v1, ", isEmulator="
+classes3.dex | Lcom/google/firebase/crashlytics/internal/model/serialization/CrashlyticsReportJsonTransform;->parseOs(Landroid/util/JsonReader;)Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session
+       jailbroken v3, "jailbroken"
+classes3.dex | Lcom/play_integrity/android/d;->c(LW4/c; Lcom/play_integrity/android/b$b;)V
+       requestPlayIntegrityToken v1, "dev.flutter.pigeon.HostInitiatedApi.requestPlayIntegrityToken"

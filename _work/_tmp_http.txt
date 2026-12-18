@@ -1,0 +1,448 @@
+﻿  0xd82c00: ldr      x16, [x26, #0x48]                         
+  0xd82c04: cmp      x15, x16                                  
+  0xd82c08: b.ls     #0xd82c88                                 
+  0xd82c0c: ldr      x0, [x26, #0x78]                          
+  0xd82c10: ldr      x0, [x0, #0x4950]                         
+  0xd82c14: ldr      x16, [x27, #0x40]                          ; [pp+0x40] Sentinel
+  0xd82c18: cmp      w0, w16                                   
+  0xd82c1c: b.ne     #0xd82c2c                                 
+  0xd82c20: add      x2, x27, #0x32, lsl #12                   
+  0xd82c24: ldr      x2, [x2, #0xe38]                            <<< ; [pp+0x32e38] Field <Jre._dvv@6474373472>: static late final (offset: 0x24a8)
+  0xd82c28: bl       #0x1e2d4cc                                
+  0xd82c2c: mov      x1, x0                                    
+  0xd82c30: ldur     x0, [x29, #-8]                            
+  0xd82c34: ldur     w2, [x0, #0x27]                           
+  0xd82c38: add      x2, x2, x28, lsl #32                      
+  0xd82c3c: ldur     x0, [x1, #-1]                             
+  0xd82c40: ubfx     x0, x0, #0xc, #0x14                       
+  0xd82c44: ldr      x4, [x27, #0xc8]                           ; [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xd82c48: mov      x30, x0                                   
+  0xd82c4c: ldr      x30, [x21, x30, lsl #3]                   
+  0xd82c50: blr      x30                                       
+  0xd82c54: mov      x3, x0                                    
+  0xd82c58: mov      x2, x22                                   
+  0xd82c5c: mov      x1, x22                                   
+  0xd82c60: stur     x3, [x29, #-8]                            
+  0xd82c64: add      x8, x27, #0x1f, lsl #12                   
+  0xd82c68: ldr      x8, [x8, #0x6a0]                          
+  0xd82c6c: add      x3, x27, #0x32, lsl #12                   
+  0xd82c70: ldr      x3, [x3, #0xe40]                           ; [pp+0x32e40] Null
+  0xd82c74: bl       #0x1bd9770                                
+  0xd82c78: ldur     x0, [x29, #-8]                            
+  0xd82c7c: mov      x15, x29                                  
+  0xd82c80: ldp      x29, x30, [x15], #0x10                    
+  0xd82c84: ret                                                
+  0xd82c88: bl       #0x1e2f48c                                
+  0xd82c8c: b        #0xd82c0c                                 
+  0xd82c90: stp      x29, x30, [x15, #-0x10]!                  
+  0xd82c94: mov      x29, x15                                  
+  0xd82c98: sub      x15, x15, #0x18                           
+  0xd82c9c: ldr      x16, [x26, #0x48]                         
+  0xd82ca0: cmp      x15, x16                                  
+  0xd82ca4: b.ls     #0xd82cd4                                 
+  0xd82ca8: ldr      x16, [x27, #0x31f0]                         <<< ; [pp+0x31f0] TypeArguments: <Object?>
+  0xd82cac: ldr      x30, [x27, #0x30d8]                        ; [pp+0x30d8] Obj!mg@12d1c61 : {
+  0xd82cb0: stp      x30, x16, [x15, #8]                       
+  0xd82cb4: add      x16, x27, #0x2f, lsl #12                  
+  0xd82cb8: ldr      x16, [x16, #0x5a8]                         ; [pp+0x2f5a8] Obj!Kf@12d1c81 : {
+  0xd82cbc: str      x16, [x15]                                
+  0xd82cc0: ldr      x4, [x27, #0x48]                           ; [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0xd82cc4: bl       #0xd82cdc                                 
+  0xd82cc8: mov      x15, x29                                  
+  0xd82ccc: ldp      x29, x30, [x15], #0x10                    
+  0xd82cd0: ret                                                
+  0xd82cd4: bl       #0x1e2f48c                                
+  0xd82cd8: b        #0xd82ca8                                 
+  0xd82cdc: stp      x29, x30, [x15, #-0x10]!                  
+  0xd82ce0: mov      x29, x15                                  
+  0xd82ce4: sub      x15, x15, #0x18                           
+  0xd82ce8: ldur     w0, [x4, #0xf]                            
+  0xd82cec: cbnz     w0, #0xd82cf8                             
+  0xd82cf0: mov      x4, x22                                   
+  0xd82cf4: b        #0xd82d08                                 
+  0xd82cf8: ldur     w0, [x4, #0x17]                           
+  0xd82cfc: add      x1, x29, w0, sxtw #2                      
+  0xd82d00: ldr      x1, [x1, #0x10]                           
+  0xd82d04: mov      x4, x1                                    
+  0xd82d08: ldr      x3, [x29, #0x18]                          
+  0xd82d0c: mov      x1, x4                                    
+  0xd82d10: stur     x4, [x29, #-8]                            
+  0xd82d14: add      x0, x27, #0x2f, lsl #12                   
+  0xd82d18: ldr      x0, [x0, #0x5a8]                           ; [pp+0x2f5a8] Obj!Kf@12d1c81 : {
+  0xd82d1c: mov      x2, x22                                   
+  0xd82d20: add      x8, x27, #0x2f, lsl #12                   
+  0xd82d24: ldr      x8, [x8, #0x5b0]                            <<< ; [pp+0x2f5b0] Type: bf<String, Y0>
+  0xd82d28: ldur     x9, [x8, #7]                              
+  0xd82d2c: add      x3, x27, #0x2f, lsl #12                   
+  0xd82d30: ldr      x3, [x3, #0x5b8]                           ; [pp+0x2f5b8] Null
+  0xd82d34: blr      x9                                        
+  0xd82d38: ldr      x0, [x29, #0x18]                          
+  0xd82d3c: ldur     w2, [x0, #0xb]                            
+  0xd82d40: add      x2, x2, x28, lsl #32                      
+  0xd82d44: stur     x2, [x29, #-0x10]                         
+  0xd82d48: add      x1, x27, #0x2f, lsl #12                   
+  0xd82d4c: ldr      x1, [x1, #0x5c8]                            <<< ; [pp+0x2f5c8] TypeArguments: <List<int>, Object?>
+  0xd82d50: bl       #0x1c889d0                                
+  0xd82d54: mov      x3, x0                                    
+  0xd82d58: ldur     x0, [x29, #-0x10]                         
+  0xd82d5c: stur     x3, [x29, #-0x18]                         
+  0xd82d60: stur     w0, [x3, #0xf]                            
+  0xd82d64: mov      x0, x3                                    
+  0xd82d68: ldur     x1, [x29, #-8]                            
+  0xd82d6c: mov      x2, x22                                   
+  0xd82d70: add      x8, x27, #0x2f, lsl #12                   
+  0xd82d74: ldr      x8, [x8, #0x5d0]                            <<< ; [pp+0x2f5d0] Type: bf<List<int>, Y0>
+  0xd82d78: ldur     x9, [x8, #7]                              
+  0xd82d7c: add      x3, x27, #0x2f, lsl #12                   
+  0xd82d80: ldr      x3, [x3, #0x5d8]                           ; [pp+0x2f5d8] Null
+  0xd82d84: blr      x9                                        
+  0xd82d88: ldur     x0, [x29, #-0x18]                         
+  0xd82d8c: mov      x15, x29                                  
+  0xd82d90: ldp      x29, x30, [x15], #0x10                    
+  0xd82d94: ret                                                
+  0xd82d98: stp      x29, x30, [x15, #-0x10]!                  
+  0xd82d9c: mov      x29, x15                                  
+  0xd82da0: ldr      x16, [x26, #0x48]                         
+  0xd82da4: cmp      x15, x16                                  
+  0xd82da8: b.ls     #0xd82dc0                                 
+  0xd82dac: ldr      x1, [x29, #0x10]                          
+  0xd82db0: bl       #0xd82bf0                                 
+  0xd82db4: mov      x15, x29                                  
+  0xd82db8: ldp      x29, x30, [x15], #0x10                    
+  0xd82dbc: ret                                                
+  0xd82dc0: bl       #0x1e2f48c                                
+  0xd82dc4: b        #0xd82dac                                 
+  0xd82dc8: stp      x29, x30, [x15, #-0x10]!                  
+  0xd82dcc: mov      x29, x15                                  
+  0xd82dd0: sub      x15, x15, #0x40                           
+  0xd82dd4: mov      x0, x1                                    
+  0xd82dd8: stur     x1, [x29, #-8]                            
+  0xd82ddc: mov      x1, x2                                    
+  0xd82de0: stur     x2, [x29, #-0x10]                         
+  0xd82de4: ldr      x16, [x26, #0x48]                         
+  0xd82de8: cmp      x15, x16                                  
+  0xd82dec: b.ls     #0xd83098                                 
+  0xd82df0: mov      x1, #2                                    
+  0xd82df4: bl       #0x1e2e2f4                                
+  0xd82df8: mov      x3, x0                                    
+  0xd82dfc: ldur     x0, [x29, #-0x10]                         
+  0xd82e00: stur     x3, [x29, #-0x18]                         
+  0xd82e04: stur     w0, [x3, #0xf]                            
+  0xd82e08: add      x1, x27, #0x32, lsl #12                   
+  0xd82e0c: ldr      x1, [x1, #0xe50]                            <<< ; [pp+0x32e50] AnonymousClosure: (0xd84648), of [iPE] Rre
+  0xd82e10: add      x2, x27, #0x32, lsl #12                   
+  0xd82e14: ldr      x2, [x2, #0xe58]                           ; [pp+0x32e58] Obj!Rre@12a6251 : {
+  0xd82e18: bl       #0x1e2e6b8                                
+  0xd82e1c: ldur     x2, [x29, #-0x18]                         
+  0xd82e20: stur     w0, [x2, #0x13]                           
+  0xd82e24: add      x1, x27, #0x32, lsl #12                   
+  0xd82e28: ldr      x1, [x1, #0xe60]                            <<< ; [pp+0x32e60] AnonymousClosure: (0x1c88ca8), of [fPE] Jre
+  0xd82e2c: bl       #0x1e2e6b8                                
+  0xd82e30: mov      x1, x0                                    
+  0xd82e34: add      x0, x27, #0x32, lsl #12                   
+  0xd82e38: ldr      x0, [x0, #0xe68]                            <<< ; [pp+0x32e68] TypeArguments: <Map<String, dynamic>, Cre>
+  0xd82e3c: stur     w0, [x1, #0xb]                            
+  0xd82e40: ldur     x16, [x29, #-0x10]                        
+  0xd82e44: stp      x16, x1, [x15]                            
+  0xd82e48: mov      x0, x1                                    
+  0xd82e4c: ldr      x4, [x27, #0x148]                          ; [pp+0x148] List(5) [0, 0x2, 0x2, 0x2, Null]
+  0xd82e50: ldur     x2, [x0, #0x1f]                           
+  0xd82e54: blr      x2                                        
+  0xd82e58: ldur     x1, [x29, #-0x10]                         
+  0xd82e5c: stur     x0, [x29, #-0x18]                         
+  0xd82e60: bl       #0x1c88c0c                                
+  0xd82e64: stur     x0, [x29, #-0x20]                         
+  0xd82e68: add      x16, x27, #0xa, lsl #12                   
+  0xd82e6c: ldr      x16, [x16, #0xe88]                          <<< ; [pp+0xae88] TypeArguments: <String, String>
+  0xd82e70: ldr      x30, [x26, #0xa0]                         
+  0xd82e74: stp      x30, x16, [x15]                           
+  0xd82e78: bl       #0x8ed5fc                                 
+  0xd82e7c: stur     x0, [x29, #-0x28]                         
+  0xd82e80: add      x16, x27, #0x32, lsl #12                  
+  0xd82e84: ldr      x16, [x16, #0xe70]                          <<< ; [pp+0x32e70] String: "Content-type"
+  0xd82e88: str      x16, [x15]                                
+  0xd82e8c: bl       #0x1ddcecc                                
+  0xd82e90: ldur     x1, [x29, #-0x28]                         
+  0xd82e94: mov      x5, x0                                    
+  0xd82e98: add      x2, x27, #0x32, lsl #12                   
+  0xd82e9c: ldr      x2, [x2, #0xe70]                            <<< ; [pp+0x32e70] String: "Content-type"
+  0xd82ea0: add      x3, x27, #0xe, lsl #12                    
+  0xd82ea4: ldr      x3, [x3, #0x3f8]                            <<< ; [pp+0xe3f8] String: "application/json"
+  0xd82ea8: bl       #0x1bab9ec                                
+  0xd82eac: add      x16, x27, #0x13, lsl #12                  
+  0xd82eb0: ldr      x16, [x16, #0xac0]                          <<< ; [pp+0x13ac0] String: "Accept"
+  0xd82eb4: str      x16, [x15]                                
+  0xd82eb8: bl       #0x1ddcecc                                
+  0xd82ebc: ldur     x1, [x29, #-0x28]                         
+  0xd82ec0: mov      x5, x0                                    
+  0xd82ec4: add      x2, x27, #0x13, lsl #12                   
+  0xd82ec8: ldr      x2, [x2, #0xac0]                            <<< ; [pp+0x13ac0] String: "Accept"
+  0xd82ecc: add      x3, x27, #0x32, lsl #12                   
+  0xd82ed0: ldr      x3, [x3, #0xe78]                            <<< ; [pp+0x32e78] String: "*/*"
+  0xd82ed4: bl       #0x1bab9ec                                
+  0xd82ed8: ldur     x0, [x29, #-8]                            
+  0xd82edc: ldur     w2, [x0, #0xb]                            
+  0xd82ee0: add      x2, x2, x28, lsl #32                      
+  0xd82ee4: ldur     x1, [x29, #-0x28]                         
+  0xd82ee8: bl       #0x1ba9144                                
+  0xd82eec: ldur     x1, [x29, #-0x28]                         
+  0xd82ef0: ldur     x2, [x29, #-0x20]                         
+  0xd82ef4: bl       #0x1ba9144                                
+  0xd82ef8: ldur     x1, [x29, #-0x18]                         
+  0xd82efc: ldr      x4, [x27, #0xf0]                           ; [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0xd82f00: bl       #0xd83d34                                 
+  0xd82f04: stur     x0, [x29, #-0x20]                         
+  0xd82f08: mov      x1, #2                                    
+  0xd82f0c: bl       #0x1e2e2f4                                
+  0xd82f10: mov      x3, x0                                    
+  0xd82f14: ldur     x0, [x29, #-0x10]                         
+  0xd82f18: stur     x3, [x29, #-0x30]                         
+  0xd82f1c: stur     w0, [x3, #0xf]                            
+  0xd82f20: add      x1, x27, #0x32, lsl #12                   
+  0xd82f24: ldr      x1, [x1, #0xe80]                            <<< ; [pp+0x32e80] AnonymousClosure: (0xd84584), of [fPE] Jre
+  0xd82f28: mov      x2, x22                                   
+  0xd82f2c: bl       #0x1e2e6b8                                
+  0xd82f30: ldur     x2, [x29, #-0x30]                         
+  0xd82f34: stur     w0, [x2, #0x13]                           
+  0xd82f38: add      x1, x27, #0x32, lsl #12                   
+  0xd82f3c: ldr      x1, [x1, #0xe60]                            <<< ; [pp+0x32e60] AnonymousClosure: (0x1c88ca8), of [fPE] Jre
+  0xd82f40: bl       #0x1e2e6b8                                
+  0xd82f44: mov      x1, x0                                    
+  0xd82f48: add      x0, x27, #0x32, lsl #12                   
+  0xd82f4c: ldr      x0, [x0, #0xe88]                            <<< ; [pp+0x32e88] TypeArguments: <String, Map>
+  0xd82f50: stur     w0, [x1, #0xb]                            
+  0xd82f54: ldur     x16, [x29, #-0x18]                        
+  0xd82f58: stp      x16, x1, [x15]                            
+  0xd82f5c: mov      x0, x1                                    
+  0xd82f60: ldr      x4, [x27, #0x148]                          ; [pp+0x148] List(5) [0, 0x2, 0x2, 0x2, Null]
+  0xd82f64: ldur     x2, [x0, #0x1f]                           
+  0xd82f68: blr      x2                                        
+  0xd82f6c: ldur     x2, [x29, #-0x20]                         
+  0xd82f70: stur     x0, [x29, #-0x18]                         
+  0xd82f74: ldur     w1, [x2, #0x13]                           
+  0xd82f78: sbfx     x3, x1, #1, #0x1f                         
+  0xd82f7c: asr      x1, x3, #1                                
+  0xd82f80: ldur     w3, [x2, #0x17]                           
+  0xd82f84: sbfx     x4, x3, #1, #0x1f                         
+  0xd82f88: sub      x3, x1, x4                                
+  0xd82f8c: cbz      x3, #0xd83000                             
+  0xd82f90: ldur     x1, [x29, #-8]                            
+  0xd82f94: ldur     w3, [x1, #7]                              
+  0xd82f98: add      x3, x3, x28, lsl #32                      
+  0xd82f9c: stur     x3, [x29, #-0x10]                         
+  0xd82fa0: bl       #0x1c88c00                                
+  0xd82fa4: mov      x1, x0                                    
+  0xd82fa8: ldur     x2, [x29, #-0x10]                         
+  0xd82fac: stur     x0, [x29, #-0x10]                         
+  0xd82fb0: bl       #0xd83c84                                 
+  0xd82fb4: ldur     x1, [x29, #-0x10]                         
+  0xd82fb8: ldur     x2, [x29, #-0x18]                         
+  0xd82fbc: bl       #0xd83c18                                 
+  0xd82fc0: ldur     x1, [x29, #-0x10]                         
+  0xd82fc4: ldur     x2, [x29, #-0x20]                         
+  0xd82fc8: bl       #0xd839c8                                 
+  0xd82fcc: ldur     x3, [x29, #-0x10]                         
+  0xd82fd0: ldur     w1, [x3, #0x1f]                           
+  0xd82fd4: add      x1, x1, x28, lsl #32                      
+  0xd82fd8: ldur     x0, [x1, #-1]                             
+  0xd82fdc: ubfx     x0, x0, #0xc, #0x14                       
+  0xd82fe0: ldur     x2, [x29, #-0x28]                         
+  0xd82fe4: sub      x30, x0, #0xea7                           
+  0xd82fe8: ldr      x30, [x21, x30, lsl #3]                   
+  0xd82fec: blr      x30                                       
+  0xd82ff0: ldur     x0, [x29, #-0x10]                         
+  0xd82ff4: mov      x15, x29                                  
+  0xd82ff8: ldp      x29, x30, [x15], #0x10                    
+  0xd82ffc: ret                                                
+  0xd83000: ldur     x1, [x29, #-8]                            
+  0xd83004: ldur     w3, [x1, #7]                              
+  0xd83008: add      x3, x3, x28, lsl #32                      
+  0xd8300c: stur     x3, [x29, #-0x10]                         
+  0xd83010: bl       #0x1c48408                                
+  0xd83014: mov      x1, x0                                    
+  0xd83018: ldr      x0, [x27, #0x8e0]                          ; [pp+0x8e0] Obj!hg@12d1ba1 : {
+  0xd8301c: stur     x1, [x29, #-8]                            
+  0xd83020: stur     w0, [x1, #0x27]                           
+  0xd83024: mov      x4, #0                                    
+  0xd83028: bl       #0x1e2f068                                
+  0xd8302c: mov      x1, x0                                    
+  0xd83030: ldur     x0, [x29, #-8]                            
+  0xd83034: stur     w1, [x0, #0x2b]                           
+  0xd83038: mov      x1, x0                                    
+  0xd8303c: ldur     x3, [x29, #-0x10]                         
+  0xd83040: add      x2, x27, #0xd, lsl #12                    
+  0xd83044: ldr      x2, [x2, #0xfe0]                            <<< ; [pp+0xdfe0] String: "POST"
+  0xd83048: bl       #0xc89a6c                                 
+  0xd8304c: ldur     x1, [x29, #-8]                            
+  0xd83050: ldur     x2, [x29, #-0x18]                         
+  0xd83054: bl       #0xd83130                                 
+  0xd83058: ldur     x1, [x29, #-8]                            
+  0xd8305c: add      x2, x22, #0x30                            
+  0xd83060: bl       #0xd830a0                                 
+  0xd83064: ldur     x3, [x29, #-8]                            
+  0xd83068: ldur     w1, [x3, #0x1f]                           
+  0xd8306c: add      x1, x1, x28, lsl #32                      
+  0xd83070: ldur     x0, [x1, #-1]                             
+  0xd83074: ubfx     x0, x0, #0xc, #0x14                       
+  0xd83078: ldur     x2, [x29, #-0x28]                         
+  0xd8307c: sub      x30, x0, #0xea7                           
+  0xd83080: ldr      x30, [x21, x30, lsl #3]                   
+  0xd83084: blr      x30                                       
+  0xd83088: ldur     x0, [x29, #-8]                            
+  0xd8308c: mov      x15, x29                                  
+  0xd83090: ldp      x29, x30, [x15], #0x10                    
+  0xd83094: ret                                                
+  0xd83098: bl       #0x1e2f48c                                
+  0xd8309c: b        #0xd82df0                                 
+  0xd830a0: stp      x29, x30, [x15, #-0x10]!                  
+  0xd830a4: mov      x29, x15                                  
+  0xd830a8: sub      x15, x15, #8                              
+  0xd830ac: mov      x0, x1                                    
+  0xd830b0: stur     x1, [x29, #-8]                            
+  0xd830b4: ldr      x16, [x26, #0x48]                         
+  0xd830b8: cmp      x15, x16                                  
+  0xd830bc: b.ls     #0xd830e4                                 
+  0xd830c0: mov      x1, x0                                    
+  0xd830c4: bl       #0xd830ec                                 
+  0xd830c8: ldur     x2, [x29, #-8]                            
+  0xd830cc: add      x1, x22, #0x30                            
+  0xd830d0: stur     w1, [x2, #0x13]                           
+  0xd830d4: mov      x0, x22                                   
+  0xd830d8: mov      x15, x29                                  
+  0xd830dc: ldp      x29, x30, [x15], #0x10                    
+  0xd830e0: ret                                                
+  0xd830e4: bl       #0x1e2f48c                                
+  0xd830e8: b        #0xd830c0                                 
+  0xd830ec: stp      x29, x30, [x15, #-0x10]!                  
+  0xd830f0: mov      x29, x15                                  
+  0xd830f4: ldur     w0, [x1, #0x23]                           
+  0xd830f8: add      x0, x0, x28, lsl #32                      
+  0xd830fc: tbz      w0, #4, #0xd83110                         
+  0xd83100: mov      x0, x22                                   
+  0xd83104: mov      x15, x29                                  
+  0xd83108: ldp      x29, x30, [x15], #0x10                    
+  0xd8310c: ret                                                
+  0xd83110: bl       #0x1bb57b0                                
+  0xd83114: mov      x1, x0                                    
+  0xd83118: add      x0, x27, #0x32, lsl #12                   
+  0xd8311c: ldr      x0, [x0, #0xee8]                            <<< ; [pp+0x32ee8] String: "Can\'t modify a finalized Request."
+  0xd83120: stur     w0, [x1, #0xb]                            
+  0xd83124: mov      x0, x1                                    
+  0xd83128: bl       #0x1e2d60c                                
+  0xd8312c: brk      #0                                        
+  0xd83130: stp      x29, x30, [x15, #-0x10]!                  
+  0xd83134: mov      x29, x15                                  
+  0xd83138: sub      x15, x15, #0x30                           
+  0xd8313c: mov      x0, x1                                    
+  0xd83140: stur     x1, [x29, #-8]                            
+  0xd83144: stur     x2, [x29, #-0x10]                         
+  0xd83148: ldr      x16, [x26, #0x48]                         
+  0xd8314c: cmp      x15, x16                                  
+  0xd83150: b.ls     #0xd833f8                                 
+  0xd83154: mov      x1, x0                                    
+  0xd83158: bl       #0xd83850                                 
+  0xd8315c: ldur     x1, [x0, #-1]                             
+  0xd83160: ubfx     x1, x1, #0xc, #0x14                       
+  0xd83164: mov      x17, #0x5100                              
+  0xd83168: cmp      x1, x17                                   
+  0xd8316c: b.ne     #0xd83188                                 
+  0xd83170: ldur     x2, [x29, #-0x10]                         
+  0xd83174: ldr      x1, [x27, #0x8f8]                          ; [pp+0x8f8] Obj!ig@12d1c71 : {
+  0xd83178: ldr      x4, [x27, #0xc8]                           ; [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xd8317c: bl       #0x1797b3c                                
+  0xd83180: mov      x2, x0                                    
+  0xd83184: b        #0xd831c0                                 
+  0xd83188: mov      x17, #0x5101                              
+  0xd8318c: cmp      x1, x17                                   
+  0xd83190: b.ne     #0xd831ac                                 
+  0xd83194: ldur     x2, [x29, #-0x10]                         
+  0xd83198: ldr      x1, [x27, #0x900]                          ; [pp+0x900] Obj!Uf@12d1d81 : {
+  0xd8319c: ldr      x4, [x27, #0xc8]                           ; [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xd831a0: bl       #0x1794748                                
+  0xd831a4: mov      x2, x0                                    
+  0xd831a8: b        #0xd831c0                                 
+  0xd831ac: ldur     x2, [x29, #-0x10]                         
+  0xd831b0: ldr      x1, [x27, #0x908]                          ; [pp+0x908] Obj!cf@12d1da1 : {
+  0xd831b4: ldr      x4, [x27, #0xc8]                           ; [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xd831b8: bl       #0x1794748                                
+  0xd831bc: mov      x2, x0                                    
+  0xd831c0: ldur     x1, [x29, #-8]                            
+  0xd831c4: bl       #0xd837e4                                 
+  0xd831c8: ldur     x1, [x29, #-8]                            
+  0xd831cc: bl       #0xd8372c                                 
+  0xd831d0: stur     x0, [x29, #-0x20]                         
+  0xd831d4: cmp      w0, w22                                   
+  0xd831d8: b.ne     #0xd832f8                                 
+  0xd831dc: mov      x1, x22                                   
+  0xd831e0: mov      x2, #4                                    
+  0xd831e4: bl       #0x1e2f384                                
+  0xd831e8: stur     x0, [x29, #-0x10]                         
+  0xd831ec: add      x16, x27, #0xe, lsl #12                   
+  0xd831f0: ldr      x16, [x16, #0xeb0]                          <<< ; [pp+0xeeb0] String: "charset"
+  0xd831f4: stur     w16, [x0, #0xf]                           
+  0xd831f8: ldur     x1, [x29, #-8]                            
+  0xd831fc: bl       #0xd83850                                 
+  0xd83200: ldur     x1, [x0, #-1]                             
+  0xd83204: ubfx     x1, x1, #0xc, #0x14                       
+  0xd83208: mov      x17, #0x5100                              
+  0xd8320c: cmp      x1, x17                                   
+  0xd83210: b.ne     #0xd83220                                 
+  0xd83214: add      x0, x27, #0x21, lsl #12                   
+  0xd83218: ldr      x0, [x0, #0x390]                            <<< ; [pp+0x21390] String: "utf-8"
+  0xd8321c: b        #0xd83240                                 
+  0xd83220: mov      x17, #0x5101                              
+  0xd83224: cmp      x1, x17                                   
+  0xd83228: b.ne     #0xd83238                                 
+  0xd8322c: add      x0, x27, #0x31, lsl #12                   
+  0xd83230: ldr      x0, [x0, #0x600]                            <<< ; [pp+0x31600] String: "iso-8859-1"
+  0xd83234: b        #0xd83240                                 
+  0xd83238: add      x0, x27, #0x31, lsl #12                   
+  0xd8323c: ldr      x0, [x0, #0x658]                            <<< ; [pp+0x31658] String: "us-ascii"
+  0xd83240: ldur     x2, [x29, #-8]                            
+  0xd83244: ldur     x1, [x29, #-0x10]                         
+  0xd83248: add      x25, x1, #0x13                            
+  0xd8324c: str      w0, [x25]                                 
+  0xd83250: tbz      w0, #0, #0xd8326c                         
+  0xd83254: ldurb    w16, [x1, #-1]                            
+  0xd83258: ldurb    w17, [x0, #-1]                            
+  0xd8325c: and      x16, x17, x16, lsr #2                     
+  0xd83260: tst      x16, x28, lsr #32                         
+  0xd83264: b.eq     #0xd8326c                                 
+  0xd83268: bl       #0x1e2d630                                
+  0xd8326c: add      x16, x27, #0xa, lsl #12                   
+  0xd83270: ldr      x16, [x16, #0xe88]                          <<< ; [pp+0xae88] TypeArguments: <String, String>
+  0xd83274: ldur     x30, [x29, #-0x10]                        
+  0xd83278: stp      x30, x16, [x15]                           
+  0xd8327c: bl       #0x8ed5fc                                 
+  0xd83280: stur     x0, [x29, #-0x10]                         
+  0xd83284: bl       #0x1bd0458                                
+  0xd83288: stur     x0, [x29, #-0x18]                         
+  0xd8328c: ldur     x16, [x29, #-0x10]                        
+  0xd83290: str      x16, [x15]                                
+  0xd83294: mov      x1, x0                                    
+  0xd83298: ldr      x2, [x27, #0x7940]                          <<< ; [pp+0x7940] String: "text"
+  0xd8329c: add      x3, x27, #0x32, lsl #12                   
+  0xd832a0: ldr      x3, [x3, #0xef0]                            <<< ; [pp+0x32ef0] String: "plain"
+  0xd832a4: add      x4, x27, #0xe, lsl #12                    
+  0xd832a8: ldr      x4, [x4, #0x448]                           ; [pp+0xe448] List(5) [0, 0x4, 0x1, 0x4, Null]
+  0xd832ac: bl       #0x95c10c                                 
+  0xd832b0: ldur     x2, [x29, #-8]                            
+  0xd832b4: ldur     w1, [x2, #0x1f]                           
+  0xd832b8: add      x1, x1, x28, lsl #32                      
+  0xd832bc: stur     x1, [x29, #-0x10]                         
+  0xd832c0: ldur     x16, [x29, #-0x18]                        
+  0xd832c4: str      x16, [x15]                                
+  0xd832c8: bl       #0x16a5da8                                
+  0xd832cc: ldur     x1, [x29, #-0x10]                         
+  0xd832d0: ldur     x2, [x1, #-1]                             
+  0xd832d4: ubfx     x2, x2, #0xc, #0x14                       
+  0xd832d8: mov      x3, x0                                    
+  0xd832dc: mov      x0, x2                                    
+  0xd832e0: add      x2, x27, #0xe, lsl #12                    
+  0xd832e4: ldr      x2, [x2, #0x260]                            <<< ; [pp+0xe260] String: "content-type"
+  0xd832e8: sub      x30, x0, #0xffd                           
+  0xd832ec: ldr      x30, [x21, x30, lsl #3]                   
+  0xd832f0: blr      x30                                       
+  0xd832f4: b        #0xd833e8                                 
+  0xd832f8: ldur     x2, [x29, #-8]                            
+  0xd832fc: mov      x1, x2                                    

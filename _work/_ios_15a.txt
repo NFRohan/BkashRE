@@ -1,0 +1,594 @@
+﻿  0x15aaa38: stp      x29, x30, [x15, #-0x10]!                    
+  0x15aaa3c: mov      x29, x15                                    
+  0x15aaa40: sub      x15, x15, #0xc8                             
+  0x15aaa44: mov      x0, x2                                      
+  0x15aaa48: stur     x2, [x29, #-0x10]                           
+  0x15aaa4c: mov      x2, x1                                      
+  0x15aaa50: stur     x1, [x29, #-8]                              
+  0x15aaa54: ldr      x16, [x26, #0x48]                           
+  0x15aaa58: cmp      x15, x16                                    
+  0x15aaa5c: b.ls     #0x15abb1c                                  
+  0x15aaa60: mov      x1, x0                                      
+  0x15aaa64: bl       #0xa5963c                                   
+  0x15aaa68: ldur     x1, [x29, #-0x10]                           
+  0x15aaa6c: stur     x0, [x29, #-0x18]                           
+  0x15aaa70: bl       #0xbed978                                   
+  0x15aaa74: mov      x1, x0                                      
+  0x15aaa78: ldur     x0, [x29, #-0x18]                           
+  0x15aaa7c: stur     x1, [x29, #-0x28]                           
+  0x15aaa80: ldur     w2, [x0, #0x2f]                             
+  0x15aaa84: add      x2, x2, x28, lsl #32                        
+  0x15aaa88: stur     x2, [x29, #-0x20]                           
+  0x15aaa8c: tbnz     w2, #4, #0x15aaaf0                          
+  0x15aaa90: ldur     x3, [x29, #-0x10]                           
+  0x15aaa94: bl       #0x1dd8228                                  
+  0x15aaa98: mov      x1, x0                                      
+  0x15aaa9c: ldr      x0, [x27, #0x40]                              <<< [pp+0x40] Sentinel
+  0x15aaaa0: stur     w0, [x1, #0x43]                             
+  0x15aaaa4: stur     w0, [x1, #0x47]                             
+  0x15aaaa8: ldur     x2, [x29, #-0x10]                           
+  0x15aaaac: stur     w2, [x1, #0x3f]                             
+  0x15aaab0: add      x0, x27, #0x42, lsl #12                     
+  0x15aaab4: ldr      x0, [x0, #0x908]                              <<< [pp+0x42908] Double: 6
+  0x15aaab8: stur     w0, [x1, #0xb]                              
+  0x15aaabc: add      x0, x27, #0x42, lsl #12                     
+  0x15aaac0: ldr      x0, [x0, #0xb80]                              <<< [pp+0x42b80] Obj!gCd@12b1151 : {
+  0x15aaac4: stur     w0, [x1, #0x17]                             
+  0x15aaac8: add      x3, x27, #0x52, lsl #12                     
+  0x15aaacc: ldr      x3, [x3, #0xc30]                              <<< [pp+0x52c30] Obj!AAd@12b0c81 : {
+  0x15aaad0: stur     w3, [x1, #0x1b]                             
+  0x15aaad4: add      x4, x27, #0x52, lsl #12                     
+  0x15aaad8: ldr      x4, [x4, #0x9b8]                              <<< [pp+0x529b8] Obj!ds@12e9431 : {
+  0x15aaadc: stur     w4, [x1, #0x37]                             
+  0x15aaae0: mov      x3, x1                                      
+  0x15aaae4: mov      x0, x2                                      
+  0x15aaae8: mov      x2, x4                                      
+  0x15aaaec: b        #0x15aab5c                                  
+  0x15aaaf0: ldur     x2, [x29, #-0x10]                           
+  0x15aaaf4: ldr      x0, [x27, #0x40]                              <<< [pp+0x40] Sentinel
+  0x15aaaf8: add      x3, x27, #0x52, lsl #12                     
+  0x15aaafc: ldr      x3, [x3, #0xc30]                              <<< [pp+0x52c30] Obj!AAd@12b0c81 : {
+  0x15aab00: add      x4, x27, #0x52, lsl #12                     
+  0x15aab04: ldr      x4, [x4, #0x9b8]                              <<< [pp+0x529b8] Obj!ds@12e9431 : {
+  0x15aab08: bl       #0x1dd821c                                  
+  0x15aab0c: mov      x1, x0                                      
+  0x15aab10: ldr      x0, [x27, #0x40]                              <<< [pp+0x40] Sentinel
+  0x15aab14: stur     w0, [x1, #0x43]                             
+  0x15aab18: stur     w0, [x1, #0x47]                             
+  0x15aab1c: stur     w0, [x1, #0x4b]                             
+  0x15aab20: ldur     x0, [x29, #-0x10]                           
+  0x15aab24: stur     w0, [x1, #0x3f]                             
+  0x15aab28: add      x2, x27, #0x42, lsl #12                     
+  0x15aab2c: ldr      x2, [x2, #0xf30]                              <<< [pp+0x42f30] Double: 24
+  0x15aab30: stur     w2, [x1, #0xb]                              
+  0x15aab34: add      x2, x27, #0x42, lsl #12                     
+  0x15aab38: ldr      x2, [x2, #0x910]                              <<< [pp+0x42910] Obj!gCd@12b1111 : {
+  0x15aab3c: stur     w2, [x1, #0x17]                             
+  0x15aab40: add      x2, x27, #0x52, lsl #12                     
+  0x15aab44: ldr      x2, [x2, #0xc30]                              <<< [pp+0x52c30] Obj!AAd@12b0c81 : {
+  0x15aab48: stur     w2, [x1, #0x1b]                             
+  0x15aab4c: add      x2, x27, #0x52, lsl #12                     
+  0x15aab50: ldr      x2, [x2, #0x9b8]                              <<< [pp+0x529b8] Obj!ds@12e9431 : {
+  0x15aab54: stur     w2, [x1, #0x37]                             
+  0x15aab58: mov      x3, x1                                      
+  0x15aab5c: ldur     x1, [x29, #-0x18]                           
+  0x15aab60: stur     x3, [x29, #-0x38]                           
+  0x15aab64: ldur     w4, [x1, #0x23]                             
+  0x15aab68: add      x4, x4, x28, lsl #32                        
+  0x15aab6c: stur     x4, [x29, #-0x30]                           
+  0x15aab70: ldur     x1, [x4, #7]                                
+  0x15aab74: cmp      x1, #2                                      
+  0x15aab78: b.gt     #0x15aab88                                  
+  0x15aab7c: cmp      x1, #1                                      
+  0x15aab80: b.gt     #0x15aab98                                  
+  0x15aab84: b        #0x15aaba0                                  
+  0x15aab88: cmp      x1, #4                                      
+  0x15aab8c: b.gt     #0x15aaba0                                  
+  0x15aab90: cmp      x1, #3                                      
+  0x15aab94: b.le     #0x15aaba0                                  
+  0x15aab98: mov      x2, x22                                     
+  0x15aab9c: b        #0x15aabb0                                  
+  0x15aaba0: mov      x1, x0                                      
+  0x15aaba4: bl       #0xaa4634                                   
+  0x15aaba8: add      x2, x27, #0x8e, lsl #12                     
+  0x15aabac: ldr      x2, [x2, #0x898]                              <<< [pp+0x8e898] String: "Alert"
+  0x15aabb0: ldur     x0, [x29, #-8]                              
+  0x15aabb4: ldur     x1, [x29, #-0x10]                           
+  0x15aabb8: stur     x2, [x29, #-0x18]                           
+  0x15aabbc: bl       #0xe4599c                                   
+  0x15aabc0: ldur     x1, [x0, #-1]                               
+  0x15aabc4: ubfx     x1, x1, #0xc, #0x14                         
+  0x15aabc8: mov      x16, x0                                     
+  0x15aabcc: mov      x0, x1                                      
+  0x15aabd0: mov      x1, x16                                     
+  0x15aabd4: fmov     d0, #14.00000000                            
+  0x15aabd8: mov      x30, x0                                     
+  0x15aabdc: ldr      x30, [x21, x30, lsl #3]                     
+  0x15aabe0: blr      x30                                         
+  0x15aabe4: ldur     d0, [x0, #7]                                
+  0x15aabe8: fmov     d1, #14.00000000                            
+  0x15aabec: fdiv     d2, d0, d1                                  
+  0x15aabf0: mov      v0.16b, v2.16b                              
+  0x15aabf4: bl       #0x15abb3c                                  
+  0x15aabf8: ldur     x1, [x29, #-0x10]                           
+  0x15aabfc: stur     d0, [x29, #-0x80]                           
+  0x15aac00: bl       #0xc2a4dc                                   
+  0x15aac04: ldur     x0, [x29, #-8]                              
+  0x15aac08: ldur     w1, [x0, #0xb]                              
+  0x15aac0c: add      x1, x1, x28, lsl #32                        
+  0x15aac10: stur     x1, [x29, #-0x10]                           
+  0x15aac14: cmp      w1, w22                                     
+  0x15aac18: b.eq     #0x15aaecc                                  
+  0x15aac1c: ldur     w2, [x0, #0x17]                             
+  0x15aac20: add      x2, x2, x28, lsl #32                        
+  0x15aac24: cmp      w2, w22                                     
+  0x15aac28: add      x16, x22, #0x20                             
+  0x15aac2c: add      x17, x22, #0x30                             
+  0x15aac30: csel     x3, x16, x17, ne                            
+  0x15aac34: tbz      w3, #4, #0x15aac40                          
+  0x15aac38: add      x2, x22, #0x20                              
+  0x15aac3c: b        #0x15aac44                                  
+  0x15aac40: add      x2, x22, #0x30                              
+  0x15aac44: tbnz     w3, #4, #0x15aac50                          
+  0x15aac48: fmov     d0, #16.00000000                            
+  0x15aac4c: b        #0x15aac60                                  
+  0x15aac50: tbnz     w2, #4, #0x15aac5c                          
+  0x15aac54: eor      v0.16b, v0.16b, v0.16b                      
+  0x15aac58: b        #0x15aac60                                  
+  0x15aac5c: fmov     d0, #24.00000000                            
+  0x15aac60: stur     d0, [x29, #-0x88]                           
+  0x15aac64: bl       #0x1bc6218                                  
+  0x15aac68: fmov     d0, #24.00000000                            
+  0x15aac6c: stur     d0, [x0, #7]                                
+  0x15aac70: stur     d0, [x0, #0xf]                              
+  0x15aac74: stur     d0, [x0, #0x17]                             
+  0x15aac78: ldur     d1, [x29, #-0x88]                           
+  0x15aac7c: stur     d1, [x0, #0x1f]                             
+  0x15aac80: ldur     x1, [x29, #-8]                              
+  0x15aac84: ldur     w2, [x1, #0x13]                             
+  0x15aac88: add      x2, x2, x28, lsl #32                        
+  0x15aac8c: cmp      w2, w22                                     
+  0x15aac90: b.ne     #0x15aac98                                  
+  0x15aac94: mov      x2, x22                                     
+  0x15aac98: cmp      w2, w22                                     
+  0x15aac9c: b.ne     #0x15aaca4                                  
+  0x15aaca0: mov      x2, x0                                      
+  0x15aaca4: ldur     x0, [x29, #-0x28]                           
+  0x15aaca8: ldur     d1, [x29, #-0x80]                           
+  0x15aacac: ldur     d2, [x2, #7]                                
+  0x15aacb0: fmul     d3, d2, d1                                  
+  0x15aacb4: stur     d3, [x29, #-0xa0]                           
+  0x15aacb8: ldur     d2, [x2, #0x17]                             
+  0x15aacbc: fmul     d4, d2, d1                                  
+  0x15aacc0: stur     d4, [x29, #-0x98]                           
+  0x15aacc4: ldur     d2, [x2, #0xf]                              
+  0x15aacc8: fmul     d5, d2, d1                                  
+  0x15aaccc: stur     d5, [x29, #-0x90]                           
+  0x15aacd0: ldur     d2, [x2, #0x1f]                             
+  0x15aacd4: stur     d2, [x29, #-0x88]                           
+  0x15aacd8: bl       #0x1bc6218                                  
+  0x15aacdc: ldur     d0, [x29, #-0xa0]                           
+  0x15aace0: stur     x0, [x29, #-0x40]                           
+  0x15aace4: stur     d0, [x0, #7]                                
+  0x15aace8: ldur     d0, [x29, #-0x90]                           
+  0x15aacec: stur     d0, [x0, #0xf]                              
+  0x15aacf0: ldur     d0, [x29, #-0x98]                           
+  0x15aacf4: stur     d0, [x0, #0x17]                             
+  0x15aacf8: ldur     d0, [x29, #-0x88]                           
+  0x15aacfc: stur     d0, [x0, #0x1f]                             
+  0x15aad00: ldur     x2, [x29, #-0x28]                           
+  0x15aad04: ldur     x1, [x2, #-1]                               
+  0x15aad08: ubfx     x1, x1, #0xc, #0x14                         
+  0x15aad0c: mov      x17, #0x14f2                                
+  0x15aad10: cmp      x1, x17                                     
+  0x15aad14: b.ne     #0x15aad20                                  
+  0x15aad18: mov      x0, x2                                      
+  0x15aad1c: b        #0x15aad70                                  
+  0x15aad20: mov      x17, #0x14f3                                
+  0x15aad24: cmp      x1, x17                                     
+  0x15aad28: b.ne     #0x15aad60                                  
+  0x15aad2c: mov      x1, x2                                      
+  0x15aad30: ldur     w0, [x1, #0x43]                             
+  0x15aad34: add      x0, x0, x28, lsl #32                        
+  0x15aad38: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15aad3c: cmp      w0, w16                                     
+  0x15aad40: b.ne     #0x15aad50                                  
+  0x15aad44: add      x2, x27, #0x42, lsl #12                     
+  0x15aad48: ldr      x2, [x2, #0xc28]                              <<< [pp+0x42c28] Field <_ppd@588506021._KTi@588506021>: late final (offset: 0x44)
+  0x15aad4c: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15aad50: ldur     w1, [x0, #0x2b]                             
+  0x15aad54: add      x1, x1, x28, lsl #32                        
+  0x15aad58: mov      x0, x1                                      
+  0x15aad5c: b        #0x15aadb4                                  
+  0x15aad60: mov      x17, #0x14f4                                
+  0x15aad64: cmp      x1, x17                                     
+  0x15aad68: b.ne     #0x15aad80                                  
+  0x15aad6c: ldur     x0, [x29, #-0x28]                           
+  0x15aad70: ldur     w1, [x0, #0x2b]                             
+  0x15aad74: add      x1, x1, x28, lsl #32                        
+  0x15aad78: mov      x0, x1                                      
+  0x15aad7c: b        #0x15aadb4                                  
+  0x15aad80: ldur     x0, [x29, #-0x28]                           
+  0x15aad84: mov      x1, x0                                      
+  0x15aad88: ldur     w0, [x1, #0x4b]                             
+  0x15aad8c: add      x0, x0, x28, lsl #32                        
+  0x15aad90: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15aad94: cmp      w0, w16                                     
+  0x15aad98: b.ne     #0x15aada8                                  
+  0x15aad9c: add      x2, x27, #0x42, lsl #12                     
+  0x15aada0: ldr      x2, [x2, #0xc38]                              <<< [pp+0x42c38] Field <_mpd@588506021.TYi>: late final (offset: 0x4c)
+  0x15aada4: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15aada8: ldur     w1, [x0, #0x1b]                             
+  0x15aadac: add      x1, x1, x28, lsl #32                        
+  0x15aadb0: mov      x0, x1                                      
+  0x15aadb4: cmp      w0, w22                                     
+  0x15aadb8: b.ne     #0x15aae70                                  
+  0x15aadbc: ldur     x0, [x29, #-0x38]                           
+  0x15aadc0: ldur     x1, [x0, #-1]                               
+  0x15aadc4: ubfx     x1, x1, #0xc, #0x14                         
+  0x15aadc8: mov      x17, #0x14f2                                
+  0x15aadcc: cmp      x1, x17                                     
+  0x15aadd0: b.eq     #0x15aae24                                  
+  0x15aadd4: mov      x17, #0x14f3                                
+  0x15aadd8: cmp      x1, x17                                     
+  0x15aaddc: b.ne     #0x15aae14                                  
+  0x15aade0: mov      x1, x0                                      
+  0x15aade4: ldur     w0, [x1, #0x43]                             
+  0x15aade8: add      x0, x0, x28, lsl #32                        
+  0x15aadec: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15aadf0: cmp      w0, w16                                     
+  0x15aadf4: b.ne     #0x15aae04                                  
+  0x15aadf8: add      x2, x27, #0x42, lsl #12                     
+  0x15aadfc: ldr      x2, [x2, #0xc28]                              <<< [pp+0x42c28] Field <_ppd@588506021._KTi@588506021>: late final (offset: 0x44)
+  0x15aae00: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15aae04: ldur     w1, [x0, #0x2b]                             
+  0x15aae08: add      x1, x1, x28, lsl #32                        
+  0x15aae0c: mov      x0, x1                                      
+  0x15aae10: b        #0x15aae68                                  
+  0x15aae14: mov      x17, #0x14f4                                
+  0x15aae18: cmp      x1, x17                                     
+  0x15aae1c: b.ne     #0x15aae34                                  
+  0x15aae20: ldur     x0, [x29, #-0x38]                           
+  0x15aae24: ldur     w1, [x0, #0x2b]                             
+  0x15aae28: add      x1, x1, x28, lsl #32                        
+  0x15aae2c: mov      x0, x1                                      
+  0x15aae30: b        #0x15aae68                                  
+  0x15aae34: ldur     x0, [x29, #-0x38]                           
+  0x15aae38: mov      x1, x0                                      
+  0x15aae3c: ldur     w0, [x1, #0x4b]                             
+  0x15aae40: add      x0, x0, x28, lsl #32                        
+  0x15aae44: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15aae48: cmp      w0, w16                                     
+  0x15aae4c: b.ne     #0x15aae5c                                  
+  0x15aae50: add      x2, x27, #0x42, lsl #12                     
+  0x15aae54: ldr      x2, [x2, #0xc38]                              <<< [pp+0x42c38] Field <_mpd@588506021.TYi>: late final (offset: 0x4c)
+  0x15aae58: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15aae5c: ldur     w1, [x0, #0x1b]                             
+  0x15aae60: add      x1, x1, x28, lsl #32                        
+  0x15aae64: mov      x0, x1                                      
+  0x15aae68: mov      x2, x0                                      
+  0x15aae6c: b        #0x15aae74                                  
+  0x15aae70: mov      x2, x0                                      
+  0x15aae74: ldur     x1, [x29, #-0x10]                           
+  0x15aae78: ldur     x0, [x29, #-0x40]                           
+  0x15aae7c: stur     x2, [x29, #-0x48]                           
+  0x15aae80: bl       #0x1c09b98                                  
+  0x15aae84: mov      x1, x0                                      
+  0x15aae88: ldur     x0, [x29, #-0x48]                           
+  0x15aae8c: stur     x1, [x29, #-0x50]                           
+  0x15aae90: stur     w0, [x1, #0x1b]                             
+  0x15aae94: bl       #0x1cf46d0                                  
+  0x15aae98: mov      x1, x0                                      
+  0x15aae9c: ldur     x0, [x29, #-0x50]                           
+  0x15aaea0: stur     x1, [x29, #-0x48]                           
+  0x15aaea4: stur     w0, [x1, #0xf]                              
+  0x15aaea8: ldur     x0, [x29, #-0x10]                           
+  0x15aaeac: stur     w0, [x1, #0xb]                              
+  0x15aaeb0: bl       #0x1c21408                                  
+  0x15aaeb4: mov      x1, x0                                      
+  0x15aaeb8: ldur     x0, [x29, #-0x40]                           
+  0x15aaebc: stur     w0, [x1, #0xf]                              
+  0x15aaec0: ldur     x0, [x29, #-0x48]                           
+  0x15aaec4: stur     w0, [x1, #0xb]                              
+  0x15aaec8: b        #0x15aaed0                                  
+  0x15aaecc: mov      x1, x22                                     
+  0x15aaed0: ldur     x0, [x29, #-8]                              
+  0x15aaed4: stur     x1, [x29, #-0x48]                           
+  0x15aaed8: ldur     w2, [x0, #0x17]                             
+  0x15aaedc: add      x2, x2, x28, lsl #32                        
+  0x15aaee0: stur     x2, [x29, #-0x40]                           
+  0x15aaee4: cmp      w2, w22                                     
+  0x15aaee8: b.eq     #0x15ab218                                  
+  0x15aaeec: ldur     x3, [x29, #-0x10]                           
+  0x15aaef0: cmp      w3, w22                                     
+  0x15aaef4: b.ne     #0x15aaf00                                  
+  0x15aaef8: fmov     d0, #24.00000000                            
+  0x15aaefc: b        #0x15aaf04                                  
+  0x15aaf00: eor      v0.16b, v0.16b, v0.16b                      
+  0x15aaf04: stur     d0, [x29, #-0x88]                           
+  0x15aaf08: bl       #0x1bc6218                                  
+  0x15aaf0c: fmov     d0, #24.00000000                            
+  0x15aaf10: stur     d0, [x0, #7]                                
+  0x15aaf14: ldur     d1, [x29, #-0x88]                           
+  0x15aaf18: stur     d1, [x0, #0xf]                              
+  0x15aaf1c: stur     d0, [x0, #0x17]                             
+  0x15aaf20: stur     xzr, [x0, #0x1f]                            
+  0x15aaf24: ldur     x1, [x29, #-8]                              
+  0x15aaf28: ldur     w2, [x1, #0x1b]                             
+  0x15aaf2c: add      x2, x2, x28, lsl #32                        
+  0x15aaf30: cmp      w2, w22                                     
+  0x15aaf34: b.ne     #0x15aaf3c                                  
+  0x15aaf38: mov      x2, x22                                     
+  0x15aaf3c: cmp      w2, w22                                     
+  0x15aaf40: b.ne     #0x15aaf48                                  
+  0x15aaf44: mov      x2, x0                                      
+  0x15aaf48: ldur     d1, [x29, #-0x80]                           
+  0x15aaf4c: ldur     x0, [x29, #-0x10]                           
+  0x15aaf50: ldur     d2, [x2, #7]                                
+  0x15aaf54: fmul     d3, d2, d1                                  
+  0x15aaf58: stur     d3, [x29, #-0xa0]                           
+  0x15aaf5c: ldur     d2, [x2, #0x17]                             
+  0x15aaf60: fmul     d4, d2, d1                                  
+  0x15aaf64: stur     d4, [x29, #-0x98]                           
+  0x15aaf68: cmp      w0, w22                                     
+  0x15aaf6c: b.ne     #0x15aaf80                                  
+  0x15aaf70: ldur     d2, [x2, #0xf]                              
+  0x15aaf74: fmul     d5, d2, d1                                  
+  0x15aaf78: mov      v2.16b, v5.16b                              
+  0x15aaf7c: b        #0x15aaf84                                  
+  0x15aaf80: ldur     d2, [x2, #0xf]                              
+  0x15aaf84: ldur     x3, [x29, #-0x28]                           
+  0x15aaf88: stur     d2, [x29, #-0x90]                           
+  0x15aaf8c: ldur     d5, [x2, #0x1f]                             
+  0x15aaf90: stur     d5, [x29, #-0x88]                           
+  0x15aaf94: bl       #0x1bc6218                                  
+  0x15aaf98: ldur     d0, [x29, #-0xa0]                           
+  0x15aaf9c: stur     x0, [x29, #-0x50]                           
+  0x15aafa0: stur     d0, [x0, #7]                                
+  0x15aafa4: ldur     d0, [x29, #-0x90]                           
+  0x15aafa8: stur     d0, [x0, #0xf]                              
+  0x15aafac: ldur     d0, [x29, #-0x98]                           
+  0x15aafb0: stur     d0, [x0, #0x17]                             
+  0x15aafb4: ldur     d0, [x29, #-0x88]                           
+  0x15aafb8: stur     d0, [x0, #0x1f]                             
+  0x15aafbc: ldur     x2, [x29, #-0x28]                           
+  0x15aafc0: ldur     x1, [x2, #-1]                               
+  0x15aafc4: ubfx     x1, x1, #0xc, #0x14                         
+  0x15aafc8: mov      x17, #0x14f2                                
+  0x15aafcc: cmp      x1, x17                                     
+  0x15aafd0: b.ne     #0x15aafdc                                  
+  0x15aafd4: mov      x0, x2                                      
+  0x15aafd8: b        #0x15ab02c                                  
+  0x15aafdc: mov      x17, #0x14f3                                
+  0x15aafe0: cmp      x1, x17                                     
+  0x15aafe4: b.ne     #0x15ab01c                                  
+  0x15aafe8: mov      x1, x2                                      
+  0x15aafec: ldur     w0, [x1, #0x47]                             
+  0x15aaff0: add      x0, x0, x28, lsl #32                        
+  0x15aaff4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15aaff8: cmp      w0, w16                                     
+  0x15aaffc: b.ne     #0x15ab00c                                  
+  0x15ab000: add      x2, x27, #0x42, lsl #12                     
+  0x15ab004: ldr      x2, [x2, #0xc40]                              <<< [pp+0x42c40] Field <_ppd@588506021._SQk@588506021>: late final (offset: 0x48)
+  0x15ab008: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15ab00c: ldur     w1, [x0, #0x1b]                             
+  0x15ab010: add      x1, x1, x28, lsl #32                        
+  0x15ab014: mov      x0, x1                                      
+  0x15ab018: b        #0x15ab070                                  
+  0x15ab01c: mov      x17, #0x14f4                                
+  0x15ab020: cmp      x1, x17                                     
+  0x15ab024: b.ne     #0x15ab03c                                  
+  0x15ab028: ldur     x0, [x29, #-0x28]                           
+  0x15ab02c: ldur     w1, [x0, #0x1f]                             
+  0x15ab030: add      x1, x1, x28, lsl #32                        
+  0x15ab034: mov      x0, x1                                      
+  0x15ab038: b        #0x15ab070                                  
+  0x15ab03c: ldur     x0, [x29, #-0x28]                           
+  0x15ab040: mov      x1, x0                                      
+  0x15ab044: ldur     w0, [x1, #0x47]                             
+  0x15ab048: add      x0, x0, x28, lsl #32                        
+  0x15ab04c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15ab050: cmp      w0, w16                                     
+  0x15ab054: b.ne     #0x15ab064                                  
+  0x15ab058: add      x2, x27, #0x42, lsl #12                     
+  0x15ab05c: ldr      x2, [x2, #0xc48]                              <<< [pp+0x42c48] Field <_mpd@588506021.Gcj>: late final (offset: 0x48)
+  0x15ab060: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15ab064: ldur     w1, [x0, #0x1f]                             
+  0x15ab068: add      x1, x1, x28, lsl #32                        
+  0x15ab06c: mov      x0, x1                                      
+  0x15ab070: cmp      w0, w22                                     
+  0x15ab074: b.ne     #0x15ab134                                  
+  0x15ab078: ldur     x0, [x29, #-0x38]                           
+  0x15ab07c: ldur     x1, [x0, #-1]                               
+  0x15ab080: ubfx     x1, x1, #0xc, #0x14                         
+  0x15ab084: mov      x17, #0x14f2                                
+  0x15ab088: cmp      x1, x17                                     
+  0x15ab08c: b.eq     #0x15ab0e0                                  
+  0x15ab090: mov      x17, #0x14f3                                
+  0x15ab094: cmp      x1, x17                                     
+  0x15ab098: b.ne     #0x15ab0d0                                  
+  0x15ab09c: mov      x1, x0                                      
+  0x15ab0a0: ldur     w0, [x1, #0x47]                             
+  0x15ab0a4: add      x0, x0, x28, lsl #32                        
+  0x15ab0a8: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15ab0ac: cmp      w0, w16                                     
+  0x15ab0b0: b.ne     #0x15ab0c0                                  
+  0x15ab0b4: add      x2, x27, #0x42, lsl #12                     
+  0x15ab0b8: ldr      x2, [x2, #0xc40]                              <<< [pp+0x42c40] Field <_ppd@588506021._SQk@588506021>: late final (offset: 0x48)
+  0x15ab0bc: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15ab0c0: ldur     w1, [x0, #0x1b]                             
+  0x15ab0c4: add      x1, x1, x28, lsl #32                        
+  0x15ab0c8: mov      x0, x1                                      
+  0x15ab0cc: b        #0x15ab124                                  
+  0x15ab0d0: mov      x17, #0x14f4                                
+  0x15ab0d4: cmp      x1, x17                                     
+  0x15ab0d8: b.ne     #0x15ab0f0                                  
+  0x15ab0dc: ldur     x0, [x29, #-0x38]                           
+  0x15ab0e0: ldur     w1, [x0, #0x1f]                             
+  0x15ab0e4: add      x1, x1, x28, lsl #32                        
+  0x15ab0e8: mov      x0, x1                                      
+  0x15ab0ec: b        #0x15ab124                                  
+  0x15ab0f0: ldur     x0, [x29, #-0x38]                           
+  0x15ab0f4: mov      x1, x0                                      
+  0x15ab0f8: ldur     w0, [x1, #0x47]                             
+  0x15ab0fc: add      x0, x0, x28, lsl #32                        
+  0x15ab100: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15ab104: cmp      w0, w16                                     
+  0x15ab108: b.ne     #0x15ab118                                  
+  0x15ab10c: add      x2, x27, #0x42, lsl #12                     
+  0x15ab110: ldr      x2, [x2, #0xc48]                              <<< [pp+0x42c48] Field <_mpd@588506021.Gcj>: late final (offset: 0x48)
+  0x15ab114: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15ab118: ldur     w1, [x0, #0x1f]                             
+  0x15ab11c: add      x1, x1, x28, lsl #32                        
+  0x15ab120: mov      x0, x1                                      
+  0x15ab124: cmp      w0, w22                                     
+  0x15ab128: b.eq     #0x15abb24                                  
+  0x15ab12c: mov      x1, x0                                      
+  0x15ab130: b        #0x15ab138                                  
+  0x15ab134: mov      x1, x0                                      
+  0x15ab138: ldur     x0, [x29, #-0x10]                           
+  0x15ab13c: stur     x1, [x29, #-0x60]                           
+  0x15ab140: cmp      w0, w22                                     
+  0x15ab144: b.ne     #0x15ab150                                  
+  0x15ab148: ldr      x3, [x27, #0x4700]                            <<< [pp+0x4700] Obj!Ut@12e8911 : {
+  0x15ab14c: b        #0x15ab154                                  
+  0x15ab150: ldr      x3, [x27, #0x46f0]                            <<< [pp+0x46f0] Obj!Ut@12e8931 : {
+  0x15ab154: ldur     x2, [x29, #-0x18]                           
+  0x15ab158: stur     x3, [x29, #-0x58]                           
+  0x15ab15c: cmp      w2, w22                                     
+  0x15ab160: b.ne     #0x15ab180                                  
+  0x15ab164: ldur     x4, [x29, #-0x30]                           
+  0x15ab168: ldr      x16, [x27, #0x5650]                           <<< [pp+0x5650] Obj!zhd@12de441 : {
+  0x15ab16c: cmp      w4, w16                                     
+  0x15ab170: add      x16, x22, #0x20                             
+  0x15ab174: add      x17, x22, #0x30                             
+  0x15ab178: csel     x5, x16, x17, ne                            
+  0x15ab17c: b        #0x15ab184                                  
+  0x15ab180: add      x5, x22, #0x30                              
+  0x15ab184: ldur     x4, [x29, #-0x50]                           
+  0x15ab188: stur     x5, [x29, #-0x30]                           
+  0x15ab18c: bl       #0x1bc9e80                                  
+  0x15ab190: stur     x0, [x29, #-0x68]                           
+  0x15ab194: ldur     x16, [x29, #-0x30]                          
+  0x15ab198: add      x30, x22, #0x20                             
+  0x15ab19c: stp      x30, x16, [x15, #8]                         
+  0x15ab1a0: ldur     x16, [x29, #-0x40]                          
+  0x15ab1a4: str      x16, [x15]                                  
+  0x15ab1a8: mov      x1, x0                                      
+  0x15ab1ac: add      x4, x27, #0x8e, lsl #12                     
+  0x15ab1b0: ldr      x4, [x4, #0x8a0]                              <<< [pp+0x8e8a0] List(11) [0, 0x4, 0x3, 0x1, "BWh", 0x3, "djj", 0x2, "uci", 0x1, Null]
+  0x15ab1b4: bl       #0x947a3c                                   
+  0x15ab1b8: bl       #0x1c3ca08                                  
+  0x15ab1bc: mov      x1, x0                                      
+  0x15ab1c0: ldur     x0, [x29, #-0x60]                           
+  0x15ab1c4: stur     x1, [x29, #-0x30]                           
+  0x15ab1c8: stur     w0, [x1, #0xf]                              
+  0x15ab1cc: ldur     x0, [x29, #-0x58]                           
+  0x15ab1d0: stur     w0, [x1, #0x13]                             
+  0x15ab1d4: add      x0, x22, #0x20                              
+  0x15ab1d8: stur     w0, [x1, #0x17]                             
+  0x15ab1dc: add      x2, x27, #0x53, lsl #12                     
+  0x15ab1e0: ldr      x2, [x2, #0x850]                              <<< [pp+0x53850] Obj!sCd@12dc981 : {
+  0x15ab1e4: stur     w2, [x1, #0x1b]                             
+  0x15ab1e8: add      x3, x27, #0x53, lsl #12                     
+  0x15ab1ec: ldr      x3, [x3, #0x868]                              <<< [pp+0x53868] Obj!uCd@12dc921 : {
+  0x15ab1f0: stur     w3, [x1, #0x23]                             
+  0x15ab1f4: ldur     x4, [x29, #-0x68]                           
+  0x15ab1f8: stur     w4, [x1, #0xb]                              
+  0x15ab1fc: bl       #0x1c21408                                  
+  0x15ab200: mov      x1, x0                                      
+  0x15ab204: ldur     x0, [x29, #-0x50]                           
+  0x15ab208: stur     w0, [x1, #0xf]                              
+  0x15ab20c: ldur     x0, [x29, #-0x30]                           
+  0x15ab210: stur     w0, [x1, #0xb]                              
+  0x15ab214: b        #0x15ab21c                                  
+  0x15ab218: mov      x1, x22                                     
+  0x15ab21c: ldur     x0, [x29, #-0x20]                           
+  0x15ab220: stur     x1, [x29, #-0x30]                           
+  0x15ab224: tbnz     w0, #4, #0x15ab230                          
+  0x15ab228: fmov     d0, #16.00000000                            
+  0x15ab22c: b        #0x15ab234                                  
+  0x15ab230: fmov     d0, #20.00000000                            
+  0x15ab234: ldur     x2, [x29, #-8]                              
+  0x15ab238: stur     d0, [x29, #-0x88]                           
+  0x15ab23c: bl       #0x1bc6218                                  
+  0x15ab240: fmov     d0, #24.00000000                            
+  0x15ab244: stur     d0, [x0, #7]                                
+  0x15ab248: ldur     d1, [x29, #-0x88]                           
+  0x15ab24c: stur     d1, [x0, #0xf]                              
+  0x15ab250: stur     d0, [x0, #0x17]                             
+  0x15ab254: stur     d0, [x0, #0x1f]                             
+  0x15ab258: ldur     x1, [x29, #-8]                              
+  0x15ab25c: ldur     w2, [x1, #0x27]                             
+  0x15ab260: add      x2, x2, x28, lsl #32                        
+  0x15ab264: cmp      w2, w22                                     
+  0x15ab268: b.ne     #0x15ab270                                  
+  0x15ab26c: mov      x2, x22                                     
+  0x15ab270: cmp      w2, w22                                     
+  0x15ab274: b.ne     #0x15ab27c                                  
+  0x15ab278: mov      x2, x0                                      
+  0x15ab27c: ldur     d0, [x29, #-0x80]                           
+  0x15ab280: ldur     x0, [x29, #-0x40]                           
+  0x15ab284: ldur     d1, [x2, #7]                                
+  0x15ab288: fmul     d2, d1, d0                                  
+  0x15ab28c: stur     d2, [x29, #-0x98]                           
+  0x15ab290: ldur     d1, [x2, #0x17]                             
+  0x15ab294: fmul     d3, d1, d0                                  
+  0x15ab298: stur     d3, [x29, #-0x90]                           
+  0x15ab29c: cmp      w0, w22                                     
+  0x15ab2a0: b.ne     #0x15ab2c0                                  
+  0x15ab2a4: ldur     x0, [x29, #-0x10]                           
+  0x15ab2a8: cmp      w0, w22                                     
+  0x15ab2ac: b.ne     #0x15ab2c0                                  
+  0x15ab2b0: ldur     d1, [x2, #0xf]                              
+  0x15ab2b4: fmul     d4, d1, d0                                  
+  0x15ab2b8: mov      v0.16b, v4.16b                              
+  0x15ab2bc: b        #0x15ab2c4                                  
+  0x15ab2c0: ldur     d0, [x2, #0xf]                              
+  0x15ab2c4: stur     d0, [x29, #-0x88]                           
+  0x15ab2c8: ldur     d1, [x2, #0x1f]                             
+  0x15ab2cc: stur     d1, [x29, #-0x80]                           
+  0x15ab2d0: bl       #0x1bc6218                                  
+  0x15ab2d4: ldur     d0, [x29, #-0x98]                           
+  0x15ab2d8: stur     x0, [x29, #-0x10]                           
+  0x15ab2dc: stur     d0, [x0, #7]                                
+  0x15ab2e0: ldur     d0, [x29, #-0x88]                           
+  0x15ab2e4: stur     d0, [x0, #0xf]                              
+  0x15ab2e8: ldur     d0, [x29, #-0x90]                           
+  0x15ab2ec: stur     d0, [x0, #0x17]                             
+  0x15ab2f0: ldur     d0, [x29, #-0x80]                           
+  0x15ab2f4: stur     d0, [x0, #0x1f]                             
+  0x15ab2f8: ldur     x2, [x29, #-8]                              
+  0x15ab2fc: ldur     w1, [x2, #0x2b]                             
+  0x15ab300: add      x1, x1, x28, lsl #32                        
+  0x15ab304: cmp      w1, w22                                     
+  0x15ab308: b.ne     #0x15ab3c4                                  
+  0x15ab30c: ldur     x3, [x29, #-0x28]                           
+  0x15ab310: ldur     x1, [x3, #-1]                               
+  0x15ab314: ubfx     x1, x1, #0xc, #0x14                         
+  0x15ab318: mov      x17, #0x14f2                                
+  0x15ab31c: cmp      x1, x17                                     
+  0x15ab320: b.ne     #0x15ab32c                                  
+  0x15ab324: mov      x0, x3                                      
+  0x15ab328: b        #0x15ab37c                                  
+  0x15ab32c: mov      x17, #0x14f3                                
+  0x15ab330: cmp      x1, x17                                     
+  0x15ab334: b.ne     #0x15ab36c                                  
+  0x15ab338: mov      x1, x3                                      
+  0x15ab33c: ldur     w0, [x1, #0x47]                             
+  0x15ab340: add      x0, x0, x28, lsl #32                        
+  0x15ab344: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x15ab348: cmp      w0, w16                                     
+  0x15ab34c: b.ne     #0x15ab35c                                  
+  0x15ab350: add      x2, x27, #0x42, lsl #12                     
+  0x15ab354: ldr      x2, [x2, #0xc40]                              <<< [pp+0x42c40] Field <_ppd@588506021._SQk@588506021>: late final (offset: 0x48)
+  0x15ab358: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x15ab35c: ldur     w1, [x0, #0x2f]                             
+  0x15ab360: add      x1, x1, x28, lsl #32                        
+  0x15ab364: mov      x0, x1                                      
+  0x15ab368: b        #0x15ab3c8                                  
+  0x15ab36c: mov      x17, #0x14f4                                
+  0x15ab370: cmp      x1, x17                                     
+  0x15ab374: b.ne     #0x15ab38c                                  
+  0x15ab378: ldur     x0, [x29, #-0x28]                           
+  0x15ab37c: ldur     w1, [x0, #0x23]                             

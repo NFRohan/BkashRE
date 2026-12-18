@@ -1,0 +1,90 @@
+﻿  0x1239100: stur     w0, [x1, #0x13]                             
+  0x1239104: ldr      x0, [x26, #0x78]                            
+  0x1239108: ldr      x0, [x0, #0x3678]                           
+  0x123910c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1239110: cmp      w0, w16                                     
+  0x1239114: b.ne     #0x1239124                                  
+  0x1239118: add      x2, x27, #0x56, lsl #12                     
+  0x123911c: ldr      x2, [x2, #0xe48]                              <<< [pp+0x56e48] Field <Dke._Hhi@4130399668>: static late final (offset: 0x1b3c)
+  0x1239120: bl       #0x1e2d4cc                                    ; InitLateFinalStaticFieldStub
+  0x1239124: bl       #0x11acd94                                  
+  0x1239128: ldur     x2, [x29, #-0x20]                           
+  0x123912c: add      x1, x27, #0x70, lsl #12                     
+  0x1239130: ldr      x1, [x1, #0x2b8]                              <<< [pp+0x702b8] AnonymousClosure: (0x1d782fc), of [xAD] _Nwb
+  0x1239134: stur     x0, [x29, #-0x10]                           
+  0x1239138: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x123913c: ldur     x1, [x29, #-0x10]                           
+  0x1239140: mov      x2, x0                                      
+  0x1239144: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1239148: bl       #0x178d51c                                  
+  0x123914c: ldur     x1, [x29, #-8]                              
+  0x1239150: stur     w0, [x1, #0x13]                             
+  0x1239154: ldurb    w16, [x1, #-1]                              
+  0x1239158: ldurb    w17, [x0, #-1]                              
+  0x123915c: and      x16, x17, x16, lsr #2                       
+  0x1239160: tst      x16, x28, lsr #32                           
+  0x1239164: b.eq     #0x123916c                                  
+  0x1239168: bl       #0x1e2da74                                    ; WriteBarrierWrappersStub
+  0x123916c: mov      x0, x22                                     
+  0x1239170: mov      x15, x29                                    
+  0x1239174: ldp      x29, x30, [x15], #0x10                      
+  0x1239178: ret                                                  
+  0x123917c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1239180: b        #0x12390e4                                  
+  0x1239184: stp      x29, x30, [x15, #-0x10]!                    
+  0x1239188: mov      x29, x15                                    
+  0x123918c: sub      x15, x15, #0x10                             
+  0x1239190: stur     d0, [x29, #-0x10]                           
+  0x1239194: ldr      x16, [x26, #0x48]                           
+  0x1239198: cmp      x15, x16                                    
+  0x123919c: b.ls     #0x12391ec                                  
+  0x12391a0: ldur     w0, [x1, #0x4b]                             
+  0x12391a4: add      x0, x0, x28, lsl #32                        
+  0x12391a8: stur     x0, [x29, #-8]                              
+  0x12391ac: cmp      w0, w22                                     
+  0x12391b0: b.eq     #0x12391f4                                  
+  0x12391b4: bl       #0x1bb4fd8                                    ; AllocatekaStub -> ka (size=0x10)
+  0x12391b8: mov      x1, x0                                      
+  0x12391bc: mov      x0, #0x93e0                                 
+  0x12391c0: movk     x0, #4, lsl #16                             
+  0x12391c4: stur     x0, [x1, #7]                                
+  0x12391c8: mov      x3, x1                                      
+  0x12391cc: ldur     x1, [x29, #-8]                              
+  0x12391d0: ldur     d0, [x29, #-0x10]                           
+  0x12391d4: ldr      x2, [x27, #0x4c88]                            <<< [pp+0x4c88] Obj!_Mdd@12b2e41 : {
+  0x12391d8: bl       #0x1bc9ebc                                    ; [] ::__unknown_function__
+  0x12391dc: mov      x0, x22                                     
+  0x12391e0: mov      x15, x29                                    
+  0x12391e4: ldp      x29, x30, [x15], #0x10                      
+  0x12391e8: ret                                                  
+  0x12391ec: bl       #0x1e2f50c                                    ; StackOverflowSharedWithFPURegsStub
+  0x12391f0: b        #0x12391a0                                  
+  0x12391f4: bl       #0x1e2fb60                                  
+  0x12391f8: stp      x29, x30, [x15, #-0x10]!                    
+  0x12391fc: mov      x29, x15                                    
+  0x1239200: ldr      x0, [x29, #0x10]                            
+  0x1239204: ldur     w1, [x0, #0x17]                             
+  0x1239208: add      x1, x1, x28, lsl #32                        
+  0x123920c: ldr      x16, [x26, #0x48]                           
+  0x1239210: cmp      x15, x16                                    
+  0x1239214: b.ls     #0x1239228                                  
+  0x1239218: bl       #0x1d78398                                  
+  0x123921c: mov      x15, x29                                    
+  0x1239220: ldp      x29, x30, [x15], #0x10                      
+  0x1239224: ret                                                  
+  0x1239228: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x123922c: b        #0x1239218                                  
+  0x1239230: stp      x29, x30, [x15, #-0x10]!                    
+  0x1239234: mov      x29, x15                                    
+  0x1239238: ldr      x0, [x29, #0x10]                            
+  0x123923c: ldur     w1, [x0, #0x17]                             
+  0x1239240: add      x1, x1, x28, lsl #32                        
+  0x1239244: ldr      x16, [x26, #0x48]                           
+  0x1239248: cmp      x15, x16                                    
+  0x123924c: b.ls     #0x1239260                                  
+  0x1239250: bl       #0x1d78414                                  
+  0x1239254: mov      x15, x29                                    
+  0x1239258: ldp      x29, x30, [x15], #0x10                      
+  0x123925c: ret                                                  
+  0x1239260: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1239264: b        #0x1239250                                  

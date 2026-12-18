@@ -1,0 +1,145 @@
+﻿  0x168683c: stp      x29, x30, [x15, #-0x10]!                    
+  0x1686840: mov      x29, x15                                    
+  0x1686844: sub      x15, x15, #8                                
+  0x1686848: ldr      x16, [x26, #0x48]                           
+  0x168684c: cmp      x15, x16                                    
+  0x1686850: b.ls     #0x168689c                                  
+  0x1686854: mov      x1, x22                                     
+  0x1686858: mov      x2, #6                                      
+  0x168685c: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1686860: add      x16, x27, #0x82, lsl #12                    
+  0x1686864: ldr      x16, [x16, #0x2d0]                            <<< [pp+0x822d0] String: "UssdOptInSessionExpiredState{sessionExpiredContent: "
+  0x1686868: stur     w16, [x0, #0xf]                             
+  0x168686c: ldr      x1, [x29, #0x10]                            
+  0x1686870: ldur     w2, [x1, #0xb]                              
+  0x1686874: add      x2, x2, x28, lsl #32                        
+  0x1686878: stur     w2, [x0, #0x13]                             
+  0x168687c: add      x16, x27, #0x2c, lsl #12                    
+  0x1686880: ldr      x16, [x16, #0xdf8]                            <<< [pp+0x2cdf8] String: "}"
+  0x1686884: stur     w16, [x0, #0x17]                            
+  0x1686888: str      x0, [x15]                                   
+  0x168688c: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1686890: mov      x15, x29                                    
+  0x1686894: ldp      x29, x30, [x15], #0x10                      
+  0x1686898: ret                                                  
+  0x168689c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x16868a0: b        #0x1686854                                  
+  0x16868a4: add      x0, x27, #0x82, lsl #12                     
+  0x16868a8: ldr      x0, [x0, #0x7c8]                              <<< [pp+0x827c8] String: "CheckPinResetEligibility"
+  0x16868ac: ret                                                  
+  0x16868b0: add      x0, x27, #0x82, lsl #12                     
+  0x16868b4: ldr      x0, [x0, #0x7a8]                              <<< [pp+0x827a8] String: "PinResetEligibilityUninitializedState{}"
+  0x16868b8: ret                                                  
+  0x16868bc: add      x0, x27, #0x82, lsl #12                     
+  0x16868c0: ldr      x0, [x0, #0x7b8]                              <<< [pp+0x827b8] String: "UssdOptInNotDoneForPinResetState{}"
+  0x16868c4: ret                                                  
+  0x16868c8: add      x0, x27, #0x82, lsl #12                     
+  0x16868cc: ldr      x0, [x0, #0x7c0]                              <<< [pp+0x827c0] String: "PinResetCountryBlockState{}"
+  0x16868d0: ret                                                  
+  0x16868d4: add      x0, x27, #0x82, lsl #12                     
+  0x16868d8: ldr      x0, [x0, #0x7b0]                              <<< [pp+0x827b0] String: "PinResetViaCustomerAppState{}"
+  0x16868dc: ret                                                  
+  0x16868e0: add      x0, x27, #0xbb, lsl #12                     
+  0x16868e4: ldr      x0, [x0, #0xd20]                              <<< [pp+0xbbd20] String: "ResetBottomStateEvent{}"
+  0x16868e8: ret                                                  
+  0x16868ec: add      x0, x27, #0xbb, lsl #12                     
+  0x16868f0: ldr      x0, [x0, #0xd10]                              <<< [pp+0xbbd10] String: "BottomSheetClosedEvent{}"
+  0x16868f4: ret                                                  
+  0x16868f8: add      x0, x27, #0x82, lsl #12                     
+  0x16868fc: ldr      x0, [x0, #0x220]                              <<< [pp+0x82220] String: "BlinkingCursorUpdatedState{}"
+  0x1686900: ret                                                  
+  0x1686904: stp      x29, x30, [x15, #-0x10]!                    
+  0x1686908: mov      x29, x15                                    
+  0x168690c: sub      x15, x15, #8                                
+  0x1686910: ldr      x16, [x26, #0x48]                           
+  0x1686914: cmp      x15, x16                                    
+  0x1686918: b.ls     #0x168697c                                  
+  0x168691c: mov      x1, x22                                     
+  0x1686920: mov      x2, #0xa                                    
+  0x1686924: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1686928: add      x16, x27, #0x82, lsl #12                    
+  0x168692c: ldr      x16, [x16, #0x1b8]                            <<< [pp+0x821b8] String: "ValidateUserPinEvent{newPin: "
+  0x1686930: stur     w16, [x0, #0xf]                             
+  0x1686934: ldr      x1, [x29, #0x10]                            
+  0x1686938: ldur     w2, [x1, #7]                                
+  0x168693c: add      x2, x2, x28, lsl #32                        
+  0x1686940: stur     w2, [x0, #0x13]                             
+  0x1686944: add      x16, x27, #0x82, lsl #12                    
+  0x1686948: ldr      x16, [x16, #0x170]                            <<< [pp+0x82170] String: ", confirmedPin: "
+  0x168694c: stur     w16, [x0, #0x17]                            
+  0x1686950: ldur     w2, [x1, #0xb]                              
+  0x1686954: add      x2, x2, x28, lsl #32                        
+  0x1686958: stur     w2, [x0, #0x1b]                             
+  0x168695c: add      x16, x27, #0x2c, lsl #12                    
+  0x1686960: ldr      x16, [x16, #0xdf8]                            <<< [pp+0x2cdf8] String: "}"
+  0x1686964: stur     w16, [x0, #0x1f]                            
+  0x1686968: str      x0, [x15]                                   
+  0x168696c: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1686970: mov      x15, x29                                    
+  0x1686974: ldp      x29, x30, [x15], #0x10                      
+  0x1686978: ret                                                  
+  0x168697c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1686980: b        #0x168691c                                  
+  0x1686984: stp      x29, x30, [x15, #-0x10]!                    
+  0x1686988: mov      x29, x15                                    
+  0x168698c: sub      x15, x15, #8                                
+  0x1686990: ldr      x16, [x26, #0x48]                           
+  0x1686994: cmp      x15, x16                                    
+  0x1686998: b.ls     #0x1686abc                                  
+  0x168699c: mov      x1, x22                                     
+  0x16869a0: mov      x2, #0x2a                                   
+  0x16869a4: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x16869a8: add      x16, x27, #0x82, lsl #12                    
+  0x16869ac: ldr      x16, [x16, #0x198]                            <<< [pp+0x82198] String: "SetResetUserPinEvent{temporaryPin: "
+  0x16869b0: stur     w16, [x0, #0xf]                             
+  0x16869b4: ldr      x1, [x29, #0x10]                            
+  0x16869b8: ldur     w2, [x1, #7]                                
+  0x16869bc: add      x2, x2, x28, lsl #32                        
+  0x16869c0: stur     w2, [x0, #0x13]                             
+  0x16869c4: add      x16, x27, #0x82, lsl #12                    
+  0x16869c8: ldr      x16, [x16, #0x1a0]                            <<< [pp+0x821a0] String: ", newPin: "
+  0x16869cc: stur     w16, [x0, #0x17]                            
+  0x16869d0: ldur     w2, [x1, #0xb]                              
+  0x16869d4: add      x2, x2, x28, lsl #32                        
+  0x16869d8: stur     w2, [x0, #0x1b]                             
+  0x16869dc: add      x16, x27, #0x82, lsl #12                    
+  0x16869e0: ldr      x16, [x16, #0x170]                            <<< [pp+0x82170] String: ", confirmedPin: "
+  0x16869e4: stur     w16, [x0, #0x1f]                            
+  0x16869e8: ldur     w2, [x1, #0xf]                              
+  0x16869ec: add      x2, x2, x28, lsl #32                        
+  0x16869f0: stur     w2, [x0, #0x23]                             
+  0x16869f4: add      x16, x27, #0x66, lsl #12                    
+  0x16869f8: ldr      x16, [x16, #0xe30]                            <<< [pp+0x66e30] String: ", aesKey: "
+  0x16869fc: stur     w16, [x0, #0x27]                            
+  0x1686a00: ldur     w2, [x1, #0x13]                             
+  0x1686a04: add      x2, x2, x28, lsl #32                        
+  0x1686a08: stur     w2, [x0, #0x2b]                             
+  0x1686a0c: add      x16, x27, #0x4a, lsl #12                    
+  0x1686a10: ldr      x16, [x16, #0x808]                            <<< [pp+0x4a808] String: ", rsaKey: "
+  0x1686a14: stur     w16, [x0, #0x2f]                            
+  0x1686a18: ldur     w2, [x1, #0x17]                             
+  0x1686a1c: add      x2, x2, x28, lsl #32                        
+  0x1686a20: stur     w2, [x0, #0x33]                             
+  0x1686a24: add      x16, x27, #0x37, lsl #12                    
+  0x1686a28: ldr      x16, [x16, #0x7f0]                            <<< [pp+0x377f0] String: ", pinNonce: "
+  0x1686a2c: stur     w16, [x0, #0x37]                            
+  0x1686a30: ldur     w2, [x1, #0x1b]                             
+  0x1686a34: add      x2, x2, x28, lsl #32                        
+  0x1686a38: stur     w2, [x0, #0x3b]                             
+  0x1686a3c: add      x16, x27, #0x49, lsl #12                    
+  0x1686a40: ldr      x16, [x16, #0xa08]                            <<< [pp+0x49a08] String: ", userIdentityNumber: "
+  0x1686a44: stur     w16, [x0, #0x3f]                            
+  0x1686a48: ldur     w2, [x1, #0x1f]                             
+  0x1686a4c: add      x2, x2, x28, lsl #32                        
+  0x1686a50: stur     w2, [x0, #0x43]                             
+  0x1686a54: add      x16, x27, #0x49, lsl #12                    
+  0x1686a58: ldr      x16, [x16, #0x9f8]                            <<< [pp+0x499f8] String: ", simSerial: "
+  0x1686a5c: stur     w16, [x0, #0x47]                            
+  0x1686a60: ldur     w2, [x1, #0x23]                             
+  0x1686a64: add      x2, x2, x28, lsl #32                        
+  0x1686a68: stur     w2, [x0, #0x4b]                             
+  0x1686a6c: add      x16, x27, #0x49, lsl #12                    
+  0x1686a70: ldr      x16, [x16, #0xa00]                            <<< [pp+0x49a00] String: ", userFingerPrintId: "
+  0x1686a74: stur     w16, [x0, #0x4f]                            
+  0x1686a78: ldur     w2, [x1, #0x27]                             
+  0x1686a7c: add      x2, x2, x28, lsl #32                        

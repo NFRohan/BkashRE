@@ -1,0 +1,188 @@
+﻿  0x1c80b90: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c80b94: mov      x29, x15                                    
+  0x1c80b98: sub      x15, x15, #0x20                             
+  0x1c80b9c: stur     x22, [x29, #-8]                             
+  0x1c80ba0: mov      x0, #0                                      
+  0x1c80ba4: add      x1, x29, w0, sxtw #2                        
+  0x1c80ba8: ldr      x1, [x1, #0x20]                             
+  0x1c80bac: add      x2, x29, w0, sxtw #2                        
+  0x1c80bb0: ldr      x2, [x2, #0x18]                             
+  0x1c80bb4: stur     x2, [x29, #-0x20]                           
+  0x1c80bb8: add      x3, x29, w0, sxtw #2                        
+  0x1c80bbc: ldr      x3, [x3, #0x10]                             
+  0x1c80bc0: stur     x3, [x29, #-0x18]                           
+  0x1c80bc4: ldur     w4, [x1, #0x17]                             
+  0x1c80bc8: add      x4, x4, x28, lsl #32                        
+  0x1c80bcc: stur     x4, [x29, #-0x10]                           
+  0x1c80bd0: ldr      x16, [x26, #0x48]                           
+  0x1c80bd4: cmp      x15, x16                                    
+  0x1c80bd8: b.ls     #0x1c80c64                                  
+  0x1c80bdc: ldr      x0, [x27, #0x240]                             <<< [pp+0x240] TypeArguments: <void?>
+  0x1c80be0: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1c80be4: ldur     x0, [x29, #-0x10]                           
+  0x1c80be8: ldur     w1, [x0, #0xf]                              
+  0x1c80bec: add      x1, x1, x28, lsl #32                        
+  0x1c80bf0: ldur     w2, [x1, #0xb]                              
+  0x1c80bf4: add      x2, x2, x28, lsl #32                        
+  0x1c80bf8: ldur     x3, [x29, #-0x20]                           
+  0x1c80bfc: ldur     w1, [x3, #0x5b]                             
+  0x1c80c00: add      x1, x1, x28, lsl #32                        
+  0x1c80c04: mov      x16, x1                                     
+  0x1c80c08: mov      x1, x2                                      
+  0x1c80c0c: mov      x2, x16                                     
+  0x1c80c10: bl       #0x1a87c6c                                  
+  0x1c80c14: tbz      w0, #4, #0x1c80c1c                          
+  0x1c80c18: bl       #0xd6f244                                     ; [tnD] oUa::<anonymous closure>
+  0x1c80c1c: ldur     x3, [x29, #-0x20]                           
+  0x1c80c20: ldur     x0, [x29, #-0x10]                           
+  0x1c80c24: ldur     w1, [x0, #0xf]                              
+  0x1c80c28: add      x1, x1, x28, lsl #32                        
+  0x1c80c2c: ldur     w0, [x1, #0x13]                             
+  0x1c80c30: add      x0, x0, x28, lsl #32                        
+  0x1c80c34: ldur     w2, [x3, #0x5b]                             
+  0x1c80c38: add      x2, x2, x28, lsl #32                        
+  0x1c80c3c: mov      x1, x0                                      
+  0x1c80c40: bl       #0x1a87c6c                                  
+  0x1c80c44: tbnz     w0, #4, #0x1c80c4c                          
+  0x1c80c48: bl       #0xd7388c                                   
+  0x1c80c4c: bl       #0xabd9dc                                   
+  0x1c80c50: ldur     x1, [x29, #-0x18]                           
+  0x1c80c54: ldur     x2, [x29, #-0x20]                           
+  0x1c80c58: bl       #0x975a00                                   
+  0x1c80c5c: mov      x0, x22                                     
+  0x1c80c60: b        #0x1bbf8ec                                    ; ReturnAsyncNotFutureStub
+  0x1c80c64: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1c80c68: b        #0x1c80bdc                                  
+  0x1c80c6c: mov      x2, #0x121c                                 
+  0x1c80c70: movk     x2, #0x2b1, lsl #16                         
+  0x1c80c74: b        #0x1e2e26c                                  
+  0x1c80c78: mov      x2, #0x621c                                 
+  0x1c80c7c: movk     x2, #0x47f, lsl #16                         
+  0x1c80c80: b        #0x1e2e26c                                  
+  0x1c80c84: mov      x2, #0x411c                                 
+  0x1c80c88: movk     x2, #0x439, lsl #16                         
+  0x1c80c8c: b        #0x1e2e26c                                  
+  0x1c80c90: tbz      w0, #0, #0x1c80cb0                          
+  0x1c80c94: ldur     x9, [x0, #-1]                               
+  0x1c80c98: ubfx     x9, x9, #0xc, #0x14                         
+  0x1c80c9c: mov      x17, #-0x4393                               
+  0x1c80ca0: add      x9, x9, x17                                 
+  0x1c80ca4: cmp      x9, #1                                      
+  0x1c80ca8: b.hi     #0x1c80cb0                                  
+  0x1c80cac: ret                                                  
+  0x1c80cb0: ldr      x16, [x26, #0x278]                          
+  0x1c80cb4: br       x16                                         
+  0x1c80cb8: mov      x2, #0xf21c                                 
+  0x1c80cbc: movk     x2, #0x2fa, lsl #16                         
+  0x1c80cc0: b        #0x1e2e208                                  
+  0x1c80cc4: mov      x2, #0xc11c                                 
+  0x1c80cc8: movk     x2, #0x305, lsl #16                         
+  0x1c80ccc: b        #0x1e2e26c                                  
+  0x1c80cd0: mov      x2, #0xe11c                                 
+  0x1c80cd4: movk     x2, #0x407, lsl #16                         
+  0x1c80cd8: b        #0x1e2e26c                                  
+  0x1c80cdc: mov      x2, #0xf11c                                 
+  0x1c80ce0: movk     x2, #0x407, lsl #16                         
+  0x1c80ce4: b        #0x1e2e26c                                  
+  0x1c80ce8: mov      x2, #0x331c                                 
+  0x1c80cec: movk     x2, #0x2e8, lsl #16                         
+  0x1c80cf0: b        #0x1e2e208                                  
+  0x1c80cf4: mov      x2, #0x711c                                 
+  0x1c80cf8: movk     x2, #0x375, lsl #16                         
+  0x1c80cfc: b        #0x1e2e208                                  
+  0x1c80d00: mov      x2, #0xb11c                                 
+  0x1c80d04: movk     x2, #0x60, lsl #16                          
+  0x1c80d08: b        #0x1e2e26c                                  
+  0x1c80d0c: mov      x2, #0xf11c                                 
+  0x1c80d10: movk     x2, #0x8e, lsl #16                          
+  0x1c80d14: b        #0x1e2e26c                                  
+  0x1c80d18: mov      x2, #0x11c                                  
+  0x1c80d1c: movk     x2, #0x303, lsl #16                         
+  0x1c80d20: b        #0x1e2e26c                                  
+  0x1c80d24: mov      x2, #0xf21c                                 
+  0x1c80d28: movk     x2, #0x3b2, lsl #16                         
+  0x1c80d2c: b        #0x1e2e26c                                  
+  0x1c80d30: tbz      w0, #0, #0x1c80d4c                          
+  0x1c80d34: ldur     x9, [x0, #-1]                               
+  0x1c80d38: ubfx     x9, x9, #0xc, #0x14                         
+  0x1c80d3c: mov      x17, #0x3b2f                                
+  0x1c80d40: cmp      x9, x17                                     
+  0x1c80d44: b.ne     #0x1c80d4c                                  
+  0x1c80d48: ret                                                  
+  0x1c80d4c: ldr      x16, [x26, #0x278]                          
+  0x1c80d50: br       x16                                         
+  0x1c80d54: mov      x2, #0xe41c                                 
+  0x1c80d58: movk     x2, #0x302, lsl #16                         
+  0x1c80d5c: b        #0x1e2e26c                                  
+  0x1c80d60: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c80d64: mov      x29, x15                                    
+  0x1c80d68: sub      x15, x15, #0x58                             
+  0x1c80d6c: stur     x22, [x29, #-8]                             
+  0x1c80d70: stur     x1, [x29, #-0x10]                           
+  0x1c80d74: stur     x2, [x29, #-0x18]                           
+  0x1c80d78: ldr      x16, [x26, #0x48]                           
+  0x1c80d7c: cmp      x15, x16                                    
+  0x1c80d80: b.ls     #0x1c8108c                                  
+  0x1c80d84: ldr      x0, [x27, #0x240]                             <<< [pp+0x240] TypeArguments: <void?>
+  0x1c80d88: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1c80d8c: ldur     x1, [x29, #-0x18]                           
+  0x1c80d90: ldur     w2, [x1, #7]                                
+  0x1c80d94: add      x2, x2, x28, lsl #32                        
+  0x1c80d98: stur     x2, [x29, #-0x20]                           
+  0x1c80d9c: ldur     x0, [x2, #-1]                               
+  0x1c80da0: ubfx     x0, x0, #0xc, #0x14                         
+  0x1c80da4: add      x16, x27, #0x2a, lsl #12                    
+  0x1c80da8: ldr      x16, [x16, #0x428]                            <<< [pp+0x2a428] String: "smscode"
+  0x1c80dac: stp      x16, x2, [x15]                              
+  0x1c80db0: mov      x17, #0x618b                                
+  0x1c80db4: add      x30, x0, x17                                
+  0x1c80db8: ldr      x30, [x21, x30, lsl #3]                     
+  0x1c80dbc: blr      x30                                         
+  0x1c80dc0: tbnz     w0, #4, #0x1c80fec                          
+  0x1c80dc4: ldur     x3, [x29, #-0x10]                           
+  0x1c80dc8: ldur     x1, [x29, #-0x18]                           
+  0x1c80dcc: ldur     w4, [x1, #0xb]                              
+  0x1c80dd0: add      x4, x4, x28, lsl #32                        
+  0x1c80dd4: mov      x0, x4                                      
+  0x1c80dd8: stur     x4, [x29, #-0x28]                           
+  0x1c80ddc: mov      x2, x22                                     
+  0x1c80de0: mov      x1, x22                                     
+  0x1c80de4: ldr      x8, [x27, #0x1f0]                             <<< [pp+0x1f0] Type: Map
+  0x1c80de8: add      x3, x27, #0x2a, lsl #12                     
+  0x1c80dec: ldr      x3, [x3, #0x430]                              <<< [pp+0x2a430] Null
+  0x1c80df0: bl       #0x1e396d8                                    ; IsType_Map_Stub
+  0x1c80df4: ldur     x2, [x29, #-0x10]                           
+  0x1c80df8: ldur     w3, [x2, #7]                                
+  0x1c80dfc: add      x3, x3, x28, lsl #32                        
+  0x1c80e00: ldur     x4, [x29, #-0x28]                           
+  0x1c80e04: stur     x3, [x29, #-0x30]                           
+  0x1c80e08: ldur     x0, [x4, #-1]                               
+  0x1c80e0c: ubfx     x0, x0, #0xc, #0x14                         
+  0x1c80e10: mov      x1, x4                                      
+  0x1c80e14: add      x2, x27, #0x2a, lsl #12                     
+  0x1c80e18: ldr      x2, [x2, #0x3f8]                              <<< [pp+0x2a3f8] String: "OTP_CODE"
+  0x1c80e1c: mov      x30, x0                                     
+  0x1c80e20: ldr      x30, [x21, x30, lsl #3]                     
+  0x1c80e24: blr      x30                                         
+  0x1c80e28: mov      x3, x0                                      
+  0x1c80e2c: mov      x2, x22                                     
+  0x1c80e30: mov      x1, x22                                     
+  0x1c80e34: stur     x3, [x29, #-0x38]                           
+  0x1c80e38: mov      x4, #0x3c                                   
+  0x1c80e3c: tbz      w0, #0, #0x1c80e48                          
+  0x1c80e40: ldur     x4, [x0, #-1]                               
+  0x1c80e44: ubfx     x4, x4, #0xc, #0x14                         
+  0x1c80e48: sub      x4, x4, #0x5e                               
+  0x1c80e4c: cmp      x4, #1                                      
+  0x1c80e50: b.ls     #0x1c80e64                                  
+  0x1c80e54: ldr      x8, [x27, #0x2e8]                             <<< [pp+0x2e8] Type: String
+  0x1c80e58: add      x3, x27, #0x2a, lsl #12                     
+  0x1c80e5c: ldr      x3, [x3, #0x440]                              <<< [pp+0x2a440] Null
+  0x1c80e60: bl       #0x1e36d4c                                    ; IsType_String_Stub
+  0x1c80e64: ldur     x3, [x29, #-0x28]                           
+  0x1c80e68: ldur     x0, [x3, #-1]                               
+  0x1c80e6c: ubfx     x0, x0, #0xc, #0x14                         
+  0x1c80e70: mov      x1, x3                                      
+  0x1c80e74: add      x2, x27, #0x1c, lsl #12                     
+  0x1c80e78: ldr      x2, [x2, #0xc30]                              <<< [pp+0x1cc30] String: "OTP_SIM_SUBSCRIPTION_ID"
+  0x1c80e7c: mov      x30, x0                                     

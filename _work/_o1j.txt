@@ -1,0 +1,258 @@
+﻿CLASS LO1/j; super Ljava/lang/Object; src 
+  FIELD public static a Ljava/util/ArrayList;
+  FIELD public static b Ljava/util/ArrayList;
+  FIELD public static c Ljava/util/ArrayList;
+  FIELD public static d Ljava/util/ArrayList;
+  FIELD public static e Ljava/util/ArrayList;
+
+  METHOD static constructor <clinit> ()V
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0000: const-string           v1, "/dev/socket/genyd"
+      0000: const-string           v2, "/dev/socket/baseband_genyd"
+      0000: filled-new-array       v1, v2, [Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: invoke-static          v1, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+      0000: move-result-object     v1
+      0000: invoke-direct          v0, v1, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+      0000: sput-object            v0, LO1/j;->a Ljava/util/ArrayList;
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0000: const-string           v1, "/dev/socket/qemud"
+      0000: const-string           v2, "/dev/qemu_pipe"
+      0000: filled-new-array       v1, v2, [Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: invoke-static          v1, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+      0000: move-result-object     v1
+      0000: invoke-direct          v0, v1, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+      0000: sput-object            v0, LO1/j;->b Ljava/util/ArrayList;
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0000: const-string           v7, "init.vbox86.rc"
+      0000: const-string           v8, "ueventd.vbox86.rc"
+      0000: const-string           v1, "ueventd.android_x86.rc"
+      0000: const-string           v2, "x86.prop"
+      0000: const-string           v3, "ueventd.ttVM_x86.rc"
+      0000: const-string           v4, "init.ttVM_x86.rc"
+      0000: const-string           v5, "fstab.ttVM_x86"
+      0000: const-string           v6, "fstab.vbox86"
+      0000: filled-new-array/range v1 ... v8, [Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: invoke-static          v1, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+      0000: move-result-object     v1
+      0000: invoke-direct          v0, v1, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+      0000: sput-object            v0, LO1/j;->c Ljava/util/ArrayList;
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0000: const-string           v1, "fstab.andy"
+      0000: const-string           v2, "ueventd.andy.rc"
+      0000: filled-new-array       v1, v2, [Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: invoke-static          v1, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+      0000: move-result-object     v1
+      0000: invoke-direct          v0, v1, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+      0000: sput-object            v0, LO1/j;->d Ljava/util/ArrayList;
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0000: const-string           v1, "init.nox.rc"
+      0000: const-string           v2, "ueventd.nox.rc"
+      0000: const-string           v3, "fstab.nox"
+      0000: filled-new-array       v3, v1, v2, [Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: invoke-static          v1, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+      0000: move-result-object     v1
+      0000: invoke-direct          v0, v1, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+      0000: sput-object            v0, LO1/j;->e Ljava/util/ArrayList;
+      0000: return-void            
+
+  METHOD public static a ()Z
+      0000: sget-object            v0, LO1/j;->a Ljava/util/ArrayList;
+      0000: invoke-static          v0, LO1/j;->b(Ljava/util/List;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +025h
+      0000: sget-object            v0, LO1/j;->d Ljava/util/ArrayList;
+      0000: invoke-static          v0, LO1/j;->b(Ljava/util/List;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +01dh
+      0000: sget-object            v0, LO1/j;->e Ljava/util/ArrayList;
+      0000: invoke-static          v0, LO1/j;->b(Ljava/util/List;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +015h
+      0000: sget-object            v0, LO1/j;->c Ljava/util/ArrayList;
+      0000: invoke-static          v0, LO1/j;->b(Ljava/util/List;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +00dh
+      0000: sget-object            v0, LO1/j;->b Ljava/util/ArrayList;
+      0000: invoke-static          v0, LO1/j;->b(Ljava/util/List;)Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, +003h
+      0000: goto                   +3h
+      0000: const/4                v0, 0
+      0000: goto                   +2h
+      0000: const/4                v0, 1
+      0000: return                 v0
+
+  METHOD public static b (Ljava/util/List;)Z
+      0000: invoke-interface       v2, Ljava/util/List;->iterator()Ljava/util/Iterator;
+      0000: move-result-object     v2
+      0000: invoke-interface       v2, Ljava/util/Iterator;->hasNext()Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, +015h
+      0000: invoke-interface       v2, Ljava/util/Iterator;->next()Ljava/lang/Object;
+      0000: move-result-object     v0
+      0000: check-cast             v0, Ljava/lang/String;
+      0000: new-instance           v1, Ljava/io/File;
+      0000: invoke-direct          v1, v0, Ljava/io/File;-><init>(Ljava/lang/String;)V
+      0000: invoke-virtual         v1, Ljava/io/File;->exists()Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, -015h
+      0000: const/4                v2, 1
+      0000: return                 v2
+      0000: const/4                v2, 0
+      0000: return                 v2
+
+  METHOD public static c (Ljava/lang/String;)Ljava/lang/String;
+      0000: const/4                v0, 0
+      0000: const/4                v1, 1
+      0000: const-string           v2, ""
+      0000: invoke-static          LO1/j;->d()Ljava/lang/Class;
+      0000: move-result-object     v3
+      0000: if-eqz                 v3, +01ah
+      0000: const-string           v4, "get"
+      0000: new-array              v5, v1, [Ljava/lang/Class;
+      0000: const-class            v6, Ljava/lang/String;
+      0000: aput-object            v6, v5, v0
+      0000: invoke-virtual         v3, v4, v5, Ljava/lang/Class;->getMethod(Ljava/lang/String; [Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      0000: move-result-object     v3
+      0000: new-array              v1, v1, [Ljava/lang/Object;
+      0000: aput-object            v7, v1, v0
+      0000: const/4                v7, 0
+      0000: invoke-virtual         v3, v7, v1, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object; [Ljava/lang/Object;)Ljava/lang/Object;
+      0000: move-result-object     v7
+      0000: check-cast             v7, Ljava/lang/String;
+      0000: return-object          v7
+      0000: return-object          v2
+
+  METHOD public static d ()Ljava/lang/Class;
+      0000: const-string           v0, "android.os.SystemProperties"
+      0000: invoke-static          v0, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+      0000: move-result-object     v0
+      0000: return-object          v0
+      0000: const/4                v0, 0
+      0000: return-object          v0
+
+  METHOD public static e ()Z
+      0000: sget-object            v0, Landroid/os/Build;->FINGERPRINT Ljava/lang/String;
+      0000: const-string           v1, "generic"
+      0000: invoke-virtual         v0, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v2
+      0000: if-nez                 v2, +0dfh
+      0000: const-string           v2, "unknown"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +0d7h
+      0000: sget-object            v0, Landroid/os/Build;->MODEL Ljava/lang/String;
+      0000: const-string           v2, "google_sdk"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v3
+      0000: if-nez                 v3, +0cdh
+      0000: const-string           v3, "Emulator"
+      0000: invoke-virtual         v0, v3, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v3
+      0000: if-nez                 v3, +0c5h
+      0000: const-string           v3, "Android SDK built for x86"
+      0000: invoke-virtual         v0, v3, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v3
+      0000: if-nez                 v3, +0bdh
+      0000: sget-object            v3, Landroid/os/Build;->MANUFACTURER Ljava/lang/String;
+      0000: const-string           v4, "Genymotion"
+      0000: invoke-virtual         v3, v4, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v5
+      0000: if-nez                 v5, +0b3h
+      0000: const-string           v5, "sdk_"
+      0000: invoke-virtual         v0, v5, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v5
+      0000: if-nez                 v5, +0abh
+      0000: sget-object            v5, Landroid/os/Build;->DEVICE Ljava/lang/String;
+      0000: const-string           v6, "emulator"
+      0000: invoke-virtual         v5, v6, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v6
+      0000: if-nez                 v6, +0a1h
+      0000: sget-object            v6, Landroid/os/Build;->BRAND Ljava/lang/String;
+      0000: invoke-virtual         v6, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v7
+      0000: if-eqz                 v7, +008h
+      0000: invoke-virtual         v5, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v7
+      0000: if-nez                 v7, +093h
+      0000: sget-object            v7, Landroid/os/Build;->PRODUCT Ljava/lang/String;
+      0000: invoke-virtual         v2, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0000: move-result            v8
+      0000: if-nez                 v8, +08bh
+      0000: sget-object            v8, Landroid/os/Build;->BOARD Ljava/lang/String;
+      0000: const-string           v9, "QC_Reference_Phone"
+      0000: if-ne                  v9, v8, +00ah
+      0000: const-string           v9, "xiaomi"
+      0000: invoke-virtual         v9, v3, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+      0000: move-result            v9
+      0000: if-eqz                 v9, +07dh
+      0000: invoke-virtual         v3, v4, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v3
+      0000: if-nez                 v3, +077h
+      0000: sget-object            v3, Landroid/os/Build;->HOST Ljava/lang/String;
+      0000: const-string           v4, "Build"
+      0000: invoke-virtual         v3, v4, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v3
+      0000: if-nez                 v3, +06dh
+      0000: invoke-virtual         v6, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v3
+      0000: if-eqz                 v3, +008h
+      0000: invoke-virtual         v5, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0000: move-result            v1
+      0000: if-nez                 v1, +061h
+      0000: if-eq                  v7, v2, +05fh
+      0000: const-string           v1, "ro.kernel.qemu"
+      0000: invoke-static          v1, LO1/j;->c(Ljava/lang/String;)Ljava/lang/String;
+      0000: move-result-object     v1
+      0000: const-string           v2, "1"
+      0000: if-eq                  v1, v2, +055h
+      0000: sget-object            v1, Landroid/os/Build;->HARDWARE Ljava/lang/String;
+      0000: const-string           v2, "goldfish"
+      0000: invoke-virtual         v1, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v2
+      0000: if-nez                 v2, +04bh
+      0000: const-string           v2, "ranchu"
+      0000: invoke-virtual         v1, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v2
+      0000: if-nez                 v2, +043h
+      0000: const-string           v2, "vbox86p"
+      0000: invoke-virtual         v7, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v2
+      0000: if-nez                 v2, +03bh
+      0000: invoke-virtual         v7, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0000: move-result-object     v2
+      0000: const-string           v3, "nox"
+      0000: invoke-virtual         v2, v3, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v2
+      0000: if-nez                 v2, +02fh
+      0000: invoke-virtual         v8, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0000: move-result-object     v2
+      0000: invoke-virtual         v2, v3, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v2
+      0000: if-nez                 v2, +025h
+      0000: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0000: move-result-object     v2
+      0000: invoke-virtual         v2, v3, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v2
+      0000: if-nez                 v2, +01bh
+      0000: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0000: move-result-object     v0
+      0000: const-string           v2, "droid4x"
+      0000: invoke-virtual         v0, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0000: move-result            v0
+      0000: if-nez                 v0, +00fh
+      0000: const-string           v0, "vbox86"
+      0000: if-eq                  v1, v0, +00bh
+      0000: invoke-static          LO1/j;->a()Z
+      0000: move-result            v0
+      0000: if-eqz                 v0, +003h
+      0000: goto                   +3h
+      0000: const/4                v0, 0
+      0000: goto                   +2h
+      0000: const/4                v0, 1
+      0000: return                 v0

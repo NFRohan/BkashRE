@@ -1,0 +1,88 @@
+﻿  0xd72940: stur     w16, [x0, #0x1f]                            
+  0xd72944: add      x16, x27, #0x28, lsl #12                    
+  0xd72948: ldr      x16, [x16, #0x3f0]                            <<< [pp+0x283f0] String: "auth/login"
+  0xd7294c: stur     w16, [x0, #0x23]                            
+  0xd72950: add      x16, x27, #0x28, lsl #12                    
+  0xd72954: ldr      x16, [x16, #0x390]                            <<< [pp+0x28390] String: "loggedin/home-settings/core"
+  0xd72958: stur     w16, [x0, #0x27]                            
+  0xd7295c: add      x16, x27, #0x28, lsl #12                    
+  0xd72960: ldr      x16, [x16, #0x378]                            <<< [pp+0x28378] String: "loggedin/home-settings/personalized"
+  0xd72964: stur     w16, [x0, #0x2b]                            
+  0xd72968: add      x16, x27, #0x22, lsl #12                    
+  0xd7296c: ldr      x16, [x16, #0x238]                            <<< [pp+0x22238] String: "notification/update-device-token"
+  0xd72970: stur     w16, [x0, #0x2f]                            
+  0xd72974: add      x16, x27, #0x26, lsl #12                    
+  0xd72978: ldr      x16, [x16, #0x178]                            <<< [pp+0x26178] String: "customerbalance/query"
+  0xd7297c: stur     w16, [x0, #0x33]                            
+  0xd72980: add      x16, x27, #0x1c, lsl #12                    
+  0xd72984: ldr      x16, [x16, #0xbf8]                            <<< [pp+0x1cbf8] String: "auth/app-status"
+  0xd72988: stur     w16, [x0, #0x37]                            
+  0xd7298c: add      x16, x27, #0x27, lsl #12                    
+  0xd72990: ldr      x16, [x16, #0x320]                            <<< [pp+0x27320] String: "/mno/offer-list"
+  0xd72994: stur     w16, [x0, #0x3b]                            
+  0xd72998: add      x16, x27, #0x28, lsl #12                    
+  0xd7299c: ldr      x16, [x16, #0x3d8]                            <<< [pp+0x283d8] String: "auth/logout"
+  0xd729a0: stur     w16, [x0, #0x3f]                            
+  0xd729a4: add      x16, x27, #0x2a, lsl #12                    
+  0xd729a8: ldr      x16, [x16, #0xd0]                             <<< [pp+0x2a0d0] String: "/guest/home-settings/core/banner"
+  0xd729ac: stur     w16, [x0, #0x43]                            
+  0xd729b0: add      x16, x27, #0x2a, lsl #12                    
+  0xd729b4: ldr      x16, [x16, #0xd8]                             <<< [pp+0x2a0d8] String: "/loggedin/home-settings/core/banner"
+  0xd729b8: stur     w16, [x0, #0x47]                            
+  0xd729bc: add      x16, x27, #0x28, lsl #12                    
+  0xd729c0: ldr      x16, [x16, #0x5b0]                            <<< [pp+0x285b0] String: "otp/send"
+  0xd729c4: stur     w16, [x0, #0x4b]                            
+  0xd729c8: add      x16, x27, #0x22, lsl #12                    
+  0xd729cc: ldr      x16, [x16, #0x1a8]                            <<< [pp+0x221a8] String: "settings/welcome-page"
+  0xd729d0: stur     w16, [x0, #0x4f]                            
+  0xd729d4: add      x16, x27, #0x28, lsl #12                    
+  0xd729d8: ldr      x16, [x16, #0x5a0]                            <<< [pp+0x285a0] String: "/send-money/non-bkash-trx/list"
+  0xd729dc: stur     w16, [x0, #0x53]                            
+  0xd729e0: add      x16, x27, #0x2a, lsl #12                    
+  0xd729e4: ldr      x16, [x16, #0xe0]                             <<< [pp+0x2a0e0] String: "/fnf/list"
+  0xd729e8: stur     w16, [x0, #0x57]                            
+  0xd729ec: add      x16, x27, #0x27, lsl #12                    
+  0xd729f0: ldr      x16, [x16, #0xd80]                            <<< [pp+0x27d80] String: "/fnf/settings"
+  0xd729f4: stur     w16, [x0, #0x5b]                            
+  0xd729f8: add      x16, x27, #0x27, lsl #12                    
+  0xd729fc: ldr      x16, [x16, #0xcd0]                            <<< [pp+0x27cd0] String: "auth/device-fingerprint"
+  0xd72a00: stur     w16, [x0, #0x5f]                            
+  0xd72a04: add      x16, x27, #0x28, lsl #12                    
+  0xd72a08: ldr      x16, [x16, #0x2f8]                            <<< [pp+0x282f8] String: "face-match/gesture-failed-event"
+  0xd72a0c: stur     w16, [x0, #0x63]                            
+  0xd72a10: add      x16, x27, #0x27, lsl #12                    
+  0xd72a14: ldr      x16, [x16, #0x338]                            <<< [pp+0x27338] String: "hotkey-settings/query"
+  0xd72a18: stur     w16, [x0, #0x67]                            
+  0xd72a1c: add      x16, x27, #0x26, lsl #12                    
+  0xd72a20: ldr      x16, [x16, #0xf88]                            <<< [pp+0x26f88] String: "request-money/reject"
+  0xd72a24: stur     w16, [x0, #0x6b]                            
+  0xd72a28: add      x16, x27, #0x26, lsl #12                    
+  0xd72a2c: ldr      x16, [x16, #0xf68]                            <<< [pp+0x26f68] String: "save/block-request-money"
+  0xd72a30: stur     w16, [x0, #0x6f]                            
+  0xd72a34: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a38: ldr      x16, [x16, #0xe8]                             <<< [pp+0x2a0e8] String: "global-search/indexes/query"
+  0xd72a3c: stur     w16, [x0, #0x73]                            
+  0xd72a40: add      x16, x27, #0x27, lsl #12                    
+  0xd72a44: ldr      x16, [x16, #0x2a0]                            <<< [pp+0x272a0] String: "bkash-subscription/list/v2"
+  0xd72a48: stur     w16, [x0, #0x77]                            
+  0xd72a4c: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a50: ldr      x16, [x16, #0xf0]                             <<< [pp+0x2a0f0] String: "global-search/speech-to-text"
+  0xd72a54: stur     w16, [x0, #0x7b]                            
+  0xd72a58: add      x16, x27, #0x27, lsl #12                    
+  0xd72a5c: ldr      x16, [x16, #0xbe8]                            <<< [pp+0x27be8] String: "notification/trx-list"
+  0xd72a60: stur     w16, [x0, #0x7f]                            
+  0xd72a64: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a68: ldr      x16, [x16, #0xf8]                             <<< [pp+0x2a0f8] String: "notification/trx-list/search"
+  0xd72a6c: stur     w16, [x0, #0x83]                            
+  0xd72a70: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a74: ldr      x16, [x16, #0x100]                            <<< [pp+0x2a100] String: "notification/custom-list"
+  0xd72a78: stur     w16, [x0, #0x87]                            
+  0xd72a7c: add      x16, x27, #0x27, lsl #12                    
+  0xd72a80: ldr      x16, [x16, #0xd38]                            <<< [pp+0x27d38] String: "trx/special-cash-out"
+  0xd72a84: stur     w16, [x0, #0x8b]                            
+  0xd72a88: add      x16, x27, #0x26, lsl #12                    
+  0xd72a8c: ldr      x16, [x16, #0x380]                            <<< [pp+0x26380] String: "nfc/data"
+  0xd72a90: stur     w16, [x0, #0x8f]                            
+  0xd72a94: add      x16, x27, #0xa, lsl #12                     
+  0xd72a98: ldr      x16, [x16, #0xe80]                            <<< [pp+0xae80] String: "my-bkash/usage-limit"
+  0xd72a9c: stur     w16, [x0, #0x93]                            

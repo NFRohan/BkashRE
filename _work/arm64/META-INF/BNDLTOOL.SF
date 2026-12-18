@@ -1,0 +1,53 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: yopcpacKvSVuGxuOPMnnBGrJHOI=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: IGoCZAYoy9+e9mrcy2ZG8Vi73r8=
+
+Name: lib/arm64-v8a/libapp.so
+SHA1-Digest: ucageAvKd8eSAN0po6V+P2Mly6g=
+
+Name: lib/arm64-v8a/libbarhopper_v3.so
+SHA1-Digest: gAoLm5xUQ6Blz4GSY+HtOCLqobI=
+
+Name: lib/arm64-v8a/libdatastore_shared_counter.so
+SHA1-Digest: 2QroeYLrBWw5bbYB9vLjZMnYZKg=
+
+Name: lib/arm64-v8a/libface_detector_v2_jni.so
+SHA1-Digest: g3fi45tbtB+rNepqvBi8iMVO0G8=
+
+Name: lib/arm64-v8a/libflutter.so
+SHA1-Digest: ymop38Ktrdx9kmCJRixn/eDKFRs=
+
+Name: lib/arm64-v8a/libgifimage.so
+SHA1-Digest: /vjo1Sw4riaqLEBvP1eNcs5HdYc=
+
+Name: lib/arm64-v8a/libimage_processing_util_jni.so
+SHA1-Digest: FTVl6sKpmz1YsCd/jn47jvVIWk8=
+
+Name: lib/arm64-v8a/libimagepipeline.so
+SHA1-Digest: oSKgBFxTd/PJl74v1HGclOTbMoA=
+
+Name: lib/arm64-v8a/libmaplibre.so
+SHA1-Digest: uRca1pJXJCWB0Wid9YgC6pYPk/Y=
+
+Name: lib/arm64-v8a/librive_native.so
+SHA1-Digest: 8xhQU9xRC0ms2lM4LtZ7De28zvg=
+
+Name: lib/arm64-v8a/libsecurity_lite.so
+SHA1-Digest: r2ti6h5B7IVYCLJgG/7XUC9gnhc=
+
+Name: lib/arm64-v8a/libsurface_util_jni.so
+SHA1-Digest: s5rdQCX3afW9kT2prSx3eJq92Aw=
+
+Name: lib/arm64-v8a/libtoolChecker.so
+SHA1-Digest: jWgdCgzt2VjfjoTgrPUbHTjY35M=
+
+Name: lib/arm64-v8a/libtoyger.so
+SHA1-Digest: h1LTtbyj40sY+humNH1ex06C+5g=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+

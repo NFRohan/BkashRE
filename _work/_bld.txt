@@ -1,0 +1,147 @@
+﻿  0x1d763d4: stp      x29, x30, [x15, #-0x10]!                    
+  0x1d763d8: mov      x29, x15                                    
+  0x1d763dc: sub      x15, x15, #0x50                             
+  0x1d763e0: stur     x22, [x29, #-8]                             
+  0x1d763e4: stur     x1, [x29, #-0x10]                           
+  0x1d763e8: stur     x2, [x29, #-0x18]                           
+  0x1d763ec: stur     x3, [x29, #-0x20]                           
+  0x1d763f0: stur     x5, [x29, #-0x28]                           
+  0x1d763f4: ldr      x16, [x26, #0x48]                           
+  0x1d763f8: cmp      x15, x16                                    
+  0x1d763fc: b.ls     #0x1d76514                                  
+  0x1d76400: mov      x1, #4                                      
+  0x1d76404: bl       #0x1e2e2f4                                    ; AllocateContextStub
+  0x1d76408: mov      x2, x0                                      
+  0x1d7640c: ldur     x1, [x29, #-0x10]                           
+  0x1d76410: stur     x2, [x29, #-0x30]                           
+  0x1d76414: stur     w1, [x2, #0xf]                              
+  0x1d76418: ldur     x0, [x29, #-0x18]                           
+  0x1d7641c: stur     w0, [x2, #0x13]                             
+  0x1d76420: ldur     x0, [x29, #-0x20]                           
+  0x1d76424: stur     w0, [x2, #0x17]                             
+  0x1d76428: ldur     x0, [x29, #-0x28]                           
+  0x1d7642c: stur     w0, [x2, #0x1b]                             
+  0x1d76430: add      x0, x27, #0x67, lsl #12                     
+  0x1d76434: ldr      x0, [x0, #0x750]                              <<< [pp+0x67750] TypeArguments: <qvb>
+  0x1d76438: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1d7643c: ldur     x2, [x29, #-0x30]                           
+  0x1d76440: ldur     w0, [x2, #0x13]                             
+  0x1d76444: add      x0, x0, x28, lsl #32                        
+  0x1d76448: stur     x0, [x29, #-0x18]                           
+  0x1d7644c: bl       #0x1bd85e8                                    ; Allocate_wvaStub -> _wva (size=0x5c)
+  0x1d76450: mov      x1, x0                                      
+  0x1d76454: ldur     x0, [x29, #-0x18]                           
+  0x1d76458: stur     x1, [x29, #-0x20]                           
+  0x1d7645c: stur     w0, [x1, #7]                                
+  0x1d76460: add      x0, x27, #0x10, lsl #12                     
+  0x1d76464: ldr      x0, [x0, #0x610]                              <<< [pp+0x10610] Obj!FWb@12e37c1 : {
+  0x1d76468: stur     w0, [x1, #0x13]                             
+  0x1d7646c: add      x0, x22, #0x20                              
+  0x1d76470: stur     w0, [x1, #0x1b]                             
+  0x1d76474: stur     w0, [x1, #0x53]                             
+  0x1d76478: bl       #0x1bd85d0                                    ; AllocateVqaStub -> Vqa (size=0x18)
+  0x1d7647c: mov      x1, x0                                      
+  0x1d76480: ldur     x0, [x29, #-0x20]                           
+  0x1d76484: stur     w0, [x1, #7]                                
+  0x1d76488: ldur     x0, [x29, #-0x10]                           
+  0x1d7648c: ldur     w2, [x0, #0x2f]                             
+  0x1d76490: add      x2, x2, x28, lsl #32                        
+  0x1d76494: mov      x16, x1                                     
+  0x1d76498: mov      x1, x2                                      
+  0x1d7649c: mov      x2, x16                                     
+  0x1d764a0: bl       #0x1ca7430                                  
+  0x1d764a4: mov      x1, x0                                      
+  0x1d764a8: stur     x1, [x29, #-0x10]                           
+  0x1d764ac: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1d764b0: ldur     x2, [x29, #-0x30]                           
+  0x1d764b4: add      x1, x27, #0x67, lsl #12                     
+  0x1d764b8: ldr      x1, [x1, #0x798]                              <<< [pp+0x67798] AnonymousClosure: (0x1235158), of [RzD] ovb
+  0x1d764bc: stur     x0, [x29, #-0x10]                           
+  0x1d764c0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1d764c4: add      x1, x27, #0x67, lsl #12                     
+  0x1d764c8: ldr      x1, [x1, #0x7a0]                              <<< [pp+0x677a0] AnonymousClosure: (0x1235050), of [RzD] ovb
+  0x1d764cc: mov      x2, x22                                     
+  0x1d764d0: stur     x0, [x29, #-0x18]                           
+  0x1d764d4: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1d764d8: mov      x1, x0                                      
+  0x1d764dc: ldur     x0, [x29, #-0x10]                           
+  0x1d764e0: ldur     x2, [x0, #-1]                               
+  0x1d764e4: ubfx     x2, x2, #0xc, #0x14                         
+  0x1d764e8: add      x16, x27, #0x67, lsl #12                    
+  0x1d764ec: ldr      x16, [x16, #0x750]                            <<< [pp+0x67750] TypeArguments: <qvb>
+  0x1d764f0: stp      x0, x16, [x15, #0x10]                       
+  0x1d764f4: ldur     x16, [x29, #-0x18]                          
+  0x1d764f8: stp      x1, x16, [x15]                              
+  0x1d764fc: mov      x0, x2                                      
+  0x1d76500: ldr      x4, [x27, #0x258]                             <<< [pp+0x258] List(5) [0x1, 0x3, 0x3, 0x3, Null]
+  0x1d76504: mov      x30, x0                                     
+  0x1d76508: ldr      x30, [x21, x30, lsl #3]                     
+  0x1d7650c: blr      x30                                         
+  0x1d76510: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1d76514: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1d76518: b        #0x1d76400                                  
+  0x1d7651c: mov      x2, #0xb11c                                 
+  0x1d76520: movk     x2, #0x433, lsl #16                         
+  0x1d76524: b        #0x1e2e26c                                  
+  0x1d76528: mov      x2, #0x411c                                 
+  0x1d7652c: movk     x2, #0x433, lsl #16                         
+  0x1d76530: b        #0x1e2e26c                                  
+  0x1d76534: mov      x2, #0x911c                                 
+  0x1d76538: movk     x2, #0x433, lsl #16                         
+  0x1d7653c: b        #0x1e2e26c                                  
+  0x1d76540: stp      x29, x30, [x15, #-0x10]!                    
+  0x1d76544: mov      x29, x15                                    
+  0x1d76548: sub      x15, x15, #0x40                             
+  0x1d7654c: stur     x22, [x29, #-8]                             
+  0x1d76550: stur     x1, [x29, #-0x10]                           
+  0x1d76554: ldr      x16, [x26, #0x48]                           
+  0x1d76558: cmp      x15, x16                                    
+  0x1d7655c: b.ls     #0x1d766a8                                  
+  0x1d76560: ldr      x0, [x27, #0x240]                             <<< [pp+0x240] TypeArguments: <void?>
+  0x1d76564: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1d76568: bl       #0xaa7ecc                                   
+  0x1d7656c: mov      x2, x0                                      
+  0x1d76570: mov      x1, x22                                     
+  0x1d76574: bl       #0xaa7d68                                   
+  0x1d76578: mov      x1, x0                                      
+  0x1d7657c: bl       #0x1235610                                  
+  0x1d76580: mov      x1, x0                                      
+  0x1d76584: stur     x1, [x29, #-0x18]                           
+  0x1d76588: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1d7658c: stur     x0, [x29, #-0x18]                           
+  0x1d76590: ldr      x0, [x26, #0x78]                            
+  0x1d76594: ldr      x0, [x0, #0x2b58]                           
+  0x1d76598: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1d7659c: cmp      w0, w16                                     
+  0x1d765a0: b.ne     #0x1d765b0                                  
+  0x1d765a4: add      x2, x27, #8, lsl #12                        
+  0x1d765a8: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x1d765ac: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1d765b0: add      x16, x27, #8, lsl #12                       
+  0x1d765b4: ldr      x16, [x16, #0xbf0]                            <<< [pp+0x8bf0] TypeArguments: <Zec>
+  0x1d765b8: stp      x0, x16, [x15]                              
+  0x1d765bc: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1d765c0: bl       #0xabdad8                                   
+  0x1d765c4: mov      x1, x22                                     
+  0x1d765c8: mov      x2, #4                                      
+  0x1d765cc: stur     x0, [x29, #-0x20]                           
+  0x1d765d0: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1d765d4: add      x16, x27, #0x67, lsl #12                    
+  0x1d765d8: ldr      x16, [x16, #0x7b0]                            <<< [pp+0x677b0] String: "FCM token: "
+  0x1d765dc: stur     w16, [x0, #0xf]                             
+  0x1d765e0: ldur     x5, [x29, #-0x18]                           
+  0x1d765e4: stur     w5, [x0, #0x13]                             
+  0x1d765e8: str      x0, [x15]                                   
+  0x1d765ec: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1d765f0: ldur     x1, [x29, #-0x20]                           
+  0x1d765f4: mov      x2, x0                                      
+  0x1d765f8: bl       #0xd95318                                   
+  0x1d765fc: ldur     x0, [x29, #-0x10]                           
+  0x1d76600: ldur     w1, [x0, #0x2b]                             
+  0x1d76604: add      x1, x1, x28, lsl #32                        
+  0x1d76608: bl       #0x977344                                   
+  0x1d7660c: stur     x0, [x29, #-0x20]                           
+  0x1d76610: ldr      x1, [x26, #0x78]                            
+  0x1d76614: ldr      x1, [x1, #0x2b58]                           
+  0x1d76618: add      x16, x27, #8, lsl #12                       
+  0x1d7661c: ldr      x16, [x16, #0xbf0]                            <<< [pp+0x8bf0] TypeArguments: <Zec>

@@ -1,0 +1,74 @@
+﻿  0x12335c0: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x12335c4: add      x16, x27, #0xa, lsl #12                     
+  0x12335c8: ldr      x16, [x16, #0xd08]                            <<< [pp+0xad08] TypeArguments: <LIa>
+  0x12335cc: stp      x0, x16, [x15]                              
+  0x12335d0: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x12335d4: bl       #0xabdad8                                   
+  0x12335d8: ldur     w1, [x0, #0x3f]                             
+  0x12335dc: add      x1, x1, x28, lsl #32                        
+  0x12335e0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x12335e4: cmp      w1, w16                                     
+  0x12335e8: b.eq     #0x1233694                                  
+  0x12335ec: ldur     w0, [x1, #0x27]                             
+  0x12335f0: add      x0, x0, x28, lsl #32                        
+  0x12335f4: ldur     w1, [x0, #0xf]                              
+  0x12335f8: add      x1, x1, x28, lsl #32                        
+  0x12335fc: cmp      w1, w22                                     
+  0x1233600: b.ne     #0x123360c                                  
+  0x1233604: mov      x1, x22                                     
+  0x1233608: b        #0x123366c                                  
+  0x123360c: ldur     w0, [x1, #0x8b]                             
+  0x1233610: add      x0, x0, x28, lsl #32                        
+  0x1233614: stur     x0, [x29, #-8]                              
+  0x1233618: cmp      w0, w22                                     
+  0x123361c: b.ne     #0x1233628                                  
+  0x1233620: mov      x1, x22                                     
+  0x1233624: b        #0x123366c                                  
+  0x1233628: ldur     x2, [x29, #-0x10]                           
+  0x123362c: add      x1, x27, #0x67, lsl #12                     
+  0x1233630: ldr      x1, [x1, #0xc78]                              <<< [pp+0x67c78] AnonymousClosure: (0x12336a0), of [LBD] hAb
+  0x1233634: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1233638: add      x16, x27, #0x10, lsl #12                    
+  0x123363c: ldr      x16, [x16, #0x6e0]                            <<< [pp+0x106e0] TypeArguments: <PU>
+  0x1233640: ldur     x30, [x29, #-8]                             
+  0x1233644: stp      x30, x16, [x15, #8]                         
+  0x1233648: str      x0, [x15]                                   
+  0x123364c: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0x1233650: bl       #0x9ba814                                   
+  0x1233654: cmp      w0, w22                                     
+  0x1233658: b.ne     #0x1233664                                  
+  0x123365c: mov      x1, x22                                     
+  0x1233660: b        #0x123366c                                  
+  0x1233664: ldur     w1, [x0, #0xb]                              
+  0x1233668: add      x1, x1, x28, lsl #32                        
+  0x123366c: cmp      w1, w22                                     
+  0x1233670: b.ne     #0x123367c                                  
+  0x1233674: add      x0, x22, #0x30                              
+  0x1233678: b        #0x1233680                                  
+  0x123367c: mov      x0, x1                                      
+  0x1233680: mov      x15, x29                                    
+  0x1233684: ldp      x29, x30, [x15], #0x10                      
+  0x1233688: ret                                                  
+  0x123368c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1233690: b        #0x123358c                                  
+  0x1233694: add      x9, x27, #0xb, lsl #12                      
+  0x1233698: ldr      x9, [x9, #0x260]                              <<< [pp+0xb260] Field <LIa.ukp>: late (offset: 0x40)
+  0x123369c: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x12336a0: stp      x29, x30, [x15, #-0x10]!                    
+  0x12336a4: mov      x29, x15                                    
+  0x12336a8: ldr      x0, [x29, #0x18]                            
+  0x12336ac: ldur     w1, [x0, #0x17]                             
+  0x12336b0: add      x1, x1, x28, lsl #32                        
+  0x12336b4: ldr      x16, [x26, #0x48]                           
+  0x12336b8: cmp      x15, x16                                    
+  0x12336bc: b.ls     #0x12336e0                                  
+  0x12336c0: ldur     w0, [x1, #0xf]                              
+  0x12336c4: add      x0, x0, x28, lsl #32                        
+  0x12336c8: mov      x1, x0                                      
+  0x12336cc: ldr      x2, [x29, #0x10]                            
+  0x12336d0: bl       #0xe63f28                                   
+  0x12336d4: mov      x15, x29                                    
+  0x12336d8: ldp      x29, x30, [x15], #0x10                      
+  0x12336dc: ret                                                  
+  0x12336e0: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x12336e4: b        #0x12336c0                                  

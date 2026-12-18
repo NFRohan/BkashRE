@@ -1,0 +1,232 @@
+﻿  0xe63ee0: stp      x29, x30, [x15, #-0x10]!                    
+  0xe63ee4: mov      x29, x15                                    
+  0xe63ee8: ldr      x0, [x29, #0x18]                            
+  0xe63eec: ldur     w1, [x0, #0x17]                             
+  0xe63ef0: add      x1, x1, x28, lsl #32                        
+  0xe63ef4: ldr      x16, [x26, #0x48]                           
+  0xe63ef8: cmp      x15, x16                                    
+  0xe63efc: b.ls     #0xe63f20                                   
+  0xe63f00: ldur     w0, [x1, #0xf]                              
+  0xe63f04: add      x0, x0, x28, lsl #32                        
+  0xe63f08: mov      x1, x0                                      
+  0xe63f0c: ldr      x2, [x29, #0x10]                            
+  0xe63f10: bl       #0xe63f28                                   
+  0xe63f14: mov      x15, x29                                    
+  0xe63f18: ldp      x29, x30, [x15], #0x10                      
+  0xe63f1c: ret                                                  
+  0xe63f20: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xe63f24: b        #0xe63f00                                   
+  0xe63f28: stp      x29, x30, [x15, #-0x10]!                    
+  0xe63f2c: mov      x29, x15                                    
+  0xe63f30: sub      x15, x15, #0x10                             
+  0xe63f34: ldr      x16, [x26, #0x48]                           
+  0xe63f38: cmp      x15, x16                                    
+  0xe63f3c: b.ls     #0xe63f7c                                   
+  0xe63f40: ldur     w0, [x2, #7]                                
+  0xe63f44: add      x0, x0, x28, lsl #32                        
+  0xe63f48: ldur     x1, [x0, #-1]                               
+  0xe63f4c: ubfx     x1, x1, #0xc, #0x14                         
+  0xe63f50: add      x16, x27, #0x67, lsl #12                    
+  0xe63f54: ldr      x16, [x16, #0xab8]                            <<< [pp+0x67ab8] String: "PIN_RESET_VIA_CUSTOMER_APP"
+  0xe63f58: stp      x16, x0, [x15]                              
+  0xe63f5c: mov      x0, x1                                      
+  0xe63f60: mov      x17, #0x618b                                
+  0xe63f64: add      x30, x0, x17                                
+  0xe63f68: ldr      x30, [x21, x30, lsl #3]                     
+  0xe63f6c: blr      x30                                         
+  0xe63f70: mov      x15, x29                                    
+  0xe63f74: ldp      x29, x30, [x15], #0x10                      
+  0xe63f78: ret                                                  
+  0xe63f7c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xe63f80: b        #0xe63f40                                   
+  0xe63f84: stp      x29, x30, [x15, #-0x10]!                    
+  0xe63f88: mov      x29, x15                                    
+  0xe63f8c: sub      x15, x15, #0x10                             
+  0xe63f90: ldr      x16, [x26, #0x48]                           
+  0xe63f94: cmp      x15, x16                                    
+  0xe63f98: b.ls     #0xe64080                                   
+  0xe63f9c: bl       #0xe63db0                                   
+  0xe63fa0: tbnz     w0, #4, #0xe63ffc                           
+  0xe63fa4: ldr      x0, [x26, #0x78]                            
+  0xe63fa8: ldr      x0, [x0, #0x2fd0]                           
+  0xe63fac: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xe63fb0: cmp      w0, w16                                     
+  0xe63fb4: b.ne     #0xe63fc4                                   
+  0xe63fb8: add      x2, x27, #0x10, lsl #12                     
+  0xe63fbc: ldr      x2, [x2, #0x8b8]                              <<< [pp+0x108b8] Field <::.TSp>: static late (offset: 0x17e8)
+  0xe63fc0: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xe63fc4: mov      x1, x0                                      
+  0xe63fc8: add      x2, x27, #0x67, lsl #12                     
+  0xe63fcc: ldr      x2, [x2, #0xac0]                              <<< [pp+0x67ac0] String: "onboarding.forgotPinBodyViaApp"
+  0xe63fd0: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xe63fd4: bl       #0xb41418                                   
+  0xe63fd8: stur     x0, [x29, #-8]                              
+  0xe63fdc: bl       #0x1c6a4a0                                  
+  0xe63fe0: mov      x1, x0                                      
+  0xe63fe4: ldr      x0, [x27, #0x40]                              <<< [pp+0x40] Sentinel
+  0xe63fe8: stur     w0, [x1, #0x13]                             
+  0xe63fec: ldur     x0, [x29, #-8]                              
+  0xe63ff0: stur     w0, [x1, #0xb]                              
+  0xe63ff4: mov      x0, x1                                      
+  0xe63ff8: b        #0xe64074                                   
+  0xe63ffc: ldr      x0, [x26, #0x78]                            
+  0xe64000: ldr      x0, [x0, #0x2fd0]                           
+  0xe64004: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xe64008: cmp      w0, w16                                     
+  0xe6400c: b.ne     #0xe6401c                                   
+  0xe64010: add      x2, x27, #0x10, lsl #12                     
+  0xe64014: ldr      x2, [x2, #0x8b8]                              <<< [pp+0x108b8] Field <::.TSp>: static late (offset: 0x17e8)
+  0xe64018: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xe6401c: mov      x1, x0                                      
+  0xe64020: add      x2, x27, #0x67, lsl #12                     
+  0xe64024: ldr      x2, [x2, #0xac8]                              <<< [pp+0x67ac8] String: "onboarding.forgotPinBody"
+  0xe64028: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xe6402c: bl       #0xb41418                                   
+  0xe64030: stur     x0, [x29, #-8]                              
+  0xe64034: ldr      x0, [x26, #0x78]                            
+  0xe64038: ldr      x0, [x0, #0x2350]                           
+  0xe6403c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xe64040: cmp      w0, w16                                     
+  0xe64044: b.ne     #0xe64054                                   
+  0xe64048: add      x2, x27, #0x67, lsl #12                     
+  0xe6404c: ldr      x2, [x2, #0xad0]                              <<< [pp+0x67ad0] Field <lEg.bYl>: static late final (offset: 0x11a8)
+  0xe64050: bl       #0x1e2d4cc                                    ; InitLateFinalStaticFieldStub
+  0xe64054: stur     x0, [x29, #-0x10]                           
+  0xe64058: bl       #0x1cce724                                  
+  0xe6405c: ldur     x1, [x29, #-8]                              
+  0xe64060: stur     w1, [x0, #0xb]                              
+  0xe64064: ldur     x1, [x29, #-0x10]                           
+  0xe64068: stur     w1, [x0, #0x13]                             
+  0xe6406c: ldr      x1, [x27, #0x4708]                            <<< [pp+0x4708] Obj!Ut@12e88f1 : {
+  0xe64070: stur     w1, [x0, #0x1b]                             
+  0xe64074: mov      x15, x29                                    
+  0xe64078: ldp      x29, x30, [x15], #0x10                      
+  0xe6407c: ret                                                  
+  0xe64080: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xe64084: b        #0xe63f9c                                   
+  0xe64088: stp      x29, x30, [x15, #-0x10]!                    
+  0xe6408c: mov      x29, x15                                    
+  0xe64090: sub      x15, x15, #8                                
+  0xe64094: ldr      x16, [x26, #0x48]                           
+  0xe64098: cmp      x15, x16                                    
+  0xe6409c: b.ls     #0xe640e8                                   
+  0xe640a0: ldr      x0, [x26, #0x78]                            
+  0xe640a4: ldr      x0, [x0, #0x2068]                           
+  0xe640a8: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xe640ac: cmp      w0, w16                                     
+  0xe640b0: b.ne     #0xe640c0                                   
+  0xe640b4: add      x2, x27, #0x67, lsl #12                     
+  0xe640b8: ldr      x2, [x2, #0xad8]                              <<< [pp+0x67ad8] Field <lEg.mWl>: static late final (offset: 0x1034)
+  0xe640bc: bl       #0x1e2d4cc                                    ; InitLateFinalStaticFieldStub
+  0xe640c0: add      x16, x27, #0x53, lsl #12                    
+  0xe640c4: ldr      x16, [x16, #0x4a0]                            <<< [pp+0x534a0] Obj!Wr@12cbbb1 : {
+  0xe640c8: str      x16, [x15]                                  
+  0xe640cc: mov      x1, x0                                      
+  0xe640d0: add      x4, x27, #0x42, lsl #12                     
+  0xe640d4: ldr      x4, [x4, #0x8f8]                              <<< [pp+0x428f8] List(7) [0, 0x2, 0x1, 0x1, "iWh", 0x1, Null]
+  0xe640d8: bl       #0xa5be7c                                   
+  0xe640dc: mov      x15, x29                                    
+  0xe640e0: ldp      x29, x30, [x15], #0x10                      
+  0xe640e4: ret                                                  
+  0xe640e8: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xe640ec: b        #0xe640a0                                   
+  0xe640f0: stp      x29, x30, [x15, #-0x10]!                    
+  0xe640f4: mov      x29, x15                                    
+  0xe640f8: sub      x15, x15, #8                                
+  0xe640fc: ldr      x16, [x26, #0x48]                           
+  0xe64100: cmp      x15, x16                                    
+  0xe64104: b.ls     #0xe64134                                   
+  0xe64108: add      x16, x27, #0x57, lsl #12                    
+  0xe6410c: ldr      x16, [x16, #0x220]                            <<< [pp+0x57220] Obj!Qt@12c9b11 : {
+  0xe64110: str      x16, [x15]                                  
+  0xe64114: add      x1, x27, #0x53, lsl #12                     
+  0xe64118: ldr      x1, [x1, #0x4e0]                              <<< [pp+0x534e0] Obj!au@12bd0e1 : {
+  0xe6411c: add      x4, x27, #0x52, lsl #12                     
+  0xe64120: ldr      x4, [x4, #0xcf8]                              <<< [pp+0x52cf8] List(7) [0, 0x2, 0x1, 0x1, "ESh", 0x1, Null]
+  0xe64124: bl       #0xa5be7c                                   
+  0xe64128: mov      x15, x29                                    
+  0xe6412c: ldp      x29, x30, [x15], #0x10                      
+  0xe64130: ret                                                  
+  0xe64134: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xe64138: b        #0xe64108                                   
+  0xe6413c: stp      x29, x30, [x15, #-0x10]!                    
+  0xe64140: mov      x29, x15                                    
+  0xe64144: sub      x15, x15, #0x18                             
+  0xe64148: ldr      x16, [x26, #0x48]                           
+  0xe6414c: cmp      x15, x16                                    
+  0xe64150: b.ls     #0xe641f0                                   
+  0xe64154: ldr      x0, [x26, #0x78]                            
+  0xe64158: ldr      x0, [x0, #0x2fd0]                           
+  0xe6415c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xe64160: cmp      w0, w16                                     
+  0xe64164: b.ne     #0xe64174                                   
+  0xe64168: add      x2, x27, #0x10, lsl #12                     
+  0xe6416c: ldr      x2, [x2, #0x8b8]                              <<< [pp+0x108b8] Field <::.TSp>: static late (offset: 0x17e8)
+  0xe64170: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xe64174: mov      x1, x0                                      
+  0xe64178: add      x2, x27, #0x67, lsl #12                     
+  0xe6417c: ldr      x2, [x2, #0xae0]                              <<< [pp+0x67ae0] String: "onboarding.forgotPinHeader"
+  0xe64180: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xe64184: bl       #0xb41418                                   
+  0xe64188: stur     x0, [x29, #-8]                              
+  0xe6418c: ldr      x0, [x26, #0x78]                            
+  0xe64190: ldr      x0, [x0, #0x2058]                           
+  0xe64194: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xe64198: cmp      w0, w16                                     
+  0xe6419c: b.ne     #0xe641ac                                   
+  0xe641a0: add      x2, x27, #0x67, lsl #12                     
+  0xe641a4: ldr      x2, [x2, #0xae8]                              <<< [pp+0x67ae8] Field <lEg.kWl>: static late final (offset: 0x102c)
+  0xe641a8: bl       #0x1e2d4cc                                    ; InitLateFinalStaticFieldStub
+  0xe641ac: stur     x0, [x29, #-0x10]                           
+  0xe641b0: bl       #0x1cce730                                  
+  0xe641b4: mov      x1, x0                                      
+  0xe641b8: ldur     x0, [x29, #-8]                              
+  0xe641bc: stur     x1, [x29, #-0x18]                           
+  0xe641c0: stur     w0, [x1, #0xb]                              
+  0xe641c4: ldur     x0, [x29, #-0x10]                           
+  0xe641c8: stur     w0, [x1, #0x13]                             
+  0xe641cc: bl       #0x1c21408                                  
+  0xe641d0: add      x1, x27, #0x67, lsl #12                     
+  0xe641d4: ldr      x1, [x1, #0xaf0]                              <<< [pp+0x67af0] Obj!pBd@12ac8e1 : {
+  0xe641d8: stur     w1, [x0, #0xf]                              
+  0xe641dc: ldur     x1, [x29, #-0x18]                           
+  0xe641e0: stur     w1, [x0, #0xb]                              
+  0xe641e4: mov      x15, x29                                    
+  0xe641e8: ldp      x29, x30, [x15], #0x10                      
+  0xe641ec: ret                                                  
+  0xe641f0: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xe641f4: b        #0xe64154                                   
+  0xe641f8: stp      x29, x30, [x15, #-0x10]!                    
+  0xe641fc: mov      x29, x15                                    
+  0xe64200: sub      x15, x15, #8                                
+  0xe64204: ldr      x16, [x26, #0x48]                           
+  0xe64208: cmp      x15, x16                                    
+  0xe6420c: b.ls     #0xe64258                                   
+  0xe64210: ldr      x0, [x26, #0x78]                            
+  0xe64214: ldr      x0, [x0, #0x1fd0]                           
+  0xe64218: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xe6421c: cmp      w0, w16                                     
+  0xe64220: b.ne     #0xe64230                                   
+  0xe64224: add      x2, x27, #0x67, lsl #12                     
+  0xe64228: ldr      x2, [x2, #0xaf8]                              <<< [pp+0x67af8] Field <lEg.TVl>: static late final (offset: 0xfe8)
+  0xe6422c: bl       #0x1e2d4cc                                    ; InitLateFinalStaticFieldStub
+  0xe64230: add      x16, x27, #0x53, lsl #12                    
+  0xe64234: ldr      x16, [x16, #0x4a0]                            <<< [pp+0x534a0] Obj!Wr@12cbbb1 : {
+  0xe64238: str      x16, [x15]                                  
+  0xe6423c: mov      x1, x0                                      
+  0xe64240: add      x4, x27, #0x42, lsl #12                     
+  0xe64244: ldr      x4, [x4, #0x8f8]                              <<< [pp+0x428f8] List(7) [0, 0x2, 0x1, 0x1, "iWh", 0x1, Null]
+  0xe64248: bl       #0xa5be7c                                   
+  0xe6424c: mov      x15, x29                                    
+  0xe64250: ldp      x29, x30, [x15], #0x10                      
+  0xe64254: ret                                                  
+  0xe64258: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xe6425c: b        #0xe64210                                   
+  0xe64260: stp      x29, x30, [x15, #-0x10]!                    
+  0xe64264: mov      x29, x15                                    
+  0xe64268: sub      x15, x15, #8                                
+  0xe6426c: ldr      x16, [x26, #0x48]                           
+  0xe64270: cmp      x15, x16                                    
+  0xe64274: b.ls     #0xe642a4                                   
+  0xe64278: add      x16, x27, #0x64, lsl #12                    
+  0xe6427c: ldr      x16, [x16, #0x1d8]                            <<< [pp+0x641d8] Obj!Qt@12c9a91 : {

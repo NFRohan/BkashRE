@@ -1,0 +1,108 @@
+﻿  0x1caa3f0: stp      x29, x30, [x15, #-0x10]!                    
+  0x1caa3f4: mov      x29, x15                                    
+  0x1caa3f8: sub      x15, x15, #0x40                             
+  0x1caa3fc: stur     x22, [x29, #-8]                             
+  0x1caa400: stur     x1, [x29, #-0x10]                           
+  0x1caa404: stur     x2, [x29, #-0x18]                           
+  0x1caa408: ldr      x16, [x26, #0x48]                           
+  0x1caa40c: cmp      x15, x16                                    
+  0x1caa410: b.ls     #0x1caa598                                  
+  0x1caa414: add      x0, x27, #0x37, lsl #12                     
+  0x1caa418: ldr      x0, [x0, #0x5d0]                              <<< [pp+0x375d0] TypeArguments: <Cra?>
+  0x1caa41c: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1caa420: ldur     x2, [x29, #-0x18]                           
+  0x1caa424: ldur     w0, [x2, #0xf]                              
+  0x1caa428: add      x0, x0, x28, lsl #32                        
+  0x1caa42c: cmp      w0, w22                                     
+  0x1caa430: b.ne     #0x1caa43c                                  
+  0x1caa434: mov      x0, x22                                     
+  0x1caa438: b        #0x1caa448                                  
+  0x1caa43c: ldur     w1, [x0, #0x13]                             
+  0x1caa440: add      x1, x1, x28, lsl #32                        
+  0x1caa444: mov      x0, x1                                      
+  0x1caa448: cmp      w0, w22                                     
+  0x1caa44c: b.eq     #0x1caa458                                  
+  0x1caa450: ldur     w1, [x0, #7]                                
+  0x1caa454: cbnz     w1, #0x1caa4c8                              
+  0x1caa458: ldr      x0, [x26, #0x78]                            
+  0x1caa45c: ldr      x0, [x0, #0x2b58]                           
+  0x1caa460: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1caa464: cmp      w0, w16                                     
+  0x1caa468: b.ne     #0x1caa478                                  
+  0x1caa46c: add      x2, x27, #8, lsl #12                        
+  0x1caa470: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x1caa474: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1caa478: add      x16, x27, #9, lsl #12                       
+  0x1caa47c: ldr      x16, [x16]                                    <<< [pp+0x9000] TypeArguments: <Wja>
+  0x1caa480: stp      x0, x16, [x15]                              
+  0x1caa484: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1caa488: bl       #0xabdad8                                   
+  0x1caa48c: add      x1, x27, #0xb, lsl #12                      
+  0x1caa490: ldr      x1, [x1, #0x8d8]                              <<< [pp+0xb8d8] TypeArguments: <gG>
+  0x1caa494: stur     x0, [x29, #-0x10]                           
+  0x1caa498: bl       #0x1caa7a0                                  
+  0x1caa49c: mov      x1, x0                                      
+  0x1caa4a0: ldur     x2, [x29, #-0x18]                           
+  0x1caa4a4: stur     x0, [x29, #-0x20]                           
+  0x1caa4a8: bl       #0xdc6908                                   
+  0x1caa4ac: ldur     x1, [x29, #-0x10]                           
+  0x1caa4b0: ldur     x2, [x29, #-0x20]                           
+  0x1caa4b4: bl       #0x1caa714                                  
+  0x1caa4b8: mov      x1, x0                                      
+  0x1caa4bc: stur     x1, [x29, #-0x10]                           
+  0x1caa4c0: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1caa4c4: b        #0x1caa534                                  
+  0x1caa4c8: ldr      x0, [x26, #0x78]                            
+  0x1caa4cc: ldr      x0, [x0, #0x2b58]                           
+  0x1caa4d0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1caa4d4: cmp      w0, w16                                     
+  0x1caa4d8: b.ne     #0x1caa4e8                                  
+  0x1caa4dc: add      x2, x27, #8, lsl #12                        
+  0x1caa4e0: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x1caa4e4: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1caa4e8: add      x16, x27, #9, lsl #12                       
+  0x1caa4ec: ldr      x16, [x16]                                    <<< [pp+0x9000] TypeArguments: <Wja>
+  0x1caa4f0: stp      x0, x16, [x15]                              
+  0x1caa4f4: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1caa4f8: bl       #0xabdad8                                   
+  0x1caa4fc: add      x1, x27, #0xb, lsl #12                      
+  0x1caa500: ldr      x1, [x1, #0x8d8]                              <<< [pp+0xb8d8] TypeArguments: <gG>
+  0x1caa504: stur     x0, [x29, #-0x10]                           
+  0x1caa508: bl       #0x1caa62c                                  
+  0x1caa50c: mov      x1, x0                                      
+  0x1caa510: ldur     x2, [x29, #-0x18]                           
+  0x1caa514: stur     x0, [x29, #-0x18]                           
+  0x1caa518: bl       #0xdc65b4                                   
+  0x1caa51c: ldur     x1, [x29, #-0x10]                           
+  0x1caa520: ldur     x2, [x29, #-0x18]                           
+  0x1caa524: bl       #0x1caa5a0                                  
+  0x1caa528: mov      x1, x0                                      
+  0x1caa52c: stur     x1, [x29, #-0x10]                           
+  0x1caa530: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1caa534: stur     x0, [x29, #-0x10]                           
+  0x1caa538: add      x1, x27, #0x37, lsl #12                     
+  0x1caa53c: ldr      x1, [x1, #0x5d8]                              <<< [pp+0x375d8] AnonymousClosure: (0xdc422c), of [lPC] Rja
+  0x1caa540: mov      x2, x22                                     
+  0x1caa544: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1caa548: add      x1, x27, #0x37, lsl #12                     
+  0x1caa54c: ldr      x1, [x1, #0x5e0]                              <<< [pp+0x375e0] Function: [dart:ui] _NativeScene::_NativeScene._ (0x1ba713c)
+  0x1caa550: mov      x2, x22                                     
+  0x1caa554: stur     x0, [x29, #-0x18]                           
+  0x1caa558: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1caa55c: mov      x1, x0                                      
+  0x1caa560: ldur     x0, [x29, #-0x10]                           
+  0x1caa564: ldur     x2, [x0, #-1]                               
+  0x1caa568: ubfx     x2, x2, #0xc, #0x14                         
+  0x1caa56c: add      x16, x27, #0x37, lsl #12                    
+  0x1caa570: ldr      x16, [x16, #0x5e8]                            <<< [pp+0x375e8] TypeArguments: <FutureOr<Cra?>>
+  0x1caa574: stp      x0, x16, [x15, #0x10]                       
+  0x1caa578: ldur     x16, [x29, #-0x18]                          
+  0x1caa57c: stp      x1, x16, [x15]                              
+  0x1caa580: mov      x0, x2                                      
+  0x1caa584: ldr      x4, [x27, #0x258]                             <<< [pp+0x258] List(5) [0x1, 0x3, 0x3, 0x3, Null]
+  0x1caa588: mov      x30, x0                                     
+  0x1caa58c: ldr      x30, [x21, x30, lsl #3]                     
+  0x1caa590: blr      x30                                         
+  0x1caa594: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1caa598: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1caa59c: b        #0x1caa414                                  

@@ -1,0 +1,122 @@
+﻿  0x1be3338: stp      x29, x30, [x15, #-0x10]!                    
+  0x1be333c: mov      x29, x15                                    
+  0x1be3340: sub      x15, x15, #0xa8                             
+  0x1be3344: stur     x22, [x29, #-8]                             
+  0x1be3348: stur     x1, [x29, #-0x88]                           
+  0x1be334c: stur     x2, [x29, #-0x90]                           
+  0x1be3350: stur     x3, [x29, #-0x98]                           
+  0x1be3354: ldr      x16, [x26, #0x48]                           
+  0x1be3358: cmp      x15, x16                                    
+  0x1be335c: b.ls     #0x1be33e4                                  
+  0x1be3360: ldr      x0, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0x1be3364: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1be3368: ldur     x1, [x29, #-0x88]                           
+  0x1be336c: bl       #0x1be4ab0                                  
+  0x1be3370: mov      x1, x0                                      
+  0x1be3374: stur     x1, [x29, #-0xa0]                           
+  0x1be3378: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1be337c: mov      x1, x22                                     
+  0x1be3380: mov      x2, #4                                      
+  0x1be3384: stur     x0, [x29, #-0xa0]                           
+  0x1be3388: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1be338c: mov      x1, x0                                      
+  0x1be3390: ldur     x0, [x29, #-0xa0]                           
+  0x1be3394: stur     w0, [x1, #0xf]                              
+  0x1be3398: ldur     x0, [x29, #-0x90]                           
+  0x1be339c: stur     w0, [x1, #0x13]                             
+  0x1be33a0: str      x1, [x15]                                   
+  0x1be33a4: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1be33a8: stur     x0, [x29, #-0x90]                           
+  0x1be33ac: ldur     x1, [x29, #-0x88]                           
+  0x1be33b0: mov      x2, x0                                      
+  0x1be33b4: ldur     x3, [x29, #-0x98]                           
+  0x1be33b8: bl       #0x1be33ec                                  
+  0x1be33bc: mov      x1, x0                                      
+  0x1be33c0: stur     x1, [x29, #-0xa0]                           
+  0x1be33c4: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1be33c8: b        #0x1be33e0                                  
+  0x1be33cc: sub      x15, x29, #0xa8                             
+  0x1be33d0: mov      x1, x0                                      
+  0x1be33d4: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0x1be33d8: bl       #0x98453c                                   
+  0x1be33dc: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1be33e0: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1be33e4: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1be33e8: b        #0x1be3360                                  
+  0x1be33ec: stp      x29, x30, [x15, #-0x10]!                    
+  0x1be33f0: mov      x29, x15                                    
+  0x1be33f4: sub      x15, x15, #0x20                             
+  0x1be33f8: stur     x22, [x29, #-8]                             
+  0x1be33fc: stur     x1, [x29, #-0x10]                           
+  0x1be3400: mov      x16, x2                                     
+  0x1be3404: mov      x2, x1                                      
+  0x1be3408: mov      x1, x16                                     
+  0x1be340c: mov      x16, x3                                     
+  0x1be3410: mov      x3, x2                                      
+  0x1be3414: mov      x2, x16                                     
+  0x1be3418: stur     x1, [x29, #-0x18]                           
+  0x1be341c: stur     x2, [x29, #-0x20]                           
+  0x1be3420: ldr      x16, [x26, #0x48]                           
+  0x1be3424: cmp      x15, x16                                    
+  0x1be3428: b.ls     #0x1be3454                                  
+  0x1be342c: ldr      x0, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0x1be3430: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1be3434: ldur     x1, [x29, #-0x10]                           
+  0x1be3438: ldur     x2, [x29, #-0x18]                           
+  0x1be343c: bl       #0x9fa174                                   
+  0x1be3440: ldur     x1, [x29, #-0x10]                           
+  0x1be3444: ldur     x2, [x29, #-0x20]                           
+  0x1be3448: mov      x3, x0                                      
+  0x1be344c: bl       #0x1be345c                                  
+  0x1be3450: b        #0x1bbf8ec                                    ; ReturnAsyncNotFutureStub
+  0x1be3454: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1be3458: b        #0x1be342c                                  
+  0x1be345c: stp      x29, x30, [x15, #-0x10]!                    
+  0x1be3460: mov      x29, x15                                    
+  0x1be3464: sub      x15, x15, #0xe8                             
+  0x1be3468: mov      x0, x3                                      
+  0x1be346c: stur     x3, [x29, #-0x90]                           
+  0x1be3470: mov      x3, x2                                      
+  0x1be3474: stur     x2, [x29, #-0x88]                           
+  0x1be3478: ldr      x16, [x26, #0x48]                           
+  0x1be347c: cmp      x15, x16                                    
+  0x1be3480: b.ls     #0x1be3750                                  
+  0x1be3484: mov      x2, x3                                      
+  0x1be3488: ldr      x1, [x27, #0xa70]                             <<< [pp+0xa70] Obj!f@12d1b81 : {
+  0x1be348c: bl       #0x1889660                                  
+  0x1be3490: mov      x2, x0                                      
+  0x1be3494: mov      x1, x22                                     
+  0x1be3498: stur     x0, [x29, #-0x98]                           
+  0x1be349c: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1be34a0: bl       #0x9f9fe8                                   
+  0x1be34a4: stur     x0, [x29, #-0xa0]                           
+  0x1be34a8: mov      x16, #0x20                                  
+  0x1be34ac: str      x16, [x15]                                  
+  0x1be34b0: ldur     x1, [x29, #-0x98]                           
+  0x1be34b4: mov      x2, #0                                      
+  0x1be34b8: ldr      x4, [x27, #0x300]                             <<< [pp+0x300] List(5) [0, 0x3, 0x1, 0x3, Null]
+  0x1be34bc: bl       #0xbb1c4c                                   
+  0x1be34c0: stur     x0, [x29, #-0xa8]                           
+  0x1be34c4: mov      x16, #0x38                                  
+  0x1be34c8: str      x16, [x15]                                  
+  0x1be34cc: ldur     x1, [x29, #-0x98]                           
+  0x1be34d0: mov      x2, #0x10                                   
+  0x1be34d4: ldr      x4, [x27, #0x300]                             <<< [pp+0x300] List(5) [0, 0x3, 0x1, 0x3, Null]
+  0x1be34d8: bl       #0xbb1c4c                                   
+  0x1be34dc: ldur     x1, [x29, #-0x98]                           
+  0x1be34e0: mov      x2, #0x1c                                   
+  0x1be34e4: stur     x0, [x29, #-0xb0]                           
+  0x1be34e8: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1be34ec: bl       #0xbb1c4c                                   
+  0x1be34f0: stur     x0, [x29, #-0xb8]                           
+  0x1be34f4: bl       #0x1be4aa4                                  
+  0x1be34f8: ldur     x2, [x29, #-0x90]                           
+  0x1be34fc: ldr      x1, [x27, #0x8f8]                             <<< [pp+0x8f8] Obj!ig@12d1c71 : {
+  0x1be3500: stur     x0, [x29, #-0xc0]                           
+  0x1be3504: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1be3508: bl       #0x1797b3c                                  
+  0x1be350c: stur     x0, [x29, #-0xd0]                           
+  0x1be3510: ldur     w1, [x0, #0x13]                             
+  0x1be3514: mov      x4, x1                                      
+  0x1be3518: stur     x1, [x29, #-0xc8]                           
+  0x1be351c: bl       #0x1e2f068                                  

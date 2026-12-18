@@ -1,0 +1,72 @@
+﻿  0xdc3fc0: mov      x29, x15                                    
+  0xdc3fc4: sub      x15, x15, #0x58                             
+  0xdc3fc8: ldr      x16, [x26, #0x48]                           
+  0xdc3fcc: cmp      x15, x16                                    
+  0xdc3fd0: b.ls     #0xdc41a4                                   
+  0xdc3fd4: ldr      x0, [x26, #0x78]                            
+  0xdc3fd8: ldr      x0, [x0, #0x2b58]                           
+  0xdc3fdc: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xdc3fe0: cmp      w0, w16                                     
+  0xdc3fe4: b.ne     #0xdc3ff4                                   
+  0xdc3fe8: add      x2, x27, #8, lsl #12                        
+  0xdc3fec: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xdc3ff0: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xdc3ff4: add      x16, x27, #8, lsl #12                       
+  0xdc3ff8: ldr      x16, [x16, #0xbf0]                            <<< [pp+0x8bf0] TypeArguments: <Zec>
+  0xdc3ffc: stp      x0, x16, [x15]                              
+  0xdc4000: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdc4004: bl       #0xabdad8                                   
+  0xdc4008: mov      x1, x0                                      
+  0xdc400c: add      x2, x27, #0x33, lsl #12                     
+  0xdc4010: ldr      x2, [x2, #0xdc0]                              <<< [pp+0x33dc0] String: "Login is Successful"
+  0xdc4014: bl       #0xd95318                                   
+  0xdc4018: ldr      x0, [x29, #0x10]                            
+  0xdc401c: ldur     w2, [x0, #7]                                
+  0xdc4020: add      x2, x2, x28, lsl #32                        
+  0xdc4024: stur     x2, [x29, #-8]                              
+  0xdc4028: cmp      w2, w22                                     
+  0xdc402c: b.ne     #0xdc4038                                   
+  0xdc4030: ldr      x1, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0xdc4034: b        #0xdc403c                                   
+  0xdc4038: mov      x1, x2                                      
+  0xdc403c: bl       #0x1c8ce10                                  
+  0xdc4040: mov      x1, x0                                      
+  0xdc4044: bl       #0xaaa17c                                   
+  0xdc4048: mov      x1, x0                                      
+  0xdc404c: ldr      x0, [x29, #0x10]                            
+  0xdc4050: stur     x1, [x29, #-0x20]                           
+  0xdc4054: ldur     w2, [x0, #0xb]                              
+  0xdc4058: add      x2, x2, x28, lsl #32                        
+  0xdc405c: stur     x2, [x29, #-0x18]                           
+  0xdc4060: ldur     w3, [x0, #0xf]                              
+  0xdc4064: add      x3, x3, x28, lsl #32                        
+  0xdc4068: stur     x3, [x29, #-0x10]                           
+  0xdc406c: bl       #0x1c8ce04                                  
+  0xdc4070: mov      x1, x0                                      
+  0xdc4074: ldur     x0, [x29, #-8]                              
+  0xdc4078: stur     x1, [x29, #-0x30]                           
+  0xdc407c: stur     w0, [x1, #7]                                
+  0xdc4080: ldur     x0, [x29, #-0x18]                           
+  0xdc4084: stur     w0, [x1, #0xb]                              
+  0xdc4088: ldur     x0, [x29, #-0x10]                           
+  0xdc408c: stur     w0, [x1, #0xf]                              
+  0xdc4090: ldr      x0, [x29, #0x10]                            
+  0xdc4094: ldur     w2, [x0, #0x17]                             
+  0xdc4098: add      x2, x2, x28, lsl #32                        
+  0xdc409c: stur     x2, [x29, #-0x28]                           
+  0xdc40a0: ldur     w3, [x0, #0x1b]                             
+  0xdc40a4: add      x3, x3, x28, lsl #32                        
+  0xdc40a8: stur     x3, [x29, #-0x18]                           
+  0xdc40ac: ldur     w4, [x0, #0x1f]                             
+  0xdc40b0: add      x4, x4, x28, lsl #32                        
+  0xdc40b4: stur     x4, [x29, #-0x10]                           
+  0xdc40b8: ldur     w5, [x0, #0x27]                             
+  0xdc40bc: add      x5, x5, x28, lsl #32                        
+  0xdc40c0: stur     x5, [x29, #-8]                              
+  0xdc40c4: ldur     w6, [x0, #0x2b]                             
+  0xdc40c8: add      x6, x6, x28, lsl #32                        
+  0xdc40cc: cmp      w6, w22                                     
+  0xdc40d0: b.ne     #0xdc40f0                                   
+  0xdc40d4: add      x16, x27, #0x26, lsl #12                    
+  0xdc40d8: ldr      x16, [x16, #0x3b8]                            <<< [pp+0x263b8] TypeArguments: <String, bool>
+  0xdc40dc: ldr      x30, [x26, #0xa0]                           

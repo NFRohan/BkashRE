@@ -1,0 +1,308 @@
+﻿==== case 0 target 896 idx 228
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->g(Landroid/content/Context; LW4/k$d;)V
+     return-void 
+==== case 1 target 884 idx 225
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v5, v4, LO1/t;->a(LW4/k$d; Landroid/content/Context;)V
+     goto +6h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->g(Landroid/content/Context; LW4/k$d;)V
+     return-void 
+==== case 2 target 864 idx 220
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->b(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +ch
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v5, v4, LO1/t;->a(LW4/k$d; Landroid/content/Context;)V
+     goto +6h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->g(Landroid/content/Context; LW4/k$d;)V
+     return-void 
+==== case 3 target 844 idx 215
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->f(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +16h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->b(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +ch
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v5, v4, LO1/t;->a(LW4/k$d; Landroid/content/Context;)V
+     goto +6h
+==== case 4 target 792 idx 202
+     const-string v0, "whitelist"
+     invoke-virtual v4, v0, LW4/j;->a(Ljava/lang/String;)Ljava/lang/Object;
+     move-result-object v4
+     check-cast v4, Ljava/util/List;
+     iget-object v0, v3, LO1/s;->a Landroid/app/Activity;
+     if-eqz v4, +003h
+     goto +6h
+     new-instance v4, Ljava/util/ArrayList;
+     invoke-direct v4, Ljava/util/ArrayList;-><init>()V
+     invoke-virtual v3, v0, v4, LO1/s;->h(Landroid/content/Context; Ljava/util/List;)Ljava/util/List;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +20h
+==== case 5 target 772 idx 197
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->c(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +3ah
+     const-string v0, "whitelist"
+     invoke-virtual v4, v0, LW4/j;->a(Ljava/lang/String;)Ljava/lang/Object;
+     move-result-object v4
+     check-cast v4, Ljava/util/List;
+     iget-object v0, v3, LO1/s;->a Landroid/app/Activity;
+     if-eqz v4, +003h
+     goto +6h
+     new-instance v4, Ljava/util/ArrayList;
+     invoke-direct v4, Ljava/util/ArrayList;-><init>()V
+     invoke-virtual v3, v0, v4, LO1/s;->h(Landroid/content/Context; Ljava/util/List;)Ljava/util/List;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +20h
+==== case 6 target 760 idx 194
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->c(Landroid/content/Context; LW4/k$d;)V
+     goto +44h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->c(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +3ah
+     const-string v0, "whitelist"
+     invoke-virtual v4, v0, LW4/j;->a(Ljava/lang/String;)Ljava/lang/Object;
+     move-result-object v4
+     check-cast v4, Ljava/util/List;
+     iget-object v0, v3, LO1/s;->a Landroid/app/Activity;
+     if-eqz v4, +003h
+     goto +6h
+==== case 7 target 732 idx 187
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, LO1/s;->m(Landroid/content/Context;)Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +4ah
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->c(Landroid/content/Context; LW4/k$d;)V
+     goto +44h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->c(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +3ah
+==== case 8 target 708 idx 181
+     invoke-static LO1/j;->e()Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +58h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, LO1/s;->m(Landroid/content/Context;)Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +4ah
+==== case 9 target 606 idx 158
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/o;->a(Landroid/content/Context;)LO1/p;
+     move-result-object v4
+     new-instance v0, Ljava/util/HashMap;
+     invoke-direct v0, Ljava/util/HashMap;-><init>()V
+     invoke-virtual v4, LO1/p;->a()Ljava/lang/String;
+     move-result-object v1
+     const-string v2, "initiatingPackageName"
+     invoke-interface v0, v2, v1, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+     const-string v1, "installingPackageName"
+     invoke-virtual v4, LO1/p;->c()Ljava/lang/String;
+     move-result-object v2
+     invoke-interface v0, v1, v2, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+     const-string v1, "originatingPackageName"
+     invoke-virtual v4, LO1/p;->d()Ljava/lang/String;
+     move-result-object v2
+     invoke-interface v0, v1, v2, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+     const-string v1, "installerPackageName"
+     invoke-virtual v4, LO1/p;->b()Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v0, v1, v4, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+     invoke-interface v5, v0, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto +64h
+==== case 10 target 576 idx 151
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, Landroid/speech/SpeechRecognizer;->isRecognitionAvailable(Landroid/content/Context;)Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +098h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/o;->a(Landroid/content/Context;)LO1/p;
+     move-result-object v4
+     new-instance v0, Ljava/util/HashMap;
+     invoke-direct v0, Ljava/util/HashMap;-><init>()V
+     invoke-virtual v4, LO1/p;->a()Ljava/lang/String;
+     move-result-object v1
+     const-string v2, "initiatingPackageName"
+     invoke-interface v0, v2, v1, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+     const-string v1, "installingPackageName"
+     invoke-virtual v4, LO1/p;->c()Ljava/lang/String;
+     move-result-object v2
+     invoke-interface v0, v1, v2, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+     const-string v1, "originatingPackageName"
+     invoke-virtual v4, LO1/p;->d()Ljava/lang/String;
+     move-result-object v2
+==== case 11 target 554 idx 146
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->e(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0a7h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, Landroid/speech/SpeechRecognizer;->isRecognitionAvailable(Landroid/content/Context;)Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +098h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/o;->a(Landroid/content/Context;)LO1/p;
+     move-result-object v4
+     new-instance v0, Ljava/util/HashMap;
+     invoke-direct v0, Ljava/util/HashMap;-><init>()V
+     invoke-virtual v4, LO1/p;->a()Ljava/lang/String;
+     move-result-object v1
+     const-string v2, "initiatingPackageName"
+     invoke-interface v0, v2, v1, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+     const-string v1, "installingPackageName"
+     invoke-virtual v4, LO1/p;->c()Ljava/lang/String;
+==== case 12 target 536 idx 142
+     invoke-virtual v3, LO1/s;->d()Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0b2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->e(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0a7h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, Landroid/speech/SpeechRecognizer;->isRecognitionAvailable(Landroid/content/Context;)Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +098h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/o;->a(Landroid/content/Context;)LO1/p;
+     move-result-object v4
+     new-instance v0, Ljava/util/HashMap;
+     invoke-direct v0, Ljava/util/HashMap;-><init>()V
+     invoke-virtual v4, LO1/p;->a()Ljava/lang/String;
+     move-result-object v1
+==== case 13 target 522 idx 139
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->f(Landroid/content/Context; LW4/k$d;)V
+     goto/16 +0bbh
+     invoke-virtual v3, LO1/s;->d()Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0b2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->e(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0a7h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, Landroid/speech/SpeechRecognizer;->isRecognitionAvailable(Landroid/content/Context;)Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +098h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/o;->a(Landroid/content/Context;)LO1/p;
+     move-result-object v4
+     new-instance v0, Ljava/util/HashMap;
+==== case 14 target 500 idx 134
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/i;->B(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0c2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->f(Landroid/content/Context; LW4/k$d;)V
+     goto/16 +0bbh
+     invoke-virtual v3, LO1/s;->d()Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0b2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->e(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0a7h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, Landroid/speech/SpeechRecognizer;->isRecognitionAvailable(Landroid/content/Context;)Z
+     move-result v4
+     invoke-static v4, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+==== case 15 target 486 idx 131
+     const-string v4, ""
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0cdh
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/i;->B(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0c2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->f(Landroid/content/Context; LW4/k$d;)V
+     goto/16 +0bbh
+     invoke-virtual v3, LO1/s;->d()Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0b2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->e(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0a7h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, Landroid/speech/SpeechRecognizer;->isRecognitionAvailable(Landroid/content/Context;)Z
+     move-result v4
+==== case 16 target 472 idx 128
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->e(Landroid/content/Context; LW4/k$d;)V
+     goto/16 +0d4h
+     const-string v4, ""
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0cdh
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/i;->B(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0c2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-virtual v3, v4, v5, LO1/s;->f(Landroid/content/Context; LW4/k$d;)V
+     goto/16 +0bbh
+     invoke-virtual v3, LO1/s;->d()Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0b2h
+     iget-object v4, v3, LO1/s;->a Landroid/app/Activity;
+     invoke-static v4, LO1/f;->e(Landroid/content/Context;)Ljava/lang/String;
+     move-result-object v4
+     invoke-interface v5, v4, LW4/k$d;->success(Ljava/lang/Object;)V
+     goto/16 +0a7h
