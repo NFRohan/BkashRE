@@ -1,0 +1,1017 @@
+[12:32:35.147] Loading script D:\Github\BkashRE\windows_client\sniff_addon.py
+[12:32:35.149] HTTP(S) proxy listening at *:8080.
+[12:33:48.642][192.168.0.107:44850] client connect
+[12:33:48.643][192.168.0.107:44836] client connect
+[12:33:48.645] CONNECT None
+[12:33:48.656] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:33:48.678][192.168.0.107:44850] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:33:48.678] TLSFAIL-CLIENT sni=www.google.com : 
+[12:33:48.678][192.168.0.107:44850] client disconnect
+[12:33:48.716][192.168.0.107:44836] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:44836: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:33:48.772][192.168.0.107:44836] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:33:48.773][192.168.0.107:44836] client disconnect
+[12:33:48.792][192.168.0.107:44856] client connect
+[12:33:48.839][192.168.0.107:44856] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:44856: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:33:48.879][192.168.0.107:44856] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:33:48.879][192.168.0.107:44856] client disconnect
+[12:33:49.989][192.168.0.107:44870] client connect
+[12:33:50.002][192.168.0.107:44884] client connect
+[12:33:50.002] CONNECT None
+[12:33:50.015] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:33:50.027][192.168.0.107:44884] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:33:50.027] TLSFAIL-CLIENT sni=www.google.com : 
+[12:33:50.027][192.168.0.107:44870] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:33:50.028][192.168.0.107:44884] client disconnect
+192.168.0.107:44870: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:33:50.064][192.168.0.107:44870] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:33:50.065][192.168.0.107:44870] client disconnect
+[12:33:50.087][192.168.0.107:44888] client connect
+[12:33:50.137][192.168.0.107:44888] server connect www.google.com:80 (142.251.151.119:80)
+192.168.0.107:44888: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:33:50.491][192.168.0.107:44888] server disconnect www.google.com:80 (142.251.151.119:80)
+[12:33:50.492][192.168.0.107:44888] client disconnect
+[12:33:52.621][192.168.0.107:36322] client connect
+[12:33:52.622][192.168.0.107:36306] client connect
+[12:33:52.624] CONNECT None
+[12:33:52.643] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:33:52.660][192.168.0.107:36306] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:33:52.660] TLSFAIL-CLIENT sni=www.google.com : 
+[12:33:52.662][192.168.0.107:36322] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:33:52.662][192.168.0.107:36306] client disconnect
+192.168.0.107:36322: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:33:52.701][192.168.0.107:36322] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:33:52.702][192.168.0.107:36322] client disconnect
+[12:33:52.717][192.168.0.107:36324] client connect
+[12:33:52.761][192.168.0.107:36324] server connect www.google.com:80 (142.251.151.119:80)
+192.168.0.107:36324: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:33:53.052][192.168.0.107:36324] server disconnect www.google.com:80 (142.251.151.119:80)
+[12:33:53.052][192.168.0.107:36324] client disconnect
+[12:33:57.280][192.168.0.107:36338] client connect
+[12:33:57.280][192.168.0.107:36348] client connect
+[12:33:57.281] CONNECT None
+[12:33:57.296] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:33:57.313][192.168.0.107:36348] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:33:57.313] TLSFAIL-CLIENT sni=www.google.com : 
+[12:33:57.314][192.168.0.107:36348] client disconnect
+[12:33:57.317][192.168.0.107:36338] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:36338: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:33:57.354][192.168.0.107:36338] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:33:57.354][192.168.0.107:36338] client disconnect
+[12:33:57.372][192.168.0.107:36350] client connect
+[12:33:57.409][192.168.0.107:36350] server connect www.google.com:80 (142.251.151.119:80)
+[12:33:57.427][192.168.0.107:36360] client connect
+[12:33:57.474] CONNECT None
+[12:33:57.520] TLSHELLO sni=us-auth2.samsungosp.com alpn=[b'h2', b'http/1.1'] nciphers=15 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49171, 49172, 156]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=68ffb58618e9c760
+[12:33:57.671][192.168.0.107:36360] Client TLS handshake failed. The client does not trust the proxy's certificate for us-auth2.samsungosp.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:33:57.671] TLSFAIL-CLIENT sni=us-auth2.samsungosp.com : 
+[12:33:57.672][192.168.0.107:36360] client disconnect
+192.168.0.107:36350: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:33:57.693][192.168.0.107:36350] server disconnect www.google.com:80 (142.251.151.119:80)
+[12:33:57.693][192.168.0.107:36350] client disconnect
+[12:33:57.929][192.168.0.107:36368] client connect
+[12:33:57.930] CONNECT None
+[12:33:57.939] TLSHELLO sni=us-auth2.samsungosp.com alpn=[b'h2', b'http/1.1'] nciphers=15 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49171, 49172, 156]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=68ffb58618e9c760
+[12:33:57.962][192.168.0.107:36368] Client TLS handshake failed. The client does not trust the proxy's certificate for us-auth2.samsungosp.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:33:57.962] TLSFAIL-CLIENT sni=us-auth2.samsungosp.com : 
+[12:33:57.963][192.168.0.107:36368] client disconnect
+[12:34:05.976][192.168.0.107:43014] client connect
+[12:34:05.977][192.168.0.107:43004] client connect
+[12:34:05.978] CONNECT None
+[12:34:05.990] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:06.005][192.168.0.107:43004] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:06.005] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:06.006][192.168.0.107:43004] client disconnect
+[12:34:06.018][192.168.0.107:43014] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:43014: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:06.057][192.168.0.107:43014] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:06.057][192.168.0.107:43014] client disconnect
+[12:34:06.080][192.168.0.107:43024] client connect
+[12:34:06.117][192.168.0.107:43024] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:43024: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:34:06.153][192.168.0.107:43024] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:34:06.153][192.168.0.107:43024] client disconnect
+[12:34:07.266][192.168.0.107:43026] client connect
+[12:34:07.365] CONNECT None
+[12:34:07.389] TLSHELLO sni=play-fe.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[14906, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 0, 5, 27, 11, 16, 43, 18, 13, 10, 45, 23, 51, 65281, 35, 65037, 17613, 60138] ja3ish=4000df7696fe7149
+[12:34:07.412][192.168.0.107:43026] Client TLS handshake failed. The client does not trust the proxy's certificate for play-fe.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:07.412] TLSFAIL-CLIENT sni=play-fe.googleapis.com : 
+[12:34:07.412][192.168.0.107:43026] client disconnect
+[12:34:07.510][192.168.0.107:43040] client connect
+[12:34:07.511] CONNECT None
+[12:34:07.520] TLSHELLO sni=play-fe.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[35466, 51, 65037, 23, 43, 0, 17613, 16, 65281, 11, 18, 35, 10, 13, 45, 5, 27, 47802] ja3ish=8137b4f990535473
+[12:34:07.530][192.168.0.107:43040] Client TLS handshake failed. The client does not trust the proxy's certificate for play-fe.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:07.530] TLSFAIL-CLIENT sni=play-fe.googleapis.com : 
+[12:34:07.531][192.168.0.107:43040] client disconnect
+[12:34:07.775][192.168.0.107:43044] client connect
+[12:34:07.778] CONNECT None
+[12:34:07.788] TLSHELLO sni=connectivitycheck.gstatic.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:07.808][192.168.0.107:43044] Client TLS handshake failed. The client does not trust the proxy's certificate for connectivitycheck.gstatic.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:07.808] TLSFAIL-CLIENT sni=connectivitycheck.gstatic.com : 
+[12:34:07.808][192.168.0.107:43044] client disconnect
+[12:34:10.260][192.168.0.107:43062] client connect
+[12:34:10.260][192.168.0.107:43054] client connect
+[12:34:10.261] CONNECT None
+[12:34:10.274] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:10.298][192.168.0.107:43062] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:10.300][192.168.0.107:43054] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:10.300] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:10.300][192.168.0.107:43054] client disconnect
+[12:34:10.324][192.168.0.107:43078] client connect
+192.168.0.107:43062: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:10.345][192.168.0.107:43062] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:10.346][192.168.0.107:43062] client disconnect
+[12:34:10.378][192.168.0.107:43080] client connect
+[12:34:10.381][192.168.0.107:43078] server connect clients2.google.com:80 (142.251.155.14:80)
+[12:34:10.415][192.168.0.107:43080] server connect www.google.com:80 (142.251.151.119:80)
+192.168.0.107:43078: GET http://clients2.google.com/time/1/current?cup2key=ML-DS…
+                  << 200 OK 106b
+[12:34:10.476][192.168.0.107:43094] client connect
+[12:34:10.476] CONNECT None
+[12:34:10.480][192.168.0.107:43078] client disconnect
+[12:34:10.480][192.168.0.107:43078] server disconnect clients2.google.com:80 (142.251.155.14:80)
+[12:34:10.487][192.168.0.107:43104] client connect
+[12:34:10.489] TLSHELLO sni=accounts.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[56026, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[31354, 27, 65037, 0, 16, 18, 23, 45, 5, 35, 10, 51764, 17613, 13, 43, 65281, 51, 11, 10794] ja3ish=fa11cbe6142c20a5
+[12:34:10.489] CONNECT None
+[12:34:10.491] TLSFAIL-CLIENT sni=accounts.google.com : 
+[12:34:10.491][192.168.0.107:43104] client disconnect
+[12:34:10.491][192.168.0.107:43094] client disconnect
+[12:34:10.501][192.168.0.107:43112] client connect
+[12:34:10.501][192.168.0.107:43120] client connect
+[12:34:10.503] CONNECT None
+[12:34:10.503] CONNECT None
+[12:34:10.515] TLSHELLO sni=accounts.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[43690, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[51914, 0, 51764, 51, 5, 43, 35, 17613, 13, 16, 18, 10, 65281, 45, 27, 11, 23, 65037, 64250] ja3ish=1a52fa8fb155ca96
+[12:34:10.518] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[31354, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 27, 10, 17613, 11, 5, 45, 35, 18, 65281, 51764, 13, 16, 65037, 51, 0, 23, 43, 47802] ja3ish=3577b3344d233340
+[12:34:10.544][192.168.0.107:43112] Client TLS handshake failed. The client does not trust the proxy's certificate for accounts.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:10.545] TLSFAIL-CLIENT sni=accounts.google.com : 
+[12:34:10.545][192.168.0.107:43112] client disconnect
+192.168.0.107:43080: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:34:10.708][192.168.0.107:43080] server disconnect www.google.com:80 (142.251.151.119:80)
+[12:34:10.708][192.168.0.107:43080] client disconnect
+[12:34:10.736][192.168.0.107:43120] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:10.736] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:10.737][192.168.0.107:43120] client disconnect
+[12:34:11.129][192.168.0.107:41408] client connect
+[12:34:11.143] CONNECT None
+[12:34:11.166] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[14906, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[27242, 11, 0, 18, 5, 13, 43, 65037, 65281, 35, 10, 27, 51764, 45, 51, 16, 17613, 23, 31354] ja3ish=232df47c0783f5cb
+[12:34:11.186][192.168.0.107:41408] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.186] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:11.187][192.168.0.107:41408] client disconnect
+[12:34:11.249][192.168.0.107:41420] client connect
+[12:34:11.253] CONNECT None
+[12:34:11.308] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[2570, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[56026, 10, 23, 65281, 27, 16, 65037, 51, 51764, 35, 5, 11, 18, 43, 17613, 13, 45, 0, 47802] ja3ish=a72d9f09d094b2fa
+[12:34:11.308] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:11.309][192.168.0.107:41420] client disconnect
+[12:34:11.313][192.168.0.107:41434] client connect
+[12:34:11.313] CONNECT None
+[12:34:11.324] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[23130, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[47802, 16, 11, 23, 13, 65281, 0, 5, 17613, 65037, 10, 45, 43, 27, 35, 51764, 18, 51, 43690] ja3ish=89c2fec5b925b201
+[12:34:11.343][192.168.0.107:41434] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.343] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:11.343][192.168.0.107:41434] client disconnect
+[12:34:11.357][192.168.0.107:41440] client connect
+[12:34:11.359] CONNECT None
+[12:34:11.370] TLSHELLO sni=clientservices.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[31354, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 65281, 5, 18, 0, 23, 27, 13, 51, 45, 17613, 10, 51764, 65037, 11, 16, 43, 35, 31354] ja3ish=f427bfb235517c25
+[12:34:11.391][192.168.0.107:41440] Client TLS handshake failed. The client does not trust the proxy's certificate for clientservices.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.392] TLSFAIL-CLIENT sni=clientservices.googleapis.com : 
+[12:34:11.392][192.168.0.107:41446] client connect
+[12:34:11.392][192.168.0.107:41440] client disconnect
+[12:34:11.393] CONNECT None
+[12:34:11.404] TLSHELLO sni=optimizationguide-pa.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[2570, 11, 13, 43, 65037, 23, 0, 16, 10, 65281, 51764, 27, 51, 17613, 45, 18, 35, 5, 10794] ja3ish=defb730e2c7a42f8
+[12:34:11.408][192.168.0.107:41454] client connect
+[12:34:11.409] CONNECT None
+[12:34:11.418][192.168.0.107:41446] Client TLS handshake failed. The client does not trust the proxy's certificate for optimizationguide-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.418] TLSFAIL-CLIENT sni=optimizationguide-pa.googleapis.com : 
+[12:34:11.418][192.168.0.107:41446] client disconnect
+[12:34:11.422] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[60138, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[47802, 51, 17613, 65281, 23, 13, 35, 45, 43, 27, 0, 18, 10, 16, 65037, 5, 11, 51764, 56026] ja3ish=1a33574408278f81
+[12:34:11.435][192.168.0.107:41454] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.435] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:11.436][192.168.0.107:41454] client disconnect
+[12:34:11.607][192.168.0.107:41456] client connect
+[12:34:11.607] CONNECT None
+[12:34:11.620] TLSHELLO sni=clients4.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[31354, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[43690, 65037, 5, 65281, 43, 35, 13, 51, 17613, 45, 18, 27, 51764, 10, 11, 23, 16, 0, 14906] ja3ish=4bb5336e3404136a
+[12:34:11.631][192.168.0.107:41456] Client TLS handshake failed. The client does not trust the proxy's certificate for clients4.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.631] TLSFAIL-CLIENT sni=clients4.google.com : 
+[12:34:11.633][192.168.0.107:41456] client disconnect
+[12:34:11.698][192.168.0.107:41470] client connect
+[12:34:11.701] CONNECT None
+[12:34:11.710] TLSHELLO sni=accounts.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[43690, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[56026, 18, 27, 45, 0, 17613, 65281, 51764, 13, 65037, 5, 10, 16, 11, 35, 51, 23, 43, 14906] ja3ish=cea25e7ee946f6b0
+[12:34:11.723][192.168.0.107:41470] Client TLS handshake failed. The client does not trust the proxy's certificate for accounts.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.723] TLSFAIL-CLIENT sni=accounts.google.com : 
+[12:34:11.724][192.168.0.107:41470] client disconnect
+[12:34:11.764][192.168.0.107:41482] client connect
+[12:34:11.765] CONNECT None
+[12:34:11.770][192.168.0.107:41494] client connect
+[12:34:11.775] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:11.791][192.168.0.107:41482] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:11.791] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:11.792][192.168.0.107:41482] client disconnect
+[12:34:11.816][192.168.0.107:41494] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:41494: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:11.862][192.168.0.107:41494] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:11.862][192.168.0.107:41494] client disconnect
+[12:34:11.898][192.168.0.107:41510] client connect
+[12:34:11.937][192.168.0.107:41510] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:41510: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:34:11.971][192.168.0.107:41510] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:34:11.972][192.168.0.107:41510] client disconnect
+[12:34:12.030][192.168.0.107:41520] client connect
+[12:34:12.031] CONNECT None
+[12:34:12.037][192.168.0.107:41522] client connect
+[12:34:12.041] CONNECT None
+[12:34:12.041] TLSHELLO sni=github.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[27242, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[39578, 0, 11, 45, 5, 23, 18, 13, 51764, 65281, 65037, 17613, 10, 35, 51, 43, 16, 27, 35466] ja3ish=05de938c920c2c12
+[12:34:12.051] TLSHELLO sni=optimizationguide-pa.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[6682, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[51914, 27, 43, 5, 18, 51764, 23, 10, 65281, 17613, 11, 16, 65037, 45, 0, 35, 13, 51, 43690] ja3ish=36b18b635d15f922
+[12:34:12.060][192.168.0.107:41522] Client TLS handshake failed. The client does not trust the proxy's certificate for optimizationguide-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:12.060] TLSFAIL-CLIENT sni=optimizationguide-pa.googleapis.com : 
+[12:34:12.061][192.168.0.107:41522] client disconnect
+[12:34:12.132][192.168.0.107:41520] Client TLS handshake failed. The client does not trust the proxy's certificate for github.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:12.132] TLSFAIL-CLIENT sni=github.com : 
+[12:34:12.132][192.168.0.107:41520] client disconnect
+[12:34:12.154][192.168.0.107:41524] client connect
+[12:34:12.154] CONNECT None
+[12:34:12.166] TLSHELLO sni=safebrowsing.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[14906, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 51, 16, 23, 18, 11, 65281, 51764, 0, 17613, 10, 13, 35, 65037, 45, 5, 43, 27, 47802] ja3ish=f9b8ee3e75e94370
+[12:34:12.205][192.168.0.107:41524] Client TLS handshake failed. The client does not trust the proxy's certificate for safebrowsing.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:12.205] TLSFAIL-CLIENT sni=safebrowsing.google.com : 
+[12:34:12.206][192.168.0.107:41524] client disconnect
+[12:34:12.543][192.168.0.107:41526] client connect
+[12:34:12.545] CONNECT None
+[12:34:12.588] TLSHELLO sni=update.googleapis.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:12.608][192.168.0.107:41526] Client TLS handshake failed. The client does not trust the proxy's certificate for update.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:12.608] TLSFAIL-CLIENT sni=update.googleapis.com : 
+[12:34:12.609][192.168.0.107:41526] client disconnect
+[12:34:13.163][192.168.0.107:41532] client connect
+[12:34:13.164] CONNECT None
+[12:34:13.177] TLSHELLO sni=clients4.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[6682, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[14906, 65037, 16, 43, 35, 5, 13, 45, 23, 10, 18, 51, 51764, 17613, 27, 0, 65281, 11, 27242] ja3ish=c5ae2c8876aea12d
+[12:34:13.189][192.168.0.107:41532] Client TLS handshake failed. The client does not trust the proxy's certificate for clients4.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:13.189] TLSFAIL-CLIENT sni=clients4.google.com : 
+[12:34:13.189][192.168.0.107:41532] client disconnect
+[12:34:14.063][192.168.0.107:41542] client connect
+[12:34:14.064][192.168.0.107:41548] client connect
+[12:34:14.064] CONNECT None
+[12:34:14.081] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:14.096][192.168.0.107:41548] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:14.098][192.168.0.107:41542] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:14.098] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:14.099][192.168.0.107:41542] client disconnect
+192.168.0.107:41548: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:14.147][192.168.0.107:41548] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:14.147][192.168.0.107:41548] client disconnect
+[12:34:14.161][192.168.0.107:41552] client connect
+[12:34:14.198][192.168.0.107:41552] server connect www.google.com:80 (142.251.151.119:80)
+[12:34:14.200][192.168.0.107:41560] client connect
+[12:34:14.201] CONNECT None
+[12:34:14.210] TLSHELLO sni=accounts.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[56026, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[47802, 16, 23, 51764, 10, 35, 13, 18, 0, 65281, 5, 27, 11, 51, 43, 17613, 65037, 45, 43690] ja3ish=c283b92ccd4c4e81
+[12:34:14.221][192.168.0.107:41560] Client TLS handshake failed. The client does not trust the proxy's certificate for accounts.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:14.221] TLSFAIL-CLIENT sni=accounts.google.com : 
+[12:34:14.221][192.168.0.107:41560] client disconnect
+192.168.0.107:41552: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:34:14.488][192.168.0.107:41552] server disconnect www.google.com:80 (142.251.151.119:80)
+[12:34:14.489][192.168.0.107:41552] client disconnect
+[12:34:16.977][192.168.0.107:41576] client connect
+[12:34:16.978] CONNECT None
+[12:34:17.001] TLSHELLO sni=clients4.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[2570, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 45, 11, 17613, 10, 0, 5, 16, 27, 43, 13, 18, 65281, 23, 51, 51764, 65037, 35, 2570] ja3ish=98a0b6c15537f598
+[12:34:17.018][192.168.0.107:41576] Client TLS handshake failed. The client does not trust the proxy's certificate for clients4.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:17.018] TLSFAIL-CLIENT sni=clients4.google.com : 
+[12:34:17.018][192.168.0.107:41576] client disconnect
+[12:34:18.641][192.168.0.107:41584] client connect
+[12:34:18.641][192.168.0.107:41582] client connect
+[12:34:18.642] CONNECT None
+[12:34:18.663] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:18.687][192.168.0.107:41584] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:18.687] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:18.687][192.168.0.107:41584] client disconnect
+[12:34:18.691][192.168.0.107:41582] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:41582: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:18.739][192.168.0.107:41582] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:18.739][192.168.0.107:41582] client disconnect
+[12:34:18.762][192.168.0.107:41598] client connect
+[12:34:18.799][192.168.0.107:41598] server connect www.google.com:80 (142.251.151.119:80)
+192.168.0.107:41598: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:34:19.099][192.168.0.107:41598] server disconnect www.google.com:80 (142.251.151.119:80)
+[12:34:19.099][192.168.0.107:41598] client disconnect
+[12:34:20.201][192.168.0.107:41604] client connect
+[12:34:20.201] CONNECT None
+[12:34:20.211] TLSHELLO sni=optimizationguide-pa.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[27242, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[23130, 65037, 16, 23, 51, 13, 51764, 0, 27, 17613, 10, 43, 5, 11, 18, 45, 35, 65281, 19018] ja3ish=9ed85843e785b64c
+[12:34:20.245][192.168.0.107:41604] Client TLS handshake failed. The client does not trust the proxy's certificate for optimizationguide-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:20.245] TLSFAIL-CLIENT sni=optimizationguide-pa.googleapis.com : 
+[12:34:20.245][192.168.0.107:41604] client disconnect
+[12:34:22.207][192.168.0.107:57884] client connect
+[12:34:22.208] CONNECT None
+[12:34:22.222] TLSHELLO sni=accounts.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[14906, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 27, 11, 13, 17613, 5, 0, 23, 65281, 10, 18, 35, 65037, 43, 51764, 16, 51, 45, 39578] ja3ish=8de9d624b0f4d80d
+[12:34:22.235][192.168.0.107:57884] Client TLS handshake failed. The client does not trust the proxy's certificate for accounts.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:22.235] TLSFAIL-CLIENT sni=accounts.google.com : 
+[12:34:22.235][192.168.0.107:57884] client disconnect
+[12:34:22.836][192.168.0.107:57908] client connect
+[12:34:22.859] CONNECT None
+[12:34:22.873] TLSHELLO sni=clients4.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[2570, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 51, 16, 5, 18, 17613, 51764, 45, 65037, 10, 65281, 35, 0, 43, 27, 23, 11, 13, 2570] ja3ish=0f0d896448df357d
+[12:34:22.884][192.168.0.107:57908] Client TLS handshake failed. The client does not trust the proxy's certificate for clients4.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:22.884] TLSFAIL-CLIENT sni=clients4.google.com : 
+[12:34:22.884][192.168.0.107:57908] client disconnect
+[12:34:22.951][192.168.0.107:57870] client connect
+[12:34:22.952] CONNECT None
+[12:34:22.968] TLSHELLO sni=accounts.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[31354, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 51764, 35, 65281, 45, 5, 17613, 0, 43, 10, 65037, 11, 18, 23, 51, 16, 27, 13, 2570] ja3ish=c2e988ea7b9ebd48
+[12:34:22.976][192.168.0.107:57870] Client TLS handshake failed. The client does not trust the proxy's certificate for accounts.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:22.976] TLSFAIL-CLIENT sni=accounts.google.com : 
+[12:34:22.978][192.168.0.107:57870] client disconnect
+[12:34:24.767][192.168.0.107:57914] client connect
+[12:34:24.768] CONNECT None
+[12:34:24.775] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[31354, 5, 65281, 13, 65037, 17613, 35, 10, 45, 51, 18, 27, 23, 51764, 16, 43, 11, 0, 27242] ja3ish=1d443e82c2084635
+[12:34:24.788][192.168.0.107:57914] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:24.788] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:24.789][192.168.0.107:57914] client disconnect
+[12:34:24.799][192.168.0.107:57916] client connect
+[12:34:24.800] CONNECT None
+[12:34:24.807] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[6682, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 45, 10, 13, 51, 65037, 51764, 43, 0, 5, 11, 27, 16, 23, 17613, 35, 65281, 18, 56026] ja3ish=14b9a859d5abc3d8
+[12:34:24.821][192.168.0.107:57916] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:24.821] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:24.822][192.168.0.107:57916] client disconnect
+[12:34:25.626][192.168.0.107:57918] client connect
+[12:34:25.627] CONNECT None
+[12:34:25.639] TLSHELLO sni=clients4.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[60138, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[31354, 23, 11, 18, 65037, 10, 65281, 27, 35, 0, 16, 17613, 45, 5, 51764, 13, 51, 43, 56026] ja3ish=7a8739243a521d0b
+[12:34:25.659][192.168.0.107:57918] Client TLS handshake failed. The client does not trust the proxy's certificate for clients4.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:25.660] TLSFAIL-CLIENT sni=clients4.google.com : 
+[12:34:25.660][192.168.0.107:57918] client disconnect
+[12:34:26.550][192.168.0.107:57932] client connect
+[12:34:26.550][192.168.0.107:57940] client connect
+[12:34:26.551][192.168.0.107:57942] client connect
+[12:34:26.553] CONNECT None
+[12:34:26.553] CONNECT None
+[12:34:26.554] CONNECT None
+[12:34:26.568] TLSHELLO sni=www.tbsnews.net alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[27242, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[31354, 16, 35, 11, 51, 65037, 0, 17613, 65281, 18, 27, 43, 5, 13, 10, 45, 51764, 23, 43690] ja3ish=873f84fdb402c902
+[12:34:26.568] TLSHELLO sni=safebrowsing.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[51914, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 10, 13, 0, 11, 17613, 45, 27, 43, 18, 65037, 51, 65281, 16, 23, 5, 35, 51764, 43690] ja3ish=82e3287494009bb0
+[12:34:26.569] TLSHELLO sni=optimizationguide-pa.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[19018, 10, 51, 11, 35, 27, 43, 5, 18, 65037, 13, 16, 0, 17613, 65281, 45, 23, 51764, 10794] ja3ish=60f6482fb22fc3ba
+[12:34:26.591][192.168.0.107:57940] Client TLS handshake failed. The client does not trust the proxy's certificate for safebrowsing.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:26.591] TLSFAIL-CLIENT sni=safebrowsing.google.com : 
+[12:34:26.592][192.168.0.107:57932] Client TLS handshake failed. The client does not trust the proxy's certificate for www.tbsnews.net (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:26.592] TLSFAIL-CLIENT sni=www.tbsnews.net : 
+[12:34:26.592][192.168.0.107:57942] Client TLS handshake failed. The client does not trust the proxy's certificate for optimizationguide-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:26.592] TLSFAIL-CLIENT sni=optimizationguide-pa.googleapis.com : 
+[12:34:26.592][192.168.0.107:57940] client disconnect
+[12:34:26.593][192.168.0.107:57932] client disconnect
+[12:34:26.593][192.168.0.107:57942] client disconnect
+[12:34:26.644][192.168.0.107:57946] client connect
+[12:34:26.644] CONNECT None
+[12:34:26.655] TLSHELLO sni=discover-pa.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[35466, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[60138, 51764, 13, 5, 65037, 35, 43, 10, 27, 17613, 18, 11, 23, 0, 65281, 45, 16, 51, 64250] ja3ish=300ccb45744de012
+[12:34:26.675][192.168.0.107:57946] Client TLS handshake failed. The client does not trust the proxy's certificate for discover-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:26.675] TLSFAIL-CLIENT sni=discover-pa.googleapis.com : 
+[12:34:26.675][192.168.0.107:57946] client disconnect
+[12:34:27.207][192.168.0.107:57954] client connect
+[12:34:27.207][192.168.0.107:57952] client connect
+[12:34:27.220] CONNECT None
+[12:34:27.235] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:27.251][192.168.0.107:57954] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:27.251] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:27.252][192.168.0.107:57954] client disconnect
+[12:34:27.267][192.168.0.107:57952] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:57952: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:27.316][192.168.0.107:57952] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:27.316][192.168.0.107:57952] client disconnect
+[12:34:27.338][192.168.0.107:57962] client connect
+[12:34:27.376][192.168.0.107:57962] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:57962: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:34:27.412][192.168.0.107:57962] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:34:27.413][192.168.0.107:57962] client disconnect
+[12:34:30.523][192.168.0.107:57988] client connect
+[12:34:30.523][192.168.0.107:57982] client connect
+[12:34:30.524][192.168.0.107:57994] client connect
+[12:34:30.525] CONNECT None
+[12:34:30.525] CONNECT None
+[12:34:30.526] CONNECT None
+[12:34:30.538] TLSHELLO sni=safebrowsing.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[6682, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 17613, 65281, 51, 65037, 0, 5, 45, 35, 10, 16, 51764, 43, 11, 13, 18, 27, 23, 31354] ja3ish=49fb5c749a5f72d5
+[12:34:30.546][192.168.0.107:57988] Client TLS handshake failed. The client does not trust the proxy's certificate for safebrowsing.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:30.546] TLSFAIL-CLIENT sni=safebrowsing.google.com : 
+[12:34:30.546] TLSHELLO sni=www.tbsnews.net alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[43690, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[56026, 17613, 27, 43, 10, 51764, 65281, 35, 51, 13, 11, 45, 23, 18, 65037, 0, 16, 5, 27242] ja3ish=45d255bb52b8f9fa
+[12:34:30.546] TLSHELLO sni=optimizationguide-pa.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[64250, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[14906, 5, 0, 23, 51764, 65281, 35, 13, 10, 43, 16, 18, 17613, 65037, 11, 51, 27, 45, 51914] ja3ish=80a3283ac2aa42a3
+[12:34:30.550][192.168.0.107:57988] client disconnect
+[12:34:30.558][192.168.0.107:57982] Client TLS handshake failed. The client does not trust the proxy's certificate for www.tbsnews.net (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:30.558] TLSFAIL-CLIENT sni=www.tbsnews.net : 
+[12:34:30.558][192.168.0.107:57982] client disconnect
+[12:34:30.559][192.168.0.107:57994] Client TLS handshake failed. The client does not trust the proxy's certificate for optimizationguide-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:30.559] TLSFAIL-CLIENT sni=optimizationguide-pa.googleapis.com : 
+[12:34:30.559][192.168.0.107:57994] client disconnect
+[12:34:30.567][192.168.0.107:58002] client connect
+[12:34:30.567] CONNECT None
+[12:34:30.577] TLSHELLO sni=www.tbsnews.net alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[27242, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[47802, 51764, 51, 43, 5, 27, 16, 0, 13, 18, 11, 35, 65037, 23, 45, 65281, 17613, 10, 2570] ja3ish=bbf369acd7bfef24
+[12:34:30.809][192.168.0.107:58002] server connect www.tbsnews.net:443 (172.66.173.178:443)
+192.168.0.107:58002: GET https://www.tbsnews.net/bangladesh/panchagarh-records-c… HTTP/2.0
+         << HTTP/2.0 200 OK 16.3k
+[12:34:31.477][192.168.0.107:39580] client connect
+[12:34:31.478][192.168.0.107:39606] client connect
+[12:34:31.478][192.168.0.107:39590] client connect
+[12:34:31.478][192.168.0.107:39614] client connect
+[12:34:31.479] CONNECT None
+[12:34:31.479] CONNECT None
+[12:34:31.480] CONNECT None
+[12:34:31.480] CONNECT None
+[12:34:31.486][192.168.0.107:39624] client connect
+[12:34:31.489] CONNECT None
+[12:34:31.494][192.168.0.107:39636] client connect
+[12:34:31.495][192.168.0.107:39654] client connect
+[12:34:31.495][192.168.0.107:39644] client connect
+[12:34:31.496] CONNECT None
+[12:34:31.501] TLSHELLO sni=fonts.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[51914, 0, 51764, 11, 18, 23, 35, 51, 13, 65037, 5, 65281, 17613, 45, 16, 27, 10, 43, 31354] ja3ish=ea82561012617513
+[12:34:31.501] TLSHELLO sni=clients4.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[64250, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[23130, 16, 27, 35, 5, 65281, 18, 17613, 51, 0, 51764, 43, 45, 10, 11, 65037, 23, 13, 56026] ja3ish=d37039489a782d54
+[12:34:31.501] TLSHELLO sni=tbsad.pages.dev alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[47802, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[2570, 27, 17613, 35, 65281, 18, 11, 51764, 51, 23, 10, 16, 0, 43, 65037, 13, 5, 45, 64250] ja3ish=5621ec7c4f447ee2
+[12:34:31.509] CONNECT None
+[12:34:31.509] CONNECT None
+[12:34:31.509] TLSHELLO sni=get.optad360.io alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[14906, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[23130, 16, 18, 27, 45, 0, 17613, 51764, 13, 23, 51, 65037, 65281, 43, 10, 35, 11, 5, 19018] ja3ish=1f128b820bce4ef6
+[12:34:31.510] TLSHELLO sni=ajax.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[35466, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[14906, 13, 65037, 16, 27, 51764, 17613, 23, 10, 18, 65281, 5, 35, 0, 45, 51, 11, 43, 56026] ja3ish=5ab6136afe7e1805
+[12:34:31.516] TLSHELLO sni=www.googletagservices.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[43690, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[14906, 0, 13, 43, 5, 16, 51, 51764, 18, 27, 45, 35, 23, 65281, 65037, 10, 11, 17613, 51914] ja3ish=b3f86e1124d48e8c
+[12:34:31.518] TLSHELLO sni=cdnjs.cloudflare.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[47802, 65037, 16, 0, 51764, 45, 11, 35, 5, 27, 10, 23, 17613, 65281, 18, 13, 43, 51, 39578] ja3ish=819650b33f0ccf70
+[12:34:31.527][192.168.0.107:39580] Client TLS handshake failed. The client does not trust the proxy's certificate for clients4.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.527] TLSFAIL-CLIENT sni=clients4.google.com : 
+[12:34:31.528][192.168.0.107:39614] Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.528] TLSFAIL-CLIENT sni=fonts.googleapis.com : 
+[12:34:31.528][192.168.0.107:39606] Client TLS handshake failed. The client does not trust the proxy's certificate for tbsad.pages.dev (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.528] TLSFAIL-CLIENT sni=tbsad.pages.dev : 
+[12:34:31.528] TLSHELLO sni=static.cloudflareinsights.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[43690, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 5, 16, 51764, 23, 10, 0, 51, 35, 17613, 27, 43, 65281, 18, 65037, 13, 45, 11, 39578] ja3ish=a1426aca52a3098e
+[12:34:31.529][192.168.0.107:39590] Client TLS handshake failed. The client does not trust the proxy's certificate for get.optad360.io (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.529] TLSFAIL-CLIENT sni=get.optad360.io : 
+[12:34:31.529][192.168.0.107:39624] Client TLS handshake failed. The client does not trust the proxy's certificate for ajax.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.529] TLSFAIL-CLIENT sni=ajax.googleapis.com : 
+[12:34:31.529][192.168.0.107:39580] client disconnect
+[12:34:31.532][192.168.0.107:39614] client disconnect
+[12:34:31.532][192.168.0.107:39606] client disconnect
+[12:34:31.532][192.168.0.107:39590] client disconnect
+[12:34:31.532][192.168.0.107:39624] client disconnect
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_css/… HTTP/2.0
+         << HTTP/2.0 200 OK 52.5k
+[12:34:31.547][192.168.0.107:39636] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googletagservices.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.548] TLSFAIL-CLIENT sni=www.googletagservices.com : 
+[12:34:31.548][192.168.0.107:39644] Client TLS handshake failed. The client does not trust the proxy's certificate for cdnjs.cloudflare.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.548] TLSFAIL-CLIENT sni=cdnjs.cloudflare.com : 
+[12:34:31.549][192.168.0.107:39654] Client TLS handshake failed. The client does not trust the proxy's certificate for static.cloudflareinsights.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.549] TLSFAIL-CLIENT sni=static.cloudflareinsights.com : 
+[12:34:31.549][192.168.0.107:39636] client disconnect
+[12:34:31.549][192.168.0.107:39644] client disconnect
+[12:34:31.550][192.168.0.107:39654] client disconnect
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/fonts/FF… HTTP/2.0
+         << HTTP/2.0 200 OK 55.0k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/fonts/FF… HTTP/2.0
+         << HTTP/2.0 200 OK 52.1k
+[12:34:31.616][192.168.0.107:39662] client connect
+[12:34:31.617] CONNECT None
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_js/j… HTTP/2.0
+         << HTTP/2.0 200 OK 10.0k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_js/j… HTTP/2.0
+         << HTTP/2.0 200 OK 7.0k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_js/j… HTTP/2.0
+         << HTTP/2.0 200 OK 3.5k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_js/j… HTTP/2.0
+         << HTTP/2.0 200 OK 364b
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/libraries/flipbook/js… HTTP/2.0
+         << HTTP/2.0 200 OK 33.2k
+[12:34:31.626][192.168.0.107:39700] client connect
+[12:34:31.627][192.168.0.107:39682] client connect
+[12:34:31.628][192.168.0.107:39676] client connect
+[12:34:31.629] CONNECT None
+[12:34:31.629][192.168.0.107:39678] client connect
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/fonts/so… HTTP/2.0
+         << HTTP/2.0 200 OK 223k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_js/j… HTTP/2.0
+         << HTTP/2.0 200 OK 1.9k
+[12:34:31.632] CONNECT None
+[12:34:31.632][192.168.0.107:39698] client connect
+[12:34:31.634] CONNECT None
+[12:34:31.634][192.168.0.107:39712] client connect
+[12:34:31.636] CONNECT None
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_js/j… HTTP/2.0
+         << HTTP/2.0 200 OK 39.2k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/images/s… HTTP/2.0
+         << HTTP/2.0 200 OK 346b
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/images/t… HTTP/2.0
+         << HTTP/2.0 200 OK 4.0k
+[12:34:31.638] CONNECT None
+[12:34:31.640] CONNECT None
+[12:34:31.641] TLSHELLO sni=fonts.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[64250, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[27242, 51, 65037, 13, 17613, 0, 35, 51764, 27, 5, 43, 45, 23, 65281, 11, 18, 10, 16, 31354] ja3ish=a040039bfdee742a
+[12:34:31.669][192.168.0.107:39662] Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.669] TLSFAIL-CLIENT sni=fonts.googleapis.com : 
+[12:34:31.669] TLSHELLO sni=cdnjs.cloudflare.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[27242, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[2570, 13, 17613, 65037, 51764, 10, 27, 65281, 43, 23, 35, 51, 5, 45, 18, 0, 16, 11, 64250] ja3ish=2bb76c2e5fa95fbf
+[12:34:31.670] TLSHELLO sni=fonts.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[23130, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[10794, 27, 65037, 16, 0, 45, 10, 13, 23, 65281, 11, 35, 43, 17613, 18, 51, 5, 51764, 39578] ja3ish=a60dccee4948fd70
+[12:34:31.670] TLSHELLO sni=fonts.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[27242, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 43, 5, 51, 17613, 51764, 0, 10, 45, 65281, 27, 16, 65037, 13, 11, 35, 18, 23, 43690] ja3ish=1f212a592db2f7a7
+[12:34:31.670] TLSHELLO sni=fonts.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[47802, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[56026, 27, 35, 13, 65281, 23, 51764, 11, 65037, 10, 18, 17613, 0, 43, 16, 5, 45, 51, 23130] ja3ish=0f0d577e66b8c350
+[12:34:31.670] TLSHELLO sni=fonts.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[10794, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[60138, 65037, 17613, 51764, 35, 5, 10, 51, 65281, 11, 43, 27, 13, 18, 23, 16, 45, 0, 64250] ja3ish=594fb4453c4db0f0
+[12:34:31.671] TLSHELLO sni=fonts.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[23130, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[27242, 51764, 51, 13, 65037, 35, 45, 11, 5, 18, 65281, 23, 16, 43, 10, 17613, 0, 27, 35466] ja3ish=05a928f6ab564b66
+[12:34:31.680][192.168.0.107:39662] client disconnect
+[12:34:31.820][192.168.0.107:39700] Client TLS handshake failed. The client does not trust the proxy's certificate for cdnjs.cloudflare.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.820] TLSFAIL-CLIENT sni=cdnjs.cloudflare.com : 
+[12:34:31.821][192.168.0.107:39682] Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.821] TLSFAIL-CLIENT sni=fonts.googleapis.com : 
+[12:34:31.822][192.168.0.107:39676] Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.822] TLSFAIL-CLIENT sni=fonts.googleapis.com : 
+[12:34:31.822][192.168.0.107:39678] Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.822] TLSFAIL-CLIENT sni=fonts.googleapis.com : 
+[12:34:31.822][192.168.0.107:39698] Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.822] TLSFAIL-CLIENT sni=fonts.googleapis.com : 
+[12:34:31.822][192.168.0.107:39712] Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.822] TLSFAIL-CLIENT sni=fonts.googleapis.com : 
+[12:34:31.824][192.168.0.107:39700] client disconnect
+[12:34:31.825][192.168.0.107:39682] client disconnect
+[12:34:31.826][192.168.0.107:39676] client disconnect
+[12:34:31.826][192.168.0.107:39678] client disconnect
+[12:34:31.826][192.168.0.107:39698] client disconnect
+[12:34:31.827][192.168.0.107:39712] client disconnect
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/modules/contrib/jquer… HTTP/2.0
+         << HTTP/2.0 200 OK 33.2k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/logo2.sv… HTTP/2.0
+         << HTTP/2.0 200 OK 1.9k
+192.168.0.107:58002: GET https://www.tbsnews.net/cdn-cgi/scripts/5c5dd728/cloudf… HTTP/2.0
+         << HTTP/2.0 200 OK 611b
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/advagg_js/j… HTTP/2.0
+         << HTTP/2.0 200 OK 17.8k
+[12:34:31.957][192.168.0.107:39728] client connect
+[12:34:31.958] CONNECT None
+[12:34:31.972] TLSHELLO sni=www.googletagmanager.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[27242, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[10794, 0, 65037, 35, 11, 17613, 23, 65281, 51764, 10, 27, 5, 16, 13, 18, 45, 51, 43, 14906] ja3ish=bb9693c83f6cce6c
+[12:34:31.983][192.168.0.107:39728] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googletagmanager.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:31.984] TLSFAIL-CLIENT sni=www.googletagmanager.com : 
+[12:34:31.984][192.168.0.107:39728] client disconnect
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/logo.png HTTP/2.0
+         << HTTP/2.0 200 OK 1.6k
+[12:34:32.014][192.168.0.107:39774] client connect
+[12:34:32.014][192.168.0.107:39736] client connect
+[12:34:32.015][192.168.0.107:39748] client connect
+[12:34:32.015][192.168.0.107:39764] client connect
+[12:34:32.015] CONNECT None
+[12:34:32.016] CONNECT None
+[12:34:32.018][192.168.0.107:39778] client connect
+[12:34:32.019] CONNECT None
+[12:34:32.019] CONNECT None
+[12:34:32.019][192.168.0.107:39786] client connect
+[12:34:32.020] CONNECT None
+[12:34:32.021] CONNECT None
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/images/g… HTTP/2.0
+         << HTTP/2.0 200 OK 682b
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/images/i… HTTP/2.0
+         << HTTP/2.0 200 OK 4.8k
+[12:34:32.027][192.168.0.107:39800] client connect
+[12:34:32.029] TLSHELLO sni=connect.facebook.net alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[39578, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 65281, 11, 18, 5, 17613, 45, 51, 51764, 16, 23, 10, 65037, 35, 0, 27, 13, 43, 2570] ja3ish=a4df1daaac7d55e4
+[12:34:32.029] TLSHELLO sni=platform-api.sharethis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[35466, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[64250, 65037, 23, 18, 0, 51764, 16, 11, 5, 27, 17613, 10, 65281, 35, 13, 43, 45, 51, 39578] ja3ish=0f3de9351c551818
+[12:34:32.030] CONNECT None
+[12:34:32.035] TLSHELLO sni=analytics.tbsnews.net alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[47802, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[10794, 23, 18, 45, 5, 0, 10, 11, 13, 65037, 35, 16, 43, 65281, 17613, 51764, 51, 27, 31354] ja3ish=0a1121c5afc4f547
+[12:34:32.039] TLSHELLO sni=s1.adform.net alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[39578, 43, 51764, 11, 27, 13, 10, 65037, 5, 17613, 0, 51, 65281, 23, 18, 35, 16, 45, 56026] ja3ish=6a69b25f4b22f441
+[12:34:32.039] TLSHELLO sni=cdn.taboola.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[60138, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[56026, 18, 35, 51, 45, 5, 13, 51764, 27, 65281, 11, 23, 0, 10, 43, 16, 17613, 65037, 64250] ja3ish=f687e4db026a66b8
+[12:34:32.039] TLSHELLO sni=connect.facebook.net alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[2570, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 35, 45, 17613, 5, 23, 16, 27, 0, 43, 51, 11, 10, 51764, 65281, 13, 65037, 18, 14906] ja3ish=1f76dafce465a1bc
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/images/a… HTTP/2.0
+         << HTTP/2.0 200 OK 326b
+[12:34:32.047][192.168.0.107:39748] Client TLS handshake failed. The client does not trust the proxy's certificate for connect.facebook.net (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.047] TLSFAIL-CLIENT sni=connect.facebook.net : 
+[12:34:32.047][192.168.0.107:39736] Client TLS handshake failed. The client does not trust the proxy's certificate for platform-api.sharethis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.047] TLSFAIL-CLIENT sni=platform-api.sharethis.com : 
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/libraries/flipbook/we… HTTP/2.0
+         << HTTP/2.0 200 OK 37.9k
+[12:34:32.049] TLSHELLO sni=a.vdo.ai alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[23130, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[39578, 23, 51764, 43, 17613, 10, 16, 45, 11, 0, 27, 18, 13, 51, 65281, 5, 65037, 35, 14906] ja3ish=7b9229777f378d05
+[12:34:32.052][192.168.0.107:39748] client disconnect
+[12:34:32.052][192.168.0.107:39736] client disconnect
+[12:34:32.061][192.168.0.107:39774] Client TLS handshake failed. The client does not trust the proxy's certificate for analytics.tbsnews.net (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.061] TLSFAIL-CLIENT sni=analytics.tbsnews.net : 
+[12:34:32.063][192.168.0.107:39778] Client TLS handshake failed. The client does not trust the proxy's certificate for cdn.taboola.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.063] TLSFAIL-CLIENT sni=cdn.taboola.com : 
+[12:34:32.063][192.168.0.107:39764] Client TLS handshake failed. The client does not trust the proxy's certificate for s1.adform.net (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.063] TLSFAIL-CLIENT sni=s1.adform.net : 
+[12:34:32.064][192.168.0.107:39786] Client TLS handshake failed. The client does not trust the proxy's certificate for connect.facebook.net (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.064] TLSFAIL-CLIENT sni=connect.facebook.net : 
+[12:34:32.064][192.168.0.107:39774] client disconnect
+[12:34:32.064][192.168.0.107:39778] client disconnect
+[12:34:32.064][192.168.0.107:39764] client disconnect
+[12:34:32.064][192.168.0.107:39786] client disconnect
+[12:34:32.112][192.168.0.107:39800] Client TLS handshake failed. The client does not trust the proxy's certificate for a.vdo.ai (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.112] TLSFAIL-CLIENT sni=a.vdo.ai : 
+[12:34:32.112][192.168.0.107:39800] client disconnect
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/default/files/styles/big_… HTTP/2.0
+         << HTTP/2.0 200 OK 21.1k
+192.168.0.107:58002: GET https://www.tbsnews.net/sites/all/themes/sloth/favicon2… HTTP/2.0
+         << HTTP/2.0 200 OK 3.6k
+[12:34:32.870][192.168.0.107:39802] client connect
+[12:34:32.871] CONNECT None
+[12:34:32.951] TLSHELLO sni=readaloud.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[35466, 43, 17613, 10, 13, 27, 65281, 65037, 51, 35, 51764, 0, 16, 45, 18, 5, 23, 11, 14906] ja3ish=b569c875f3c814f4
+[12:34:32.964][192.168.0.107:39802] Client TLS handshake failed. The client does not trust the proxy's certificate for readaloud.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:32.964] TLSFAIL-CLIENT sni=readaloud.googleapis.com : 
+[12:34:32.964][192.168.0.107:39802] client disconnect
+[12:34:32.973][192.168.0.107:39818] client connect
+[12:34:32.974] CONNECT None
+[12:34:32.988] TLSHELLO sni=readaloud.googleapis.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[6682, 10, 17613, 65281, 45, 13, 23, 5, 18, 65037, 16, 43, 11, 35, 0, 27, 51, 51764, 64250] ja3ish=2be5223bb94c8a23
+[12:34:33.023][192.168.0.107:39818] Client TLS handshake failed. The client does not trust the proxy's certificate for readaloud.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:33.023] TLSFAIL-CLIENT sni=readaloud.googleapis.com : 
+[12:34:33.024][192.168.0.107:39818] client disconnect
+[12:34:33.110][192.168.0.107:39828] client connect
+[12:34:33.114] CONNECT None
+[12:34:33.126] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[64250, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[39578, 65281, 10, 18, 35, 45, 17613, 13, 23, 11, 51, 43, 51764, 0, 27, 16, 65037, 5, 2570] ja3ish=3215801c1d56a959
+[12:34:33.136][192.168.0.107:39828] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:33.136] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:33.137][192.168.0.107:39828] client disconnect
+[12:34:33.174][192.168.0.107:39830] client connect
+[12:34:33.175] CONNECT None
+[12:34:33.181] TLSHELLO sni=www.google.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[64250, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[47802, 23, 17613, 43, 27, 5, 16, 51, 10, 45, 11, 18, 0, 65037, 51764, 13, 35, 65281, 10794] ja3ish=339db1ce5d8e67f0
+[12:34:33.198][192.168.0.107:39830] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:33.198] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:33.198][192.168.0.107:39830] client disconnect
+[12:34:39.848][192.168.0.107:58002] client disconnect
+[12:34:39.848][192.168.0.107:58002] server disconnect www.tbsnews.net:443 (172.66.173.178:443)
+[12:34:43.475][192.168.0.107:45228] client connect
+[12:34:43.475][192.168.0.107:45214] client connect
+[12:34:43.478] CONNECT None
+[12:34:43.497] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:43.516][192.168.0.107:45214] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:43.522][192.168.0.107:45228] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:43.522] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:43.523][192.168.0.107:45228] client disconnect
+192.168.0.107:45214: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:43.558][192.168.0.107:45214] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:43.558][192.168.0.107:45214] client disconnect
+[12:34:43.590][192.168.0.107:45242] client connect
+[12:34:43.627][192.168.0.107:45242] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:45242: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:34:43.664][192.168.0.107:45242] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:34:43.664][192.168.0.107:45242] client disconnect
+[12:34:47.100][192.168.0.107:45290] client connect
+[12:34:47.100][192.168.0.107:45282] client connect
+[12:34:47.101] CONNECT None
+[12:34:47.115] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:47.136][192.168.0.107:45290] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:47.136] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:47.137][192.168.0.107:45290] client disconnect
+[12:34:47.137][192.168.0.107:45282] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:45282: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:47.187][192.168.0.107:45282] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:47.188][192.168.0.107:45282] client disconnect
+[12:34:47.212][192.168.0.107:45302] client connect
+[12:34:47.259][192.168.0.107:45302] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:45302: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:34:47.539][192.168.0.107:45302] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:34:47.539][192.168.0.107:45302] client disconnect
+[12:34:47.782][192.168.0.107:45318] client connect
+[12:34:47.789] CONNECT None
+[12:34:47.822] TLSHELLO sni=sdk.pushmessage.samsung.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:47.882][192.168.0.107:45318] Client TLS handshake failed. The client does not trust the proxy's certificate for sdk.pushmessage.samsung.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:47.882] TLSFAIL-CLIENT sni=sdk.pushmessage.samsung.com : 
+[12:34:47.883][192.168.0.107:45318] client disconnect
+[12:34:48.663][192.168.0.107:45354] client connect
+[12:34:48.663][192.168.0.107:45370] client connect
+[12:34:48.665] CONNECT None
+[12:34:48.690] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:48.700][192.168.0.107:45354] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:48.709][192.168.0.107:45370] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:48.709] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:48.710][192.168.0.107:45370] client disconnect
+192.168.0.107:45354: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:48.747][192.168.0.107:45354] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:48.747][192.168.0.107:45354] client disconnect
+[12:34:48.804][192.168.0.107:45384] client connect
+[12:34:48.842][192.168.0.107:45384] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:45384: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:34:49.144][192.168.0.107:45384] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:34:49.145][192.168.0.107:45384] client disconnect
+[12:34:51.336][192.168.0.107:51028] client connect
+[12:34:51.336][192.168.0.107:51044] client connect
+[12:34:51.337] CONNECT None
+[12:34:51.352] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:51.375][192.168.0.107:51044] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:51.383][192.168.0.107:51028] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:51.383] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:51.383][192.168.0.107:51028] client disconnect
+192.168.0.107:51044: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:51.423][192.168.0.107:51044] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:51.423][192.168.0.107:51044] client disconnect
+[12:34:51.449][192.168.0.107:51046] client connect
+[12:34:51.486][192.168.0.107:51046] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:51046: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:34:51.525][192.168.0.107:51046] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:34:51.526][192.168.0.107:51046] client disconnect
+[12:34:55.579][192.168.0.107:51054] client connect
+[12:34:55.589][192.168.0.107:51068] client connect
+[12:34:55.590] CONNECT None
+[12:34:55.603] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:34:55.619][192.168.0.107:51068] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:34:55.619] TLSFAIL-CLIENT sni=www.google.com : 
+[12:34:55.620][192.168.0.107:51068] client disconnect
+[12:34:55.634][192.168.0.107:51054] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:51054: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:34:55.699][192.168.0.107:51054] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:34:55.701][192.168.0.107:51054] client disconnect
+[12:34:55.716][192.168.0.107:51076] client connect
+[12:34:55.756][192.168.0.107:51076] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:51076: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:34:55.792][192.168.0.107:51076] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:34:55.792][192.168.0.107:51076] client disconnect
+[12:35:03.942][192.168.0.107:50862] client connect
+[12:35:03.943][192.168.0.107:50870] client connect
+[12:35:03.944] CONNECT None
+[12:35:03.962] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:03.978][192.168.0.107:50862] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:03.978] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:03.979][192.168.0.107:50862] client disconnect
+[12:35:03.980][192.168.0.107:50870] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:50870: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:04.024][192.168.0.107:50870] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:04.025][192.168.0.107:50870] client disconnect
+[12:35:04.042][192.168.0.107:50880] client connect
+[12:35:04.079][192.168.0.107:50880] server connect play.googleapis.com:80 (172.217.118.4:80)
+192.168.0.107:50880: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:35:04.116][192.168.0.107:50880] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[12:35:04.116][192.168.0.107:50880] client disconnect
+[12:35:06.361][192.168.0.107:50898] client connect
+[12:35:06.362][192.168.0.107:50892] client connect
+[12:35:06.363] CONNECT None
+[12:35:06.364] CONNECT None
+[12:35:06.394] TLSHELLO sni=gw.zamcs.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:06.394] TLSHELLO sni=imgs-ac.alipay.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:06.426][192.168.0.107:50898] Client TLS handshake failed. The client does not trust the proxy's certificate for gw.zamcs.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:06.427] TLSFAIL-CLIENT sni=gw.zamcs.com : 
+[12:35:06.427][192.168.0.107:50892] Client TLS handshake failed. The client does not trust the proxy's certificate for imgs-ac.alipay.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:06.427] TLSFAIL-CLIENT sni=imgs-ac.alipay.com : 
+[12:35:06.427][192.168.0.107:50898] client disconnect
+[12:35:06.428][192.168.0.107:50892] client disconnect
+[12:35:06.950][192.168.0.107:50914] client connect
+[12:35:07.097] CONNECT None
+[12:35:07.105] TLSHELLO sni=miniprogram.alipay-eco.com alpn=[b'h2', b'http/1.1'] nciphers=16 ciphers=[19018, 4865, 4866, 4867, 49195, 49199, 49196, 49200, 52393, 52392, 49171, 49172]... sigalgs=0 exts=[56026, 27, 17613, 65037, 23, 0, 11, 18, 65281, 10, 35, 45, 13, 51, 5, 43, 16, 51914] ja3ish=dd5e73d6bbc9309a
+[12:35:07.122][192.168.0.107:50914] Client TLS handshake failed. The client does not trust the proxy's certificate for miniprogram.alipay-eco.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:07.122] TLSFAIL-CLIENT sni=miniprogram.alipay-eco.com : 
+[12:35:07.123][192.168.0.107:50914] client disconnect
+[12:35:07.213][192.168.0.107:50930] client connect
+[12:35:07.213] CONNECT None
+[12:35:07.225] TLSHELLO sni=imdap-sea.alipay.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:07.351][192.168.0.107:50930] Client TLS handshake failed. The client does not trust the proxy's certificate for imdap-sea.alipay.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:07.351] TLSFAIL-CLIENT sni=imdap-sea.alipay.com : 
+[12:35:07.352][192.168.0.107:50930] client disconnect
+[12:35:12.753][192.168.0.107:41334] client connect
+[12:35:12.754] CONNECT None
+[12:35:12.765] TLSHELLO sni=gw.zamcs.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:12.784][192.168.0.107:41334] Client TLS handshake failed. The client does not trust the proxy's certificate for gw.zamcs.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:12.784] TLSFAIL-CLIENT sni=gw.zamcs.com : 
+[12:35:12.785][192.168.0.107:41334] client disconnect
+[12:35:14.335][192.168.0.107:41348] client connect
+[12:35:14.335] CONNECT None
+[12:35:14.358] TLSHELLO sni=imgs-ac.alipay.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:14.368][192.168.0.107:41348] Client TLS handshake failed. The client does not trust the proxy's certificate for imgs-ac.alipay.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:14.368] TLSFAIL-CLIENT sni=imgs-ac.alipay.com : 
+[12:35:14.369][192.168.0.107:41348] client disconnect
+[12:35:20.209][192.168.0.107:41394] client connect
+[12:35:20.210][192.168.0.107:41404] client connect
+[12:35:20.210] CONNECT None
+[12:35:20.239] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:20.253][192.168.0.107:41394] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:20.265][192.168.0.107:41404] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:20.265] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:20.266][192.168.0.107:41404] client disconnect
+192.168.0.107:41394: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:20.299][192.168.0.107:41394] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:20.301][192.168.0.107:41394] client disconnect
+[12:35:20.366][192.168.0.107:41414] client connect
+[12:35:20.400][192.168.0.107:41414] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:41414: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:35:20.737][192.168.0.107:41414] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:35:20.737][192.168.0.107:41414] client disconnect
+[12:35:24.711][192.168.0.107:56834] client connect
+[12:35:24.719] CONNECT None
+[12:35:24.951] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:24.965][192.168.0.107:56834] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:24.965] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:24.966][192.168.0.107:56834] client disconnect
+[12:35:25.750][192.168.0.107:56824] client connect
+[12:35:25.759][192.168.0.107:56850] client connect
+[12:35:25.766] CONNECT None
+[12:35:25.787][192.168.0.107:56824] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:25.791] TLSHELLO sni=collect.ureca-lab.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:25.821][192.168.0.107:56850] Client TLS handshake failed. The client does not trust the proxy's certificate for collect.ureca-lab.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:25.821] TLSFAIL-CLIENT sni=collect.ureca-lab.com : 
+[12:35:25.821][192.168.0.107:56850] client disconnect
+192.168.0.107:56824: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:25.833][192.168.0.107:56824] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:25.834][192.168.0.107:56824] client disconnect
+[12:35:25.853][192.168.0.107:56858] client connect
+[12:35:25.901][192.168.0.107:56858] server connect play.googleapis.com:80 (172.217.117.4:80)
+192.168.0.107:56858: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:35:25.938][192.168.0.107:56858] server disconnect play.googleapis.com:80 (172.217.117.4:80)
+[12:35:25.939][192.168.0.107:56858] client disconnect
+[12:35:26.994][192.168.0.107:56878] client connect
+[12:35:26.995][192.168.0.107:56866] client connect
+[12:35:26.996] CONNECT None
+[12:35:27.012] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:27.032][192.168.0.107:56866] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:27.032] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:27.033][192.168.0.107:56866] client disconnect
+[12:35:27.033][192.168.0.107:56878] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:56878: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:27.080][192.168.0.107:56878] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:27.081][192.168.0.107:56878] client disconnect
+[12:35:27.231][192.168.0.107:56884] client connect
+[12:35:27.270][192.168.0.107:56884] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:56884: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:35:27.623][192.168.0.107:56884] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:35:27.623][192.168.0.107:56884] client disconnect
+[12:35:29.702][192.168.0.107:56912] client connect
+[12:35:29.703][192.168.0.107:56920] client connect
+[12:35:29.703] CONNECT None
+[12:35:29.716] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:29.730][192.168.0.107:56912] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:29.730] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:29.731][192.168.0.107:56912] client disconnect
+[12:35:29.740][192.168.0.107:56920] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:56920: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:29.788][192.168.0.107:56920] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:29.789][192.168.0.107:56920] client disconnect
+[12:35:29.819][192.168.0.107:56930] client connect
+[12:35:29.855][192.168.0.107:56930] server connect play.googleapis.com:80 (172.217.117.4:80)
+192.168.0.107:56930: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:35:29.891][192.168.0.107:56930] server disconnect play.googleapis.com:80 (172.217.117.4:80)
+[12:35:29.892][192.168.0.107:56930] client disconnect
+[12:35:33.954][192.168.0.107:53042] client connect
+[12:35:33.956][192.168.0.107:53058] client connect
+[12:35:33.958] CONNECT None
+[12:35:33.973] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:33.993][192.168.0.107:53042] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:33.993] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:33.993][192.168.0.107:53042] client disconnect
+[12:35:33.997][192.168.0.107:53058] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:53058: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:34.044][192.168.0.107:53058] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:34.045][192.168.0.107:53058] client disconnect
+[12:35:34.086][192.168.0.107:53066] client connect
+[12:35:34.124][192.168.0.107:53066] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:53066: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:35:34.410][192.168.0.107:53066] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:35:34.410][192.168.0.107:53066] client disconnect
+[12:35:42.601][192.168.0.107:51220] client connect
+[12:35:42.602][192.168.0.107:51222] client connect
+[12:35:42.604] CONNECT None
+[12:35:42.621] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:42.639][192.168.0.107:51222] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:42.642][192.168.0.107:51220] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:42.642] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:42.642][192.168.0.107:51220] client disconnect
+192.168.0.107:51222: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:42.694][192.168.0.107:51222] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:42.695][192.168.0.107:51222] client disconnect
+[12:35:42.729][192.168.0.107:51226] client connect
+[12:35:42.772][192.168.0.107:51226] server connect play.googleapis.com:80 (172.217.117.4:80)
+192.168.0.107:51226: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:35:42.815][192.168.0.107:51226] server disconnect play.googleapis.com:80 (172.217.117.4:80)
+[12:35:42.815][192.168.0.107:51226] client disconnect
+[12:35:58.883][192.168.0.107:45242] client connect
+[12:35:58.887][192.168.0.107:45254] client connect
+[12:35:58.887] CONNECT None
+[12:35:58.903] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:35:58.921][192.168.0.107:45242] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:35:58.921] TLSFAIL-CLIENT sni=www.google.com : 
+[12:35:58.922][192.168.0.107:45242] client disconnect
+[12:35:58.922][192.168.0.107:45254] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:45254: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:35:58.968][192.168.0.107:45254] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:35:58.968][192.168.0.107:45254] client disconnect
+[12:35:58.991][192.168.0.107:45268] client connect
+[12:35:59.029][192.168.0.107:45268] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:45268: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:35:59.323][192.168.0.107:45268] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:35:59.324][192.168.0.107:45268] client disconnect
+[12:36:00.007][192.168.0.107:45330] client connect
+[12:36:00.008] CONNECT None
+[12:36:00.009][192.168.0.107:45344] client connect
+[12:36:00.020] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:36:00.037][192.168.0.107:45330] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:36:00.037] TLSFAIL-CLIENT sni=www.google.com : 
+[12:36:00.038][192.168.0.107:45330] client disconnect
+[12:36:00.056][192.168.0.107:45344] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:45344: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:36:00.110][192.168.0.107:45344] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:36:00.110][192.168.0.107:45344] client disconnect
+[12:36:00.138][192.168.0.107:45346] client connect
+[12:36:00.175][192.168.0.107:45346] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:45346: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:36:00.464][192.168.0.107:45346] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:36:00.465][192.168.0.107:45346] client disconnect
+[12:36:01.566][192.168.0.107:38176] client connect
+[12:36:01.568][192.168.0.107:38178] client connect
+[12:36:01.569] CONNECT None
+[12:36:01.584] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:36:01.601][192.168.0.107:38178] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:36:01.601] TLSFAIL-CLIENT sni=www.google.com : 
+[12:36:01.602][192.168.0.107:38178] client disconnect
+[12:36:01.602][192.168.0.107:38176] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:38176: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:36:01.652][192.168.0.107:38176] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:36:01.652][192.168.0.107:38176] client disconnect
+[12:36:01.678][192.168.0.107:38182] client connect
+[12:36:01.716][192.168.0.107:38182] server connect play.googleapis.com:80 (172.217.117.4:80)
+192.168.0.107:38182: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:36:01.752][192.168.0.107:38182] server disconnect play.googleapis.com:80 (172.217.117.4:80)
+[12:36:01.753][192.168.0.107:38182] client disconnect
+[12:36:04.083][192.168.0.107:38200] client connect
+[12:36:04.084][192.168.0.107:38192] client connect
+[12:36:04.085] CONNECT None
+[12:36:04.096] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:36:04.112][192.168.0.107:38200] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:36:04.112] TLSFAIL-CLIENT sni=www.google.com : 
+[12:36:04.112][192.168.0.107:38200] client disconnect
+[12:36:04.127][192.168.0.107:38192] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:38192: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:36:04.173][192.168.0.107:38192] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:36:04.173][192.168.0.107:38192] client disconnect
+[12:36:04.195][192.168.0.107:38206] client connect
+[12:36:04.229][192.168.0.107:38206] server connect play.googleapis.com:80 (172.217.117.4:80)
+192.168.0.107:38206: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:36:04.269][192.168.0.107:38206] server disconnect play.googleapis.com:80 (172.217.117.4:80)
+[12:36:04.269][192.168.0.107:38206] client disconnect
+[12:36:08.326][192.168.0.107:38288] client connect
+[12:36:08.327][192.168.0.107:38296] client connect
+[12:36:08.338] CONNECT None
+[12:36:08.358] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:36:08.375][192.168.0.107:38288] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:38288: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:36:08.422][192.168.0.107:38288] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:36:08.424][192.168.0.107:38288] client disconnect
+[12:36:08.432][192.168.0.107:38296] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:36:08.433] TLSFAIL-CLIENT sni=www.google.com : 
+[12:36:08.433][192.168.0.107:38296] client disconnect
+[12:36:08.472][192.168.0.107:38310] client connect
+[12:36:08.507][192.168.0.107:38310] server connect play.googleapis.com:80 (172.217.117.4:80)
+192.168.0.107:38310: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b
+[12:36:08.544][192.168.0.107:38310] server disconnect play.googleapis.com:80 (172.217.117.4:80)
+[12:36:08.544][192.168.0.107:38310] client disconnect
+[12:36:16.618][192.168.0.107:33452] client connect
+[12:36:16.619][192.168.0.107:33464] client connect
+[12:36:16.619] CONNECT None
+[12:36:16.629] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:36:16.652][192.168.0.107:33464] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:36:16.652] TLSFAIL-CLIENT sni=www.google.com : 
+[12:36:16.653][192.168.0.107:33464] client disconnect
+[12:36:16.659][192.168.0.107:33452] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+192.168.0.107:33452: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:36:16.702][192.168.0.107:33452] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:36:16.703][192.168.0.107:33452] client disconnect
+[12:36:16.730][192.168.0.107:33478] client connect
+[12:36:16.764][192.168.0.107:33478] server connect www.google.com:80 (142.251.156.119:80)
+192.168.0.107:33478: GET http://www.google.com/gen_204
+                  << 204 No Content 0b
+[12:36:17.099][192.168.0.107:33478] server disconnect www.google.com:80 (142.251.156.119:80)
+[12:36:17.101][192.168.0.107:33478] client disconnect
+[12:36:33.419][192.168.0.107:33218] client connect
+[12:36:33.420][192.168.0.107:33222] client connect
+[12:36:33.422] CONNECT None
+[12:36:33.446] TLSHELLO sni=www.google.com alpn=[b'http/1.1'] nciphers=17 ciphers=[4865, 4866, 4867, 49195, 49196, 52393, 49199, 49200, 52392, 49161, 49162, 49171]... sigalgs=0 exts=[0, 23, 65281, 10, 11, 35, 16, 5, 13, 51, 45, 43, 21] ja3ish=c2e33673ba68fc01
+[12:36:33.464][192.168.0.107:33222] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:36:33.482][192.168.0.107:33218] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[12:36:33.483] TLSFAIL-CLIENT sni=www.google.com : 
+[12:36:33.484][192.168.0.107:33218] client disconnect
+192.168.0.107:33222: GET http://connectivitycheck.gstatic.com/generate_204
+                  << 204 No Content 0b
+[12:36:33.510][192.168.0.107:33222] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[12:36:33.511][192.168.0.107:33222] client disconnect
+[12:36:33.548][192.168.0.107:33232] client connect
+[12:36:33.584][192.168.0.107:33232] server connect play.googleapis.com:80 (172.217.117.4:80)
+192.168.0.107:33232: GET http://play.googleapis.com/generate_204
+                  << 204 No Content 0b

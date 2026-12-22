@@ -1,0 +1,43 @@
+{
+    "color": {
+        "zface_progress_bg_color": "#FFF3F3F3",
+        "zface_progress_start_color": "#80E2136E",
+        "zface_progress_end_color": "#FFE2136E",
+        "zface_top_tip_color": "#FFE2136E",
+        "dialog_title": "#FF333333",
+        "dialog_message": "#FF4A4A4A",
+        "dialog_cancel": "#FF007AFF",
+        "dialog_ok": "#FF007AFF",
+        "titlebar_color": "#FFE2136E",
+        "title_color": "#FFFFFFFF",
+        "zface_garfield_border_color": "#FFFFFFFF",
+        "zface_garfield_dialog_bg_color": "#FFE8E9EC",
+        "zface_garfield_loading_color": "#FF108EE9",
+        "zface_garfield_remind_txt_color": "#FF000000",
+        "zdoc_frame_tips_color": "#FFFFFFFF",
+        "zdoc_line_color": "#FFE2136E",
+        "zdoc_line_cornor_color": "#FFE2136E",
+        "zdoc_frame_bg_color": "#80000000",
+        "zdoc_message_view_bg_color": "#FFE2136E",
+        "zdoc_message_tips_color": "#FFFFFFFF",
+        "zdoc_confirm_btn_normal_color": "#FFFFFFFF",
+        "zdoc_confirm_btn_press_color": "#FFE2136E",
+        "zdoc_retake_text_color": "#FFFFFFFF",
+        "zdoc_retake_border_color": "#FFFFFFFF",
+        "zdoc_retake_bg": "#FFE2136E",
+        "zdoc_submit_text_color": "#FFE2136E",
+        "zdoc_submit_border_color": "#FFFFFFFF",
+        "zdoc_submit_bg": "#FFFFFFFF",
+        "zdoc_titlebar_start_color":"#FFE2136E",
+        "zdoc_titlebar_end_color":"#FFE2136E",
+        "brand_text_color": "#00000000"
+    },
+    "image": {
+        "title_bar_back": "img/left-arrow.png"
+    },
+    "bool": {
+        "title_bar_with_line": true,
+        "title_bar_left": true,
+        "show_exit_dialog": true
+    }
+}

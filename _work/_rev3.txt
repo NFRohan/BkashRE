@@ -1,0 +1,11 @@
+﻿  0xa36134: stp      x29, x30, [x15, #-0x10]!                    
+  0xa36138: mov      x29, x15                                    
+  0xa3613c: sub      x15, x15, #0x18                             
+  0xa36140: mov      x0, x1                                      
+  0xa36144: stur     x1, [x29, #-8]                              
+  0xa36148: ldr      x16, [x26, #0x48]                           
+  0xa3614c: cmp      x15, x16                                    
+  0xa36150: b.ls     #0xa361dc                                   
+  0xa36154: mov      x1, x22                                     
+  0xa36158: mov      x2, #0x10                                   
+  0xa3615c: bl       #0x1e2f384                                    ; AllocateArrayStub

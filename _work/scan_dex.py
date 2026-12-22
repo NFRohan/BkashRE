@@ -1,6 +1,6 @@
 ﻿import re, io, os, sys
-base = r"E:\Projects\BkashRE\_work\base"
-out = r"E:\Projects\BkashRE\_work\dex_strings.txt"
+base = r"D:\Github\BkashRE\_work\base"
+out = r"D:\Github\BkashRE\_work\dex_strings.txt"
 pat = re.compile(rb"[\x20-\x7e]{4,}")
 seen=set()
 with open(out,"w",encoding="utf-8",errors="ignore") as f:

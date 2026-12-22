@@ -1,0 +1,73 @@
+﻿  0x95955c: stp      x29, x30, [x15, #-0x10]!                    
+  0x959560: mov      x29, x15                                    
+  0x959564: sub      x15, x15, #0x58                             
+  0x959568: mov      x0, x1                                      
+  0x95956c: stur     x1, [x29, #-0x18]                           
+  0x959570: ldur     w1, [x4, #0x13]                             
+  0x959574: ldur     w2, [x4, #0x1f]                             
+  0x959578: add      x2, x2, x28, lsl #32                        
+  0x95957c: add      x16, x27, #0x27, lsl #12                    
+  0x959580: ldr      x16, [x16, #0x928]                            <<< [pp+0x27928] String: "bLl"
+  0x959584: cmp      w2, w16                                     
+  0x959588: b.ne     #0x9595ac                                   
+  0x95958c: ldur     w2, [x4, #0x23]                             
+  0x959590: add      x2, x2, x28, lsl #32                        
+  0x959594: sub      w3, w1, w2                                  
+  0x959598: add      x2, x29, w3, sxtw #2                        
+  0x95959c: ldr      x2, [x2, #8]                                
+  0x9595a0: mov      x3, x2                                      
+  0x9595a4: mov      x2, #1                                      
+  0x9595a8: b        #0x9595b4                                   
+  0x9595ac: mov      x3, x22                                     
+  0x9595b0: mov      x2, #0                                      
+  0x9595b4: lsl      x5, x2, #1                                  
+  0x9595b8: lsl      w6, w5, #1                                  
+  0x9595bc: add      w7, w6, #8                                  
+  0x9595c0: add      x16, x4, w7, sxtw #1                        
+  0x9595c4: ldur     w8, [x16, #0xf]                             
+  0x9595c8: add      x8, x8, x28, lsl #32                        
+  0x9595cc: add      x16, x27, #0x27, lsl #12                    
+  0x9595d0: ldr      x16, [x16, #0x930]                            <<< [pp+0x27930] String: "cLl"
+  0x9595d4: cmp      w8, w16                                     
+  0x9595d8: b.ne     #0x95960c                                   
+  0x9595dc: add      w2, w6, #0xa                                
+  0x9595e0: add      x16, x4, w2, sxtw #1                        
+  0x9595e4: ldur     w6, [x16, #0xf]                             
+  0x9595e8: add      x6, x6, x28, lsl #32                        
+  0x9595ec: sub      w2, w1, w6                                  
+  0x9595f0: add      x6, x29, w2, sxtw #2                        
+  0x9595f4: ldr      x6, [x6, #8]                                
+  0x9595f8: add      w2, w5, #2                                  
+  0x9595fc: sbfx     x5, x2, #1, #0x1f                           
+  0x959600: mov      x2, x5                                      
+  0x959604: mov      x5, x6                                      
+  0x959608: b        #0x959610                                   
+  0x95960c: mov      x5, x22                                     
+  0x959610: lsl      x6, x2, #1                                  
+  0x959614: lsl      w7, w6, #1                                  
+  0x959618: add      w8, w7, #8                                  
+  0x95961c: add      x16, x4, w8, sxtw #1                        
+  0x959620: ldur     w9, [x16, #0xf]                             
+  0x959624: add      x9, x9, x28, lsl #32                        
+  0x959628: add      x16, x27, #0x27, lsl #12                    
+  0x95962c: ldr      x16, [x16, #0x938]                            <<< [pp+0x27938] String: "dMl"
+  0x959630: cmp      w9, w16                                     
+  0x959634: b.ne     #0x959668                                   
+  0x959638: add      w2, w7, #0xa                                
+  0x95963c: add      x16, x4, w2, sxtw #1                        
+  0x959640: ldur     w7, [x16, #0xf]                             
+  0x959644: add      x7, x7, x28, lsl #32                        
+  0x959648: sub      w2, w1, w7                                  
+  0x95964c: add      x7, x29, w2, sxtw #2                        
+  0x959650: ldr      x7, [x7, #8]                                
+  0x959654: add      w2, w6, #2                                  
+  0x959658: sbfx     x6, x2, #1, #0x1f                           
+  0x95965c: mov      x8, x7                                      
+  0x959660: mov      x2, x6                                      
+  0x959664: b        #0x95966c                                   
+  0x959668: mov      x8, x22                                     
+  0x95966c: stur     x8, [x29, #-0x10]                           
+  0x959670: lsl      x6, x2, #1                                  
+  0x959674: lsl      w7, w6, #1                                  
+  0x959678: add      w9, w7, #8                                  
+  0x95967c: add      x16, x4, w9, sxtw #1                        

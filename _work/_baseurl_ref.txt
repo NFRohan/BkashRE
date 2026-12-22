@@ -1,0 +1,68 @@
+﻿  0xd738f0: stp      x29, x30, [x15, #-0x10]!                    
+  0xd738f4: mov      x29, x15                                    
+  0xd738f8: sub      x15, x15, #0x20                             
+  0xd738fc: ldr      x16, [x26, #0x48]                           
+  0xd73900: cmp      x15, x16                                    
+  0xd73904: b.ls     #0xd739a8                                   
+  0xd73908: mov      x1, x22                                     
+  0xd7390c: mov      x2, #8                                      
+  0xd73910: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd73914: add      x16, x27, #0x13, lsl #12                    
+  0xd73918: ldr      x16, [x16, #0xac0]                            <<< [pp+0x13ac0] String: "Accept"
+  0xd7391c: stur     w16, [x0, #0xf]                             
+  0xd73920: add      x16, x27, #0xe, lsl #12                     
+  0xd73924: ldr      x16, [x16, #0x3f8]                            <<< [pp+0xe3f8] String: "application/json"
+  0xd73928: stur     w16, [x0, #0x13]                            
+  0xd7392c: add      x16, x27, #0x29, lsl #12                    
+  0xd73930: ldr      x16, [x16, #0xa10]                            <<< [pp+0x29a10] String: "Content-Type"
+  0xd73934: stur     w16, [x0, #0x17]                            
+  0xd73938: add      x16, x27, #0xe, lsl #12                     
+  0xd7393c: ldr      x16, [x16, #0x3f8]                            <<< [pp+0xe3f8] String: "application/json"
+  0xd73940: stur     w16, [x0, #0x1b]                            
+  0xd73944: add      x16, x27, #0xa, lsl #12                     
+  0xd73948: ldr      x16, [x16, #0xe88]                            <<< [pp+0xae88] TypeArguments: <String, String>
+  0xd7394c: stp      x0, x16, [x15]                              
+  0xd73950: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xd73954: mov      x1, x0                                      
+  0xd73958: stur     x1, [x29, #-8]                              
+  0xd7395c: ldr      x0, [x26, #0x78]                            
+  0xd73960: ldr      x0, [x0, #0x2b80]                           
+  0xd73964: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd73968: cmp      w0, w16                                     
+  0xd7396c: b.eq     #0xd739b0                                   
+  0xd73970: bl       #0x1bce2cc                                  
+  0xd73974: stur     x0, [x29, #-0x10]                           
+  0xd73978: add      x16, x27, #0x27, lsl #12                    
+  0xd7397c: ldr      x16, [x16, #0x3f0]                            <<< [pp+0x273f0] String: "https://api.cde.capp.bka.sh/api/"
+  0xd73980: ldur     x30, [x29, #-8]                             
+  0xd73984: stp      x30, x16, [x15]                             
+  0xd73988: mov      x1, x0                                      
+  0xd7398c: add      x4, x27, #0x27, lsl #12                     
+  0xd73990: ldr      x4, [x4, #0x978]                              <<< [pp+0x27978] List(9) [0, 0x3, 0x2, 0x1, "gLh", 0x2, "qti", 0x1, Null]
+  0xd73994: bl       #0x95955c                                   
+  0xd73998: ldur     x0, [x29, #-0x10]                           
+  0xd7399c: mov      x15, x29                                    
+  0xd739a0: ldp      x29, x30, [x15], #0x10                      
+  0xd739a4: ret                                                  
+  0xd739a8: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd739ac: b        #0xd73908                                   
+  0xd739b0: add      x9, x27, #0xa, lsl #12                      
+  0xd739b4: ldr      x9, [x9, #0xef0]                              <<< [pp+0xaef0] Field <FO.value>: static late (offset: 0x15c0)
+  0xd739b8: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd739bc: stp      x29, x30, [x15, #-0x10]!                    
+  0xd739c0: mov      x29, x15                                    
+  0xd739c4: sub      x15, x15, #8                                
+  0xd739c8: ldur     w0, [x4, #0x13]                             
+  0xd739cc: sub      x1, x0, #4                                  
+  0xd739d0: add      x2, x29, w1, sxtw #2                        
+  0xd739d4: ldr      x2, [x2, #0x10]                             
+  0xd739d8: ldur     w1, [x4, #0x1f]                             
+  0xd739dc: add      x1, x1, x28, lsl #32                        
+  0xd739e0: add      x16, x27, #0xe, lsl #12                     
+  0xd739e4: ldr      x16, [x16, #0xa48]                            <<< [pp+0xea48] String: "Dyh"
+  0xd739e8: cmp      w1, w16                                     
+  0xd739ec: b.ne     #0xd73a08                                   
+  0xd739f0: ldur     w1, [x4, #0x23]                             
+  0xd739f4: add      x1, x1, x28, lsl #32                        
+  0xd739f8: sub      w3, w0, w1                                  
+  0xd739fc: add      x0, x29, w3, sxtw #2                        

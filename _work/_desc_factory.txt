@@ -1,0 +1,52 @@
+﻿  0xdcaa30: stp      x29, x30, [x15, #-0x10]!                    
+  0xdcaa34: mov      x29, x15                                    
+  0xdcaa38: sub      x15, x15, #8                                
+  0xdcaa3c: ldr      x16, [x26, #0x48]                           
+  0xdcaa40: cmp      x15, x16                                    
+  0xdcaa44: b.ls     #0xdcaa70                                   
+  0xdcaa48: add      x1, x27, #0x26, lsl #12                     
+  0xdcaa4c: ldr      x1, [x1, #0x160]                              <<< [pp+0x26160] TypeArguments: <SZ, TZ, vF>
+  0xdcaa50: bl       #0x1c8493c                                  
+  0xdcaa54: mov      x1, x0                                      
+  0xdcaa58: stur     x0, [x29, #-8]                              
+  0xdcaa5c: bl       #0xd7a8d0                                   
+  0xdcaa60: ldur     x0, [x29, #-8]                              
+  0xdcaa64: mov      x15, x29                                    
+  0xdcaa68: ldp      x29, x30, [x15], #0x10                      
+  0xdcaa6c: ret                                                  
+  0xdcaa70: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xdcaa74: b        #0xdcaa48                                   
+  0xdcaa78: stp      x29, x30, [x15, #-0x10]!                    
+  0xdcaa7c: mov      x29, x15                                    
+  0xdcaa80: bl       #0x1cad258                                  
+  0xdcaa84: mov      x15, x29                                    
+  0xdcaa88: ldp      x29, x30, [x15], #0x10                      
+  0xdcaa8c: ret                                                  
+  0xdcaa90: stp      x29, x30, [x15, #-0x10]!                    
+  0xdcaa94: mov      x29, x15                                    
+  0xdcaa98: bl       #0x1cad264                                  
+  0xdcaa9c: mov      x15, x29                                    
+  0xdcaaa0: ldp      x29, x30, [x15], #0x10                      
+  0xdcaaa4: ret                                                  
+  0xdcaaa8: stp      x29, x30, [x15, #-0x10]!                    
+  0xdcaaac: mov      x29, x15                                    
+  0xdcaab0: bl       #0x1cad270                                  
+  0xdcaab4: mov      x15, x29                                    
+  0xdcaab8: ldp      x29, x30, [x15], #0x10                      
+  0xdcaabc: ret                                                  
+  0xdcaac0: stp      x29, x30, [x15, #-0x10]!                    
+  0xdcaac4: mov      x29, x15                                    
+  0xdcaac8: sub      x15, x15, #0x18                             
+  0xdcaacc: ldr      x16, [x26, #0x48]                           
+  0xdcaad0: cmp      x15, x16                                    
+  0xdcaad4: b.ls     #0xdcab3c                                   
+  0xdcaad8: ldr      x0, [x26, #0x78]                            
+  0xdcaadc: ldr      x0, [x0, #0x2b58]                           
+  0xdcaae0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xdcaae4: cmp      w0, w16                                     
+  0xdcaae8: b.ne     #0xdcaaf8                                   
+  0xdcaaec: add      x2, x27, #8, lsl #12                        
+  0xdcaaf0: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xdcaaf4: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xdcaaf8: add      x16, x27, #8, lsl #12                       
+  0xdcaafc: ldr      x16, [x16, #0xe20]                            <<< [pp+0x8e20] TypeArguments: <pXa>

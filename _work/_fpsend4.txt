@@ -1,0 +1,66 @@
+﻿  0x1bf5458: add      x16, x27, #0xb, lsl #12                     
+  0x1bf545c: ldr      x16, [x16, #0x150]                            <<< [pp+0xb150] Obj!Ipe@12a6271 : {
+  0x1bf5460: cmp      w5, w16                                     
+  0x1bf5464: b.ne     #0x1bf548c                                  
+  0x1bf5468: ldur     w0, [x4, #0x13]                             
+  0x1bf546c: add      x0, x0, x28, lsl #32                        
+  0x1bf5470: mov      x5, x0                                      
+  0x1bf5474: mov      x0, x3                                      
+  0x1bf5478: mov      x1, x4                                      
+  0x1bf547c: mov      x4, x8                                      
+  0x1bf5480: mov      x3, x7                                      
+  0x1bf5484: mov      x2, x6                                      
+  0x1bf5488: b        #0x1bf54d8                                  
+  0x1bf548c: mov      x0, x5                                      
+  0x1bf5490: mov      x2, x22                                     
+  0x1bf5494: mov      x1, x22                                     
+  0x1bf5498: ldur     x4, [x0, #-1]                               
+  0x1bf549c: ubfx     x4, x4, #0xc, #0x14                         
+  0x1bf54a0: mov      x17, #0x3048                                
+  0x1bf54a4: cmp      x4, x17                                     
+  0x1bf54a8: b.eq     #0x1bf54c0                                  
+  0x1bf54ac: add      x8, x27, #0x1e, lsl #12                     
+  0x1bf54b0: ldr      x8, [x8, #0x988]                              <<< [pp+0x1e988] Type: rac?
+  0x1bf54b4: add      x3, x27, #0x1e, lsl #12                     
+  0x1bf54b8: ldr      x3, [x3, #0x990]                              <<< [pp+0x1e990] Null
+  0x1bf54bc: bl       #0x1bd96cc                                  
+  0x1bf54c0: ldur     x5, [x29, #-0x50]                           
+  0x1bf54c4: ldur     x0, [x29, #-0x10]                           
+  0x1bf54c8: ldur     x1, [x29, #-0x58]                           
+  0x1bf54cc: ldur     x4, [x29, #-0x38]                           
+  0x1bf54d0: ldur     x3, [x29, #-0x40]                           
+  0x1bf54d4: ldur     x2, [x29, #-0x48]                           
+  0x1bf54d8: stur     x5, [x29, #-0x68]                           
+  0x1bf54dc: ldur     w6, [x1, #0x17]                             
+  0x1bf54e0: add      x6, x6, x28, lsl #32                        
+  0x1bf54e4: stur     x6, [x29, #-0x60]                           
+  0x1bf54e8: ldur     w7, [x1, #0x1b]                             
+  0x1bf54ec: add      x7, x7, x28, lsl #32                        
+  0x1bf54f0: stur     x7, [x29, #-0x50]                           
+  0x1bf54f4: bl       #0x1bda24c                                  
+  0x1bf54f8: mov      x1, x0                                      
+  0x1bf54fc: ldur     x0, [x29, #-0x48]                           
+  0x1bf5500: stur     w0, [x1, #7]                                
+  0x1bf5504: ldur     x0, [x29, #-0x40]                           
+  0x1bf5508: stur     w0, [x1, #0xb]                              
+  0x1bf550c: ldur     x0, [x29, #-0x38]                           
+  0x1bf5510: stur     w0, [x1, #0xf]                              
+  0x1bf5514: ldur     x0, [x29, #-0x68]                           
+  0x1bf5518: stur     w0, [x1, #0x13]                             
+  0x1bf551c: ldur     x0, [x29, #-0x60]                           
+  0x1bf5520: stur     w0, [x1, #0x17]                             
+  0x1bf5524: ldur     x0, [x29, #-0x50]                           
+  0x1bf5528: stur     w0, [x1, #0x1b]                             
+  0x1bf552c: add      x16, x27, #0xb, lsl #12                     
+  0x1bf5530: ldr      x16, [x16, #0x190]                            <<< [pp+0xb190] Closure: (_sLa) => _sLa from Function '_bNn@3646300130': static. (0x209b6215d48)
+  0x1bf5534: stp      x1, x16, [x15]                              
+  0x1bf5538: add      x0, x27, #0xb, lsl #12                      
+  0x1bf553c: ldr      x0, [x0, #0x190]                              <<< [pp+0xb190] Closure: (_sLa) => _sLa from Function '_bNn@3646300130': static. (0x209b6215d48)
+  0x1bf5540: ldr      x4, [x27, #0x148]                             <<< [pp+0x148] List(5) [0, 0x2, 0x2, 0x2, Null]
+  0x1bf5544: ldur     x2, [x0, #0x1f]                             
+  0x1bf5548: blr      x2                                          
+  0x1bf554c: mov      x3, x0                                      
+  0x1bf5550: ldur     x2, [x29, #-0x10]                           
+  0x1bf5554: stur     x3, [x29, #-0x38]                           
+  0x1bf5558: ldur     w0, [x2, #0x2b]                             
+  0x1bf555c: add      x0, x0, x28, lsl #32                        

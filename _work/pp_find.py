@@ -1,5 +1,5 @@
 ﻿import re
-lines=open(r"E:\Projects\BkashRE\_work\blutter_out\pp.txt",encoding="utf-8",errors="ignore").read().splitlines()
+lines=open(r"D:\Github\BkashRE\_work\blutter_out\pp.txt",encoding="utf-8",errors="ignore").read().splitlines()
 pats=["RegLogin","InitiateLogin","RSA signing","userLogin","LoginSuccess","LoginFailure","app_login","bkash.user.login","rsaKey","pinNonce","integrityToken","encryptedPin","userFingerPrintId","simSerial","rememberSession","biometric/login","reg/login","auth/login","LoginRequest","LoginResponse","loginId","loginIdType","loginType","isBiometric","deviceId","device-id","firebase","publicKey","public_key"]
 seen=set()
 for p in pats:

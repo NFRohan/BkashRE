@@ -1,0 +1,152 @@
+﻿==== ios_blutter_out\asm\bkash_next\ui\main\onboarding\otp_page\onboarding_otp_page.dart
+CLASS 4: :: {
+  12: [closure] UssdOptInSessionExpiryModal <anonymous closure>(dynamic, BuildContext) @0x6048b4 size=0x34
+  36: _ showNonDismissibleModal(/* No info */) @0x6048e8 size=0x90
+  100: _ startListeningKeyboardEvents(/* No info */) @0xa79d00 size=0xc4
+  173: [closure] Future<void> <anonymous closure>(dynamic, bool) async @0xa79dc4 size=0x88
+CLASS 228: _OnboardingOtpPageState extends __OnboardingOtpPageState&State&UssdOptInSessionExpiryModalMixin&Keyb
+  236: [closure] Future<void> <anonymous closure>(dynamic) async @0x5768d4 size=0x68
+  280: [closure] AllPermissionExplanationWidget <anonymous closure>(dynamic, BuildContext) @0x57693c size=0x100
+  377: _ _showAutoFillPermissionExplanation(/* No info */) @0x576a3c size=0x70
+  423: [closure] void <anonymous closure>(dynamic) @0x604990 size=0x14c
+  549: _ _showUssdOptInSessionExpiryModal(/* No info */) @0x604adc size=0xd4
+  631: _ build(/* No info */) @0x60701c size=0xa90
+  1603: _ _getDecoration(/* No info */) @0x607ab8 size=0xc0
+  1686: get _ changeOperatorView(/* No info */) @0x607b78 size=0xa0
+  1749: [closure] dynamic _onPressedChangeMnoButton(dynamic) @0x607c24 size=0x34
+  1772: _ _onPressedChangeMnoButton(/* No info */) @0x607c58 size=0x22c
+  1978: [closure] Container <anonymous closure>(dynamic, BuildContext, String, Object) @0x607f08 size=0x44
+  2007: [closure] Widget <anonymous closure>(dynamic, BuildContext, String) @0x607f4c size=0x14
+  2019: [closure] void _onVerificationCodeChangedForIOS(dynamic, String?) @0x607f60 size=0x38
+  2043: _ _onVerificationCodeChangedForIOS(/* No info */) @0x607f98 size=0xd8
+  2122: [closure] void <anonymous closure>(dynamic, BuildContext, dynamic) @0x608070 size=0x70
+  2168: _ _initiateVerifyOtp(/* No info */) @0x6080e0 size=0x15c
+  2293: _ _sendOtpConfirmationEvent(/* No info */) @0x608408 size=0x130
+  2405: [closure] void <anonymous closure>(dynamic, BuildContext, dynamic) @0x608560 size=0xa4
+  2469: _ _decideNavigationFlow(/* No info */) async @0x608604 size=0x1bc
+  2627: _ _saveAccessTokenForYouthRegistration(/* No info */) @0x608aac size=0x9c
+  2685: _ _decideNavigationFlowForBkashUser(/* No info */) @0x608b48 size=0x2e4
+  2960: _ _navigateToFaceVerificationPage(/* No info */) @0x608e2c size=0xd0
+  3044: _ _navigateToDepartureUploadPage(/* No info */) @0x608efc size=0xc0
+  3120: _ getBEyeArgs(/* No info */) @0x609058 size=0x264
+  3340: _ _getFaceMatchingSuccessCallback(/* No info */) @0x609424 size=0x98
+  3400: _ _updateOtpVerificationData(/* No info */) @0x60a11c size=0x7c
+  3451: [closure] void <anonymous closure>(dynamic, BuildContext, SignUpState) @0x60a29c size=0x64
+  3490: _ initState(/* No info */) @0xa794c4 size=0x280
+  3712: _ _listenForAutoFillPermission(/* No info */) @0xa79744 size=0xb0
+  3780: [closure] void <anonymous closure>(dynamic, bool) @0xa797f4 size=0x48
+  3810: _ _addSubscriptionForDataNotifications(/* No info */) @0xa79848 size=0xe0
+  3894: [closure] void <anonymous closure>(dynamic, DataNotification) @0xa79928 size=0x58
+  3929: _ _disableManualOtpInput(/* No info */) @0xa79c5c size=0xa4
+  3990: _ _onKeyboardHide(/* No info */) async @0xa79e4c size=0x78
+  4039: _ _onKeyboardShow(/* No info */) async @0xa79ec4 size=0x114
+  4147: [closure] Future<dynamic> _onKeyboardHide(dynamic) @0xa79fd8 size=0x34
+  4170: [closure] Future<dynamic> _onKeyboardShow(dynamic) @0xa7a00c size=0x34
+  4193: _ _OnboardingOtpPageState(/* No info */) @0xbfa890 size=0xc4
+  4271: _ dispose(/* No info */) @0xc8dd9c size=0x110
+CLASS 4377: OnboardingOtpPage extends StatefulWidget {
+  4379: _ createState(/* No info */) @0xbfa848 size=0x48
+CLASS 4412: OtpInformation extends Object {
+==== ios_blutter_out\asm\bkash_next\ui\main\onboarding\welcome_page\guest_mode_page.dart
+CLASS 4: :: {
+  18: _ didChangeDependencies(/* No info */) @0xbcb070 size=0xac
+  85: _ dispose(/* No info */) @0xc8d8ac size=0x48
+CLASS 119: _GuestModePageState extends __GuestModePageState&State&RouteAware&RouteAwareMixin {
+  128: _ didPush(/* No info */) @0x249ad8 size=0x6c
+  172: _ build(/* No info */) @0x61428c size=0x394
+  521: _ _createStatusBarOverlay(/* No info */) @0x614620 size=0x70
+  567: [closure] Visibility <anonymous closure>(dynamic, BuildContext, double, Widget?) @0x614690 size=0x3d4
+  912: _ _createBodyView(/* No info */) @0x614a64 size=0x250
+  1145: _ _createLoginRegView(/* No info */) @0x614cb4 size=0x80
+  1198: [closure] Widget <anonymous closure>(dynamic, BuildContext, WelcomePageSettingsState) @0x614d34 size=0xdc
+  1283: _ _createBottomContainer(/* No info */) @0x614e10 size=0x418
+  1682: _ _createWelcomePageBottomView(/* No info */) @0x615228 size=0x154
+  1815: _ createUpdateNumberButton(/* No info */) @0x61537c size=0x130
+  1933: [closure] void <anonymous closure>(dynamic) @0x6154ac size=0x48
+  1965: _ _showUpdateBkashNumberConsent(/* No info */) @0x6154f4 size=0x8c
+  2021: [closure] UpdateBkashNumberConsentWidget <anonymous closure>(dynamic, BuildContext) @0x615580 size=0x100
+  2117: [closure] void <anonymous closure>(dynamic) @0x615680 size=0xcc
+  2198: _ createLogInRegButton(/* No info */) @0x61585c size=0x98
+  2257: _ createButton(/* No info */) @0x6158f4 size=0x214
+  2462: get _ boxConstraints(/* No info */) @0x615b08 size=0x68
+  2507: [closure] void <anonymous closure>(dynamic) @0x615b98 size=0xb0
+  2577: _ _navigateToLoginRegPage(/* No info */) @0x615c48 size=0x84
+  2630: _ buildDescriptionText(/* No info */) @0x615ccc size=0x98
+  2696: [closure] Future<Null> <anonymous closure>(dynamic) async @0x615dc8 size=0xd4
+  2779: [closure] void <anonymous closure>(dynamic, (dynamic, ScrollNotification) => bool) @0x615e9c size=0x3c
+  2803: _ _createDrawerIcon(/* No info */) @0x615ed8 size=0x84
+  2856: _ _createHeaderView(/* No info */) @0x615f5c size=0x60
+  2894: _ _createIncentiveBanner(/* No info */) @0x615fbc size=0x21c
+  3089: [closure] Widget <anonymous closure>(dynamic, BuildContext, WelcomePageSettingsState) @0x6162d8 size=0x1d0
+  3253: _ createCarouselWithIndicator(/* No info */) @0x6164a8 size=0x12c
+  3362: [closure] List<String> <anonymous closure>(dynamic, ImageContent) @0x6166ac size=0xb8
+  3432: [closure] bool <anonymous closure>(dynamic, ScrollNotification) @0x616764 size=0x54
+  3466: [closure] List<Widget> <anonymous closure>(dynamic, BuildContext, bool) @0x6167b8 size=0x1c8
+  3645: _ _createDrawerButtonAction(/* No info */) @0x61698c size=0x168
+  3792: [closure] void <anonymous closure>(dynamic) @0x616af4 size=0x48
+  3823: [closure] void <anonymous closure>(dynamic) @0x616b3c size=0x54
+  3858: _ initState(/* No info */) @0xa829bc size=0x238
+  4059: _ _updateGuestDeviceToken(/* No info */) async @0xa82bf4 size=0xf0
+  4151: [closure] void _onScroll(dynamic) @0xa82ce4 size=0x34
+  4174: _ _onScroll(/* No info */) @0xa82d18 size=0x124
+  4284: _ _GuestModePageState(/* No info */) @0xbfafa4 size=0x11c
+  4392: _ dispose(/* No info */) @0xc8e68c size=0xc0
+CLASS 4474: GuestModePage extends StatefulWidget {
+  4476: _ createState(/* No info */) @0xbfaf5c size=0x48
+CLASS 4509: _SliverAppBarDelegate extends SliverPersistentHeaderDelegate {
+  4511: _ build(/* No info */) @0x1167688 size=0x108
+  4604: _ shouldRebuild(/* No info */) @0x1167f6c size=0xac
+  4670: get _ maxExtent(/* No info */) @0x117f6c0 size=0x14
+==== ios_blutter_out\asm\bkash_next\ui\main\onboarding\onboarding_page.dart
+CLASS 4: :: {
+  18: _ startListeningKeyboardEvents(/* No info */) @0xa77428 size=0xc4
+  91: [closure] Future<void> <anonymous closure>(dynamic, bool) async @0xa774ec size=0x88
+CLASS 146: _OnboardingPageState extends __OnboardingPageState&State&RouteAware&KeyboardVisibilityMixin {
+  155: _ didPopNext(/* No info */) @0x246f94 size=0xa4
+  223: _ build(/* No info */) @0x602ac4 size=0x6f0
+  866: _ _buildWalletInputView(/* No info */) @0x6031c0 size=0x150
+  996: [closure] OnboardingWalletAndPinView <anonymous closure>(dynamic, BuildContext, AsyncSnapshot<dynamic>) @0x603310 size=0x26c
+  1213: [closure] Future<void> <anonymous closure>(dynamic, BuildContext, dynamic) async @0x60357c size=0x344
+  1506: _ _showUserPinBlockedPrompt(/* No info */) async @0x6038c0 size=0x74
+  1553: [closure] UserPinBlockedModal <anonymous closure>(dynamic, BuildContext) @0x603934 size=0x18
+  1566: _ _navigateAfterShowingConfirmation(/* No info */) @0x603958 size=0x9c
+  1629: _ _showUssdOptInDoneModal(/* No info */) @0x6039f4 size=0x78
+  1678: [closure] UssdOptInDoneModal <anonymous closure>(dynamic, BuildContext) @0x603a6c size=0x58
+  1716: [closure] void <anonymous closure>(dynamic) @0x603ad0 size=0x5c
+  1757: _ _navigateToOtpPage(/* No info */) @0x603b2c size=0xbc
+  1829: [closure] OnboardingOtpPage <anonymous closure>(dynamic, BuildContext, Animation<double>, Animation<double>) @0x603be8 size=0x7c
+  1881: _ _showUssdOptInInstruction(/* No info */) async @0x603c64 size=0x8c
+  1936: [closure] UssdOptInInstructionModal <anonymous closure>(dynamic, BuildContext) @0x603cf0 size=0xc0
+  2011: [closure] Future<void> <anonymous closure>(dynamic) async @0x603db0 size=0x70
+  2055: _ _onTapDialUssdButton(/* No info */) async @0x603e20 size=0x64
+  2095: _ _launchBkashUssdService(/* No info */) async @0x603e84 size=0x13c
+  2215: _ _saveWalletForUssdOptInFlow(/* No info */) @0x603fc0 size=0x74
+  2262: [closure] PinSetTimeExpireModal <anonymous closure>(dynamic, BuildContext) @0x60404c size=0x84
+  2316: [closure] OnboardingOtpPage <anonymous closure>(dynamic, BuildContext, Animation<double>, Animation<double>) @0x6040dc size=0x10c
+  2414: _ initState(/* No info */) @0xa7621c size=0x268
+  2622: _ _initMnoSelectionListener(/* No info */) @0xa76484 size=0x134
+  2737: [closure] void <anonymous closure>(dynamic, MobileOperatorManagementState) @0xa765b8 size=0x74
+  2783: _ moveToOnboardingOTPPage(/* No info */) @0xa7662c size=0xbc
+  2857: [closure] OnboardingOtpPage <anonymous closure>(dynamic, BuildContext, Animation<double>, Animation<double>) @0xa766e8 size=0xa8
+  2926: _ moveToSelfRegistrationSelectionPage(/* No info */) @0xa76790 size=0xbc
+  3000: [closure] SelfRegistrationSelectionPage <anonymous closure>(dynamic, BuildContext, Animation<double>, Animation<double>) @0xa7684c size=0xa8
+  3069: [closure] void <anonymous closure>(dynamic, MobileRechargeState) @0xa76900 size=0x58
+  3105: _ _showOperatorSelectionBottomSheet(/* No info */) @0xa76958 size=0x154
+  3233: _ _listenFromOperatorSelectPage(/* No info */) @0xa76aac size=0x84
+  3287: [closure] Null <anonymous closure>(dynamic, int) @0xa76b30 size=0x50
+  3320: _ _findSelectedOperatorName(/* No info */) @0xa76b80 size=0x1e4
+  3495: [closure] GestureDetector <anonymous closure>(dynamic, BuildContext) @0xa76d70 size=0xa0
+  3559: _ _startListeningUserAction(/* No info */) @0xa76e10 size=0x128
+  3669: [closure] void <anonymous closure>(dynamic, ProceedButtonState) @0xa76f38 size=0x320
+  3956: [closure] void <anonymous closure>(dynamic, OnboardingInputState) @0xa77378 size=0xb0
+  4024: _ _onKeyboardHide(/* No info */) async @0xa77574 size=0x78
+  4073: _ _onShowSystemKeyboard(/* No info */) async @0xa775ec size=0xf4
+  4169: _ _animateScrollController(/* No info */) @0xa776e0 size=0x70
+  4215: [closure] Future<dynamic> _onKeyboardHide(dynamic) @0xa77750 size=0x34
+  4238: [closure] Future<void> _onShowSystemKeyboard(dynamic) @0xa77784 size=0x34
+  4261: _ didChangeDependencies(/* No info */) @0xbca460 size=0xac
+  4328: _ _OnboardingPageState(/* No info */) @0xbfa784 size=0x34
+  4357: _ dispose(/* No info */) @0xc8d938 size=0x1a0
+CLASS 4509: OnboardingPage extends StatefulWidget {
+  4511: _ createState(/* No info */) @0xbfa73c size=0x48
+CLASS 4544: _OtpSpecificConfiguration extends Object {

@@ -1,0 +1,51 @@
+﻿  0x1c6fb94: mov      x2, #0x511c                                 
+  0x1c6fb98: movk     x2, #0xdc, lsl #16                          
+  0x1c6fb9c: b        #0x1e2e26c                                  
+  0x1c6fba0: tbz      w0, #0, #0x1c6fbb8                          
+  0x1c6fba4: ldur     x9, [x0, #-1]                               
+  0x1c6fba8: ubfx     x9, x9, #0xc, #0x14                         
+  0x1c6fbac: cmp      x9, #0xdc5                                  
+  0x1c6fbb0: b.ne     #0x1c6fbb8                                  
+  0x1c6fbb4: ret                                                  
+  0x1c6fbb8: ldr      x16, [x26, #0x278]                          
+  0x1c6fbbc: br       x16                                         
+  0x1c6fbc0: mov      x2, #0x111c                                 
+  0x1c6fbc4: movk     x2, #0x32a, lsl #16                         
+  0x1c6fbc8: b        #0x1e2e26c                                  
+  0x1c6fbcc: tbz      w0, #0, #0x1c6fbe8                          
+  0x1c6fbd0: ldur     x9, [x0, #-1]                               
+  0x1c6fbd4: ubfx     x9, x9, #0xc, #0x14                         
+  0x1c6fbd8: mov      x17, #0x35c8                                
+  0x1c6fbdc: cmp      x9, x17                                     
+  0x1c6fbe0: b.ne     #0x1c6fbe8                                  
+  0x1c6fbe4: ret                                                  
+  0x1c6fbe8: ldr      x16, [x26, #0x278]                          
+  0x1c6fbec: br       x16                                         
+  0x1c6fbf0: tbz      w0, #0, #0x1c6fc0c                          
+  0x1c6fbf4: ldur     x9, [x0, #-1]                               
+  0x1c6fbf8: ubfx     x9, x9, #0xc, #0x14                         
+  0x1c6fbfc: mov      x17, #0x3455                                
+  0x1c6fc00: cmp      x9, x17                                     
+  0x1c6fc04: b.ne     #0x1c6fc0c                                  
+  0x1c6fc08: ret                                                  
+  0x1c6fc0c: ldr      x16, [x26, #0x278]                          
+  0x1c6fc10: br       x16                                         
+  0x1c6fc14: tbz      w0, #0, #0x1c6fc30                          
+  0x1c6fc18: ldur     x9, [x0, #-1]                               
+  0x1c6fc1c: ubfx     x9, x9, #0xc, #0x14                         
+  0x1c6fc20: mov      x17, #0x365a                                
+  0x1c6fc24: cmp      x9, x17                                     
+  0x1c6fc28: b.ne     #0x1c6fc30                                  
+  0x1c6fc2c: ret                                                  
+  0x1c6fc30: ldr      x16, [x26, #0x278]                          
+  0x1c6fc34: br       x16                                         
+  0x1c6fc38: tbz      w0, #0, #0x1c6fc54                          
+  0x1c6fc3c: ldur     x9, [x0, #-1]                               
+  0x1c6fc40: ubfx     x9, x9, #0xc, #0x14                         
+  0x1c6fc44: mov      x17, #0x3a4c                                
+  0x1c6fc48: cmp      x9, x17                                     
+  0x1c6fc4c: b.ne     #0x1c6fc54                                  
+  0x1c6fc50: ret                                                  
+  0x1c6fc54: ldr      x16, [x26, #0x278]                          
+  0x1c6fc58: br       x16                                         
+  0x1c6fc5c: tbz      w0, #0, #0x1c6fc78                          

@@ -1,0 +1,48 @@
+﻿  0x976320: stp      x29, x30, [x15, #-0x10]!                    
+  0x976324: mov      x29, x15                                    
+  0x976328: sub      x15, x15, #0x18                             
+  0x97632c: mov      x0, x1                                      
+  0x976330: stur     x1, [x29, #-8]                              
+  0x976334: mov      x1, x2                                      
+  0x976338: stur     x2, [x29, #-0x10]                           
+  0x97633c: ldr      x16, [x26, #0x48]                           
+  0x976340: cmp      x15, x16                                    
+  0x976344: b.ls     #0x9763d0                                   
+  0x976348: mov      x1, #2                                      
+  0x97634c: bl       #0x1e2e2f4                                    ; AllocateContextStub
+  0x976350: ldur     x1, [x29, #-8]                              
+  0x976354: stur     x0, [x29, #-0x18]                           
+  0x976358: stur     w1, [x0, #0xf]                              
+  0x97635c: bl       #0x1bb6cbc                                  
+  0x976360: mov      x1, x0                                      
+  0x976364: ldr      x0, [x27, #0x1668]                            <<< [pp+0x1668] _Uint32List(1) [0x0]
+  0x976368: stur     w0, [x1, #0x1b]                             
+  0x97636c: stur     wzr, [x1, #0xb]                             
+  0x976370: ldr      x0, [x27, #0x1670]                            <<< [pp+0x1670] List(0) []
+  0x976374: stur     w0, [x1, #0xf]                              
+  0x976378: stur     wzr, [x1, #0x13]                            
+  0x97637c: stur     wzr, [x1, #0x17]                            
+  0x976380: ldur     x0, [x29, #-0x18]                           
+  0x976384: stur     w1, [x0, #0x13]                             
+  0x976388: mov      x2, x0                                      
+  0x97638c: ldr      x1, [x27, #0x5598]                            <<< [pp+0x5598] AnonymousClosure: static (0x9763d8), of [dart:collection] V<X0, X1>
+  0x976390: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x976394: ldur     x1, [x29, #-0x10]                           
+  0x976398: ldur     x2, [x1, #-1]                               
+  0x97639c: ubfx     x2, x2, #0xc, #0x14                         
+  0x9763a0: mov      x16, x0                                     
+  0x9763a4: mov      x0, x2                                      
+  0x9763a8: mov      x2, x16                                     
+  0x9763ac: sub      x30, x0, #0xeb0                             
+  0x9763b0: ldr      x30, [x21, x30, lsl #3]                     
+  0x9763b4: blr      x30                                         
+  0x9763b8: ldur     x1, [x29, #-0x18]                           
+  0x9763bc: ldur     w0, [x1, #0x13]                             
+  0x9763c0: add      x0, x0, x28, lsl #32                        
+  0x9763c4: mov      x15, x29                                    
+  0x9763c8: ldp      x29, x30, [x15], #0x10                      
+  0x9763cc: ret                                                  
+  0x9763d0: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x9763d4: b        #0x976348                                   
+  0x9763d8: stp      x29, x30, [x15, #-0x10]!                    
+  0x9763dc: mov      x29, x15                                    

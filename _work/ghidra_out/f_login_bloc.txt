@@ -1,0 +1,35 @@
+﻿==== ios_blutter_out\asm\bkash_next\ui\main\onboarding\login\login_bloc.dart
+CLASS 4: :: {
+CLASS 8: LoginBloc extends Bloc<dynamic, dynamic> {
+  12: _ LoginBloc(/* No info */) @0xa70548 size=0x1f8
+  190: _ _registerEvents(/* No info */) @0xa70740 size=0x128
+  304: [closure] Future<void> <anonymous closure>(dynamic, BiometricLoginEvent, Emitter<LoginState>) async @0xa70868 size=0x2e8
+  575: _ _performPostLoginTasks(/* No info */) async @0xa70b50 size=0x604
+  1150: _ _loadHomePageSettings(/* No info */) async @0xa7116c size=0xe8
+  1233: [closure] LoginResult _onLoginFailure(dynamic, ErrorDataModel) @0xa71254 size=0x38
+  1257: _ _onLoginFailure(/* No info */) @0xa7128c size=0x50
+  1294: [closure] LoginResult _onHomeSettingsLoaded(dynamic, HomeSettings) @0xa712dc size=0x38
+  1318: _ _onHomeSettingsLoaded(/* No info */) @0xa71314 size=0xa4
+  1384: _ _sortHomePageSegments(/* No info */) @0xa713b8 size=0x9c
+  1446: _ _loadUserSettings(/* No info */) async @0xa71454 size=0x104
+  1539: [closure] LoginResult _onUserInfoFetchSuccess(dynamic, User) @0xa71558 size=0x38
+  1563: _ _onUserInfoFetchSuccess(/* No info */) @0xa71590 size=0xa0
+  1630: [closure] String? <anonymous closure>(dynamic) @0xa71830 size=0x2c
+  1651: _ _preInit(/* No info */) async @0xa71874 size=0x140
+  1768: [closure] LoginFailure <anonymous closure>(dynamic, ErrorDataModel) @0xa719b4 size=0x104
+  1867: [closure] LoginState <anonymous closure>(dynamic, PreInit) @0xa71ab8 size=0xec
+  1956: _ setLoginParams(/* No info */) @0xa71bb0 size=0x1ac
+  2104: [closure] Null <anonymous closure>(dynamic, AppAuthenticationConfirmed, Emitter<LoginState>) @0xa71d68 size=0x168
+  2240: _ _updateDeviceToken(/* No info */) async @0xa71edc size=0x160
+  2373: [closure] void <anonymous closure>(dynamic, ResetLoginEvent, Emitter<LoginState>) @0xa72370 size=0x4c
+  2405: [closure] Future<void> <anonymous closure>(dynamic, InitiateLogin, Emitter<LoginState>) async @0xa723bc size=0x90
+  2457: [closure] Future<void> <anonymous closure>(dynamic, PreInitStarted, Emitter<LoginState>) async @0xa7244c size=0x9c
+  2515: [closure] void _onAppStateChange(dynamic, AppState) @0xa724f4 size=0x38
+  2539: _ _onAppStateChange(/* No info */) @0xa7252c size=0x7c
+  2590: dynamic close(dynamic) @0xcec75c size=0x24
+  2607: [closure] Future<void> close(dynamic) @0xcec780 size=0x34
+  2630: _ close(/* No info */) @0xf35a44 size=0x5c
+  2666: _ login(/* No info */) async @0x119c8fc size=0x150
+  2793: _ handleLoginEvent(/* No info */) async @0x119ca4c size=0x84
+  2843: _ _callPreInitIfRequired(/* No info */) @0x119cad0 size=0xb8
+  2913: _ _isPreInitCallRequired(/* No info */) @0x119cb88 size=0x7c

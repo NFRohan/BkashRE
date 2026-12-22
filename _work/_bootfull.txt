@@ -1,0 +1,109 @@
+﻿  0x1c02900: bl       #0xa9e98c                                   
+  0x1c02904: ldur     x3, [x29, #-0x20]                           
+  0x1c02908: ldur     x0, [x29, #-0x10]                           
+  0x1c0290c: ldur     w1, [x0, #0xf]                              
+  0x1c02910: add      x1, x1, x28, lsl #32                        
+  0x1c02914: ldur     w4, [x3, #0x23]                             
+  0x1c02918: add      x4, x4, x28, lsl #32                        
+  0x1c0291c: mov      x2, x4                                      
+  0x1c02920: stur     x4, [x29, #-0x30]                           
+  0x1c02924: bl       #0x9d3490                                   
+  0x1c02928: ldur     x0, [x29, #-0x10]                           
+  0x1c0292c: ldur     w1, [x0, #0xf]                              
+  0x1c02930: add      x1, x1, x28, lsl #32                        
+  0x1c02934: ldur     w2, [x1, #0x3f]                             
+  0x1c02938: add      x2, x2, x28, lsl #32                        
+  0x1c0293c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c02940: cmp      w2, w16                                     
+  0x1c02944: b.eq     #0x1c02f1c                                  
+  0x1c02948: mov      x1, x2                                      
+  0x1c0294c: ldur     x2, [x29, #-0x30]                           
+  0x1c02950: bl       #0x9d3520                                   
+  0x1c02954: ldur     x2, [x29, #-0x10]                           
+  0x1c02958: ldur     w0, [x2, #0xf]                              
+  0x1c0295c: add      x0, x0, x28, lsl #32                        
+  0x1c02960: add      x3, x22, #0x30                              
+  0x1c02964: stur     w3, [x0, #0x6b]                             
+  0x1c02968: ldur     w1, [x0, #0x3b]                             
+  0x1c0296c: add      x1, x1, x28, lsl #32                        
+  0x1c02970: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c02974: cmp      w1, w16                                     
+  0x1c02978: b.eq     #0x1c02f28                                  
+  0x1c0297c: bl       #0xa9e88c                                   
+  0x1c02980: ldur     x2, [x29, #-0x10]                           
+  0x1c02984: ldur     w0, [x2, #0xf]                              
+  0x1c02988: add      x0, x0, x28, lsl #32                        
+  0x1c0298c: ldur     w1, [x0, #0x3b]                             
+  0x1c02990: add      x1, x1, x28, lsl #32                        
+  0x1c02994: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c02998: cmp      w1, w16                                     
+  0x1c0299c: b.eq     #0x1c02f34                                  
+  0x1c029a0: bl       #0xa9e73c                                   
+  0x1c029a4: ldur     x0, [x29, #-0x10]                           
+  0x1c029a8: ldur     w1, [x0, #0xf]                              
+  0x1c029ac: add      x1, x1, x28, lsl #32                        
+  0x1c029b0: ldur     w2, [x1, #0x4f]                             
+  0x1c029b4: add      x2, x2, x28, lsl #32                        
+  0x1c029b8: cmp      w2, w22                                     
+  0x1c029bc: b.eq     #0x1c02f40                                  
+  0x1c029c0: ldur     x3, [x29, #-0x20]                           
+  0x1c029c4: ldur     w1, [x3, #0x27]                             
+  0x1c029c8: add      x1, x1, x28, lsl #32                        
+  0x1c029cc: cmp      w1, w22                                     
+  0x1c029d0: b.eq     #0x1c029e4                                  
+  0x1c029d4: tbnz     w1, #4, #0x1c029e4                          
+  0x1c029d8: add      x1, x27, #0x22, lsl #12                     
+  0x1c029dc: ldr      x1, [x1, #0x1d0]                              <<< [pp+0x221d0] Obj!Wdc@12e21e1 : {
+  0x1c029e0: b        #0x1c029ec                                  
+  0x1c029e4: add      x1, x27, #0x22, lsl #12                     
+  0x1c029e8: ldr      x1, [x1, #0x1d8]                              <<< [pp+0x221d8] Obj!Wdc@12e21c1 : {
+  0x1c029ec: mov      x16, x1                                     
+  0x1c029f0: mov      x1, x2                                      
+  0x1c029f4: mov      x2, x16                                     
+  0x1c029f8: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1c029fc: bl       #0x1bd866c                                    ; [] ::__unknown_function__
+  0x1c02a00: mov      x1, x0                                      
+  0x1c02a04: stur     x1, [x29, #-0x30]                           
+  0x1c02a08: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1c02a0c: ldur     x0, [x29, #-0x20]                           
+  0x1c02a10: ldur     w1, [x0, #0xb]                              
+  0x1c02a14: add      x1, x1, x28, lsl #32                        
+  0x1c02a18: stur     x1, [x29, #-0x58]                           
+  0x1c02a1c: ldur     w2, [x0, #0xf]                              
+  0x1c02a20: add      x2, x2, x28, lsl #32                        
+  0x1c02a24: stur     x2, [x29, #-0x50]                           
+  0x1c02a28: ldur     w3, [x0, #0x1f]                             
+  0x1c02a2c: add      x3, x3, x28, lsl #32                        
+  0x1c02a30: ldur     x4, [x29, #-0x10]                           
+  0x1c02a34: stur     x3, [x29, #-0x48]                           
+  0x1c02a38: ldur     w5, [x4, #0xf]                              
+  0x1c02a3c: add      x5, x5, x28, lsl #32                        
+  0x1c02a40: stur     x5, [x29, #-0x40]                           
+  0x1c02a44: ldur     w6, [x5, #0x3b]                             
+  0x1c02a48: add      x6, x6, x28, lsl #32                        
+  0x1c02a4c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c02a50: cmp      w6, w16                                     
+  0x1c02a54: b.eq     #0x1c02f44                                  
+  0x1c02a58: ldur     w7, [x6, #0x27]                             
+  0x1c02a5c: add      x7, x7, x28, lsl #32                        
+  0x1c02a60: cmp      w7, w22                                     
+  0x1c02a64: b.ne     #0x1c02a70                                  
+  0x1c02a68: mov      x6, x22                                     
+  0x1c02a6c: b        #0x1c02a78                                  
+  0x1c02a70: ldur     w6, [x7, #0x1b]                             
+  0x1c02a74: add      x6, x6, x28, lsl #32                        
+  0x1c02a78: cmp      w6, w22                                     
+  0x1c02a7c: b.ne     #0x1c02a84                                  
+  0x1c02a80: ldr      x6, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1c02a84: stur     x6, [x29, #-0x38]                           
+  0x1c02a88: cmp      w7, w22                                     
+  0x1c02a8c: b.ne     #0x1c02a98                                  
+  0x1c02a90: mov      x7, x22                                     
+  0x1c02a94: b        #0x1c02aa4                                  
+  0x1c02a98: ldur     w8, [x7, #0x1f]                             
+  0x1c02a9c: add      x8, x8, x28, lsl #32                        
+  0x1c02aa0: mov      x7, x8                                      
+  0x1c02aa4: cmp      w7, w22                                     
+  0x1c02aa8: b.ne     #0x1c02ab0                                  
+  0x1c02aac: ldr      x7, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1c02ab0: stur     x7, [x29, #-0x30]                           

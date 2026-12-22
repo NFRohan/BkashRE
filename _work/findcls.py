@@ -1,5 +1,5 @@
 ﻿import os,re,glob
-root=r"E:\Projects\BkashRE\_work\blutter_out\asm"
+root=r"D:\Github\BkashRE\_work\blutter_out\asm"
 targets=["kG","zR","vF","Lda","ica"]
 for t in targets:
     print("\n=== class %s"%t)

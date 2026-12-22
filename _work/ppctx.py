@@ -1,5 +1,5 @@
 ﻿import re
-lines=open(r"E:\Projects\BkashRE\_work\blutter_out\pp.txt",encoding="utf-8",errors="ignore").read().splitlines()
+lines=open(r"D:\Github\BkashRE\_work\blutter_out\pp.txt",encoding="utf-8",errors="ignore").read().splitlines()
 print("pp lines",len(lines))
 # show around 0x283e8
 for i,l in enumerate(lines):

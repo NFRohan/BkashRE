@@ -1,0 +1,34 @@
+﻿  0x1bf59a0: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf59a4: mov      x29, x15                                    
+  0x1bf59a8: sub      x15, x15, #0x28                             
+  0x1bf59ac: stur     x22, [x29, #-8]                             
+  0x1bf59b0: stur     x1, [x29, #-0x10]                           
+  0x1bf59b4: stur     x2, [x29, #-0x18]                           
+  0x1bf59b8: ldr      x16, [x26, #0x48]                           
+  0x1bf59bc: cmp      x15, x16                                    
+  0x1bf59c0: b.ls     #0x1bf5a20                                  
+  0x1bf59c4: ldr      x0, [x27, #0x240]                             <<< [pp+0x240] TypeArguments: <void?>
+  0x1bf59c8: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1bf59cc: ldr      x0, [x26, #0x78]                            
+  0x1bf59d0: ldr      x0, [x0, #0x2b58]                           
+  0x1bf59d4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1bf59d8: cmp      w0, w16                                     
+  0x1bf59dc: b.ne     #0x1bf59ec                                  
+  0x1bf59e0: add      x2, x27, #8, lsl #12                        
+  0x1bf59e4: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x1bf59e8: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1bf59ec: add      x16, x27, #9, lsl #12                       
+  0x1bf59f0: ldr      x16, [x16, #0x798]                            <<< [pp+0x9798] TypeArguments: <uab>
+  0x1bf59f4: stp      x0, x16, [x15]                              
+  0x1bf59f8: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1bf59fc: bl       #0xabdad8                                   
+  0x1bf5a00: mov      x1, x0                                      
+  0x1bf5a04: ldur     x2, [x29, #-0x18]                           
+  0x1bf5a08: bl       #0x1bf5a28                                  
+  0x1bf5a0c: mov      x1, x0                                      
+  0x1bf5a10: stur     x1, [x29, #-0x18]                           
+  0x1bf5a14: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bf5a18: mov      x0, x22                                     
+  0x1bf5a1c: b        #0x1bbf8ec                                    ; ReturnAsyncNotFutureStub
+  0x1bf5a20: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bf5a24: b        #0x1bf59c4                                  

@@ -1,0 +1,70 @@
+﻿  0x1bf6848: bl       #0x1bf6fbc                                  
+  0x1bf684c: mov      x1, x0                                      
+  0x1bf6850: ldur     x0, [x29, #-0x90]                           
+  0x1bf6854: stur     x1, [x29, #-0x98]                           
+  0x1bf6858: stur     w0, [x1, #0xb]                              
+  0x1bf685c: add      x2, x27, #0x1e, lsl #12                     
+  0x1bf6860: ldr      x2, [x2, #0xb30]                              <<< [pp+0x1eb30] Closure: (_kUf) => _kUf from Function '_bNn@8076498699': static. (0x209b6215d48)
+  0x1bf6864: stur     w2, [x1, #0xf]                              
+  0x1bf6868: ldur     w3, [x0, #7]                                
+  0x1bf686c: add      x3, x3, x28, lsl #32                        
+  0x1bf6870: stur     x3, [x29, #-0xa0]                           
+  0x1bf6874: ldur     w4, [x0, #0xb]                              
+  0x1bf6878: add      x4, x4, x28, lsl #32                        
+  0x1bf687c: stur     x4, [x29, #-0xa8]                           
+  0x1bf6880: ldur     w5, [x0, #0xf]                              
+  0x1bf6884: add      x5, x5, x28, lsl #32                        
+  0x1bf6888: stur     x5, [x29, #-0xb0]                           
+  0x1bf688c: ldur     w6, [x0, #0x13]                             
+  0x1bf6890: add      x6, x6, x28, lsl #32                        
+  0x1bf6894: stur     x6, [x29, #-0xb8]                           
+  0x1bf6898: ldur     w7, [x0, #0x17]                             
+  0x1bf689c: add      x7, x7, x28, lsl #32                        
+  0x1bf68a0: stur     x7, [x29, #-0xc0]                           
+  0x1bf68a4: ldur     w8, [x0, #0x1b]                             
+  0x1bf68a8: add      x8, x8, x28, lsl #32                        
+  0x1bf68ac: stur     x8, [x29, #-0xc8]                           
+  0x1bf68b0: ldur     w9, [x0, #0x1f]                             
+  0x1bf68b4: add      x9, x9, x28, lsl #32                        
+  0x1bf68b8: stur     x9, [x29, #-0xd0]                           
+  0x1bf68bc: ldur     w10, [x0, #0x23]                            
+  0x1bf68c0: add      x10, x10, x28, lsl #32                      
+  0x1bf68c4: stur     x10, [x29, #-0xd8]                          
+  0x1bf68c8: ldur     w11, [x0, #0x27]                            
+  0x1bf68cc: add      x11, x11, x28, lsl #32                      
+  0x1bf68d0: stur     x11, [x29, #-0xe0]                          
+  0x1bf68d4: ldur     w12, [x0, #0x2b]                            
+  0x1bf68d8: add      x12, x12, x28, lsl #32                      
+  0x1bf68dc: stur     x12, [x29, #-0xe8]                          
+  0x1bf68e0: ldur     w13, [x0, #0x2f]                            
+  0x1bf68e4: add      x13, x13, x28, lsl #32                      
+  0x1bf68e8: stur     x13, [x29, #-0xf0]                          
+  0x1bf68ec: ldur     w14, [x0, #0x33]                            
+  0x1bf68f0: add      x14, x14, x28, lsl #32                      
+  0x1bf68f4: stur     x14, [x29, #-0xf8]                          
+  0x1bf68f8: ldur     w19, [x0, #0x37]                            
+  0x1bf68fc: add      x19, x19, x28, lsl #32                      
+  0x1bf6900: stur     x19, [x29, #-0x100]                         
+  0x1bf6904: ldur     w20, [x0, #0x3b]                            
+  0x1bf6908: add      x20, x20, x28, lsl #32                      
+  0x1bf690c: mov      x17, #-0x108                                
+  0x1bf6910: str      x20, [x29, x17]                             
+  0x1bf6914: ldur     w23, [x0, #0x3f]                            
+  0x1bf6918: add      x23, x23, x28, lsl #32                      
+  0x1bf691c: mov      x17, #-0x110                                
+  0x1bf6920: str      x23, [x29, x17]                             
+  0x1bf6924: ldur     w24, [x0, #0x43]                            
+  0x1bf6928: add      x24, x24, x28, lsl #32                      
+  0x1bf692c: mov      x17, #-0x118                                
+  0x1bf6930: str      x24, [x29, x17]                             
+  0x1bf6934: ldur     w25, [x0, #0x47]                            
+  0x1bf6938: add      x25, x25, x28, lsl #32                      
+  0x1bf693c: mov      x17, #-0x1b0                                
+  0x1bf6940: str      x25, [x29, x17]                             
+  0x1bf6944: ldur     w1, [x0, #0x4b]                             
+  0x1bf6948: add      x1, x1, x28, lsl #32                        
+  0x1bf694c: mov      x17, #-0x120                                
+  0x1bf6950: str      x1, [x29, x17]                              
+  0x1bf6954: ldur     w2, [x0, #0x4f]                             
+  0x1bf6958: add      x2, x2, x28, lsl #32                        
+  0x1bf695c: mov      x17, #-0x128                                

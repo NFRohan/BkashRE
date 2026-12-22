@@ -1,0 +1,58 @@
+﻿  0x1be4d18: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1be4d1c: add      x16, x27, #0x1c, lsl #12                    
+  0x1be4d20: ldr      x16, [x16, #0xc00]                            <<< [pp+0x1cc00] String: "-- sim serial from app bloc: "
+  0x1be4d24: stur     w16, [x0, #0xf]                             
+  0x1be4d28: ldur     x2, [x29, #-0x18]                           
+  0x1be4d2c: stur     w2, [x0, #0x13]                             
+  0x1be4d30: add      x16, x27, #0x1c, lsl #12                    
+  0x1be4d34: ldr      x16, [x16, #0xc08]                            <<< [pp+0x1cc08] String: " --"
+  0x1be4d38: stur     w16, [x0, #0x17]                            
+  0x1be4d3c: str      x0, [x15]                                   
+  0x1be4d40: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1be4d44: mov      x1, x0                                      
+  0x1be4d48: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0x1be4d4c: bl       #0x980a24                                   
+  0x1be4d50: mov      x1, x22                                     
+  0x1be4d54: mov      x2, #6                                      
+  0x1be4d58: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1be4d5c: stur     x0, [x29, #-0x20]                           
+  0x1be4d60: add      x16, x27, #0x1c, lsl #12                    
+  0x1be4d64: ldr      x16, [x16, #0xc10]                            <<< [pp+0x1cc10] String: "-- fingerprint from app bloc: "
+  0x1be4d68: stur     w16, [x0, #0xf]                             
+  0x1be4d6c: ldur     x1, [x29, #-0x10]                           
+  0x1be4d70: ldur     x2, [x29, #-0x18]                           
+  0x1be4d74: bl       #0x9d4908                                   
+  0x1be4d78: ldur     x1, [x29, #-0x20]                           
+  0x1be4d7c: add      x25, x1, #0x13                              
+  0x1be4d80: str      w0, [x25]                                   
+  0x1be4d84: tbz      w0, #0, #0x1be4da0                          
+  0x1be4d88: ldurb    w16, [x1, #-1]                              
+  0x1be4d8c: ldurb    w17, [x0, #-1]                              
+  0x1be4d90: and      x16, x17, x16, lsr #2                       
+  0x1be4d94: tst      x16, x28, lsr #32                           
+  0x1be4d98: b.eq     #0x1be4da0                                  
+  0x1be4d9c: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0x1be4da0: ldur     x0, [x29, #-0x20]                           
+  0x1be4da4: add      x16, x27, #0x1c, lsl #12                    
+  0x1be4da8: ldr      x16, [x16, #0xc08]                            <<< [pp+0x1cc08] String: " --"
+  0x1be4dac: stur     w16, [x0, #0x17]                            
+  0x1be4db0: str      x0, [x15]                                   
+  0x1be4db4: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1be4db8: mov      x1, x0                                      
+  0x1be4dbc: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0x1be4dc0: bl       #0x980a24                                   
+  0x1be4dc4: ldur     x0, [x29, #-0x18]                           
+  0x1be4dc8: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1be4dcc: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1be4dd0: b        #0x1be4c58                                  
+  0x1be4dd4: bl       #0x1e2fb14                                    ; NullCastErrorSharedWithoutFPURegsStub
+  0x1be4dd8: mov      x2, #0x11c                                  
+  0x1be4ddc: movk     x2, #0x49, lsl #16                          
+  0x1be4de0: b        #0x1e2e208                                  
+  0x1be4de4: mov      x2, #0x11c                                  
+  0x1be4de8: movk     x2, #0x455, lsl #16                         
+  0x1be4dec: b        #0x1e2e26c                                  
+  0x1be4df0: mov      x2, #0x111c                                 
+  0x1be4df4: movk     x2, #0x455, lsl #16                         
+  0x1be4df8: b        #0x1e2e26c                                  
+  0x1be4dfc: stp      x29, x30, [x15, #-0x10]!                    

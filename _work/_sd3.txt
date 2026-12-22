@@ -1,0 +1,52 @@
+﻿  0x1bd8890: ldr      x4, [x4, #0x10]                             
+  0x1bd8894: stur     x4, [x29, #-0x88]                           
+  0x1bd8898: ldr      x16, [x26, #0x48]                           
+  0x1bd889c: cmp      x15, x16                                    
+  0x1bd88a0: b.ls     #0x1bd8a60                                  
+  0x1bd88a4: mov      x0, x4                                      
+  0x1bd88a8: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1bd88ac: mov      x0, #0                                      
+  0x1bd88b0: mov      x2, x22                                     
+  0x1bd88b4: mov      x1, x22                                     
+  0x1bd88b8: ldur     x3, [x29, #-0x90]                           
+  0x1bd88bc: stur     x2, [x29, #-0xc8]                           
+  0x1bd88c0: stur     x1, [x29, #-0xd0]                           
+  0x1bd88c4: ldr      x16, [x26, #0x48]                           
+  0x1bd88c8: cmp      x15, x16                                    
+  0x1bd88cc: b.ls     #0x1bd8a68                                  
+  0x1bd88d0: add      x4, x0, #1                                  
+  0x1bd88d4: stur     x4, [x29, #-0xb8]                           
+  0x1bd88d8: b        #0x1bd8a14                                  
+  0x1bd88dc: sub      x15, x29, #0xe0                             
+  0x1bd88e0: ldur     x3, [x29, #-0x90]                           
+  0x1bd88e4: ldur     x4, [x29, #-0xb8]                           
+  0x1bd88e8: mov      x6, x0                                      
+  0x1bd88ec: mov      x5, x1                                      
+  0x1bd88f0: stur     x0, [x29, #-0xa8]                           
+  0x1bd88f4: stur     x1, [x29, #-0xb0]                           
+  0x1bd88f8: mov      x2, x22                                     
+  0x1bd88fc: mov      x1, x22                                     
+  0x1bd8900: cmp      w0, w22                                     
+  0x1bd8904: b.eq     #0x1bd8990                                  
+  0x1bd8908: tbz      w0, #0, #0x1bd8990                          
+  0x1bd890c: ldur     x3, [x0, #-1]                               
+  0x1bd8910: ubfx     x3, x3, #0xc, #0x14                         
+  0x1bd8914: ldur     x4, [x0, #-1]                               
+  0x1bd8918: ubfx     x4, x4, #0xc, #0x14                         
+  0x1bd891c: ldr      x3, [x26, #0x670]                           
+  0x1bd8920: ldr      x3, [x3, #0x18]                             
+  0x1bd8924: ldr      x3, [x3, x4, lsl #3]                        
+  0x1bd8928: ldur     w3, [x3, #0x2b]                             
+  0x1bd892c: add      x3, x3, x28, lsl #32                        
+  0x1bd8930: cmp      w3, w22                                     
+  0x1bd8934: b.eq     #0x1bd8990                                  
+  0x1bd8938: ldur     w3, [x3, #0xf]                              
+  0x1bd893c: lsr      x3, x3, #3                                  
+  0x1bd8940: mov      x17, #0x5306                                
+  0x1bd8944: cmp      x3, x17                                     
+  0x1bd8948: b.eq     #0x1bd8998                                  
+  0x1bd894c: add      x3, x27, #0x10, lsl #12                     
+  0x1bd8950: ldr      x3, [x3, #0x7d0]                              <<< [pp+0x107d0] SubtypeTestCache
+  0x1bd8954: ldr      x30, [x27, #0x330]                            <<< [pp+0x330] Stub: Subtype1TestCache (0x8e2f34)
+  0x1bd8958: ldur     x30, [x30, #7]                              
+  0x1bd895c: blr      x30                                         

@@ -1,0 +1,33 @@
+﻿  0x1bd880c: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bd8810: mov      x29, x15                                    
+  0x1bd8814: sub      x15, x15, #0xe0                             
+  0x1bd8818: stur     x22, [x29, #-8]                             
+  0x1bd881c: ldur     w0, [x4, #0x13]                             
+  0x1bd8820: sub      x1, x0, #4                                  
+  0x1bd8824: add      x2, x29, w1, sxtw #2                        
+  0x1bd8828: ldr      x2, [x2, #0x18]                             
+  0x1bd882c: stur     x2, [x29, #-0xa0]                           
+  0x1bd8830: add      x3, x29, w1, sxtw #2                        
+  0x1bd8834: ldr      x3, [x3, #0x10]                             
+  0x1bd8838: stur     x3, [x29, #-0x98]                           
+  0x1bd883c: ldur     w1, [x4, #0x1f]                             
+  0x1bd8840: add      x1, x1, x28, lsl #32                        
+  0x1bd8844: add      x16, x27, #0x10, lsl #12                    
+  0x1bd8848: ldr      x16, [x16, #0x7c8]                            <<< [pp+0x107c8] String: "Cir"
+  0x1bd884c: cmp      w1, w16                                     
+  0x1bd8850: b.ne     #0x1bd8870                                  
+  0x1bd8854: ldur     w1, [x4, #0x23]                             
+  0x1bd8858: add      x1, x1, x28, lsl #32                        
+  0x1bd885c: sub      w5, w0, w1                                  
+  0x1bd8860: add      x0, x29, w5, sxtw #2                        
+  0x1bd8864: ldr      x0, [x0, #8]                                
+  0x1bd8868: mov      x1, x0                                      
+  0x1bd886c: b        #0x1bd8874                                  
+  0x1bd8870: mov      x1, x22                                     
+  0x1bd8874: stur     x1, [x29, #-0x90]                           
+  0x1bd8878: ldur     w0, [x4, #0xf]                              
+  0x1bd887c: cbnz     w0, #0x1bd8888                              
+  0x1bd8880: mov      x4, x22                                     
+  0x1bd8884: b        #0x1bd8894                                  
+  0x1bd8888: ldur     w0, [x4, #0x17]                             
+  0x1bd888c: add      x4, x29, w0, sxtw #2                        

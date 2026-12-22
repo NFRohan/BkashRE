@@ -2,7 +2,7 @@ import sys, re, os, glob
 from capstone import *
 from capstone.arm64 import *
 
-ROOT = r"E:\Projects\BkashRE\_work"
+ROOT = r"D:\Github\BkashRE\_work"
 LIBAPP = os.path.join(ROOT, r"arm64\lib\arm64-v8a\libapp.so")
 PP_TXT = os.path.join(ROOT, r"blutter_out\pp.txt")
 ASM_ROOT = os.path.join(ROOT, r"blutter_out\asm")

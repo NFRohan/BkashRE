@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=0, viewport-fit=cover">
+  <link rel="stylesheet" href="https://appx/af-appx.min.css" />
+  <script src="https://appx/af-appx.min.js#nebula-addcors" crossorigin data-from="appx"></script>
+</head>
+<body>
+  <div id="__react-content"></div>
+  <script>
+    (function () {
+      if (!window.Promise) {
+        document.writeln(
+          '<script src="https://appx/es6-promise.min.js"><' + '/' + 'script>'+
+          '<script>if(self.ES6Promise){self.ES6Promise.polyfill()}<' + '/' + 'script'
+        );
+      }
+      if (!window.Set || !window.Map) {
+        document.writeln('<script src="https://gw.alipayobjects.com/as/g/appx_release/deps/1.0.0/es6-set-map.js"><' + '/' + 'script>');
+      }
+    })();
+    
+    (function (g) {
+      function evaluateScriptWithBlob(url, code) {
+        var url = URL.createObjectURL(new Blob([appendSourceURL(url, code)], {
+          type: 'application/javascript'
+        }));
+        return injectScript(url);
+      }
+
+      function evaluateScriptWithDataURL(url, code) {
+        return injectScript('data:application/javascript,' + encodeURIComponent(appendSourceURL(url, code)));
+      }
+
+      function appendSourceURL(url, code) {
+        return code + '\n\n//# sourceURL=' + url;
+      }
+
+      function injectScript(src) {
+        var script = document.createElement('script');
+        script.onload = function () {
+          this.onload = this.onerror = null;
+          document.body.removeChild(this);
+        };
+        script.onerror = function (err) {
+          this.onload = this.onerror = null;
+          document.body.removeChild(this);
+          throw err;
+        };
+        script.src = src;
+        document.body.appendChild(script);
+      }
+      
+      function appx_triggerWorker(){
+          (function () {
+             function onReady(callback) {
+                callback({
+                  bridge: window.AlipayJSBridge
+                });
+              }
+              window.bootstrapApp({
+                worker: 'index.worker.js?hash=__APPX_INLINE_HASH__',
+                onReady: onReady
+              })
+            })();
+      }
+
+      g.evaluateScriptWithBlob = evaluateScriptWithBlob;
+      g.evaluateScriptWithDataURL = evaluateScriptWithDataURL;
+      g.appx_triggerWorker = appx_triggerWorker;
+    })(window);
+
+  </script>
+        
+</body>
+</html>

@@ -1,0 +1,17 @@
+chooseLocation.action.cancel = "Cancel";
+chooseLocation.action.confirm = "Confirm";
+chooseLocation.errorAlert.title = "Error";
+chooseLocation.errorAlert.message = "Location service is unavailable now. Please try again later.";
+chooseLocation.deniedAlert = "Error";
+chooseLocation.deniedAlert.message = "Authorization for location is required.";
+chooseLocation.action = "Confirm";
+chooseLocation.locaing = "Loading...";
+
+openLocation.title = "Position";
+
+
+
+
+
+
+

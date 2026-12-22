@@ -1,0 +1,99 @@
+﻿  0x1c6f4b4: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c6f4b8: mov      x29, x15                                    
+  0x1c6f4bc: sub      x15, x15, #0x40                             
+  0x1c6f4c0: stur     x22, [x29, #-8]                             
+  0x1c6f4c4: stur     x1, [x29, #-0x10]                           
+  0x1c6f4c8: stur     x2, [x29, #-0x18]                           
+  0x1c6f4cc: stur     x3, [x29, #-0x20]                           
+  0x1c6f4d0: stur     x5, [x29, #-0x28]                           
+  0x1c6f4d4: ldr      x16, [x26, #0x48]                           
+  0x1c6f4d8: cmp      x15, x16                                    
+  0x1c6f4dc: b.ls     #0x1c6f620                                  
+  0x1c6f4e0: add      x0, x27, #0xd, lsl #12                      
+  0x1c6f4e4: ldr      x0, [x0, #0x6c8]                              <<< [pp+0xd6c8] TypeArguments: <Map<String, String>>
+  0x1c6f4e8: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1c6f4ec: ldur     x1, [x29, #-0x10]                           
+  0x1c6f4f0: bl       #0x1c6f998                                  
+  0x1c6f4f4: mov      x1, x0                                      
+  0x1c6f4f8: stur     x1, [x29, #-0x30]                           
+  0x1c6f4fc: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1c6f500: mov      x3, x0                                      
+  0x1c6f504: ldur     x0, [x29, #-0x18]                           
+  0x1c6f508: stur     x3, [x29, #-0x30]                           
+  0x1c6f50c: cmp      w0, w22                                     
+  0x1c6f510: b.ne     #0x1c6f51c                                  
+  0x1c6f514: ldr      x2, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1c6f518: b        #0x1c6f520                                  
+  0x1c6f51c: mov      x2, x0                                      
+  0x1c6f520: ldur     x0, [x29, #-0x20]                           
+  0x1c6f524: ldur     x1, [x29, #-0x10]                           
+  0x1c6f528: bl       #0x1c6f628                                    ; [] ::__unknown_function__
+  0x1c6f52c: mov      x1, x0                                      
+  0x1c6f530: stur     x1, [x29, #-0x18]                           
+  0x1c6f534: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1c6f538: mov      x3, x0                                      
+  0x1c6f53c: ldur     x0, [x29, #-0x20]                           
+  0x1c6f540: stur     x3, [x29, #-0x18]                           
+  0x1c6f544: cmp      w0, w22                                     
+  0x1c6f548: b.ne     #0x1c6f554                                  
+  0x1c6f54c: ldr      x2, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1c6f550: b        #0x1c6f558                                  
+  0x1c6f554: mov      x2, x0                                      
+  0x1c6f558: ldur     x0, [x29, #-0x28]                           
+  0x1c6f55c: ldur     x1, [x29, #-0x10]                           
+  0x1c6f560: bl       #0x1c6f628                                    ; [] ::__unknown_function__
+  0x1c6f564: mov      x1, x0                                      
+  0x1c6f568: stur     x1, [x29, #-0x20]                           
+  0x1c6f56c: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1c6f570: mov      x3, x0                                      
+  0x1c6f574: ldur     x0, [x29, #-0x28]                           
+  0x1c6f578: stur     x3, [x29, #-0x20]                           
+  0x1c6f57c: cmp      w0, w22                                     
+  0x1c6f580: b.ne     #0x1c6f58c                                  
+  0x1c6f584: ldr      x2, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1c6f588: b        #0x1c6f590                                  
+  0x1c6f58c: mov      x2, x0                                      
+  0x1c6f590: ldur     x4, [x29, #-0x30]                           
+  0x1c6f594: ldur     x0, [x29, #-0x18]                           
+  0x1c6f598: ldur     x1, [x29, #-0x10]                           
+  0x1c6f59c: bl       #0x1c6f628                                    ; [] ::__unknown_function__
+  0x1c6f5a0: mov      x1, x0                                      
+  0x1c6f5a4: stur     x1, [x29, #-0x10]                           
+  0x1c6f5a8: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1c6f5ac: mov      x1, x22                                     
+  0x1c6f5b0: mov      x2, #0x10                                   
+  0x1c6f5b4: stur     x0, [x29, #-0x10]                           
+  0x1c6f5b8: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1c6f5bc: add      x16, x27, #0x3d, lsl #12                    
+  0x1c6f5c0: ldr      x16, [x16, #0xb88]                            <<< [pp+0x3db88] String: "appData"
+  0x1c6f5c4: stur     w16, [x0, #0xf]                             
+  0x1c6f5c8: ldur     x1, [x29, #-0x30]                           
+  0x1c6f5cc: stur     w1, [x0, #0x13]                             
+  0x1c6f5d0: add      x16, x27, #0x4c, lsl #12                    
+  0x1c6f5d4: ldr      x16, [x16, #0x990]                            <<< [pp+0x4c990] String: "appData2"
+  0x1c6f5d8: stur     w16, [x0, #0x17]                            
+  0x1c6f5dc: ldur     x1, [x29, #-0x18]                           
+  0x1c6f5e0: stur     w1, [x0, #0x1b]                             
+  0x1c6f5e4: add      x16, x27, #0x4c, lsl #12                    
+  0x1c6f5e8: ldr      x16, [x16, #0x998]                            <<< [pp+0x4c998] String: "appData3"
+  0x1c6f5ec: stur     w16, [x0, #0x1f]                            
+  0x1c6f5f0: ldur     x1, [x29, #-0x20]                           
+  0x1c6f5f4: stur     w1, [x0, #0x23]                             
+  0x1c6f5f8: add      x16, x27, #0x4c, lsl #12                    
+  0x1c6f5fc: ldr      x16, [x16, #0x9a0]                            <<< [pp+0x4c9a0] String: "appData4"
+  0x1c6f600: stur     w16, [x0, #0x27]                            
+  0x1c6f604: ldur     x1, [x29, #-0x10]                           
+  0x1c6f608: stur     w1, [x0, #0x2b]                             
+  0x1c6f60c: add      x16, x27, #0xa, lsl #12                     
+  0x1c6f610: ldr      x16, [x16, #0xe88]                            <<< [pp+0xae88] TypeArguments: <String, String>
+  0x1c6f614: stp      x0, x16, [x15]                              
+  0x1c6f618: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0x1c6f61c: b        #0x1bbf8ec                                    ; ReturnAsyncNotFutureStub
+  0x1c6f620: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1c6f624: b        #0x1c6f4e0                                  
+  0x1c6f628: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c6f62c: mov      x29, x15                                    
+  0x1c6f630: sub      x15, x15, #0x38                             
+  0x1c6f634: stur     x22, [x29, #-8]                             
+  0x1c6f638: mov      x6, x2                                      
+  0x1c6f63c: stur     x1, [x29, #-0x10]                           

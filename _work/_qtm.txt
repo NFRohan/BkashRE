@@ -1,0 +1,41 @@
+﻿  0xa1b1ec: stp      x29, x30, [x15, #-0x10]!                    
+  0xa1b1f0: mov      x29, x15                                    
+  0xa1b1f4: mov      x5, x3                                      
+  0xa1b1f8: ldr      x16, [x26, #0x48]                           
+  0xa1b1fc: cmp      x15, x16                                    
+  0xa1b200: b.ls     #0xa1b23c                                   
+  0xa1b204: ldur     w0, [x1, #7]                                
+  0xa1b208: add      x0, x0, x28, lsl #32                        
+  0xa1b20c: ldur     x1, [x0, #-1]                               
+  0xa1b210: ubfx     x1, x1, #0xc, #0x14                         
+  0xa1b214: mov      x16, x0                                     
+  0xa1b218: mov      x0, x1                                      
+  0xa1b21c: mov      x1, x16                                     
+  0xa1b220: mov      x3, x22                                     
+  0xa1b224: mov      x30, x0                                     
+  0xa1b228: ldr      x30, [x21, x30, lsl #3]                     
+  0xa1b22c: blr      x30                                         
+  0xa1b230: mov      x15, x29                                    
+  0xa1b234: ldp      x29, x30, [x15], #0x10                      
+  0xa1b238: ret                                                  
+  0xa1b23c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xa1b240: b        #0xa1b204                                   
+  0xa1b244: stp      x29, x30, [x15, #-0x10]!                    
+  0xa1b248: mov      x29, x15                                    
+  0xa1b24c: sub      x15, x15, #0x20                             
+  0xa1b250: mov      x0, x1                                      
+  0xa1b254: stur     x1, [x29, #-8]                              
+  0xa1b258: ldr      x16, [x26, #0x48]                           
+  0xa1b25c: cmp      x15, x16                                    
+  0xa1b260: b.ls     #0xa1b460                                   
+  0xa1b264: ldur     w1, [x0, #0xb]                              
+  0xa1b268: add      x1, x1, x28, lsl #32                        
+  0xa1b26c: cmp      w1, w22                                     
+  0xa1b270: b.eq     #0xa1b468                                   
+  0xa1b274: bl       #0xa1b470                                   
+  0xa1b278: stur     x0, [x29, #-0x10]                           
+  0xa1b27c: bl       #0x1be3764                                  
+  0xa1b280: mov      x1, x0                                      
+  0xa1b284: ldur     x0, [x29, #-0x10]                           
+  0xa1b288: stur     w0, [x1, #7]                                
+  0xa1b28c: ldur     x0, [x29, #-8]                              

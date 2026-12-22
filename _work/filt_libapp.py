@@ -1,5 +1,5 @@
 ﻿import re
-strs=open(r"E:\Projects\BkashRE\_work\libapp_strings.txt",encoding="utf-8",errors="ignore").read().splitlines()
+strs=open(r"D:\Github\BkashRE\_work\libapp_strings.txt",encoding="utf-8",errors="ignore").read().splitlines()
 def show(title, pred, limit=150):
     hits=[s for s in strs if pred(s)]
     print("\n=== %s (%d) ==="%(title,len(hits)))

@@ -1,0 +1,46 @@
+﻿  0x1bf5a28: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf5a2c: mov      x29, x15                                    
+  0x1bf5a30: sub      x15, x15, #0x20                             
+  0x1bf5a34: stur     x22, [x29, #-8]                             
+  0x1bf5a38: stur     x1, [x29, #-0x10]                           
+  0x1bf5a3c: stur     x2, [x29, #-0x18]                           
+  0x1bf5a40: ldr      x16, [x26, #0x48]                           
+  0x1bf5a44: cmp      x15, x16                                    
+  0x1bf5a48: b.ls     #0x1bf5aa0                                  
+  0x1bf5a4c: ldr      x0, [x27, #0x17b8]                            <<< [pp+0x17b8] TypeArguments: <bool>
+  0x1bf5a50: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1bf5a54: ldur     x1, [x29, #-0x10]                           
+  0x1bf5a58: ldur     w0, [x1, #7]                                
+  0x1bf5a5c: add      x0, x0, x28, lsl #32                        
+  0x1bf5a60: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1bf5a64: cmp      w0, w16                                     
+  0x1bf5a68: b.eq     #0x1bf5aa8                                  
+  0x1bf5a6c: stur     x0, [x29, #-0x20]                           
+  0x1bf5a70: bl       #0xa1ac08                                   
+  0x1bf5a74: bl       #0x1bf5ebc                                  
+  0x1bf5a78: mov      x1, x0                                      
+  0x1bf5a7c: ldur     x0, [x29, #-0x18]                           
+  0x1bf5a80: stur     w0, [x1, #7]                                
+  0x1bf5a84: mov      x2, x1                                      
+  0x1bf5a88: ldur     x1, [x29, #-0x20]                           
+  0x1bf5a8c: bl       #0x1bf5ab4                                    ; [MXC] Hva::call
+  0x1bf5a90: mov      x1, x0                                      
+  0x1bf5a94: stur     x1, [x29, #-0x10]                           
+  0x1bf5a98: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bf5a9c: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1bf5aa0: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bf5aa4: b        #0x1bf5a4c                                  
+  0x1bf5aa8: add      x9, x27, #0x1e, lsl #12                     
+  0x1bf5aac: ldr      x9, [x9, #0x9f0]                              <<< [pp+0x1e9f0] Field <uab._qnp@2590371237>: late (offset: 0x8)
+  0x1bf5ab0: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x1bf5ab4: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf5ab8: mov      x29, x15                                    
+  0x1bf5abc: sub      x15, x15, #0x18                             
+  0x1bf5ac0: stur     x22, [x29, #-8]                             
+  0x1bf5ac4: mov      x4, x1                                      
+  0x1bf5ac8: mov      x3, x2                                      
+  0x1bf5acc: stur     x1, [x29, #-0x10]                           
+  0x1bf5ad0: stur     x2, [x29, #-0x18]                           
+  0x1bf5ad4: ldr      x16, [x26, #0x48]                           
+  0x1bf5ad8: cmp      x15, x16                                    
+  0x1bf5adc: b.ls     #0x1bf5b48                                  

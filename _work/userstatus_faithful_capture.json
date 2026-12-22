@@ -1,0 +1,598 @@
+{
+ "captured_at": "2026-12-21T11:28:17.649625",
+ "fingerprint": "88744119-709a-43d8-9cd0-5a45fba0d898",
+ "deviceIdentifier": "f609c150-486f-4fe3-8cbf-ba9d2c16173c",
+ "app_status_response": {
+  "maintenanceHash": "93p4NW8BnCjX/Mqfb6SA/yiVyTgiOb1mIkKq7LeQIDwlIFUhFGgXuEmSF0/k/jr7g2QPtMG+1yKym6yyIHxU8AQkHAXp2tTVWNGkEbYexxaXPAW1nDss+di90tBnr6QQT90MNqZJFm559V5q364asXtusRy8Xz1TlG6ho6pqNh4XQIGWTXK3L1dSuQ==",
+  "maintenanceHash2": "55WkRPw9lz7NEasS9rZwYNjpkRSs8ESOZFgIoSqUJ2gDnzHgAyo5MpiGrpTXrw41ykD+NQLX",
+  "maintenanceStatus": false,
+  "maintenanceText": [
+   {
+    "language": "en",
+    "value": "bKash App is currently undergoing scheduled maintenance to enhance your experience. The service will be resumed shortly."
+   },
+   {
+    "language": "bn",
+    "value": "\u09b8\u09c7\u09ac\u09be\u09b0 \u09ae\u09be\u09a8 \u0989\u09a8\u09cd\u09a8\u09df\u09a8\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u09ac\u09bf\u0995\u09be\u09b6 \u0985\u09cd\u09af\u09be\u09aa-\u098f \u09ac\u09b0\u09cd\u09a4\u09ae\u09be\u09a8\u09c7 \u09b0\u0995\u09cd\u09b7\u09a3\u09be\u09ac\u09c7\u0995\u09cd\u09b7\u09a3\u09c7\u09b0 \u0995\u09be\u099c \u099a\u09b2\u099b\u09c7\u0964 \u0996\u09c1\u09ac \u09b6\u09c0\u0998\u09cd\u09b0\u0987 \u09ac\u09bf\u0995\u09be\u09b6 \u0985\u09cd\u09af\u09be\u09aa \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8\u0964"
+   }
+  ],
+  "termsAndConditions": [
+   {
+    "language": "bn",
+    "url": "https://images.capp.bka.sh/images/public/TnC/Bn.pdf"
+   },
+   {
+    "language": "en",
+    "url": "https://images.capp.bka.sh/images/public/TnC/En.pdf"
+   }
+  ],
+  "appVersion": {
+   "forceUpdate": false,
+   "updateNudgeVisibility": false,
+   "currentVersion": "7.4.0",
+   "minimumVersion": "7.4.0"
+  },
+  "googlePlayIntegrityEnabled": true,
+  "dataVersionCacheEnabled": true,
+  "payBillSettingDataVersion": 9943,
+  "hotKeySettingDataVersion": 8584,
+  "externalServiceDataVersion": 284,
+  "externalProviderDataVersion": 13,
+  "bkashToBankListDataVersion": 1201,
+  "bkashToMfsListDataVersion": 56,
+  "bkashToPspListDataVersion": 19,
+  "giftSettingDataVersion": 134,
+  "giftSettingsDataVersionV2": 444,
+  "fnfSettingDataVersion": 55,
+  "atmCashOutSettingsDataVersion": 26,
+  "autoRechargeSettingDataVersion": 47,
+  "loyaltySettingsDataVersion": 2613,
+  "savingsGenericSettingsDataVersion": 70,
+  "savingsGenericSettingsDataVersionV2": 660,
+  "savingsGenericSettingsDataVersionV3": 444,
+  "savingsTnCDataVersion": 12,
+  "islamicSavingsGenericSettingsDataVersion": 42,
+  "mapConfigDataVersion": 41,
+  "payoneerGenericSettingsDataVersion": 17,
+  "ngoOrganizationListSettingsDataVersion": 781,
+  "ngoPaymentUiSettingDataVersion": 11,
+  "transferMoneyVisaDebitSettingsVersion": 5,
+  "subscriptionConfigurationDataVersion": 64,
+  "dynamicSubscriptionConfigurationDataVersion": 10,
+  "remittanceStatementUiSettingsDataVersion": 14,
+  "remittanceCountryListConfigurationDataVersion": 38,
+  "vpnConnectionTypeAllowed": false,
+  "remittanceDynamicConfigurationDataVersion": 4,
+  "remittancePartnerListDataVersion": 58,
+  "fundSourceDataVersion": 307,
+  "requestMoneyConfigurationDataVersion": 10,
+  "groupSendMoneySettingsDataVersion": 3,
+  "sendMoneyCashOutChargeDataVersion": 6,
+  "payLaterFeatureConfigDataVersion": 65,
+  "payLaterBannerConfigDataVersion": 6,
+  "payLaterPageConfigDataVersion": 12,
+  "payLaterSpecialReceiverSettingDataVersion": 5,
+  "payLaterDataVersion": 0,
+  "biometricAuthConfigDataVersion": 7,
+  "biometricAuthConfigV2DataVersion": 12,
+  "addMoneyVisaSettingsVersion": 51,
+  "addMoneyAmexSettingsDataVersion": 50,
+  "addMoneyCardToBkashUiSettingsDataVersion": 139,
+  "appThemeSettingsDataVersion": 85,
+  "myChallengesUiSettingsV3DataVersion": 13,
+  "transactionHistoryUiSettingsDataVersion": 1106,
+  "insuranceGeneralUiSettingsVersion": 13,
+  "insuranceOrganizationSettingsVersion": 84,
+  "insuranceMarketplaceUiSettingsVersion": 54,
+  "insuranceMarketplaceHealthTypeSettingsDataVersion": 12,
+  "insuranceMarketplaceLifeTypeSettingsDataVersion": 4,
+  "insuranceMarketplaceLineOfBusinessSettingsDataVersion": 14,
+  "featureDataVersion": 1554,
+  "featureBasedCardSettingsDataVersion": 202,
+  "globalSearchSettingsDataVersion": 184,
+  "couponSettingsDataVersion": 90,
+  "notificationPreferenceUiSettingsDataVersion": 4,
+  "oneTapTransactionUiSettingsDataVersion": 20,
+  "npsbUiSettingsDataVersion": 14,
+  "ruleBasedRecommendationUiSettingsDataVersion": 18,
+  "loanUiSettingsDataVersion": 12,
+  "myBkashUiSettingsDataVersion": 20,
+  "offerStoryConfig": {
+   "storyImageIntervalSecond": 10,
+   "storyVideoIntervalSecond": 10
+  },
+  "pullToRefreshConfig": {
+   "pullToRefreshEnabled": true,
+   "refreshIntervalInSecond": 20
+  },
+  "nearbyServicesStyleUrl": "https://maps.bkash.com/styles/street/style.json",
+  "nearbyServicesStyleUrlBn": "https://maps.bkash.com/styles/street_bn/style.json",
+  "onBoardingRequired": true,
+  "smsAccountApp": "bKash",
+  "smsAccountSelfReg": "bKash",
+  "dynamicBqrMaxAmountLimit": "50000.00",
+  "subFeatureSwitches": [
+   {
+    "subFeatureName": "MY_BKASH_REVAMP",
+    "enabled": true
+   },
+   {
+    "subFeatureName": "BKASH_ASSISTANT_SCREENSHOT_DISABLED",
+    "enabled": true
+   },
+   {
+    "subFeatureName": "AVA_CONV_FRAMEWORK_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "AUTO_PAYMENTS_AIRTIME",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SEND_MONEY_FNF",
+    "enabled": true
+   },
+   {
+    "subFeatureName": "AUTO_PAYMENTS_SEND_MONEY",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "YOUTH_ACCOUNT_REGISTRATION",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SHOULD_CROP_OCR_IMAGE",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "COUPON_PAY_BILL",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SEND_MONEY_CASH_OUT_CHARGE",
+    "enabled": true
+   },
+   {
+    "subFeatureName": "MSISDN_SWITCH_PIN_RESET_ENABLED",
+    "enabled": true
+   },
+   {
+    "subFeatureName": "COUPON_PAY_MERCHANT",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SEND_MONEY_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "LOAN_NOC_REQUEST",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PAYMENT_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "TAP_TO_SCAN_BANK_CARD",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PIN_RESET_VIA_AVA_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SEND_MONEY_REQUEST",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PIN_RESET_VIA_CUSTOMER_APP",
+    "enabled": true
+   },
+   {
+    "subFeatureName": "ENABLE_SUBSCRIPTION_ENTRY_IN_PAYMENT",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "MR_RECOMMENDED_PACKS_ENABLED",
+    "enabled": true
+   },
+   {
+    "subFeatureName": "GOOGLE_PLAY_STANDARD_API_VERIFICATION_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "ACCESSIBILITY_APP_CHECK_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "REMITTANCE_STATEMENT",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "NFC_PAYMENT_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SPECIAL_CASH_OUT_AMOUNT_PAGE_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "MR_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PAY_BILL_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SEND_MONEY_GROUP",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "FOREST_MAINTENANCE_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "BUNDLES_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "MOBILE_RECHARGE_RBR_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "AUTO_PAYMENTS_PAY_BILL",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "IOS_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "GLOBAL_SEARCH_VOICE_SEARCH_ENABLE",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "ANDROID_VOICE_SEARCH_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "BKASH_ASSISTANT_BETA_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "COUPON_EDUCATION",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "GLOBAL_SEARCH_ENABLE",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "APP_DATA_DISABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "BKASH_ASSISTANT_ENABLED_IOS",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "AUTO_PAYMENTS",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PAY_LATER_NOC_REQUEST",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "BKASH_ASSISTANT_ENABLED_ANDROID",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "LOYALTY_MAINTENANCE_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "REMITTANCE_STATEMENT_CARD",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "ANDROID_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "FAST_RECHARGE_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PAY_LATER_PAY_MERCHANT",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "VOUCHER_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SEND_MONEY_FNF_BIOMETRIC_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "COUPON_AIRTIME",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "REMEMBER_SESSION",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "BANGLA_QR_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "FUND_SOURCE_CONFIG_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "CASH_OUT_FNF",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PAYMENT_RBR_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "AVA_APP_UPDATE_REQUIRED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "IOS_VOICE_SEARCH_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SHOULD_SHOW_OCR_RETAKE_PAGE",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "SEND_MONEY_WRONG_NUMBER_DISCLAIMER",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "REQUEST_PAYMENT_CARD",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "PAYMENT_CONSENT_CAPTURE_ENABLED",
+    "enabled": false
+   },
+   {
+    "subFeatureName": "COUPON_CASH_OUT",
+    "enabled": false
+   }
+  ],
+  "qrOfferUrlList": [
+   "https://www.bkash.com/",
+   "https://www.bkash.com/app/",
+   "https://ramadan.bkash.com/?utm_source=app-ops&utm_medium=qr-code&utm_campaign=ramadan&utm_id=bkash_ramadan&utm_term=cpm&utm_content=activation",
+   "https://qrbkash.com?id=63831bb56825f4e2d47c5556",
+   "https://shop.bkash.com/prothom-alo-trustrm53998/paymentlink/default-payment"
+  ],
+  "rememberSessionText": [
+   {
+    "language": "en",
+    "value": "By ticking this box, you agree to stay logged in for 5 days. You can log out anytime from bKash menu."
+   },
+   {
+    "language": "bn",
+    "value": "\u098f\u0996\u09be\u09a8\u09c7 \u099f\u09bf\u0995 \u09a6\u09bf\u09af\u09bc\u09c7 \u0986\u09aa\u09a8\u09bf \u09eb \u09a6\u09bf\u09a8\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u09b2\u0997 \u0987\u09a8 \u0995\u09b0\u09c7 \u09b0\u09be\u0996\u09a4\u09c7 \u09b8\u09ae\u09cd\u09ae\u09a4 \u09b9\u099a\u09cd\u099b\u09c7\u09a8\u0964 \u0986\u09aa\u09a8\u09bf \u09ac\u09bf\u0995\u09be\u09b6 \u09ae\u09c7\u09a8\u09cd\u09af\u09c1 \u09a5\u09c7\u0995\u09c7 \u09af\u09c7\u0995\u09cb\u09a8\u09cb \u09b8\u09ae\u09af\u09bc \u09b2\u0997 \u0986\u0989\u099f \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u09a8\u0964"
+   }
+  ],
+  "countryCodeSettings": [
+   {
+    "countryIsoCode": "BD",
+    "countryCode": "+88",
+    "countryName": [
+     {
+      "language": "en",
+      "value": "Bangladesh"
+     },
+     {
+      "language": "bn",
+      "value": "\u09ac\u09be\u0982\u09b2\u09be\u09a6\u09c7\u09b6"
+     }
+    ],
+    "flagUrl": "https://images.capp.bka.sh/images/public/generic-configuration/yBIrbhPu-Flag_Bangladesh.png",
+    "phoneNumberRegex": "^01[3-9]\\d{8}$"
+   }
+  ],
+  "accessibilityAppList": [
+   "com.xiaomi.aicr",
+   "com.antivirus",
+   "com.transsion.mol",
+   "com.walton.dms",
+   "com.transsion.phonemanager",
+   "com.transsion.folax",
+   "com.samsung.android.game.honeyplayplus",
+   "com.kahf.dns",
+   "com.android.mipop",
+   "com.mavenkalabs.adskipper",
+   "com.oplus.viewtalk",
+   "com.domobile.applockwatcher",
+   "rk.android.app.lockscreen",
+   "com.olalab.lockscreen",
+   "com.wispr.flowapp",
+   "com.milink.service",
+   "com.anydesk.adcontrol.ad1",
+   "com.eyefilter.nightmode.bluelightfilter",
+   "com.androxus.touchthenotch",
+   "com.motorola.handwriting",
+   "com.arrowsapp.nightscreen",
+   "com.qqlabs.minimalistlauncher",
+   "com.easytouch.assistivetouch",
+   "com.talpa.translate",
+   "com.coloros.codebook",
+   "com.sand.airdroidkids",
+   "com.transsnet.store",
+   "com.hihonor.awareness",
+   "com.cpark.nobee",
+   "org.cliprelay",
+   "com.vivo.favorite",
+   "com.teamviewer.quicksupport.addon.universal",
+   "com.motorola.actions",
+   "ridmik.dovashiapp",
+   "com.oplus.viewtalk",
+   "com.huawei.recsys",
+   "com.flashget.kidscontrol",
+   "com.twikapp.android",
+   "com.app.keepertools",
+   "com.lapp.emisathi",
+   "com.samsung.android.app.goodcatch",
+   "com.launcher.smart.android",
+   "com.sand.remotesupportaddon",
+   "com.mavenkalabs.adskipper",
+   "com.translapp.translator.go",
+   "com.olalab.lockscreen",
+   "com.talpa.translate",
+   "com.hardyinfinity.screen.color",
+   "com.oasisfeng.greenify",
+   "com.hihonor.HnMultiScreenShot",
+   "com.catalinagroup.callrecorder.sgs",
+   "com.samsung.android.smartmirroring",
+   "com.samsung.android.app.reminder",
+   "bitpit.launcher",
+   "com.x8bit.bitwarden",
+   "com.advancedprocessmanager",
+   "touch.assistivetouch.easytouch",
+   "com.microsoft.launcher",
+   "com.samsung.android.accessibility.talkback",
+   "com.miui.carlink",
+   "ridmik.words",
+   "com.urbandroid.ddc",
+   "com.catalinagroup.callrecorder.helper",
+   "nl.matthijsvh.screenoff",
+   "com.mdiwebma.screenshot",
+   "com.blockerhero",
+   "com.redsoft.zerocleaner",
+   "com.transsion.screencapture",
+   "com.sec.samsungsoundphone",
+   "com.appstar.callrecorder",
+   "com.brainrot.android",
+   "droom.sleepIfUCan",
+   "jp.co.bbss.android.security.sagiwall_softbank",
+   "com.socialsentry.ai",
+   "com.burockgames.timeclocker",
+   "com.voice.ai.deep.translate",
+   "com.themekit.widgets.themes",
+   "easycontrol.controlcenter.controlpanel.simple",
+   "com.a0soft.gphone.acc.free",
+   "com.nostudio.novolume",
+   "com.ioscontrol.themed.control.center.smart",
+   "com.androidassistant.free",
+   "com.dobest.dynamic",
+   "call.recorder.automatic.acr",
+   "com.aiunit.aon",
+   "com.jamworks.doubletaptosleepscreenoff",
+   "com.raftechnology.clarityguard",
+   "com.zte.personalagent",
+   "com.automaticcallrecorder.autorecordphonecalls",
+   "flar2.homebutton",
+   "com.pryshedko.mtisland",
+   "com.jamworks.dynamicspot",
+   "com.easy.all.language.translate",
+   "com.truedevelopersstudio.automatictap.autoclicker",
+   "com.piriform.ccleaner",
+   "com.tafayor.hiddenappsdetector",
+   "com.phonephreak.volumekeyclicker",
+   "com.devicemanager.app",
+   "com.speed.gc.autoclicker.automatictap",
+   "flud.fludnav.fludnavbar",
+   "com.pransuinc.backbutton",
+   "com.tafayor.hibernator",
+   "com.miui.accessibility.linlxsi",
+   "calculatorlock.calculatorvault.photovault.hider",
+   "com.micontrolcenter.customnotification",
+   "com.ydzlabs.chattranslator",
+   "com.inscode.autoclicker",
+   "io.github.sds100.keymapper",
+   "com.kddi.selfcare.client",
+   "com.nitin.volumnbutton",
+   "com.wverlaek.block",
+   "com.tombayley.volumepanel",
+   "bin.mt.plus.canary",
+   "com.youdao.hindict",
+   "com.musheer360.swiftslate",
+   "net.voice.smart.space",
+   "com.safeemisolutions.running",
+   "com.yc.gloryfit",
+   "com.appz.doubletap.lock.unlock",
+   "com.launcher.smart.android.beta",
+   "ginlemon.flowerfree",
+   "com.e2softtechnology.lockscreen",
+   "tech.sandeepkumar.phonepowermenuoptions",
+   "com.kms.free",
+   "com.transsion.tranfacmode",
+   "com.callapp.contacts",
+   "com.superyao.quicklock",
+   "com.zq.final",
+   "appinventor.ai_pralayaranjan24.Reboot",
+   "net.voice.smart.space",
+   "com.goodlife.taptosleep",
+   "com.reelcounter.app",
+   "com.nerivoclick",
+   "com.ozofour.locke",
+   "com.memo.notepad",
+   "com.pri.aimemory",
+   "com.baliuapps.superapp",
+   "com.yaojian.protecteye",
+   "com.mobikeeper.global",
+   "com.domobile.applock",
+   "com.balmuda.phone.launcher",
+   "com.sparklingapps.callrecorder",
+   "com.pri.chatagent",
+   "com.kahf.kids",
+   "com.mubassir.lustmanagerapp"
+  ],
+  "updateTime": "2026-12-21 11:28:16:703 +0600"
+ },
+ "A_used": "8d82d11066",
+ "user_status_request": {
+  "headers": {
+   "Accept": "application/json",
+   "Content-Type": "application/json",
+   "sessionId": "",
+   "guestSessionId": "",
+   "x-latitude": "",
+   "x-longitude": "",
+   "appName": "bKash",
+   "packageName": "com.bKash.customerapp",
+   "version": "7.4.0",
+   "buildNumber": "39008754",
+   "deviceIdentifier": "f609c150-486f-4fe3-8cbf-ba9d2c16173c",
+   "deviceFingerPrintId": "88744119-709a-43d8-9cd0-5a45fba0d898",
+   "x-appVersion": "Z208UYCOVG6EA",
+   "model": "samsung_SM-G990U1",
+   "screenName": "/",
+   "combinedData": "MDI0NDU1YjQ1NWE4MzVjMTFkY2E0NjExNmVhY9pyJJq3T+jMP+cR/38eLrCQDdLce7d2",
+   "pathData": "N2UwNzE3YzA3ZDgxMmNkYTg1MWM3MWMzNTg2Y0LYfYt7J3OBfoXpFklIdAF02C2NFtjB0SwqLdUVasbN9nQ3jq3al7Bpd6ryniRGOw88jza6TrUj",
+   "pathData2": "Yzc5YWRhYzhiM2U4MTE5MDg1ZWM5MDM1ZDIxMKqo8Zhcpzvgu235Qn407Su9tGfnhI+G+032iF6+ElbJn0BAI2URKAxSSAbBzt+mc9UYrM1L4vThbeYCeKWU",
+   "pathData3": "ODU2N2UyMDllZTgyYTczNDg3ZWEzMjlkZGFlN0H0MLq/ttwyb/4Rwdkr9a+wQRFUWJz/kbnUEZdWtqfPNmxFhxknCJ65qxLrE8SxuPzR0tLJmfdZ"
+  },
+  "body": {
+   "userIdentityNumber": "01000000000",
+   "simSerial": "8992010000123456789",
+   "userFingerPrintId": "88744119-709a-43d8-9cd0-5a45fba0d898",
+   "countryCode": "BD",
+   "googlePlayIntegrityData": null,
+   "appVersion": null,
+   "screenName": null,
+   "appData": "ODA2ZWQ0ZTk4NzM2MDVlNzQwNDgxOGIzN2NkM0gP6/l87WcNCVq5Wf0tpe45m9aeDWeVUVdwK0k/SRyutA==",
+   "appData2": "OTA4YmRhOTc1YjBjOTA3YmMyOWI0Njc2OTUzOaTNBjGT4fvHTPYU2nANch/XMjJO98dVacPpUimtTcJXn+6yONJczArHI5ZUhAiTvWJUpDWD+p3lWbZyjw==",
+   "appData3": "YTg2NmFlODE4NDMzYjM4YzMzMDRhNTVkZGE0Mfep7P6FXP942pHRQv+jQyvT4SM/S8OpQmYQmbdj7lKcuGA62nAffOkCzL02ylui46QlXQSktck+qGgZkQ==",
+   "appData4": "M2VlNzFkZTdlNzc3YzRhN2IyMWE2OTVhZWNkMWhvkIlZkGA1w0oq6h1LbuD9+oUzKD1qdMIRW9xqK1URBHpjrvdsQzlUMy9s0GSG8vVK9WwEeeIBGy2ctjDLI2tmdGMGlIffhcF/1uBQvtl5HoUwi80okJwiWegzZHNnbPMbRP+Ur52SkDmt0485Gwu4y/b0kYGwdRyGfD2It6qohLNYUbpVBnmxUcWp4SgZk5PhQWRJjy7tRstnLoI0wbqIUiQ1MZtPz9ZUhdOb0HfBvnXHKNFChTHe6nYATSAXZAls6kw1q9bKAGviBg==",
+   "appData5": "NTEzYjBkMWE0MjU0YzZiOTEwOGNiOTVjMjcwMrbbm0GsvXaM1KfYugPPM0BSerGkckOdxBVb2PWn9HgaLT2Uuqq+JoMYMhuxZuwEP7bJEnx3/tsYxvkB6JYoxuZh4I6NzVGPhQqbfTFh6xgcYt3YDe5nyQt868FUoZ8f27o2ZVoq7XnOJVISR+3v1/ifa7VnrHxsxkgOpEK538+5qNzTh2Kep6Xm082ETM9MlU4Tbt0pumKYXdGDC9QdbY+gVtSD6ggm46kMSVd2hHPxf4WgDVbheZskUFMfw4GSFc2Uxa9U2g6qMWJL5NNf8KPyzl4olWqSF1G95dwkb3X3Z+gdu7eR53JIIJFQgJcFbhzq4aU4fFsOVbC14XjzQ2tq0EIgCH+Dx0fNNVDBhJoNeSnSK6jPLBjOleAmTrrPK1zcAV/lD7sW9ajvonRz9ZdnaZVyCD3RgxK4EVxhF6xewObqjT7tmJ+TqH4p9DB3/B/MgZGy1vkc0C1kesdlXIuVgI6/Oj47KJcElVv2tOlYP7HQT+2NPatRNeJMUACQiTPw4t3a6YH6dQsHTDPIaUzRd8MQqXxdBPIMOdlgRMp0qUAAyncUD1myM9MCFbzLJh7ApfG2rnbaB9wM3l1DQkdjEHvCiJx0BM3JKuFYR41juTgzLsDuKVzh/AfAOMZC3fbqFmfUa9U5pzQNNi3D7dnpDE4Tgd5IaH5dKwX9lDo9SvheexKJpCMkp8jvTmdF3RtaV3CPAuWrent/l94UCr0HN1CadOfnV8RNDawAISs3m0TImiMTMnHLypY4OI2hC+NlNKjSxtClTjlnTYfOyx4vANdqyS+rimCRVt0hwSoIguN29DPGurqoIoIr/GAqp+8xG3i3SVhPo7T/+VyKzky66A=="
+  }
+ },
+ "user_status_response": {
+  "status": 400,
+  "text": "{\"updateTime\":\"2026-12-21 11:28:17:078 +0600\",\"errorMessage\":[{\"language\":\"bn\",\"value\":\"\u09b8\u09bf\u09ae \u0995\u09be\u09b0\u09cd\u09a1 \u09b8\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964 \u09b8\u09cd\u09b2\u099f 1 \u098f \u09b8\u09bf\u09ae \u0995\u09be\u09b0\u09cd\u09a1 \u09b0\u09be\u0996\u09c1\u09a8 \u098f\u09ac\u0982 \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u0986\u09ac\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8\"},{\"language\":\"en\",\"value\":\"No SIM card detected. Please place SIM card in slot 1 and try again\"}],\"errorCode\":\"2095\",\"internalCode\":\"BAD_FINGERPRINT\"}"
+ }
+}

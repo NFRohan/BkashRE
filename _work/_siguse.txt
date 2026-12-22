@@ -1,0 +1,49 @@
+﻿  0x1d74f70: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1d74f74: mov      x1, x0                                      
+  0x1d74f78: ldur     x0, [x29, #-0x20]                           
+  0x1d74f7c: stur     w0, [x1, #0xf]                              
+  0x1d74f80: ldur     x0, [x29, #-0x18]                           
+  0x1d74f84: ldur     w2, [x0, #7]                                
+  0x1d74f88: add      x2, x2, x28, lsl #32                        
+  0x1d74f8c: stur     w2, [x1, #0x13]                             
+  0x1d74f90: ldur     x2, [x29, #-0x28]                           
+  0x1d74f94: stur     w2, [x1, #0x17]                             
+  0x1d74f98: ldur     w2, [x0, #0xf]                              
+  0x1d74f9c: add      x2, x2, x28, lsl #32                        
+  0x1d74fa0: stur     w2, [x1, #0x1b]                             
+  0x1d74fa4: ldur     w2, [x0, #0x13]                             
+  0x1d74fa8: add      x2, x2, x28, lsl #32                        
+  0x1d74fac: stur     w2, [x1, #0x1f]                             
+  0x1d74fb0: str      x1, [x15]                                   
+  0x1d74fb4: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1d74fb8: stur     x0, [x29, #-0x18]                           
+  0x1d74fbc: ldr      x0, [x26, #0x78]                            
+  0x1d74fc0: ldr      x0, [x0, #0x2b58]                           
+  0x1d74fc4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1d74fc8: cmp      w0, w16                                     
+  0x1d74fcc: b.ne     #0x1d74fdc                                  
+  0x1d74fd0: add      x2, x27, #8, lsl #12                        
+  0x1d74fd4: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x1d74fd8: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1d74fdc: add      x16, x27, #8, lsl #12                       
+  0x1d74fe0: ldr      x16, [x16, #0xc88]                            <<< [pp+0x8c88] TypeArguments: <pUf>
+  0x1d74fe4: stp      x0, x16, [x15, #8]                          
+  0x1d74fe8: add      x16, x27, #8, lsl #12                       
+  0x1d74fec: ldr      x16, [x16, #0xc90]                            <<< [pp+0x8c90] String: "PluginHardware"
+  0x1d74ff0: str      x16, [x15]                                  
+  0x1d74ff4: add      x4, x27, #8, lsl #12                        
+  0x1d74ff8: ldr      x4, [x4, #0x408]                              <<< [pp+0x8408] List(7) [0x1, 0x2, 0x2, 0x1, "Ppm", 0x1, Null]
+  0x1d74ffc: bl       #0xabdad8                                   
+  0x1d75000: mov      x1, x0                                      
+  0x1d75004: bl       #0x1d75034                                  
+  0x1d75008: mov      x1, x0                                      
+  0x1d7500c: stur     x1, [x29, #-0x20]                           
+  0x1d75010: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1d75014: ldur     x1, [x29, #-0x10]                           
+  0x1d75018: ldur     x2, [x29, #-0x18]                           
+  0x1d7501c: mov      x3, x0                                      
+  0x1d75020: ldr      x4, [x27, #0x360]                             <<< [pp+0x360] List(5) [0, 0x3, 0, 0x3, Null]
+  0x1d75024: bl       #0x1c6f7a8                                  
+  0x1d75028: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1d7502c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1d75030: b        #0x1d74f34                                  

@@ -1,0 +1,52 @@
+﻿  0xd7a8d0: stp      x29, x30, [x15, #-0x10]!                    
+  0xd7a8d4: mov      x29, x15                                    
+  0xd7a8d8: sub      x15, x15, #0x20                             
+  0xd7a8dc: stur     x1, [x29, #-8]                              
+  0xd7a8e0: ldr      x16, [x26, #0x48]                           
+  0xd7a8e4: cmp      x15, x16                                    
+  0xd7a8e8: b.ls     #0xd7a9a8                                   
+  0xd7a8ec: ldr      x0, [x26, #0x78]                            
+  0xd7a8f0: ldr      x0, [x0, #0x2b58]                           
+  0xd7a8f4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd7a8f8: cmp      w0, w16                                     
+  0xd7a8fc: b.ne     #0xd7a90c                                   
+  0xd7a900: add      x2, x27, #8, lsl #12                        
+  0xd7a904: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xd7a908: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xd7a90c: add      x16, x27, #9, lsl #12                       
+  0xd7a910: ldr      x16, [x16, #0x58]                             <<< [pp+0x9058] TypeArguments: <Ju>
+  0xd7a914: stp      x0, x16, [x15]                              
+  0xd7a918: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xd7a91c: bl       #0xabdad8                                   
+  0xd7a920: stur     x0, [x29, #-0x10]                           
+  0xd7a924: ldr      x1, [x26, #0x78]                            
+  0xd7a928: ldr      x1, [x1, #0x2b58]                           
+  0xd7a92c: add      x16, x27, #0xa, lsl #12                     
+  0xd7a930: ldr      x16, [x16, #0xd20]                            <<< [pp+0xad20] TypeArguments: <Lu>
+  0xd7a934: stp      x1, x16, [x15]                              
+  0xd7a938: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xd7a93c: bl       #0xabdad8                                   
+  0xd7a940: mov      x3, x0                                      
+  0xd7a944: ldur     x2, [x29, #-8]                              
+  0xd7a948: add      x1, x27, #0x26, lsl #12                     
+  0xd7a94c: ldr      x1, [x1, #0x168]                              <<< [pp+0x26168] String: "auth/pre-init"
+  0xd7a950: stur     w1, [x2, #0xb]                              
+  0xd7a954: ldur     x0, [x29, #-0x10]                           
+  0xd7a958: stur     w0, [x2, #0xf]                              
+  0xd7a95c: ldurb    w16, [x2, #-1]                              
+  0xd7a960: ldurb    w17, [x0, #-1]                              
+  0xd7a964: and      x16, x17, x16, lsr #2                       
+  0xd7a968: tst      x16, x28, lsr #32                           
+  0xd7a96c: b.eq     #0xd7a974                                   
+  0xd7a970: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xd7a974: mov      x0, x3                                      
+  0xd7a978: stur     w0, [x2, #0x13]                             
+  0xd7a97c: tbz      w0, #0, #0xd7a998                           
+  0xd7a980: ldurb    w16, [x2, #-1]                              
+  0xd7a984: ldurb    w17, [x0, #-1]                              
+  0xd7a988: and      x16, x17, x16, lsr #2                       
+  0xd7a98c: tst      x16, x28, lsr #32                           
+  0xd7a990: b.eq     #0xd7a998                                   
+  0xd7a994: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xd7a998: mov      x0, x22                                     
+  0xd7a99c: mov      x15, x29                                    

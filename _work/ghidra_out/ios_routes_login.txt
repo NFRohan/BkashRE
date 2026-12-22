@@ -1,0 +1,161 @@
+﻿ios_blutter_out/asm/bkash_next\core\app_routes.dart:1386:     // 0x328ffc: r16 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:1387:     //     0x328ffc: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:1403:     // 0x32902c: r2 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:1404:     //     0x32902c: add             x2, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:1408:     // 0x329038: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:1409:     //     0x329038: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:1425:     // 0x329068: r2 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:1426:     //     0x329068: add             x2, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:6866:     // 0x32d84c: r0 = LoginPage()
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:6874:   [closure] static OnBoardingPinPage <anonymous closure>(dynamic, BuildContext) {
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:6879:     // 0x32d870: r0 = OnBoardingPinPage()
+ios_blutter_out/asm/bkash_next\core\app_routes.dart:6880:     //     0x32d870: bl              #0x32d880  ; AllocateOnBoardingPinPageStub -> OnBoardingPinPage (size=0x10)
+ios_blutter_out/asm/bkash_next\ui\main\conversation\conversation_home_page.dart:1557:     // 0x4d1774: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\main\conversation\conversation_home_page.dart:1558:     //     0x4d1774: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\main\conversation\conversation_home_page.dart:1575:     // 0x4d17a4: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\conversation\conversation_home_page.dart:1576:     //     0x4d17a4: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:157:     // 0x5f760c: r8 = LoginPageArgs?
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:158:     //     0x5f760c: add             x8, PP, #0x64, lsl #12  ; [pp+0x64760] Type: LoginPageArgs?
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:1633:     // 0x5f742c: r0 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:1634:     //     0x5f742c: add             x0, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:2688:     // 0x5fca90: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:2689:     //     0x5fca90: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:2816:     // 0x5fcbe0: r1 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:2817:     //     0x5fcbe0: add             x1, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:4759: class LoginPageArgs extends Object {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:9: abstract class __OnBoardingPinPageState&State&UserWalletPinMixin extends State<dynamic>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:86:     //     0x2272bc: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.onboardingInputBloc>: late (offset: 0x30)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:91:     //     0x2272c8: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.customKeypadBloc>: late (offset: 0x70)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:112:     //     0x6043b4: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.proceedButtonMovementBloc>: late (offset: 0x50)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:124:     // 0x6043cc: SetupParameters(__OnBoardingPinPageState&State&UserWalletPinMixin this /* r1 => r0, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:157:     // 0x604428: r8 = LoginPageArgs?
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:158:     //     0x604428: add             x8, PP, #0x64, lsl #12  ; [pp+0x64760] Type: LoginPageArgs?
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:229:     // 0xa77a04: SetupParameters(__OnBoardingPinPageState&State&UserWalletPinMixin this /* r1 => r1, fp-0x8 */, dynamic _ /* r2 => r2, fp-0x10 */, dynamic _ /* r3 => r3, fp-0x18 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:268:     //     0xa77a6c: add             x1, PP, #0x64, lsl #12  ; [pp+0x647b0] AnonymousClosure: (0xa77e4c), in [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMi
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:304:     //     0xa77ad4: add             x1, PP, #0x64, lsl #12  ; [pp+0x647b8] AnonymousClosure: (0xa77b44), in [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMi
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:335:     //     0xa77b2c: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.onboardingInputBloc>: late (offset: 0x30)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:340:     //     0xa77b38: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.proceedButtonBloc>: late (offset: 0x38)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:468:     //     0xa77c90: bl              #0xa77d0c  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin::_trackRememberSessionEvent
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:492:     //     0xa77cd0: add             x9, PP, #0x64, lsl #12  ; [pp+0x647a0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.appStateBloc>: late (offset: 0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:502:     //     0xa77ce8: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.customKeypadBloc>: late (offset: 0x70)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:507:     //     0xa77cf4: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.onboardingInputBloc>: late (offset: 0x30)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:512:     //     0xa77d00: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.customKeypadBloc>: late (offset: 0x70)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:524:     // 0xa77d18: SetupParameters(__OnBoardingPinPageState&State&UserWalletPinMixin this /* r1 => r1, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:631:     //     0xa77e34: add             x9, PP, #0x64, lsl #12  ; [pp+0x647a0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.appStateBloc>: late (offset: 0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:738:     //     0xa77f54: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.proceedButtonBloc>: late (offset: 0x38)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:743:     //     0xa77f60: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.proceedButtonBloc>: late (offset: 0x38)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:755:     // 0xc8db94: SetupParameters(__OnBoardingPinPageState&State&UserWalletPinMixin this /* r1 => r2, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:834:     //     0xc8dc74: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.onboardingInputBloc>: late (offset: 0x30)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:839:     //     0xc8dc80: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.proceedButtonBloc>: late (offset: 0x38)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:844:     //     0xc8dc8c: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.proceedButtonMovementBloc>: late (offset: 0x50)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:849:     //     0xc8dc98: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.customKeypadBloc>: late (offset: 0x70)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:858: abstract class __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver extends __OnBoardingPinPageState&State&UserWalletPinMixin
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:864: abstract class __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin extends __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:874:     // 0x604830: SetupParameters(__OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin this /* r1 => r1, fp-0x8 */, dynamic _ /* r2 => r2, fp-0x10 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:928: abstract class __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin&BiometricAuthMixin extends __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:940:     // 0x604f28: SetupParameters(__OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin&BiometricAuthMixin this /* r1 => r1, fp-0x10 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:971:     //     0x604f78: add             x9, PP, #0x64, lsl #12  ; [pp+0x64730] Field <__OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin&BiometricAuthMixin@3054128827.b
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:983:     // 0xa78280: SetupParameters(__OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin&BiometricAuthMixin this /* r1 => r0, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1025: abstract class __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin&BiometricAuthMixin&RouteAware extends __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBind
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1030: class _OnBoardingPinPageState extends __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin&BiometricAuthMixin&RouteAware {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1045:     //     0x2271d4: bl              #0x227214  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin::invalidateUserInput
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1170:     // 0x6041f4: SetupParameters(_OnBoardingPinPageState this /* r1 => r1, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1187:     //     0x604220: bl              #0x6043c0  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin::extractLoginArgs
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1190:     //     0x604228: bl              #0x604394  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin::initProceedButton
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1254:     // 0x6042d8: r0 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1255:     //     0x6042d8: add             x0, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1264:     //     0x6042f0: add             x1, PP, #0x64, lsl #12  ; [pp+0x646e0] AnonymousClosure: (0x6044e4), in [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::build (0x6041e8)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1309:     //     0x604364: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.proceedButtonMovementBloc>: late (offset: 0x50)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1314:     //     0x604370: add             x9, PP, #0x64, lsl #12  ; [pp+0x646f0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.scrollController>: late (offset: 0x78)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1319:     //     0x60437c: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.customKeypadBloc>: late (offset: 0x70)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1324:     //     0x604388: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.onboardingInputBloc>: late (offset: 0x30)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1381:     //     0x604574: bl              #0x604e28  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::disableBiometricAuth
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1423:     //     0x6045e8: bl              #0x604d7c  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_resetOnboardingState
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1432:     //     0x604600: bl              #0x604d7c  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_resetOnboardingState
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1465:     //     0x60465c: bl              #0x604ca4  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_showConversationalPinResetBottomSheet
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1472:     //     0x604670: bl              #0x604bb0  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_sendEventForAssistedPinResetBottomSheetOpen
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1522:     //     0x604700: bl              #0x604750  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_showUssdOptInSessionExpiryModal
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1531:     //     0x604714: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7f0] Field <_OnBoardingPinPageState@3054128827._appStatusCubit@3054128827>: late (offset: 0xa0)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1536:     //     0x604720: add             x9, PP, #0x64, lsl #12  ; [pp+0x646f8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.loadingBloc>: late (offset: 0x28)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1541:     //     0x60472c: add             x9, PP, #0x64, lsl #12  ; [pp+0x646f8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.loadingBloc>: late (offset: 0x28)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1546:     //     0x604738: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7e8] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.customKeypadBloc>: late (offset: 0x70)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1551:     //     0x604744: add             x9, PP, #0x64, lsl #12  ; [pp+0x64700] Field <_OnBoardingPinPageState@3054128827._signUpBloc@3054128827>: late (offset: 0x90)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1563:     // 0x60475c: SetupParameters(_OnBoardingPinPageState this /* r1 => r1, fp-0x8 */, dynamic _ /* r2 => r2, fp-0x10 */, dynamic _ /* r3 => r3, fp-0x18 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1624:     //     0x604804: bl              #0x604824  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1680:     // 0x604c14: r16 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1681:     //     0x604c14: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1737:     // 0x604cb0: SetupParameters(_OnBoardingPinPageState this /* r1 => r1, fp-0x8 */, dynamic _ /* r2 => r2, fp-0x10 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1760:     //     0x604cf0: add             x1, PP, #0x64, lsl #12  ; [pp+0x64720] AnonymousClosure: (0x604d3c), in [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_showConversationalPi
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1826:     // 0x604d88: SetupParameters(_OnBoardingPinPageState this /* r1 => r1, fp-0x10 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1880:     //     0x604e18: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7d0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.onboardingInputBloc>: late (offset: 0x30)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1894:     // 0x604e34: SetupParameters(_OnBoardingPinPageState this /* r1 => r1, fp-0x10 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1966:     //     0x604ef8: bl              #0x604f1c  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1988:     // 0xa777c4: SetupParameters(_OnBoardingPinPageState this /* r1 => r0, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1997:     //     0xa777dc: bl              #0xa78274  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin&WidgetsBindingObserver&UssdOptInSessionExpiryModalMixin
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2142:     //     0xa77998: bl              #0xa77f6c  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_setLogInData
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2145:     //     0xa779a0: add             x1, PP, #0x64, lsl #12  ; [pp+0x64788] AnonymousClosure: (0xa78448), in [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_startRegLogin (0xa78
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2151:     //     0xa779b0: add             x1, PP, #0x64, lsl #12  ; [pp+0x64790] AnonymousClosure: (0xa782e4), in [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_trackOnBoardingEvent
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2160:     //     0xa779cc: bl              #0xa779f8  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin::listeningUserInput
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2186:     // 0xa77f78: SetupParameters(_OnBoardingPinPageState this /* r1 => r1, fp-0x10 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2308:     //     0xa780c4: add             x9, PP, #0x64, lsl #12  ; [pp+0x64700] Field <_OnBoardingPinPageState@3054128827._signUpBloc@3054128827>: late (offset: 0x90)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2326:     //     0xa78300: bl              #0xa78318  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_trackOnBoardingEvent
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2441:     //     0xa78438: add             x9, PP, #0x64, lsl #12  ; [pp+0x647a0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.appStateBloc>: late (offset: 0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2461:     //     0xa78464: bl              #0xa7847c  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_startRegLogin
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2478:     // 0xa78488: SetupParameters(_OnBoardingPinPageState this /* r1 => r1, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2584:     //     0xa785ac: add             x9, PP, #0x64, lsl #12  ; [pp+0x647a0] Field <__OnBoardingPinPageState&State&UserWalletPinMixin@3054128827.appStateBloc>: late (offset: 0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2598:     // 0xbca518: SetupParameters(_OnBoardingPinPageState this /* r1 => r2, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2671:     // 0xc8dae4: SetupParameters(_OnBoardingPinPageState this /* r1 => r2, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2713:     //     0xc8db58: bl              #0xc8db88  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] __OnBoardingPinPageState&State&UserWalletPinMixin::dispose
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2729:     //     0xc8db7c: add             x9, PP, #0x4e, lsl #12  ; [pp+0x4e7f0] Field <_OnBoardingPinPageState@3054128827._appStatusCubit@3054128827>: late (offset: 0xa0)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2738: class OnBoardingPinPage extends StatefulWidget {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2751:     // 0xbfa7dc: r1 = <OnBoardingPinPage>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2752:     //     0xbfa7dc: add             x1, PP, #0x47, lsl #12  ; [pp+0x47f40] TypeArguments: <OnBoardingPinPage>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2754:     // 0xbfa7e4: r0 = _OnBoardingPinPageState()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2755:     //     0xbfa7e4: bl              #0xbfa83c  ; Allocate_OnBoardingPinPageStateStub -> _OnBoardingPinPageState (size=0xa8)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:218:     // 0x609568: r0 = navigateToOnBoardingPinPage()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:219:     //     0x609568: bl              #0x609584  ; [package:bkash_next/ui/main/onboarding/onboarding_utility.dart] OnBoardingUtility::navigateToOnBoardingPinPage
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:231:   static _ navigateToOnBoardingPinPage(/* No info */) {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:245:     // 0x6095a4: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:246:     //     0x6095a4: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:263:     // 0x6095d4: r16 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:264:     //     0x6095d4: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:407:     // 0x609744: r0 = navigateToOnBoardingPinPage()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_utility.dart:408:     //     0x609744: bl              #0x609584  ; [package:bkash_next/ui/main/onboarding/onboarding_utility.dart] OnBoardingUtility::navigateToOnBoardingPinPage
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:2466:     // 0x606f24: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:2467:     //     0x606f24: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:2513:     // 0x606fa8: r16 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:2514:     //     0x606fa8: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:3119:     // 0xa78bd8: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:3120:     //     0xa78bd8: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:3164:     // 0xa78c48: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_wallet_pin_view.dart:3165:     //     0xa78c48: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\otp_page\onboarding_otp_page.dart:2917:     // 0x608dc4: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\otp_page\onboarding_otp_page.dart:2918:     //     0x608dc4: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\otp_page\onboarding_otp_page.dart:2927:     // 0x608de0: r16 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\otp_page\onboarding_otp_page.dart:2928:     //     0x608de0: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_reset_steps\bkash_eye_home.dart:2104:     // 0xa7bd18: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_reset_steps\bkash_eye_home.dart:2105:     //     0xa7bd18: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_reset_steps\pin_reset_steps_page.dart:1388:     // 0x60c338: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_reset_steps\pin_reset_steps_page.dart:1389:     //     0x60c338: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1008:     // 0x60d8e0: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1009:     //     0x60d8e0: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1026:     // 0x60d910: r16 = "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1027:     //     0x60d910: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af10] "/onboardingPage/pin"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1063:     // 0x60d97c: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1064:     //     0x60d97c: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1081:     // 0x60d9ac: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\pin_set_reset\new_pin_page.dart:1082:     //     0x60d9ac: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:124:     // 0x303ae8: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:125:     //     0x303ae8: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:134:     // 0x303b04: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:135:     //     0x303b04: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:333:     // 0x446364: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:334:     //     0x446364: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:351:     // 0x446394: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:352:     //     0x446394: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:501:     // 0x9a19e0: r0 = LoginPageArgs()
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:502:     //     0x9a19e0: bl              #0x303b48  ; AllocateLoginPageArgsStub -> LoginPageArgs (size=0x20)
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:519:     // 0x9a1a10: r16 = "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\shared\login_signup_navigator.dart:520:     //     0x9a1a10: add             x16, PP, #0x2a, lsl #12  ; [pp+0x2af20] "/onboardingPage/login"
+ios_blutter_out/asm/bkash_next\ui\shared\app_drawer\app_drawer.dart:600:     // 0xadc094: r0 = _navigateToLoginPage()
+ios_blutter_out/asm/bkash_next\ui\shared\app_drawer\app_drawer.dart:613:   _ _navigateToLoginPage(/* No info */) {

@@ -1,0 +1,44 @@
+﻿  0x1be4c90: mov      x1, x0                                      
+  0x1be4c94: stur     x1, [x29, #-0x20]                           
+  0x1be4c98: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1be4c9c: add      x16, x22, #0x20                             
+  0x1be4ca0: cmp      w0, w16                                     
+  0x1be4ca4: b.eq     #0x1be4cb0                                  
+  0x1be4ca8: ldur     x1, [x29, #-0x10]                           
+  0x1be4cac: bl       #0x9fa328                                   
+  0x1be4cb0: ldur     x3, [x29, #-0x10]                           
+  0x1be4cb4: ldur     x0, [x29, #-0x18]                           
+  0x1be4cb8: mov      x1, x3                                      
+  0x1be4cbc: mov      x2, x0                                      
+  0x1be4cc0: bl       #0x9fa2c8                                   
+  0x1be4cc4: ldur     x1, [x29, #-0x10]                           
+  0x1be4cc8: ldur     x2, [x29, #-0x18]                           
+  0x1be4ccc: bl       #0x9d4908                                   
+  0x1be4cd0: ldur     x1, [x29, #-0x10]                           
+  0x1be4cd4: mov      x2, x0                                      
+  0x1be4cd8: bl       #0x9fa268                                   
+  0x1be4cdc: ldur     x0, [x29, #-0x10]                           
+  0x1be4ce0: ldur     w2, [x0, #0x33]                             
+  0x1be4ce4: add      x2, x2, x28, lsl #32                        
+  0x1be4ce8: stur     x2, [x29, #-0x20]                           
+  0x1be4cec: cmp      w2, w22                                     
+  0x1be4cf0: b.eq     #0x1be4dd4                                  
+  0x1be4cf4: ldr      x1, [x27, #0x17b8]                            <<< [pp+0x17b8] TypeArguments: <bool>
+  0x1be4cf8: bl       #0x1be4dd8                                  
+  0x1be4cfc: mov      x1, x0                                      
+  0x1be4d00: ldur     x0, [x29, #-0x20]                           
+  0x1be4d04: stur     w0, [x1, #0xb]                              
+  0x1be4d08: add      x2, x22, #0x20                              
+  0x1be4d0c: bl       #0xb266e4                                   
+  0x1be4d10: mov      x1, x22                                     
+  0x1be4d14: mov      x2, #6                                      
+  0x1be4d18: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1be4d1c: add      x16, x27, #0x1c, lsl #12                    
+  0x1be4d20: ldr      x16, [x16, #0xc00]                            <<< [pp+0x1cc00] String: "-- sim serial from app bloc: "
+  0x1be4d24: stur     w16, [x0, #0xf]                             
+  0x1be4d28: ldur     x2, [x29, #-0x18]                           
+  0x1be4d2c: stur     w2, [x0, #0x13]                             
+  0x1be4d30: add      x16, x27, #0x1c, lsl #12                    
+  0x1be4d34: ldr      x16, [x16, #0xc08]                            <<< [pp+0x1cc08] String: " --"
+  0x1be4d38: stur     w16, [x0, #0x17]                            
+  0x1be4d3c: str      x0, [x15]                                   

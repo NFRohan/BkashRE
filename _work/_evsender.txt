@@ -1,0 +1,78 @@
+﻿  0x1bb38b8: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bb38bc: mov      x29, x15                                    
+  0x1bb38c0: ldr      x0, [x29, #0x10]                            
+  0x1bb38c4: ldur     w1, [x0, #0x17]                             
+  0x1bb38c8: add      x1, x1, x28, lsl #32                        
+  0x1bb38cc: ldr      x16, [x26, #0x48]                           
+  0x1bb38d0: cmp      x15, x16                                    
+  0x1bb38d4: b.ls     #0x1bb3928                                  
+  0x1bb38d8: ldur     w0, [x1, #0xf]                              
+  0x1bb38dc: add      x0, x0, x28, lsl #32                        
+  0x1bb38e0: mov      x1, x0                                      
+  0x1bb38e4: ldur     w0, [x1, #0xd3]                             
+  0x1bb38e8: add      x0, x0, x28, lsl #32                        
+  0x1bb38ec: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1bb38f0: cmp      w0, w16                                     
+  0x1bb38f4: b.ne     #0x1bb3904                                  
+  0x1bb38f8: add      x2, x27, #8, lsl #12                        
+  0x1bb38fc: ldr      x2, [x2, #0x260]                              <<< [pp+0x8260] Field <_FPd@276399801.Emj>: late final (offset: 0xd4)
+  0x1bb3900: bl       #0x1e2d388                                    ; InitLateFinalInstanceFieldStub
+  0x1bb3904: ldur     w1, [x0, #0x17]                             
+  0x1bb3908: add      x1, x1, x28, lsl #32                        
+  0x1bb390c: cmp      w1, w22                                     
+  0x1bb3910: b.eq     #0x1bb3918                                  
+  0x1bb3914: bl       #0x1653f64                                  
+  0x1bb3918: mov      x0, x22                                     
+  0x1bb391c: mov      x15, x29                                    
+  0x1bb3920: ldp      x29, x30, [x15], #0x10                      
+  0x1bb3924: ret                                                  
+  0x1bb3928: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bb392c: b        #0x1bb38d8                                  
+  0x1bb3930: add      x5, x27, #0x10, lsl #12                     
+  0x1bb3934: ldr      x5, [x5, #0xc00]                              <<< [pp+0x10c00] String: "bKash"
+  0x1bb3938: add      x4, x27, #0x27, lsl #12                     
+  0x1bb393c: ldr      x4, [x4, #0x3f0]                              <<< [pp+0x273f0] String: "https://api.cde.capp.bka.sh/api/"
+  0x1bb3940: add      x3, x27, #0x2a, lsl #12                     
+  0x1bb3944: ldr      x3, [x3, #0xa28]                              <<< [pp+0x2aa28] String: "https://huawei.openfinapi.bka.sh/v2/"
+  0x1bb3948: add      x0, x27, #0x29, lsl #12                     
+  0x1bb394c: ldr      x0, [x0, #0xfc0]                              <<< [pp+0x29fc0] String: "https://account.bkash.com/youth-app/gateway/api/"
+  0x1bb3950: add      x25, x27, #0x2a, lsl #12                    
+  0x1bb3954: ldr      x25, [x25, #0xa30]                            <<< [pp+0x2aa30] Obj!EO@12e75f1 : {
+  0x1bb3958: add      x24, x27, #0x2a, lsl #12                    
+  0x1bb395c: ldr      x24, [x24, #0xa8]                             <<< [pp+0x2a0a8] String: "https://eventapi.capp.bka.sh/event-stream/api/"
+  0x1bb3960: add      x23, x27, #0x2a, lsl #12                    
+  0x1bb3964: ldr      x23, [x23, #0xa38]                            <<< [pp+0x2aa38] String: "bKashNext.db"
+  0x1bb3968: add      x20, x27, #0x2a, lsl #12                    
+  0x1bb396c: ldr      x20, [x20, #0x10]                             <<< [pp+0x2a010] String: "https://api.ims.bka.sh/v1.0.0/api/"
+  0x1bb3970: add      x19, x27, #0x10, lsl #12                    
+  0x1bb3974: ldr      x19, [x19, #0x540]                            <<< [pp+0x10540] Obj!Snf@12a2c41 : {
+  0x1bb3978: add      x14, x27, #0x2a, lsl #12                    
+  0x1bb397c: ldr      x14, [x14, #0xa40]                            <<< [pp+0x2aa40] String: "1351183172"
+  0x1bb3980: add      x13, x27, #0x27, lsl #12                    
+  0x1bb3984: ldr      x13, [x13, #0x9a0]                            <<< [pp+0x279a0] String: "Z208UYCOVG6EA"
+  0x1bb3988: add      x12, x27, #0x2a, lsl #12                    
+  0x1bb398c: ldr      x12, [x12, #0xa48]                            <<< [pp+0x2aa48] String: "https://www.bkash.com/en/help/manage-account"
+  0x1bb3990: add      x11, x27, #0x2a, lsl #12                    
+  0x1bb3994: ldr      x11, [x11, #0xa50]                            <<< [pp+0x2aa50] String: "https://www.bkash.com/help/manage-account"
+  0x1bb3998: add      x10, x27, #0x2a, lsl #12                    
+  0x1bb399c: ldr      x10, [x10, #0xa58]                            <<< [pp+0x2aa58] String: "https://www.bkash.com/page/terms-and-conditions-bkash-payment-service"
+  0x1bb39a0: add      x9, x27, #0x29, lsl #12                     
+  0x1bb39a4: ldr      x9, [x9, #0xa18]                              <<< [pp+0x29a18] String: "https://api.bsense.bka.sh/destiny-mw/"
+  0x1bb39a8: add      x8, x27, #0x2a, lsl #12                     
+  0x1bb39ac: ldr      x8, [x8, #0xa60]                              <<< [pp+0x2aa60] String: "wss://destiny-voice-pipeline.bsense.bka.sh/voice-pipeline/ava/voice/chat/"
+  0x1bb39b0: add      x7, x27, #0x2a, lsl #12                     
+  0x1bb39b4: ldr      x7, [x7, #0xa68]                              <<< [pp+0x2aa68] String: "my-bkash.cde.capp.bka.sh"
+  0x1bb39b8: ldr      x6, [x27, #0x40]                              <<< [pp+0x40] Sentinel
+  0x1bb39bc: mov      x2, #0x1bb                                  
+  0x1bb39c0: stur     w5, [x1, #0x27]                             
+  0x1bb39c4: stur     w4, [x1, #0x2b]                             
+  0x1bb39c8: stur     w3, [x1, #0x2f]                             
+  0x1bb39cc: stur     w0, [x1, #0x33]                             
+  0x1bb39d0: stur     w25, [x1, #0x37]                            
+  0x1bb39d4: stur     w24, [x1, #0x3b]                            
+  0x1bb39d8: stur     w23, [x1, #0x3f]                            
+  0x1bb39dc: stur     w20, [x1, #0x43]                            
+  0x1bb39e0: stur     w19, [x1, #0x47]                            
+  0x1bb39e4: stur     w14, [x1, #0x4b]                            
+  0x1bb39e8: stur     w5, [x1, #0x4f]                             
+  0x1bb39ec: stur     w13, [x1, #0x53]                            

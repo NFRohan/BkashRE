@@ -1,0 +1,41 @@
+﻿  0x1bf5b9c: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf5ba0: mov      x29, x15                                    
+  0x1bf5ba4: sub      x15, x15, #0x20                             
+  0x1bf5ba8: stur     x22, [x29, #-8]                             
+  0x1bf5bac: stur     x1, [x29, #-0x10]                           
+  0x1bf5bb0: stur     x2, [x29, #-0x18]                           
+  0x1bf5bb4: ldr      x16, [x26, #0x48]                           
+  0x1bf5bb8: cmp      x15, x16                                    
+  0x1bf5bbc: b.ls     #0x1bf5c38                                  
+  0x1bf5bc0: ldr      x0, [x27, #0x17b8]                            <<< [pp+0x17b8] TypeArguments: <bool>
+  0x1bf5bc4: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1bf5bc8: ldur     x0, [x29, #-0x18]                           
+  0x1bf5bcc: ldur     w2, [x0, #7]                                
+  0x1bf5bd0: add      x2, x2, x28, lsl #32                        
+  0x1bf5bd4: stur     x2, [x29, #-0x20]                           
+  0x1bf5bd8: add      x1, x27, #0xb, lsl #12                      
+  0x1bf5bdc: ldr      x1, [x1, #0x8d8]                              <<< [pp+0xb8d8] TypeArguments: <gG>
+  0x1bf5be0: bl       #0x1bf5e8c                                  
+  0x1bf5be4: mov      x2, x0                                      
+  0x1bf5be8: ldur     x0, [x29, #-0x20]                           
+  0x1bf5bec: stur     x2, [x29, #-0x18]                           
+  0x1bf5bf0: stur     w0, [x2, #0x1b]                             
+  0x1bf5bf4: mov      x1, x2                                      
+  0x1bf5bf8: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0x1bf5bfc: bl       #0x976580                                   
+  0x1bf5c00: ldur     x0, [x29, #-0x10]                           
+  0x1bf5c04: ldur     w1, [x0, #7]                                
+  0x1bf5c08: add      x1, x1, x28, lsl #32                        
+  0x1bf5c0c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1bf5c10: cmp      w1, w16                                     
+  0x1bf5c14: b.eq     #0x1bf5c40                                  
+  0x1bf5c18: ldur     x2, [x29, #-0x18]                           
+  0x1bf5c1c: bl       #0x1bf5c4c                                  
+  0x1bf5c20: mov      x1, x0                                      
+  0x1bf5c24: stur     x1, [x29, #-0x10]                           
+  0x1bf5c28: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bf5c2c: mov      x1, x0                                      
+  0x1bf5c30: bl       #0x983a80                                   
+  0x1bf5c34: b        #0x1bbf8ec                                    ; ReturnAsyncNotFutureStub
+  0x1bf5c38: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bf5c3c: b        #0x1bf5bc0                                  

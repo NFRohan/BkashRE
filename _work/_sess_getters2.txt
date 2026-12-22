@@ -1,0 +1,29 @@
+﻿  0x9858ac: ldur     w2, [x1, #0x3b]                             
+  0x9858b0: add      x2, x2, x28, lsl #32                        
+  0x9858b4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x9858b8: cmp      w2, w16                                     
+  0x9858bc: b.eq     #0x9858fc                                   
+  0x9858c0: ldur     w1, [x2, #0x27]                             
+  0x9858c4: add      x1, x1, x28, lsl #32                        
+  0x9858c8: cmp      w1, w22                                     
+  0x9858cc: b.ne     #0x9858d8                                   
+  0x9858d0: mov      x1, x22                                     
+  0x9858d4: b        #0x9858e4                                   
+  0x9858d8: ldur     w2, [x1, #0x1b]                             
+  0x9858dc: add      x2, x2, x28, lsl #32                        
+  0x9858e0: mov      x1, x2                                      
+  0x9858e4: cmp      w1, w22                                     
+  0x9858e8: b.ne     #0x9858f4                                   
+  0x9858ec: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x9858f0: b        #0x9858f8                                   
+  0x9858f4: mov      x0, x1                                      
+  0x9858f8: ret                                                  
+  0x9858fc: stp      x29, x30, [x15, #-0x10]!                    
+  0x985900: mov      x29, x15                                    
+  0x985904: add      x9, x27, #0x10, lsl #12                     
+  0x985908: ldr      x9, [x9, #0x618]                              <<< [pp+0x10618] Field <LIa.tkp>: late (offset: 0x3c)
+  0x98590c: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x985910: stp      x29, x30, [x15, #-0x10]!                    
+  0x985914: mov      x29, x15                                    
+  0x985918: sub      x15, x15, #0x48                             
+  0x98591c: mov      x3, x1                                      

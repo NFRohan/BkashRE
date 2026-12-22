@@ -1,0 +1,33 @@
+﻿  0x976cec: stp      x29, x30, [x15, #-0x10]!                    
+  0x976cf0: mov      x29, x15                                    
+  0x976cf4: sub      x15, x15, #8                                
+  0x976cf8: ldr      x16, [x26, #0x48]                           
+  0x976cfc: cmp      x15, x16                                    
+  0x976d00: b.ls     #0x976d40                                   
+  0x976d04: bl       #0x976e40                                   
+  0x976d08: mov      x1, x0                                      
+  0x976d0c: stur     x0, [x29, #-8]                              
+  0x976d10: bl       #0x976ddc                                   
+  0x976d14: tbnz     w0, #4, #0x976d24                           
+  0x976d18: ldur     x1, [x29, #-8]                              
+  0x976d1c: bl       #0x976d48                                   
+  0x976d20: b        #0x976d34                                   
+  0x976d24: ldur     x1, [x29, #-8]                              
+  0x976d28: ldur     w2, [x1, #7]                                
+  0x976d2c: add      x2, x2, x28, lsl #32                        
+  0x976d30: mov      x0, x2                                      
+  0x976d34: mov      x15, x29                                    
+  0x976d38: ldp      x29, x30, [x15], #0x10                      
+  0x976d3c: ret                                                  
+  0x976d40: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x976d44: b        #0x976d04                                   
+  0x976d48: stp      x29, x30, [x15, #-0x10]!                    
+  0x976d4c: mov      x29, x15                                    
+  0x976d50: sub      x15, x15, #0x18                             
+  0x976d54: ldr      x16, [x26, #0x48]                           
+  0x976d58: cmp      x15, x16                                    
+  0x976d5c: b.ls     #0x976dd4                                   
+  0x976d60: ldur     w0, [x1, #7]                                
+  0x976d64: add      x0, x0, x28, lsl #32                        
+  0x976d68: stur     x0, [x29, #-0x10]                           
+  0x976d6c: ldur     w2, [x0, #7]                                

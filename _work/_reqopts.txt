@@ -1,0 +1,80 @@
+﻿  0x1bd77b0: mov      x2, #0x851c                                 
+  0x1bd77b4: movk     x2, #0x2b1, lsl #16                         
+  0x1bd77b8: b        #0x1e2e26c                                  
+  0x1bd77bc: mov      x2, #0xa11c                                 
+  0x1bd77c0: movk     x2, #0x392, lsl #16                         
+  0x1bd77c4: b        #0x1e2e26c                                  
+  0x1bd77c8: ldr      x16, [x26, #0x250]                          
+  0x1bd77cc: br       x16                                         
+  0x1bd77d0: ldur     x16, [x0, #-1]                              
+  0x1bd77d4: ubfx     x16, x16, #0xc, #0x14                       
+  0x1bd77d8: cmp      w5, w16, lsl #1                             
+  0x1bd77dc: b.ne     #0x1bd77c8                                  
+  0x1bd77e0: ldr      x1, [x15]                                   
+  0x1bd77e4: ldur     w2, [x1, #7]                                
+  0x1bd77e8: add      x2, x2, x28, lsl #32                        
+  0x1bd77ec: ldur     w3, [x2, #7]                                
+  0x1bd77f0: cbz      w3, #0x1bd7818                              
+  0x1bd77f4: ldur     w2, [x1, #0xb]                              
+  0x1bd77f8: add      x2, x2, x28, lsl #32                        
+  0x1bd77fc: ldur     w1, [x2, #7]                                
+  0x1bd7800: cbnz     w1, #0x1bd780c                              
+  0x1bd7804: add      x2, x22, #0x30                              
+  0x1bd7808: b        #0x1bd7810                                  
+  0x1bd780c: add      x2, x22, #0x20                              
+  0x1bd7810: mov      x0, x2                                      
+  0x1bd7814: b        #0x1bd781c                                  
+  0x1bd7818: add      x0, x22, #0x30                              
+  0x1bd781c: ret                                                  
+  0x1bd7820: tbz      w0, #0, #0x1bd783c                          
+  0x1bd7824: ldur     x9, [x0, #-1]                               
+  0x1bd7828: ubfx     x9, x9, #0xc, #0x14                         
+  0x1bd782c: mov      x17, #0x55b5                                
+  0x1bd7830: cmp      x9, x17                                     
+  0x1bd7834: b.ne     #0x1bd783c                                  
+  0x1bd7838: ret                                                  
+  0x1bd783c: ldr      x16, [x26, #0x278]                          
+  0x1bd7840: br       x16                                         
+  0x1bd7844: tbz      w0, #0, #0x1bd7860                          
+  0x1bd7848: ldur     x9, [x0, #-1]                               
+  0x1bd784c: ubfx     x9, x9, #0xc, #0x14                         
+  0x1bd7850: mov      x17, #0x3929                                
+  0x1bd7854: cmp      x9, x17                                     
+  0x1bd7858: b.ne     #0x1bd7860                                  
+  0x1bd785c: ret                                                  
+  0x1bd7860: ldr      x16, [x26, #0x278]                          
+  0x1bd7864: br       x16                                         
+  0x1bd7868: mov      x2, #0x131c                                 
+  0x1bd786c: movk     x2, #0x4b6, lsl #16                         
+  0x1bd7870: b        #0x1e2e208                                  
+  0x1bd7874: ldr      x16, [x26, #0x250]                          
+  0x1bd7878: br       x16                                         
+  0x1bd787c: ldur     x16, [x0, #-1]                              
+  0x1bd7880: ubfx     x16, x16, #0xc, #0x14                       
+  0x1bd7884: cmp      w5, w16, lsl #1                             
+  0x1bd7888: b.ne     #0x1bd7874                                  
+  0x1bd788c: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bd7890: mov      x29, x15                                    
+  0x1bd7894: ldr      x16, [x26, #0x48]                           
+  0x1bd7898: cmp      x15, x16                                    
+  0x1bd789c: b.ls     #0x1bd78b4                                  
+  0x1bd78a0: ldr      x1, [x29, #0x10]                            
+  0x1bd78a4: bl       #0x976f0c                                   
+  0x1bd78a8: mov      x15, x29                                    
+  0x1bd78ac: ldp      x29, x30, [x15], #0x10                      
+  0x1bd78b0: ret                                                  
+  0x1bd78b4: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bd78b8: b        #0x1bd78a0                                  
+  0x1bd78bc: tbz      w0, #0, #0x1bd78d8                          
+  0x1bd78c0: ldur     x9, [x0, #-1]                               
+  0x1bd78c4: ubfx     x9, x9, #0xc, #0x14                         
+  0x1bd78c8: mov      x17, #0x4b61                                
+  0x1bd78cc: cmp      x9, x17                                     
+  0x1bd78d0: b.ne     #0x1bd78d8                                  
+  0x1bd78d4: ret                                                  
+  0x1bd78d8: ldr      x16, [x26, #0x278]                          
+  0x1bd78dc: br       x16                                         
+  0x1bd78e0: ldr      x16, [x26, #0x250]                          
+  0x1bd78e4: br       x16                                         
+  0x1bd78e8: ldur     x16, [x0, #-1]                              
+  0x1bd78ec: ubfx     x16, x16, #0xc, #0x14                       

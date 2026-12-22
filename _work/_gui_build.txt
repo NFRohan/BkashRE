@@ -1,0 +1,32 @@
+﻿  0xda5fb0: stp      x29, x30, [x15, #-0x10]!                    
+  0xda5fb4: mov      x29, x15                                    
+  0xda5fb8: sub      x15, x15, #0x20                             
+  0xda5fbc: stur     x1, [x29, #-8]                              
+  0xda5fc0: ldr      x16, [x26, #0x48]                           
+  0xda5fc4: cmp      x15, x16                                    
+  0xda5fc8: b.ls     #0xda6088                                   
+  0xda5fcc: ldr      x0, [x26, #0x78]                            
+  0xda5fd0: ldr      x0, [x0, #0x2b58]                           
+  0xda5fd4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xda5fd8: cmp      w0, w16                                     
+  0xda5fdc: b.ne     #0xda5fec                                   
+  0xda5fe0: add      x2, x27, #8, lsl #12                        
+  0xda5fe4: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xda5fe8: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xda5fec: add      x16, x27, #9, lsl #12                       
+  0xda5ff0: ldr      x16, [x16, #0x58]                             <<< [pp+0x9058] TypeArguments: <Ju>
+  0xda5ff4: stp      x0, x16, [x15]                              
+  0xda5ff8: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xda5ffc: bl       #0xabdad8                                   
+  0xda6000: stur     x0, [x29, #-0x10]                           
+  0xda6004: ldr      x1, [x26, #0x78]                            
+  0xda6008: ldr      x1, [x1, #0x2b58]                           
+  0xda600c: add      x16, x27, #0xa, lsl #12                     
+  0xda6010: ldr      x16, [x16, #0xd20]                            <<< [pp+0xad20] TypeArguments: <Lu>
+  0xda6014: stp      x1, x16, [x15]                              
+  0xda6018: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xda601c: bl       #0xabdad8                                   
+  0xda6020: mov      x3, x0                                      
+  0xda6024: ldur     x2, [x29, #-8]                              
+  0xda6028: add      x1, x27, #0x27, lsl #12                     
+  0xda602c: ldr      x1, [x1, #0x358]                              <<< [pp+0x27358] String: "reg/generate-unique-id"

@@ -1,0 +1,24 @@
+﻿  0x9767a0: stp      x29, x30, [x15, #-0x10]!                    
+  0x9767a4: mov      x29, x15                                    
+  0x9767a8: sub      x15, x15, #0x10                             
+  0x9767ac: ldr      x16, [x26, #0x48]                           
+  0x9767b0: cmp      x15, x16                                    
+  0x9767b4: b.ls     #0x97686c                                   
+  0x9767b8: mov      x1, x22                                     
+  0x9767bc: bl       #0x976be8                                   
+  0x9767c0: bl       #0x976b08                                   
+  0x9767c4: tbnz     w0, #4, #0x976808                           
+  0x9767c8: ldr      x0, [x26, #0x78]                            
+  0x9767cc: ldr      x0, [x0, #0x2b58]                           
+  0x9767d0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x9767d4: cmp      w0, w16                                     
+  0x9767d8: b.ne     #0x9767e8                                   
+  0x9767dc: add      x2, x27, #8, lsl #12                        
+  0x9767e0: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x9767e4: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x9767e8: add      x16, x27, #8, lsl #12                       
+  0x9767ec: ldr      x16, [x16, #0xbe8]                            <<< [pp+0x8be8] TypeArguments: <XP>
+  0x9767f0: stp      x0, x16, [x15]                              
+  0x9767f4: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x9767f8: bl       #0xabdad8                                   
+  0x9767fc: ldur     w1, [x0, #0x73]                             

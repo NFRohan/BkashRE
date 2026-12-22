@@ -9,6 +9,8 @@
 
 > **Read this file first, then `_work\REPORT.md`, then use `_work\KB.md` for any address/evidence lookup.**
 
+> **Update 2026-12-21:** corrected live findings are in `_work\KB.md` §25.11 (the bootstrap 403 was missing app common headers incl. `model`, not IP/ASN; `auth/device-fingerprint` accepts the iOS encrypted blob; current production rejects iOS 7.2.0 requests with 2164). Historical sections below are superseded where they conflict.
+
 ---
 
 ## 1. Objective and scope

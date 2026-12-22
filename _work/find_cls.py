@@ -1,5 +1,5 @@
 import re, os, glob, sys
-root = r"E:\Projects\BkashRE\_work\blutter_out\asm"
+root = r"D:\Github\BkashRE\_work\blutter_out\asm"
 targets = sys.argv[1:]
 for target in targets:
     found = False

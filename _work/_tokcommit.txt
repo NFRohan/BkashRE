@@ -1,0 +1,39 @@
+﻿  0x9afc34: stp      x29, x30, [x15, #-0x10]!                    
+  0x9afc38: mov      x29, x15                                    
+  0x9afc3c: sub      x15, x15, #0x10                             
+  0x9afc40: mov      x3, x1                                      
+  0x9afc44: mov      x0, x2                                      
+  0x9afc48: stur     x1, [x29, #-8]                              
+  0x9afc4c: stur     x2, [x29, #-0x10]                           
+  0x9afc50: ldr      x16, [x26, #0x48]                           
+  0x9afc54: cmp      x15, x16                                    
+  0x9afc58: b.ls     #0x9afcb0                                   
+  0x9afc5c: ldur     w1, [x3, #0x3b]                             
+  0x9afc60: add      x1, x1, x28, lsl #32                        
+  0x9afc64: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x9afc68: cmp      w1, w16                                     
+  0x9afc6c: b.eq     #0x9afcb8                                   
+  0x9afc70: mov      x2, x0                                      
+  0x9afc74: bl       #0x1940600                                  
+  0x9afc78: bl       #0x1bd9868                                  
+  0x9afc7c: mov      x1, x0                                      
+  0x9afc80: ldur     x0, [x29, #-0x10]                           
+  0x9afc84: stur     w0, [x1, #0xb]                              
+  0x9afc88: add      x0, x27, #0xb, lsl #12                      
+  0x9afc8c: ldr      x0, [x0, #0x220]                              <<< [pp+0xb220] List(0) []
+  0x9afc90: stur     w0, [x1, #7]                                
+  0x9afc94: mov      x2, x1                                      
+  0x9afc98: ldur     x1, [x29, #-8]                              
+  0x9afc9c: bl       #0x1bc0ee8                                    ; [] ::__unknown_function__
+  0x9afca0: mov      x0, x22                                     
+  0x9afca4: mov      x15, x29                                    
+  0x9afca8: ldp      x29, x30, [x15], #0x10                      
+  0x9afcac: ret                                                  
+  0x9afcb0: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x9afcb4: b        #0x9afc5c                                   
+  0x9afcb8: add      x9, x27, #0x10, lsl #12                     
+  0x9afcbc: ldr      x9, [x9, #0x618]                              <<< [pp+0x10618] Field <LIa.tkp>: late (offset: 0x3c)
+  0x9afcc0: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x9afcc4: stp      x29, x30, [x15, #-0x10]!                    
+  0x9afcc8: mov      x29, x15                                    
+  0x9afccc: ldr      x16, [x26, #0x48]                           

@@ -1,0 +1,40 @@
+﻿  0xd66480: ldr      x0, [x0, #0x2b58]                           
+  0xd66484: add      x16, x27, #8, lsl #12                       
+  0xd66488: ldr      x16, [x16, #0x300]                            <<< [pp+0x8300] TypeArguments: <Xdc>
+  0xd6648c: stp      x0, x16, [x15]                              
+  0xd66490: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xd66494: bl       #0xabdad8                                   
+  0xd66498: ldur     w1, [x0, #7]                                
+  0xd6649c: add      x1, x1, x28, lsl #32                        
+  0xd664a0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd664a4: cmp      w1, w16                                     
+  0xd664a8: b.eq     #0xd66508                                   
+  0xd664ac: ldur     w0, [x1, #0x1b]                             
+  0xd664b0: add      x0, x0, x28, lsl #32                        
+  0xd664b4: ldur     x1, [x29, #-0x10]                           
+  0xd664b8: add      x25, x1, #0x17                              
+  0xd664bc: str      w0, [x25]                                   
+  0xd664c0: tbz      w0, #0, #0xd664dc                           
+  0xd664c4: ldurb    w16, [x1, #-1]                              
+  0xd664c8: ldurb    w17, [x0, #-1]                              
+  0xd664cc: and      x16, x17, x16, lsr #2                       
+  0xd664d0: tst      x16, x28, lsr #32                           
+  0xd664d4: b.eq     #0xd664dc                                   
+  0xd664d8: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd664dc: ldur     x16, [x29, #-0x10]                          
+  0xd664e0: str      x16, [x15]                                  
+  0xd664e4: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0xd664e8: mov      x15, x29                                    
+  0xd664ec: ldp      x29, x30, [x15], #0x10                      
+  0xd664f0: ret                                                  
+  0xd664f4: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd664f8: b        #0xd66404                                   
+  0xd664fc: add      x9, x27, #0xa, lsl #12                      
+  0xd66500: ldr      x9, [x9, #0xee8]                              <<< [pp+0xaee8] Field <Xdc.cLm>: late (offset: 0x8)
+  0xd66504: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd66508: add      x9, x27, #0xa, lsl #12                      
+  0xd6650c: ldr      x9, [x9, #0xee8]                              <<< [pp+0xaee8] Field <Xdc.cLm>: late (offset: 0x8)
+  0xd66510: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd66514: stp      x29, x30, [x15, #-0x10]!                    
+  0xd66518: mov      x29, x15                                    
+  0xd6651c: bl       #0x1c6fb94                                  

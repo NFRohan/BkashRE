@@ -1,0 +1,20 @@
+﻿  0xe6e860: ldur     x2, [x29, #-0x30]                           
+  0xe6e864: ldur     x0, [x29, #-0x38]                           
+  0xe6e868: bl       #0x1cd2a6c                                  
+  0xe6e86c: mov      x1, x0                                      
+  0xe6e870: ldur     x0, [x29, #-0x20]                           
+  0xe6e874: stur     w0, [x1, #7]                                
+  0xe6e878: ldur     x0, [x29, #-0x28]                           
+  0xe6e87c: stur     w0, [x1, #0xb]                              
+  0xe6e880: ldur     x0, [x29, #-0x30]                           
+  0xe6e884: stur     w0, [x1, #0xf]                              
+  0xe6e888: ldur     x0, [x29, #-0x38]                           
+  0xe6e88c: stur     w0, [x1, #0x13]                             
+  0xe6e890: mov      x0, x1                                      
+  0xe6e894: b        #0xe6e89c                                   
+  0xe6e898: mov      x0, x22                                     
+  0xe6e89c: stur     x0, [x29, #-0x18]                           
+  0xe6e8a0: bl       #0x1cd2a60                                  
+  0xe6e8a4: stur     x0, [x29, #-0x20]                           
+  0xe6e8a8: ldur     x16, [x29, #-0x18]                          
+  0xe6e8ac: str      x16, [x15]                                  

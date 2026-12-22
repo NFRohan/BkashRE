@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>692077785068-1pqf21q9iu3dintackhrsg48aobkqsnq.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.692077785068-1pqf21q9iu3dintackhrsg48aobkqsnq</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>692077785068-ng8b80edfuifcp70dfjo21barl5eurp9.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCDXLef8x-wPCLov4WSodEvVR0WJ296K-w</string>
+	<key>GCM_SENDER_ID</key>
+	<string>692077785068</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.bKash.customerapp</string>
+	<key>PROJECT_ID</key>
+	<string>bkash-open</string>
+	<key>STORAGE_BUCKET</key>
+	<string>bkash-open.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:692077785068:ios:0e70c60b0920796f</string>
+	<key>DATABASE_URL</key>
+	<string>https://bkash-open.firebaseio.com</string>
+</dict>
+</plist>

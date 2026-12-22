@@ -1,0 +1,34 @@
+﻿  0x1bf6060: ldr      x3, [x3, #0xa68]                            
+  0x1bf6064: ldr      x30, [x27, #0x348]                            <<< [pp+0x348] Stub: InstanceOf (0x8d127c)
+  0x1bf6068: ldur     x30, [x30, #7]                              
+  0x1bf606c: blr      x30                                         
+  0x1bf6070: b        #0x1bf6080                                  
+  0x1bf6074: add      x0, x22, #0x30                              
+  0x1bf6078: b        #0x1bf6080                                  
+  0x1bf607c: add      x0, x22, #0x20                              
+  0x1bf6080: tbnz     w0, #4, #0x1bf60a8                          
+  0x1bf6084: ldur     x0, [x29, #-0x60]                           
+  0x1bf6088: ldur     w1, [x0, #0x1b]                             
+  0x1bf608c: add      x1, x1, x28, lsl #32                        
+  0x1bf6090: cmp      w1, w22                                     
+  0x1bf6094: b.eq     #0x1bf60d8                                  
+  0x1bf6098: bl       #0x9678ac                                   
+  0x1bf609c: mov      x15, x29                                    
+  0x1bf60a0: ldp      x29, x30, [x15], #0x10                      
+  0x1bf60a4: ret                                                  
+  0x1bf60a8: ldur     x0, [x29, #-0x68]                           
+  0x1bf60ac: ldur     x1, [x29, #-0x70]                           
+  0x1bf60b0: bl       #0x1e2d5e0                                    ; ReThrowStub
+  0x1bf60b4: brk      #0                                          
+  0x1bf60b8: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bf60bc: b        #0x1bf5ef0                                  
+  0x1bf60c0: add      x9, x27, #0x1e, lsl #12                     
+  0x1bf60c4: ldr      x9, [x9, #0xa70]                              <<< [pp+0x1ea70] Field <krc._Dih@5517486655>: late (offset: 0x18)
+  0x1bf60c8: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x1bf60cc: add      x9, x27, #0x1e, lsl #12                     
+  0x1bf60d0: ldr      x9, [x9, #0xa78]                              <<< [pp+0x1ea78] Field <krc._sku@5517486655>: late (offset: 0x10)
+  0x1bf60d4: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x1bf60d8: bl       #0x1e2fb14                                    ; NullCastErrorSharedWithoutFPURegsStub
+  0x1bf60dc: mov      x2, #0xf21c                                 
+  0x1bf60e0: movk     x2, #0x2ce, lsl #16                         
+  0x1bf60e4: b        #0x1e2e26c                                  

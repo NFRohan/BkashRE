@@ -1,0 +1,123 @@
+﻿  0x1c5e104: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c5e108: mov      x29, x15                                    
+  0x1c5e10c: sub      x15, x15, #0x38                             
+  0x1c5e110: stur     x22, [x29, #-8]                             
+  0x1c5e114: stur     x1, [x29, #-0x10]                           
+  0x1c5e118: ldr      x16, [x26, #0x48]                           
+  0x1c5e11c: cmp      x15, x16                                    
+  0x1c5e120: b.ls     #0x1c5e554                                  
+  0x1c5e124: ldr      x0, [x27, #0xb8]                              <<< [pp+0xb8] TypeArguments: <Map<String, dynamic>>
+  0x1c5e128: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1c5e12c: ldur     x1, [x29, #-0x10]                           
+  0x1c5e130: bl       #0x1bd91cc                                  
+  0x1c5e134: mov      x1, x0                                      
+  0x1c5e138: stur     x1, [x29, #-0x18]                           
+  0x1c5e13c: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1c5e140: ldr      x16, [x27, #0x1fe0]                           <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0x1c5e144: ldr      x30, [x26, #0xa0]                           
+  0x1c5e148: stp      x30, x16, [x15]                             
+  0x1c5e14c: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0x1c5e150: ldur     x1, [x29, #-0x10]                           
+  0x1c5e154: stur     x0, [x29, #-0x18]                           
+  0x1c5e158: bl       #0x985704                                   
+  0x1c5e15c: stur     x0, [x29, #-0x20]                           
+  0x1c5e160: add      x16, x27, #0xa, lsl #12                     
+  0x1c5e164: ldr      x16, [x16, #0xeb8]                            <<< [pp+0xaeb8] String: "x-latitude"
+  0x1c5e168: str      x16, [x15]                                  
+  0x1c5e16c: bl       #0x1ddcecc                                  
+  0x1c5e170: ldur     x1, [x29, #-0x18]                           
+  0x1c5e174: ldur     x3, [x29, #-0x20]                           
+  0x1c5e178: mov      x5, x0                                      
+  0x1c5e17c: add      x2, x27, #0xa, lsl #12                      
+  0x1c5e180: ldr      x2, [x2, #0xeb8]                              <<< [pp+0xaeb8] String: "x-latitude"
+  0x1c5e184: bl       #0x1bab9ec                                  
+  0x1c5e188: ldur     x1, [x29, #-0x10]                           
+  0x1c5e18c: bl       #0x9855e4                                   
+  0x1c5e190: stur     x0, [x29, #-0x20]                           
+  0x1c5e194: add      x16, x27, #0xa, lsl #12                     
+  0x1c5e198: ldr      x16, [x16, #0xec0]                            <<< [pp+0xaec0] String: "x-longitude"
+  0x1c5e19c: str      x16, [x15]                                  
+  0x1c5e1a0: bl       #0x1ddcecc                                  
+  0x1c5e1a4: ldur     x1, [x29, #-0x18]                           
+  0x1c5e1a8: ldur     x3, [x29, #-0x20]                           
+  0x1c5e1ac: mov      x5, x0                                      
+  0x1c5e1b0: add      x2, x27, #0xa, lsl #12                      
+  0x1c5e1b4: ldr      x2, [x2, #0xec0]                              <<< [pp+0xaec0] String: "x-longitude"
+  0x1c5e1b8: bl       #0x1bab9ec                                  
+  0x1c5e1bc: ldur     x1, [x29, #-0x10]                           
+  0x1c5e1c0: ldur     w0, [x1, #0xb]                              
+  0x1c5e1c4: add      x0, x0, x28, lsl #32                        
+  0x1c5e1c8: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c5e1cc: cmp      w0, w16                                     
+  0x1c5e1d0: b.eq     #0x1c5e55c                                  
+  0x1c5e1d4: ldur     w3, [x0, #7]                                
+  0x1c5e1d8: add      x3, x3, x28, lsl #32                        
+  0x1c5e1dc: stur     x3, [x29, #-0x20]                           
+  0x1c5e1e0: add      x16, x27, #8, lsl #12                       
+  0x1c5e1e4: ldr      x16, [x16, #0x610]                            <<< [pp+0x8610] String: "appName"
+  0x1c5e1e8: str      x16, [x15]                                  
+  0x1c5e1ec: bl       #0x1ddcecc                                  
+  0x1c5e1f0: ldur     x1, [x29, #-0x18]                           
+  0x1c5e1f4: ldur     x3, [x29, #-0x20]                           
+  0x1c5e1f8: mov      x5, x0                                      
+  0x1c5e1fc: add      x2, x27, #8, lsl #12                        
+  0x1c5e200: ldr      x2, [x2, #0x610]                              <<< [pp+0x8610] String: "appName"
+  0x1c5e204: bl       #0x1bab9ec                                  
+  0x1c5e208: ldur     x1, [x29, #-0x10]                           
+  0x1c5e20c: ldur     w0, [x1, #0xb]                              
+  0x1c5e210: add      x0, x0, x28, lsl #32                        
+  0x1c5e214: ldur     w3, [x0, #0xb]                              
+  0x1c5e218: add      x3, x3, x28, lsl #32                        
+  0x1c5e21c: stur     x3, [x29, #-0x20]                           
+  0x1c5e220: add      x16, x27, #8, lsl #12                       
+  0x1c5e224: ldr      x16, [x16, #0x628]                            <<< [pp+0x8628] String: "packageName"
+  0x1c5e228: str      x16, [x15]                                  
+  0x1c5e22c: bl       #0x1ddcecc                                  
+  0x1c5e230: ldur     x1, [x29, #-0x18]                           
+  0x1c5e234: ldur     x3, [x29, #-0x20]                           
+  0x1c5e238: mov      x5, x0                                      
+  0x1c5e23c: add      x2, x27, #8, lsl #12                        
+  0x1c5e240: ldr      x2, [x2, #0x628]                              <<< [pp+0x8628] String: "packageName"
+  0x1c5e244: bl       #0x1bab9ec                                  
+  0x1c5e248: ldur     x1, [x29, #-0x10]                           
+  0x1c5e24c: ldur     w0, [x1, #0xb]                              
+  0x1c5e250: add      x0, x0, x28, lsl #32                        
+  0x1c5e254: ldur     w3, [x0, #0xf]                              
+  0x1c5e258: add      x3, x3, x28, lsl #32                        
+  0x1c5e25c: stur     x3, [x29, #-0x20]                           
+  0x1c5e260: add      x16, x27, #8, lsl #12                       
+  0x1c5e264: ldr      x16, [x16, #0x640]                            <<< [pp+0x8640] String: "version"
+  0x1c5e268: str      x16, [x15]                                  
+  0x1c5e26c: bl       #0x1ddcecc                                  
+  0x1c5e270: ldur     x1, [x29, #-0x18]                           
+  0x1c5e274: ldur     x3, [x29, #-0x20]                           
+  0x1c5e278: mov      x5, x0                                      
+  0x1c5e27c: add      x2, x27, #8, lsl #12                        
+  0x1c5e280: ldr      x2, [x2, #0x640]                              <<< [pp+0x8640] String: "version"
+  0x1c5e284: bl       #0x1bab9ec                                  
+  0x1c5e288: ldur     x1, [x29, #-0x10]                           
+  0x1c5e28c: ldur     w0, [x1, #0xb]                              
+  0x1c5e290: add      x0, x0, x28, lsl #32                        
+  0x1c5e294: ldur     w3, [x0, #0x13]                             
+  0x1c5e298: add      x3, x3, x28, lsl #32                        
+  0x1c5e29c: stur     x3, [x29, #-0x20]                           
+  0x1c5e2a0: add      x16, x27, #8, lsl #12                       
+  0x1c5e2a4: ldr      x16, [x16, #0x658]                            <<< [pp+0x8658] String: "buildNumber"
+  0x1c5e2a8: str      x16, [x15]                                  
+  0x1c5e2ac: bl       #0x1ddcecc                                  
+  0x1c5e2b0: ldur     x1, [x29, #-0x18]                           
+  0x1c5e2b4: ldur     x3, [x29, #-0x20]                           
+  0x1c5e2b8: mov      x5, x0                                      
+  0x1c5e2bc: add      x2, x27, #8, lsl #12                        
+  0x1c5e2c0: ldr      x2, [x2, #0x658]                              <<< [pp+0x8658] String: "buildNumber"
+  0x1c5e2c4: bl       #0x1bab9ec                                  
+  0x1c5e2c8: ldur     x1, [x29, #-0x10]                           
+  0x1c5e2cc: ldur     w0, [x1, #7]                                
+  0x1c5e2d0: add      x0, x0, x28, lsl #32                        
+  0x1c5e2d4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c5e2d8: cmp      w0, w16                                     
+  0x1c5e2dc: b.eq     #0x1c5e568                                  
+  0x1c5e2e0: ldur     w3, [x0, #0xf]                              
+  0x1c5e2e4: add      x3, x3, x28, lsl #32                        
+  0x1c5e2e8: stur     x3, [x29, #-0x20]                           
+  0x1c5e2ec: add      x16, x27, #0xa, lsl #12                     

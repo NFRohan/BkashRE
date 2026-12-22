@@ -1,0 +1,24 @@
+﻿11881 [pp+0x11d50] String: "Sorry! Your PIN reset is unsuccessful. Please try again and follow the instructions properly. You may also reset your PIN by dialing *247#. For help, call 16247 or go to Live Chat."
+11986 [pp+0x12098] String: "*247#"
+11991 [pp+0x120c0] String: "Dial *247# and select the Reset PIN option. Then provide your bKash registered ID number, your birth year and a recent transaction information. After that, follow the remaining steps and set your new PIN"
+11995 [pp+0x120e0] String: "Please dial *247# and select \"Reset PIN\" or go to bKash Live Chat or call 16247 to request PIN reset first. Then tap on \"Forgot PIN\" below"
+11997 [pp+0x120f0] String: "Your PIN reset time has expired. Please dial *247# and select \"Reset PIN\" or go to bKash Live Chat or call 16247 to request PIN reset again"
+12036 [pp+0x12228] String: "<label><regular14greyishbrown>You can easily reset your PIN from the bKash App if your account is registered with your NID. To get started, please tap on the <medium14greyishBrown>\"Reset PIN\"</medium14greyishBrown> button below and foll
+14394 [pp+0x16bd8] String: "*247# αªíαª╛αª»αª╝αª╛αª▓ αªòαª░αºç \"Reset PIN\" αªàαª¬αª╢αª¿ αª╕αª┐αª▓αºçαªòαºìαªƒ αªòαª░αºç αªåαª¬αª¿αª╛αª░ αª¼αª┐αªòαª╛αª╢-αªÅ αª¿αª┐αª¼αª¿αºìαªºαª¿ αªòαª░αª╛ αªåαªçαªíαª┐ αªòαª╛αª░αºìαªí αª¿αª╛αª«αºìαª¼αª╛αª░, αª£αª¿αºìαª«αª╕αª╛αª▓ αªÅαª¼αªé αªÅαªòαªƒαª┐ αª╕αª╛αª«αºìαª¬αºìαª░αªñαª┐αªò αª▓αºçαª¿αªªαºçαª¿-αªÅαª░ αªñαªÑαºìαª» αªªαª┐αª¿αÑñ αª¬αª░αª¼αª░αºìαªñαºÇ αª¿αª┐αª░αºìαªªαºçαª╢αª¿αª╛ αªàαª¿αºüαª»αª╛αª»αª╝αºÇ αªåαª¬αª¿αª╛αª░ αª¿αªñαºüαª¿ αª¬αª┐αª¿ αª╕αºçαªƒ αªòαª░αºç αª¿αª┐αª¿"
+14396 [pp+0x16be8] String: "αª¬αºìαª░αªÑαª«αºç *247# αªíαª╛αª»αª╝αª╛αª▓ αªòαª░αºç \"Reset PIN\" αª╕αª┐αª▓αºçαªòαºìαªƒ αªòαª░αºüαª¿ αªàαªÑαª¼αª╛ αª¼αª┐αªòαª╛αª╢ αª▓αª╛αªçαª¡ αªÜαºìαª»αª╛αªƒ αª¼αª╛ 16247-αªÅ αª»αºïαªùαª╛αª»αºïαªù αªòαª░αºç αª¬αª┐αª¿ αª░αª┐αª╕αºçαªƒ αªòαª░αª╛αª░ αªàαª¿αºüαª░αºïαªº αªòαª░αºüαª¿αÑñ αªñαª╛αª░αª¬αª░ αª¿αª┐αªÜαºçαª░ \"αª¬αª┐αª¿ αª¡αºüαª▓αºç αªùαª┐αª»αª╝αºçαª¢αºçαª¿\?\" αª¼αª╛αªƒαª¿αºç αªƒαºìαª»αª╛αª¬ αªòαª░αºüαª¿αÑñ"
+14397 [pp+0x16bf0] String: "αªåαª¬αª¿αª╛αª░ αª¬αª┐αª¿ αª░αª┐αª╕αºçαªƒ αªòαª░αª╛αª░ αª╕αª«αª»αª╝ αª╢αºçαª╖αÑñ *247# αªíαª╛αª»αª╝αª╛αª▓ αªòαª░αºç \"Reset PIN\" αª╕αª┐αª▓αºçαªòαºìαªƒ αªòαª░αºüαª¿ αªàαªÑαª¼αª╛ αª¼αª┐αªòαª╛αª╢ αª▓αª╛αªçαª¡ αªÜαºìαª»αª╛αªƒ αª¼αª╛ 16247-αªÅ αª»αºïαªùαª╛αª»αºïαªù αªòαª░αºç αª¬αºüαª¿αª░αª╛αª»αª╝ αª¬αª┐αª¿ αª░αª┐αª╕αºçαªƒ αªòαª░αª╛αª░ αªàαª¿αºüαª░αºïαªº αªòαª░αºüαª¿αÑñ"
+14414 [pp+0x16c78] String: "<label><regular14greyishbrown>αª»αªªαª┐ αªåαª¬αª¿αª╛αª░ αªÅαªòαª╛αªëαª¿αºìαªƒ αª£αª╛αªñαºÇαºƒ αª¬αª░αª┐αªÜαºƒαª¬αªñαºìαª░ αªªαª┐αºƒαºç αªûαºïαª▓αª╛ αªÑαª╛αªòαºç, αªñαª╛αª╣αª▓αºç αª¼αª┐αªòαª╛αª╢ αªàαºìαª»αª╛αª¬ αªÑαºçαªòαºç αª╕αª╣αª£αºçαªç αªåαª¬αª¿αª╛αª░ αª¬αª┐αª¿ αª░αª┐αª╕αºçαªƒ αªòαª░αªñαºç αª¬αª╛αª░αª¼αºçαª¿ αÑñ αª¬αª┐αª¿ αª░αª┐αª╕αºçαªƒ αªòαª░αªñαºç αª¿αª┐αªÜαºçαª░ <medium14greyishBrown>\"αª¬αª┐αª¿ αª░αª┐αª╕αºçαªƒ αªòαª░αºüαª¿\"</medium14greyishBrown> αª¼αª╛αªƒαª¿αºç αªƒαºìαª»αª╛αª¬ αªòαª░
+16436 [pp+0x1a9e8] String: "iPhone"
+17135 [pp+0x1bc90] String: "ussdOptInInitiatedState"
+21283 [pp+0x230b8] String: "ussdOptInSessionInfoModel"
+27592 [pp+0x2e7e8] String: ", ussdOptInSessionInfoModel: "
+28578 [pp+0x2fda0] String: "AppState.ussdOptInInitiatedState(popupConfiguration: "
+31669   Obj!OnboardingFlow@1451b431: "USSD_OPT_IN_NOT_DONE",
+31687 [pp+0x35030] String: "ussdOptInContent"
+31690 [pp+0x35048] String: "ussdOptInDoneMessage"
+32634   Obj!OnBoardingFlowResponse@1451ca51: "USSD_OPT_IN_NOT_DONE",
+63814 [pp+0x64b28] String: "ussdOptInModalShownForIOSEvent"
+76682 [pp+0x7b4a0] String: "assets/onboarding/ussd_opt_in_confirm.png"
+76842 [pp+0x7b880] String: "UssdOptInDoneState{ussdOptInDoneMessage: "
+76860 [pp+0x7b910] String: "UssdOptInNotDoneState{ussdOptInContent: "
+154184 [pp+0xf04d8] String: "lock rep repe repz repne repnz xaquire xrelease bnd nobnd aaa aad aam aas adc add and arpl bb0_reset bb1_reset bound bsf bsr bswap bt btc btr bts call cbw cdq cdqe clc cld cli clts cmc cmp cmpsb cmpsd cmpsq cmpsw cmpxchg cmpxchg486 cmpxch

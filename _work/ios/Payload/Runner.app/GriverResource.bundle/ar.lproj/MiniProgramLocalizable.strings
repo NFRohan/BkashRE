@@ -1,0 +1,171 @@
+common.action.allow = "السماح";
+common.action.doNotAllow = "عدم السماح";
+common.action.cancel = "إلغاء";
+common.action.done = "تم";
+common.action.complete = "إكمال";
+common.action.select = "يُرجى التحديد";
+common.action.refuse = "رفض";
+common.action.open = "فتح";
+common.action.sure = "بالتأكيد";
+common.action.back = "رجوع";
+common.action.disappear = "اختفاء";
+common.action.close = "إغلاق";
+common.action.ok = "موافق";
+
+common.option.camera = "الكاميرا";
+common.option.album = "الألبوم";
+
+common.tip.saveFailed = "فشل الحفظ";
+common.tip.saveSuccessfully = "تم الحفظ بنجاح";
+common.action.saveToAlbum = "حفظ إلى الألبوم";
+common.action.record = "جار التسجيل";
+
+common.title.error = "خطأ";
+
+appAuth.msg.title = "السماح لهذا التطبيق بالتالي";
+appAuth.msg.location = "الوصول إلى موقعك الحالي";
+appAuth.msg.album = "الوصول إلى ألبومك";
+appAuth.msg.camera = "الوصول إلى كاميرتك";
+appAuth.msg.audio = "الوصول إلى الصوت";
+appAuth.msg.audioRecord = "الوصول إلى الميكروفون";
+appAuth.msg.bluetooth = "الوصول إلى البلوتوث";
+appAuth.msg.clipboard = "الوصول إلى حافظتك";
+appAuth.msg.contact = "الوصول إلى جهة اتصالك";
+appAuth.msg.albumAndCamera = "الوصول إلى ألبومك وكاميرتك";
+appAuth.keepChoice = "الاحتفاظ باختياري وعدم السؤال مرة أخرى";
+appAuth.tip.camera = "يُرجى فتح حقوق الوصول إلى الكاميرا لهذا التطبيق في الإعدادات - > الكاميرا";
+appAuth.tip.album = "يُرجى فتح حقوق الوصول إلى الألبوم لهذا التطبيق في الإعدادات - > الألبوم";
+
+appAuth.item.location = "الموقع";
+appAuth.item.album = "الألبوم";
+appAuth.item.camera = "الكاميرا";
+appAuth.item.audio = "الميكروفون";
+appAuth.item.bluetooth = "بلوتوث";
+appAuth.item.clipboard = "الحافظة";
+appAuth.item.contact = "الاتصال";
+
+moreMenu.item.share = "مشاركة";
+moreMenu.item.setting = "الإعدادات";
+moreMenu.item.about = "نبذة";
+moreMenu.item.reopen = "إعادة فتح";
+moreMenu.item.subscribe = "اشتراك";
+moreMenu.item.feedback = "الملاحظات";
+
+griver_rating_to_be_rated = "بانتظار التقييم";
+griver_tips_string = "نصائح";
+griver_rating_out_of = " من 5";
+
+settings.title = "الإعدادات";
+settings.subtitle = "السماح لـ %@ بالوصول إلى";
+settings.item.userInformation = "معلومات المستخدم";
+settings.message.noItem = "لم يطلب \"%@\" أي إذن";
+
+share.title = "مشاركة";
+share.item.messages = "الرسائل";
+share.item.copyLink = "نسخ الرابط";
+share.item.more = "المزيد";
+share.tip.RequestFailed = "فشل الطلب، تُرجى إعادة المحاولة في وقت لاحق.";
+share.tip.copied = "تم نسخ الرابط";
+
+splashView.action.reload = "إعادة التحميل";
+splashView.title = "البرنامج المصغر";
+splashView.errorMessage = "فشل فتح البرنامج المصغر، يرجى التحقق من الشبكة وإعادة المحاولة";
+splashView.errorCodePrefix = "خطأ:";
+
+about.title = "نبذة";
+about.item.email = "البريد الإلكتروني";
+about.item.customerServicePhone = "هاتف خدمة العملاء";
+about.item.serviceStatement = "بيان الخدمة";
+about.item.version = "الإصدار";
+about.item.serviceStatementDetail = "مقدم خدمة البرنامج المصغر مسؤول عن مصداقية وشرعية وصحة المعلومات والبيانات الواردة في هذه الخدمة والخدمات التشغيلية الأخرى.";
+
+loading.title = "جارٍ التحميل";
+
+openFile.tip = "يتعذر على البرنامج المصغر فتح هذا النوع من الملفات، يمكنك المحاولة باستخدام تطبيق آخر.";
+openFile.action = "فتح الملف باستخدام";
+openFile.title = "فتح مستند";
+
+griver_open_specific_permission = "تمكين إذن %@";
+griver_device_go_to_permission_settings_to_enable = "هل تريد الانتقال إلى إعدادات الأذونات للتمكين؟";
+griver_cancel = "إلغاء";
+griver_open_settings = "فتح الإعدادات";
+griver_microphone_lower = "الميكروفون";
+griver_location_lower = "الموقع";
+griver_contact_lower = "جهات الاتصال";
+griver_camera_lower = "الكاميرا";
+griver_album_lower = "الألبوم";
+griver_select = "تحديد";
+
+addPhoneContact.item.createNew = "إنشاء جهة اتصال جديدة";
+addPhoneContact.item.add = "إضافة إلى جهات اتصال موجودة";
+addPhoneContact.item.contactNumber = "رقم الاتصال";
+addPhoneContact.item.officeFax = "فاكس المكتب";
+addPhoneContact.item.officeTelephone = "هاتف المكتب";
+addPhoneContact.item.companyTelephone = "هاتف الشركة";
+addPhoneContact.item.residentialFax = "فاكس محل الإقامة";
+addPhoneContact.item.residentialTelephone = "هاتف محل الإقامة";
+addPhoneContact.item.email = "البريد الإلكتروني";
+addPhoneContact.item.alipay = "Alipay";
+addPhoneContact.item.personalHomepage = "الصفحة الرئيسية الشخصية";
+addPhoneContact.tip = "لا يملك التطبيق إمكانية الوصول إلى دفتر العناوين، يُرجى الانتقال إلى [الإعدادات] لفتح إذن دفتر العناوين.";
+
+web-view.providedBy = "الصفحة مقدمة من";
+
+location.message = "مطلوب إذن للموقع.";
+location.tip = "خدمة الموقع غير متاحة الآن. تُرجى إعادة المحاولة في وقت لاحق.";
+location.position = "الموضع";
+
+errorPage.unknown = "خطأ غير معروف";
+errorPage.failedOpen = "فشل فتح هذه الصفحة";
+errorPage.loadingFail = "فشل التحميل";
+errorPage.mNotExist = "البرنامج المصغر غير موجود.";
+errorPage.mHasBeenRemoved = "تمت إزالة البرنامج المصغر.";
+errorPage.mLoadFailed = "فشل تحميل البرنامج المصغر.";
+errorPage.noPermission = "لا يوجد إذن للتحميل.";
+errorPage.notAllowed = "لا يُسمَح بتحميل الصفحة.";
+errorPage.canNotBeLoaded = "لا يمكن تحميل التطبيق.";
+errorPage.aNotExist = "التطبيق غير موجود.";
+errorPage.aHasBeenRemoved = "تمت إزالة التطبيق.";
+errorPage.aLoadFailed = "فشل تحميل التطبيق.";
+
+
+operation.item.addFavorite = "إضافة إلى‎ المفضلات";
+operation.item.removeFavorite = "إزالة‎ من المفضلات";
+operation.item.subscribe = "اشتراك";
+operation.item.notification = "الإشعارات";
+operation.item.feedback = "الملاحظات";
+operation.message.favorityMax = "لقد وصلت إلى الحد الأقصى لعدد المفضلات";
+operation.message.addFavourite = "تمت الإضافة إلى المفضلة";
+operation.message.removeFavorite = "تمت الإزالة من المفضلة";
+
+promot.message.enterContent = "أدخل المحتويات هنا";
+
+inspect.toast = "أنت في وضع التفتيش. انتقل إلى مراجعة محتويات البرنامج المصغر.";
+inspect.float.snapshot = "لقطة شاشة";
+inspect.float.finish.report = "تحميل تقرير";
+inspect.snapshot.fail = "فشل التقاط لقطة شاشة. يرجى إعادة المحاولة.";
+inspect.snapshot.success = "تم الالتقاط بنجاح";
+inspect.snapshot.toast.empty = "التقط 1 لقطة شاشة على الأقل للمتابعة.";
+inspect.select.title = "تحديد لقطات الشاشة";
+inspect.select.apply = "تم تحديد: %lu/%lu";
+inspect.select.next.step = "التالي";
+inspect.select.null.toast = "تحديد 1 لقطة شاشة على الأقل للمتابعة.";
+inspect.dialog.title = "تحميل تقرير الفحص";
+inspect.dialog.message = "عدد لقطات الشاشة: %lu";
+inspect.choose.risk.level = "اختر مستوى المخاطرة لهذا البرنامج المصغر";
+inspect.dialog.low.risk = "منخفض";
+inspect.dialog.high.risk = "مرتفع";
+inspect.dialog.upload = "تحديد";
+inspect.toast.loading = "جار التحميل...";
+inspect.rpc.error = "خطأ في الشبكة. يرجى المحاولة مجددًا.";
+inspect.result.title = "نتيجة تحميل التقرير";
+inspect.result.exit = "الخروج من البرنامج المصغر";
+inspect.result.message.success = "لقد تم تحميل تقريرك مع كافة لقطات الشاشة الـ %lu بنجاح.";
+inspect.result.message.fail = "فشل تحميل تقريرك. فشل تحميل بعض لقطات الشاشة الـ %lu المحددة.\nانقر إعادة المحاولة لتحميل التقرير مرة أخرى.";
+inspect.result.success = "نجاح:%lu";
+inspect.result.fail = "فشل:%lu";
+inspect.result.retry = "إعادة المحاولة";
+inspect.result.report.message.fail = "فشل تحميل تقريرك. يرجى النقر لإعادة المحاولة مجددًا.";
+inspect.result.report.message.fail.backup = "فشل تحميل تقريرك.";
+inspection.splashView.errorMessage = "وضع الفحص غير متاح. ادمج مكون الفحص من حزمة تطوير البرامج (SDK) الخاصة بـ IAPMiniProgram في تطبيقك أولاً.";
+inspection.splashView.goback = "رجوع";

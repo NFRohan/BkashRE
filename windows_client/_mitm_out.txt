@@ -1,0 +1,8 @@
+[12:30:07.583] Loading script D:\Github\BkashRE\windows_client\sniff_addon.py
+[12:30:07.586] HTTP(S) proxy listening at *:8080.
+[12:30:20.038][127.0.0.1:9995] client connect
+[12:30:20.053] CONNECT None
+[12:30:20.056] TLSHELLO sni=api.cde.capp.bka.sh alpn=[b'http/1.1'] nciphers=20 ciphers=[4866, 4865, 49196, 49195, 49200, 49199, 49188, 49187, 49192, 49191, 49162, 49161]... sigalgs=0 exts=[0, 43, 13, 35, 10, 11, 16, 51, 49, 23, 65281, 45] ja3ish=9b883658fe46bfad
+[12:30:20.128][127.0.0.1:9995] server connect api.cde.capp.bka.sh:443 (54.251.131.234:443)
+127.0.0.1:9995: POST https://api.cde.capp.bka.sh/api/guest/home-settings/cor…
+             << 403 Forbidden 23b

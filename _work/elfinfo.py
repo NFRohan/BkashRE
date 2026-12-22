@@ -1,5 +1,5 @@
 ﻿import struct
-p=r"E:\Projects\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so"
+p=r"D:\Github\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so"
 d=open(p,"rb").read()
 # parse ELF64 section headers
 e_shoff=struct.unpack_from("<Q",d,0x28)[0]

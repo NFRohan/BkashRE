@@ -1,5 +1,5 @@
 ﻿import re
-for p,label in [(r"E:\Projects\BkashRE\_work\arm64\lib\arm64-v8a\libflutter.so","libflutter"),(r"E:\Projects\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so","libapp")]:
+for p,label in [(r"D:\Github\BkashRE\_work\arm64\lib\arm64-v8a\libflutter.so","libflutter"),(r"D:\Github\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so","libapp")]:
     d=open(p,"rb").read()
     print("=====",label,len(d))
     for pat in [rb"Dart VM version[^\x00]{0,120}", rb"Flutter[^\x00]{0,100}", rb"Dart SDK[^\x00]{0,80}", rb"v\d+\.\d+\.\d+[^\x00]{0,60}"]:

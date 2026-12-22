@@ -1,0 +1,29 @@
+﻿  0x1bce2cc: mov      x2, #0x761c                                 
+  0x1bce2d0: movk     x2, #0x2b1, lsl #16                         
+  0x1bce2d4: b        #0x1e2e26c                                  
+  0x1bce2d8: mov      x2, #0xf11c                                 
+  0x1bce2dc: movk     x2, #0x2b0, lsl #16                         
+  0x1bce2e0: b        #0x1e2e26c                                  
+  0x1bce2e4: mov      x2, #0xb11c                                 
+  0x1bce2e8: movk     x2, #0x525, lsl #16                         
+  0x1bce2ec: b        #0x1e2e208                                  
+  0x1bce2f0: mov      x2, #0x521c                                 
+  0x1bce2f4: movk     x2, #0x2b2, lsl #16                         
+  0x1bce2f8: b        #0x1e2e26c                                  
+  0x1bce2fc: tbz      w0, #0, #0x1bce318                          
+  0x1bce300: ldur     x9, [x0, #-1]                               
+  0x1bce304: ubfx     x9, x9, #0xc, #0x14                         
+  0x1bce308: mov      x17, #0x2b25                                
+  0x1bce30c: cmp      x9, x17                                     
+  0x1bce310: b.ne     #0x1bce318                                  
+  0x1bce314: ret                                                  
+  0x1bce318: ldr      x16, [x26, #0x278]                          
+  0x1bce31c: br       x16                                         
+  0x1bce320: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bce324: mov      x29, x15                                    
+  0x1bce328: sub      x15, x15, #0x38                             
+  0x1bce32c: stur     x22, [x29, #-8]                             
+  0x1bce330: mov      x0, #0                                      
+  0x1bce334: add      x1, x29, w0, sxtw #2                        
+  0x1bce338: ldr      x1, [x1, #0x10]                             
+  0x1bce33c: ldur     w2, [x1, #0x17]                             

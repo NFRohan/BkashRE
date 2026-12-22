@@ -1,0 +1,294 @@
+﻿CLASS LO1/f; super Ljava/lang/Object; src 
+
+  METHOD public static synthetic a (Ljava/io/File; Ljava/lang/String;)Z
+      0000: invoke-static          v0, v1, LO1/f;->g(Ljava/io/File; Ljava/lang/String;)Z
+      0000: move-result            v0
+      0000: return                 v0
+
+  METHOD public static b (Landroid/content/Context;)Ljava/lang/String;
+      0000: new-instance           v0, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      0000: const-string           v1, "::"
+      0000: const-string           v2, ":::"
+      0000: invoke-virtual         v8, Landroid/content/Context;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+      0000: move-result-object     v8
+      0000: iget-object            v8, v8, Landroid/content/pm/ApplicationInfo;->sourceDir Ljava/lang/String;
+      0000: new-instance           v3, Ljava/util/zip/ZipFile;
+      0000: invoke-direct          v3, v8, Ljava/util/zip/ZipFile;-><init>(Ljava/lang/String;)V
+      0000: invoke-virtual         v3, Ljava/util/zip/ZipFile;->entries()Ljava/util/Enumeration;
+      0000: move-result-object     v8
+      0000: invoke-interface       v8, Ljava/util/Enumeration;->hasMoreElements()Z
+      0000: move-result            v4
+      0000: if-eqz                 v4, +041h
+      0000: invoke-interface       v8, Ljava/util/Enumeration;->nextElement()Ljava/lang/Object;
+      0000: move-result-object     v4
+      0000: check-cast             v4, Ljava/util/zip/ZipEntry;
+      0000: invoke-virtual         v4, Ljava/util/zip/ZipEntry;->getName()Ljava/lang/String;
+      0000: move-result-object     v5
+      0000: const-string           v6, ".dex"
+      0000: invoke-virtual         v5, v6, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+      0000: move-result            v5
+      0000: if-eqz                 v5, -016h
+      0000: new-instance           v5, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v5, Ljava/lang/StringBuilder;-><init>()V
+      0000: invoke-virtual         v4, Ljava/util/zip/ZipEntry;->getName()Ljava/lang/String;
+      0000: move-result-object     v6
+      0000: invoke-virtual         v5, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v5, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v4, Ljava/util/zip/ZipEntry;->getSize()J
+      0000: move-result-wide       v6
+      0000: invoke-virtual         v5, v6, v7, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v5, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v4, Ljava/util/zip/ZipEntry;->getTime()J
+      0000: move-result-wide       v6
+      0000: invoke-virtual         v5, v6, v7, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v5, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v5, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v4
+      0000: invoke-virtual         v0, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: goto                   -42h
+      0000: move-exception         v8
+      0000: goto                   +bh
+      0000: invoke-virtual         v3, Ljava/util/zip/ZipFile;->close()V
+      0000: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v8
+      0000: return-object          v8
+      0000: move-exception         v8
+      0000: goto                   +ah
+      0000: invoke-virtual         v3, Ljava/util/zip/ZipFile;->close()V
+      0000: goto                   +5h
+      0000: move-exception         v0
+      0000: invoke-virtual         v8, v0, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+      0000: throw                  v8
+      0000: invoke-virtual         v8, Ljava/lang/Throwable;->printStackTrace()V
+      0000: const-string           v8, ""
+      0000: return-object          v8
+
+  METHOD public static c (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, "SHA-256"
+      0000: invoke-static          v0, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+      0000: move-result-object     v0
+      0000: new-instance           v1, Ljava/util/zip/ZipFile;
+      0000: invoke-virtual         v5, Landroid/content/Context;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+      0000: move-result-object     v5
+      0000: iget-object            v5, v5, Landroid/content/pm/ApplicationInfo;->sourceDir Ljava/lang/String;
+      0000: invoke-direct          v1, v5, Ljava/util/zip/ZipFile;-><init>(Ljava/lang/String;)V
+      0000: invoke-virtual         v1, Ljava/util/zip/ZipFile;->entries()Ljava/util/Enumeration;
+      0000: move-result-object     v5
+      0000: invoke-interface       v5, Ljava/util/Enumeration;->hasMoreElements()Z
+      0000: move-result            v2
+      0000: if-eqz                 v2, +025h
+      0000: invoke-interface       v5, Ljava/util/Enumeration;->nextElement()Ljava/lang/Object;
+      0000: move-result-object     v2
+      0000: check-cast             v2, Ljava/util/zip/ZipEntry;
+      0000: invoke-virtual         v2, Ljava/util/zip/ZipEntry;->getName()Ljava/lang/String;
+      0000: move-result-object     v3
+      0000: const-string           v4, ".dex"
+      0000: invoke-virtual         v3, v4, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+      0000: move-result            v3
+      0000: if-eqz                 v3, -016h
+      0000: invoke-virtual         v1, v2, Ljava/util/zip/ZipFile;->getInputStream(Ljava/util/zip/ZipEntry;)Ljava/io/InputStream;
+      0000: move-result-object     v2
+      0000: invoke-static          v2, LO1/f;->d(Ljava/io/InputStream;)[B
+      0000: move-result-object     v3
+      0000: invoke-virtual         v0, v3, Ljava/security/MessageDigest;->update([B)V
+      0000: invoke-virtual         v2, Ljava/io/InputStream;->close()V
+      0000: goto                   -26h
+      0000: move-exception         v5
+      0000: goto                   +10h
+      0000: invoke-virtual         v1, Ljava/util/zip/ZipFile;->close()V
+      0000: invoke-virtual         v0, Ljava/security/MessageDigest;->digest()[B
+      0000: move-result-object     v5
+      0000: const/4                v0, 0
+      0000: invoke-static          v5, v0, Landroid/util/Base64;->encodeToString([B I)Ljava/lang/String;
+      0000: move-result-object     v5
+      0000: return-object          v5
+      0000: move-exception         v5
+      0000: goto                   +ah
+      0000: invoke-virtual         v1, Ljava/util/zip/ZipFile;->close()V
+      0000: goto                   +5h
+      0000: move-exception         v0
+      0000: invoke-virtual         v5, v0, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+      0000: throw                  v5
+      0000: invoke-virtual         v5, Ljava/lang/Throwable;->printStackTrace()V
+      0000: const-string           v5, ""
+      0000: return-object          v5
+
+  METHOD public static d (Ljava/io/InputStream;)[B
+      0000: const-string           v0, "SHA-256"
+      0000: invoke-static          v0, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+      0000: move-result-object     v0
+      0000: const/16               v1, 8192
+      0000: new-array              v1, v1, [B
+      0000: invoke-virtual         v4, v1, Ljava/io/InputStream;->read([B)I
+      0000: move-result            v2
+      0000: const/4                v3, -1
+      0000: if-eq                  v2, v3, +007h
+      0000: const/4                v3, 0
+      0000: invoke-virtual         v0, v1, v3, v2, Ljava/security/MessageDigest;->update([B I I)V
+      0000: goto                   -bh
+      0000: invoke-virtual         v0, Ljava/security/MessageDigest;->digest()[B
+      0000: move-result-object     v4
+      0000: return-object          v4
+
+  METHOD public static e (Landroid/content/Context;)Ljava/lang/String;
+      0000: new-instance           v0, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      0000: sget                   v1, Landroid/os/Build$VERSION;->SDK_INT I
+      0000: const/16               v2, 28
+      0000: const-string           v3, ""
+      0000: const-string           v4, "SHA-256"
+      0000: const/4                v5, 0
+      0000: if-lt                  v1, v2, +072h
+      0000: invoke-virtual         v7, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+      0000: move-result-object     v1
+      0000: invoke-virtual         v7, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+      0000: move-result-object     v7
+      0000: const/high16           v2, 134217728
+      0000: invoke-virtual         v1, v7, v2, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+      0000: move-result-object     v7
+      0000: if-eqz                 v7, +061h
+      0000: invoke-static          v7, LO1/a;->a(Landroid/content/pm/PackageInfo;)Landroid/content/pm/SigningInfo;
+      0000: move-result-object     v1
+      0000: if-nez                 v1, +003h
+      0000: goto                   +59h
+      0000: invoke-static          v7, LO1/a;->a(Landroid/content/pm/PackageInfo;)Landroid/content/pm/SigningInfo;
+      0000: move-result-object     v1
+      0000: invoke-static          v1, LO1/b;->a(Landroid/content/pm/SigningInfo;)Z
+      0000: move-result            v1
+      0000: if-eqz                 v1, +029h
+      0000: invoke-static          v7, LO1/a;->a(Landroid/content/pm/PackageInfo;)Landroid/content/pm/SigningInfo;
+      0000: move-result-object     v7
+      0000: invoke-static          v7, LO1/c;->a(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
+      0000: move-result-object     v7
+      0000: array-length           v1, v7
+      0000: move                   v2, v5
+      0000: if-ge                  v2, v1, +086h
+      0000: aget-object            v3, v7, v2
+      0000: invoke-static          v4, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+      0000: move-result-object     v6
+      0000: invoke-virtual         v3, Landroid/content/pm/Signature;->toByteArray()[B
+      0000: move-result-object     v3
+      0000: invoke-virtual         v6, v3, Ljava/security/MessageDigest;->update([B)V
+      0000: invoke-virtual         v6, Ljava/security/MessageDigest;->digest()[B
+      0000: move-result-object     v3
+      0000: invoke-static          v3, v5, Landroid/util/Base64;->encodeToString([B I)Ljava/lang/String;
+      0000: move-result-object     v3
+      0000: invoke-virtual         v0, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: add-int/lit8           v2, v2, 1
+      0000: goto                   -1ch
+      0000: invoke-static          v7, LO1/a;->a(Landroid/content/pm/PackageInfo;)Landroid/content/pm/SigningInfo;
+      0000: move-result-object     v7
+      0000: invoke-static          v7, LO1/d;->a(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
+      0000: move-result-object     v7
+      0000: array-length           v1, v7
+      0000: move                   v2, v5
+      0000: if-ge                  v2, v1, +05fh
+      0000: aget-object            v3, v7, v2
+      0000: invoke-static          v4, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+      0000: move-result-object     v6
+      0000: invoke-virtual         v3, Landroid/content/pm/Signature;->toByteArray()[B
+      0000: move-result-object     v3
+      0000: invoke-virtual         v6, v3, Ljava/security/MessageDigest;->update([B)V
+      0000: invoke-virtual         v6, Ljava/security/MessageDigest;->digest()[B
+      0000: move-result-object     v3
+      0000: invoke-static          v3, v5, Landroid/util/Base64;->encodeToString([B I)Ljava/lang/String;
+      0000: move-result-object     v3
+      0000: invoke-virtual         v0, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: add-int/lit8           v2, v2, 1
+      0000: goto                   -1ch
+      0000: return-object          v3
+      0000: invoke-virtual         v7, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+      0000: move-result-object     v1
+      0000: invoke-virtual         v7, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+      0000: move-result-object     v7
+      0000: const/16               v2, 64
+      0000: invoke-virtual         v1, v7, v2, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+      0000: move-result-object     v7
+      0000: if-eqz                 v7, +02dh
+      0000: iget-object            v7, v7, Landroid/content/pm/PackageInfo;->signatures [Landroid/content/pm/Signature;
+      0000: if-eqz                 v7, +029h
+      0000: array-length           v1, v7
+      0000: if-eqz                 v1, +026h
+      0000: aget-object            v1, v7, v5
+      0000: if-nez                 v1, +003h
+      0000: goto                   +20h
+      0000: array-length           v1, v7
+      0000: move                   v2, v5
+      0000: if-ge                  v2, v1, +023h
+      0000: aget-object            v3, v7, v2
+      0000: invoke-static          v4, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+      0000: move-result-object     v6
+      0000: invoke-virtual         v3, Landroid/content/pm/Signature;->toByteArray()[B
+      0000: move-result-object     v3
+      0000: invoke-virtual         v6, v3, Ljava/security/MessageDigest;->update([B)V
+      0000: invoke-virtual         v6, Ljava/security/MessageDigest;->digest()[B
+      0000: move-result-object     v3
+      0000: invoke-static          v3, v5, Landroid/util/Base64;->encodeToString([B I)Ljava/lang/String;
+      0000: move-result-object     v3
+      0000: invoke-virtual         v0, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: add-int/lit8           v2, v2, 1
+      0000: goto                   -1ch
+      0000: return-object          v3
+      0000: const-string           v7, "Signature read failed"
+      0000: invoke-virtual         v0, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v7
+      0000: return-object          v7
+
+  METHOD public static f (Landroid/content/Context;)Ljava/lang/String;
+      0000: const-string           v0, ""
+      0000: new-instance           v1, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v1, Ljava/lang/StringBuilder;-><init>()V
+      0000: const-string           v2, "::"
+      0000: const-string           v3, ":::"
+      0000: invoke-virtual         v12, Landroid/content/Context;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+      0000: move-result-object     v12
+      0000: iget-object            v12, v12, Landroid/content/pm/ApplicationInfo;->nativeLibraryDir Ljava/lang/String;
+      0000: new-instance           v4, Ljava/io/File;
+      0000: invoke-direct          v4, v12, Ljava/io/File;-><init>(Ljava/lang/String;)V
+      0000: new-instance           v12, LO1/e;
+      0000: invoke-direct          v12, LO1/e;-><init>()V
+      0000: invoke-virtual         v4, v12, Ljava/io/File;->listFiles(Ljava/io/FilenameFilter;)[Ljava/io/File;
+      0000: move-result-object     v12
+      0000: if-eqz                 v12, +040h
+      0000: array-length           v4, v12
+      0000: if-nez                 v4, +003h
+      0000: goto                   +3bh
+      0000: array-length           v4, v12
+      0000: const/4                v5, 0
+      0000: if-ge                  v5, v4, +033h
+      0000: aget-object            v6, v12, v5
+      0000: invoke-virtual         v6, Ljava/io/File;->getName()Ljava/lang/String;
+      0000: move-result-object     v7
+      0000: invoke-virtual         v6, Ljava/io/File;->length()J
+      0000: move-result-wide       v8
+      0000: invoke-virtual         v6, Ljava/io/File;->lastModified()J
+      0000: move-result-wide       v10
+      0000: new-instance           v6, Ljava/lang/StringBuilder;
+      0000: invoke-direct          v6, Ljava/lang/StringBuilder;-><init>()V
+      0000: invoke-virtual         v6, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, v8, v9, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, v2, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, v10, v11, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: invoke-virtual         v6, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v6
+      0000: invoke-virtual         v1, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0000: add-int/lit8           v5, v5, 1
+      0000: goto                   -30h
+      0000: move-exception         v12
+      0000: goto                   +7h
+      0000: invoke-virtual         v1, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0000: move-result-object     v12
+      0000: return-object          v12
+      0000: return-object          v0
+      0000: invoke-virtual         v12, Ljava/lang/Throwable;->printStackTrace()V
+      0000: return-object          v0
+
+  METHOD public static synthetic g (Ljava/io/File; Ljava/lang/String;)Z
+      0000: const-string           v0, ".so"
+      0000: invoke-virtual         v1, v0, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+      0000: move-result            v0
+      0000: return                 v0

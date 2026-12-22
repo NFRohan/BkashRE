@@ -1,0 +1,6 @@
+﻿==== ios_blutter_out\asm\bkash_next\ui\main\onboarding\reg_login\reg_login_bloc.dart
+CLASS 4: :: {
+CLASS 8: RegLoginBloc extends LoginBloc {
+  10: _ _registerEvents(/* No info */) @0xa78174 size=0x74
+  58: [closure] Null <anonymous closure>(dynamic, LoadLogInData, Emitter<LoginState>) @0xa781e8 size=0x80
+  112: _ handleLoginEvent(/* No info */) async @0x119c88c size=0x70

@@ -1,5 +1,5 @@
 import re
-lines = open(r"E:\Projects\BkashRE\_work\blutter_out\pp.txt", encoding="utf-8", errors="ignore").read().splitlines()
+lines = open(r"D:\Github\BkashRE\_work\blutter_out\pp.txt", encoding="utf-8", errors="ignore").read().splitlines()
 out = []
 for i, l in enumerate(lines):
     if "[izC]" in l:

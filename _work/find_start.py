@@ -1,7 +1,7 @@
 ﻿from capstone import *
 from capstone.arm64 import *
 import sys
-p=r"E:\Projects\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so"
+p=r"D:\Github\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so"
 d=open(p,"rb").read()
 md=Cs(CS_ARCH_ARM64, CS_MODE_ARM)
 def find_start(addr):

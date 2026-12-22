@@ -1,0 +1,53 @@
+﻿  0x1c6f82c: bl       #0x9fa174                                   
+  0x1c6f830: mov      x3, x0                                      
+  0x1c6f834: ldur     x0, [x29, #-0x10]                           
+  0x1c6f838: stur     x3, [x29, #-0x30]                           
+  0x1c6f83c: tbnz     w0, #4, #0x1c6f8e4                          
+  0x1c6f840: mov      x1, x22                                     
+  0x1c6f844: mov      x2, #4                                      
+  0x1c6f848: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1c6f84c: stur     x0, [x29, #-0x10]                           
+  0x1c6f850: add      x16, x27, #0x1e, lsl #12                    
+  0x1c6f854: ldr      x16, [x16, #0xa48]                            <<< [pp+0x1ea48] String: "::"
+  0x1c6f858: stur     w16, [x0, #0xf]                             
+  0x1c6f85c: bl       #0x1bd7c60                                  
+  0x1c6f860: mov      x1, x0                                      
+  0x1c6f864: add      x2, x27, #0x1e, lsl #12                     
+  0x1c6f868: ldr      x2, [x2, #0xb60]                              <<< [pp+0x1eb60] String: "yyyyMMddHH"
+  0x1c6f86c: stur     x0, [x29, #-0x38]                           
+  0x1c6f870: bl       #0x978860                                   
+  0x1c6f874: bl       #0x1bc104c                                    ; AllocatejaStub -> ja (size=0x18)
+  0x1c6f878: mov      x1, x0                                      
+  0x1c6f87c: add      x0, x22, #0x30                              
+  0x1c6f880: stur     x1, [x29, #-0x40]                           
+  0x1c6f884: stur     w0, [x1, #7]                                
+  0x1c6f888: bl       #0x1bc0fd0                                    ; [dart:core] ja::_okh
+  0x1c6f88c: sbfx     x1, x0, #1, #0x1f                           
+  0x1c6f890: tbz      w0, #0, #0x1c6f898                          
+  0x1c6f894: ldur     x1, [x0, #7]                                
+  0x1c6f898: ldur     x2, [x29, #-0x40]                           
+  0x1c6f89c: stur     x1, [x2, #0xb]                              
+  0x1c6f8a0: ldur     x1, [x29, #-0x38]                           
+  0x1c6f8a4: bl       #0x9775f4                                   
+  0x1c6f8a8: ldur     x1, [x29, #-0x10]                           
+  0x1c6f8ac: add      x25, x1, #0x13                              
+  0x1c6f8b0: str      w0, [x25]                                   
+  0x1c6f8b4: tbz      w0, #0, #0x1c6f8d0                          
+  0x1c6f8b8: ldurb    w16, [x1, #-1]                              
+  0x1c6f8bc: ldurb    w17, [x0, #-1]                              
+  0x1c6f8c0: and      x16, x17, x16, lsr #2                       
+  0x1c6f8c4: tst      x16, x28, lsr #32                           
+  0x1c6f8c8: b.eq     #0x1c6f8d0                                  
+  0x1c6f8cc: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0x1c6f8d0: ldur     x16, [x29, #-0x10]                          
+  0x1c6f8d4: str      x16, [x15]                                  
+  0x1c6f8d8: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1c6f8dc: mov      x2, x0                                      
+  0x1c6f8e0: b        #0x1c6f8e8                                  
+  0x1c6f8e4: ldr      x2, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1c6f8e8: ldur     x0, [x29, #-0x18]                           
+  0x1c6f8ec: ldur     x1, [x29, #-0x28]                           
+  0x1c6f8f0: stur     x2, [x29, #-0x10]                           
+  0x1c6f8f4: bl       #0x8fa094                                   
+  0x1c6f8f8: mov      x1, x22                                     
+  0x1c6f8fc: mov      x2, #4                                      

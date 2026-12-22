@@ -1,0 +1,52 @@
+﻿  0x1c6f990: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1c6f994: b        #0x1c6f81c                                  
+  0x1c6f998: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c6f99c: mov      x29, x15                                    
+  0x1c6f9a0: sub      x15, x15, #0x30                             
+  0x1c6f9a4: stur     x22, [x29, #-8]                             
+  0x1c6f9a8: stur     x1, [x29, #-0x10]                           
+  0x1c6f9ac: ldr      x16, [x26, #0x48]                           
+  0x1c6f9b0: cmp      x15, x16                                    
+  0x1c6f9b4: b.ls     #0x1c6fa94                                  
+  0x1c6f9b8: ldr      x0, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0x1c6f9bc: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1c6f9c0: add      x16, x27, #0xa, lsl #12                     
+  0x1c6f9c4: ldr      x16, [x16, #0xe88]                            <<< [pp+0xae88] TypeArguments: <String, String>
+  0x1c6f9c8: ldr      x30, [x26, #0xa0]                           
+  0x1c6f9cc: stp      x30, x16, [x15]                             
+  0x1c6f9d0: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0x1c6f9d4: stur     x0, [x29, #-0x10]                           
+  0x1c6f9d8: bl       #0x1be4bb4                                  
+  0x1c6f9dc: mov      x1, x0                                      
+  0x1c6f9e0: ldur     x0, [x29, #-0x10]                           
+  0x1c6f9e4: stur     x1, [x29, #-0x18]                           
+  0x1c6f9e8: stur     w0, [x1, #7]                                
+  0x1c6f9ec: ldr      x0, [x26, #0x78]                            
+  0x1c6f9f0: ldr      x0, [x0, #0x3678]                           
+  0x1c6f9f4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c6f9f8: cmp      w0, w16                                     
+  0x1c6f9fc: b.ne     #0x1c6fa0c                                  
+  0x1c6fa00: add      x2, x27, #0x56, lsl #12                     
+  0x1c6fa04: ldr      x2, [x2, #0xe48]                              <<< [pp+0x56e48] Field <Dke._Hhi@4130399668>: static late final (offset: 0x1b3c)
+  0x1c6fa08: bl       #0x1e2d4cc                                    ; InitLateFinalStaticFieldStub
+  0x1c6fa0c: bl       #0x976cec                                   
+  0x1c6fa10: stur     x0, [x29, #-0x10]                           
+  0x1c6fa14: ldr      x0, [x26, #0x78]                            
+  0x1c6fa18: ldr      x0, [x0, #0x2b58]                           
+  0x1c6fa1c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c6fa20: cmp      w0, w16                                     
+  0x1c6fa24: b.ne     #0x1c6fa34                                  
+  0x1c6fa28: add      x2, x27, #8, lsl #12                        
+  0x1c6fa2c: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x1c6fa30: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1c6fa34: add      x16, x27, #0xa, lsl #12                     
+  0x1c6fa38: ldr      x16, [x16, #0xd08]                            <<< [pp+0xad08] TypeArguments: <LIa>
+  0x1c6fa3c: stp      x0, x16, [x15]                              
+  0x1c6fa40: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1c6fa44: bl       #0xabdad8                                   
+  0x1c6fa48: mov      x1, x0                                      
+  0x1c6fa4c: bl       #0x976c14                                   
+  0x1c6fa50: stur     x0, [x29, #-0x20]                           
+  0x1c6fa54: bl       #0xd663ec                                   
+  0x1c6fa58: ldr      x1, [x26, #0x78]                            
+  0x1c6fa5c: ldr      x1, [x1, #0x36a0]                           

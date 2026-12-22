@@ -1,0 +1,44 @@
+﻿  0x1bd8960: cmp      w7, w22                                     
+  0x1bd8964: b.eq     #0x1bd8970                                  
+  0x1bd8968: tbnz     w7, #4, #0x1bd8990                          
+  0x1bd896c: b        #0x1bd8998                                  
+  0x1bd8970: add      x8, x27, #0x10, lsl #12                     
+  0x1bd8974: ldr      x8, [x8, #0x7d8]                              <<< [pp+0x107d8] Type: ra
+  0x1bd8978: add      x3, x27, #0x10, lsl #12                     
+  0x1bd897c: ldr      x3, [x3, #0x7e0]                              <<< [pp+0x107e0] SubtypeTestCache
+  0x1bd8980: ldr      x30, [x27, #0x348]                            <<< [pp+0x348] Stub: InstanceOf (0x8d127c)
+  0x1bd8984: ldur     x30, [x30, #7]                              
+  0x1bd8988: blr      x30                                         
+  0x1bd898c: b        #0x1bd899c                                  
+  0x1bd8990: add      x0, x22, #0x30                              
+  0x1bd8994: b        #0x1bd899c                                  
+  0x1bd8998: add      x0, x22, #0x20                              
+  0x1bd899c: tbnz     w0, #4, #0x1bd8a50                          
+  0x1bd89a0: ldur     x2, [x29, #-0xb8]                           
+  0x1bd89a4: cmp      x2, #3                                      
+  0x1bd89a8: b.ge     #0x1bd8a40                                  
+  0x1bd89ac: ldur     x1, [x29, #-0x90]                           
+  0x1bd89b0: cmp      w1, w22                                     
+  0x1bd89b4: b.eq     #0x1bd89dc                                  
+  0x1bd89b8: ldur     x16, [x29, #-0xa8]                          
+  0x1bd89bc: stp      x16, x1, [x15]                              
+  0x1bd89c0: mov      x0, x1                                      
+  0x1bd89c4: ldr      x4, [x27, #0x148]                             <<< [pp+0x148] List(5) [0, 0x2, 0x2, 0x2, Null]
+  0x1bd89c8: ldur     x2, [x0, #0x1f]                             
+  0x1bd89cc: blr      x2                                          
+  0x1bd89d0: mov      x1, x0                                      
+  0x1bd89d4: stur     x1, [x29, #-0xc0]                           
+  0x1bd89d8: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bd89dc: ldur     x1, [x29, #-0xa0]                           
+  0x1bd89e0: ldur     x2, [x29, #-0xb8]                           
+  0x1bd89e4: bl       #0x984624                                   
+  0x1bd89e8: mov      x2, x0                                      
+  0x1bd89ec: mov      x1, x22                                     
+  0x1bd89f0: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1bd89f4: bl       #0x946b0c                                   
+  0x1bd89f8: mov      x1, x0                                      
+  0x1bd89fc: stur     x1, [x29, #-0xc0]                           
+  0x1bd8a00: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bd8a04: ldur     x0, [x29, #-0xb8]                           
+  0x1bd8a08: ldur     x2, [x29, #-0xa8]                           
+  0x1bd8a0c: ldur     x1, [x29, #-0xb0]                           

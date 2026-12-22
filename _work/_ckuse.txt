@@ -1,0 +1,39 @@
+﻿  0x1d75104: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1d75108: mov      x1, x0                                      
+  0x1d7510c: ldur     x0, [x29, #-0x20]                           
+  0x1d75110: stur     w0, [x1, #0xf]                              
+  0x1d75114: ldur     x3, [x29, #-0x28]                           
+  0x1d75118: stur     w3, [x1, #0x13]                             
+  0x1d7511c: ldur     x0, [x29, #-0x18]                           
+  0x1d75120: ldur     w2, [x0, #0xb]                              
+  0x1d75124: add      x2, x2, x28, lsl #32                        
+  0x1d75128: stur     w2, [x1, #0x17]                             
+  0x1d7512c: ldur     w2, [x0, #0xf]                              
+  0x1d75130: add      x2, x2, x28, lsl #32                        
+  0x1d75134: stur     w2, [x1, #0x1b]                             
+  0x1d75138: ldur     w2, [x0, #0x13]                             
+  0x1d7513c: add      x2, x2, x28, lsl #32                        
+  0x1d75140: stur     w2, [x1, #0x1f]                             
+  0x1d75144: str      x1, [x15]                                   
+  0x1d75148: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1d7514c: add      x16, x22, #0x20                             
+  0x1d75150: str      x16, [x15]                                  
+  0x1d75154: ldur     x1, [x29, #-0x10]                           
+  0x1d75158: mov      x2, x0                                      
+  0x1d7515c: ldur     x3, [x29, #-0x28]                           
+  0x1d75160: add      x4, x27, #0x67, lsl #12                     
+  0x1d75164: ldr      x4, [x4, #0xc50]                              <<< [pp+0x67c50] List(7) [0, 0x4, 0x1, 0x3, "eir", 0x3, Null]
+  0x1d75168: bl       #0x1c6f7a8                                  
+  0x1d7516c: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1d75170: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1d75174: b        #0x1d750c8                                  
+  0x1d75178: stp      x29, x30, [x15, #-0x10]!                    
+  0x1d7517c: mov      x29, x15                                    
+  0x1d75180: sub      x15, x15, #0x20                             
+  0x1d75184: stur     x22, [x29, #-8]                             
+  0x1d75188: mov      x0, #0                                      
+  0x1d7518c: add      x1, x29, w0, sxtw #2                        
+  0x1d75190: ldr      x1, [x1, #0x20]                             
+  0x1d75194: add      x2, x29, w0, sxtw #2                        
+  0x1d75198: ldr      x2, [x2, #0x18]                             
+  0x1d7519c: stur     x2, [x29, #-0x20]                           

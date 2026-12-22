@@ -1,0 +1,56 @@
+﻿  0x1d74ea0: stp      x29, x30, [x15, #-0x10]!                    
+  0x1d74ea4: mov      x29, x15                                    
+  0x1d74ea8: sub      x15, x15, #0x30                             
+  0x1d74eac: stur     x22, [x29, #-8]                             
+  0x1d74eb0: stur     x1, [x29, #-0x10]                           
+  0x1d74eb4: ldr      x16, [x26, #0x48]                           
+  0x1d74eb8: cmp      x15, x16                                    
+  0x1d74ebc: b.ls     #0x1d74f08                                  
+  0x1d74ec0: ldr      x0, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0x1d74ec4: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1d74ec8: ldr      x16, [x27, #0x3e8]                            <<< [pp+0x3e8] TypeArguments: <String>
+  0x1d74ecc: add      x30, x27, #8, lsl #12                       
+  0x1d74ed0: ldr      x30, [x30, #0x318]                            <<< [pp+0x8318] Obj!MethodChannel@12a9581 : {
+  0x1d74ed4: stp      x30, x16, [x15, #8]                         
+  0x1d74ed8: add      x16, x27, #0x67, lsl #12                    
+  0x1d74edc: ldr      x16, [x16, #0xc40]                            <<< [pp+0x67c40] String: "getSignature"
+  0x1d74ee0: str      x16, [x15]                                  
+  0x1d74ee4: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0x1d74ee8: bl       #0x1a1d708                                  
+  0x1d74eec: mov      x1, x0                                      
+  0x1d74ef0: stur     x1, [x29, #-0x18]                           
+  0x1d74ef4: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1d74ef8: cmp      w0, w22                                     
+  0x1d74efc: b.ne     #0x1d74f04                                  
+  0x1d74f00: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1d74f04: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1d74f08: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1d74f0c: b        #0x1d74ec0                                  
+  0x1d74f10: stp      x29, x30, [x15, #-0x10]!                    
+  0x1d74f14: mov      x29, x15                                    
+  0x1d74f18: sub      x15, x15, #0x40                             
+  0x1d74f1c: stur     x22, [x29, #-8]                             
+  0x1d74f20: stur     x1, [x29, #-0x10]                           
+  0x1d74f24: stur     x2, [x29, #-0x18]                           
+  0x1d74f28: ldr      x16, [x26, #0x48]                           
+  0x1d74f2c: cmp      x15, x16                                    
+  0x1d74f30: b.ls     #0x1d7502c                                  
+  0x1d74f34: ldr      x0, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0x1d74f38: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1d74f3c: ldur     x1, [x29, #-0x10]                           
+  0x1d74f40: bl       #0x1be4ab0                                  
+  0x1d74f44: mov      x1, x0                                      
+  0x1d74f48: stur     x1, [x29, #-0x20]                           
+  0x1d74f4c: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1d74f50: mov      x3, x0                                      
+  0x1d74f54: ldur     x0, [x29, #-0x18]                           
+  0x1d74f58: stur     x3, [x29, #-0x28]                           
+  0x1d74f5c: ldur     w4, [x0, #0xb]                              
+  0x1d74f60: add      x4, x4, x28, lsl #32                        
+  0x1d74f64: stur     x4, [x29, #-0x20]                           
+  0x1d74f68: mov      x1, x22                                     
+  0x1d74f6c: mov      x2, #0xa                                    
+  0x1d74f70: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1d74f74: mov      x1, x0                                      
+  0x1d74f78: ldur     x0, [x29, #-0x20]                           
+  0x1d74f7c: stur     w0, [x1, #0xf]                              

@@ -1,4 +1,4 @@
-﻿strs=open(r"E:\Projects\BkashRE\_work\libapp_strings.txt",encoding="utf-8",errors="ignore").read().splitlines()
+﻿strs=open(r"D:\Github\BkashRE\_work\libapp_strings.txt",encoding="utf-8",errors="ignore").read().splitlines()
 def ctx(kw, before=25, after=35, maxhits=3, exact=False):
     idxs=[i for i,s in enumerate(strs) if (s==kw if exact else kw in s)]
     print("\n########## '%s' hits=%d"%(kw,len(idxs)))

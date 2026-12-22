@@ -1,0 +1,14 @@
+chooseLocation.action.cancel = "إلغاء";
+chooseLocation.action.confirm = "تأكيد";
+chooseLocation.errorAlert.title = "خطأ";
+chooseLocation.errorAlert.message = "خدمة تحديد المواقع غير متاحة الآن. يُرجى إعادة المحاولة لاحقًا.";
+chooseLocation.deniedAlert = "خطأ";
+chooseLocation.deniedAlert.message = "يلزم توفر تصريح للموقع.";
+chooseLocation.action = "تأكيد";
+chooseLocation.locaing = "جارٍ التحميل...";
+
+openLocation.title = "الموضع";
+
+
+
+

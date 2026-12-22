@@ -1,0 +1,40 @@
+﻿  0x1c6f670: bl       #0x1be4bb4                                  
+  0x1c6f674: mov      x1, x0                                      
+  0x1c6f678: ldur     x0, [x29, #-0x10]                           
+  0x1c6f67c: stur     x1, [x29, #-0x20]                           
+  0x1c6f680: stur     w0, [x1, #7]                                
+  0x1c6f684: bl       #0x976cec                                   
+  0x1c6f688: stur     x0, [x29, #-0x10]                           
+  0x1c6f68c: ldr      x0, [x26, #0x78]                            
+  0x1c6f690: ldr      x0, [x0, #0x2b58]                           
+  0x1c6f694: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1c6f698: cmp      w0, w16                                     
+  0x1c6f69c: b.ne     #0x1c6f6ac                                  
+  0x1c6f6a0: add      x2, x27, #8, lsl #12                        
+  0x1c6f6a4: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x1c6f6a8: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x1c6f6ac: add      x16, x27, #0xa, lsl #12                     
+  0x1c6f6b0: ldr      x16, [x16, #0xd08]                            <<< [pp+0xad08] TypeArguments: <LIa>
+  0x1c6f6b4: stp      x0, x16, [x15]                              
+  0x1c6f6b8: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1c6f6bc: bl       #0xabdad8                                   
+  0x1c6f6c0: mov      x1, x0                                      
+  0x1c6f6c4: bl       #0x976c14                                   
+  0x1c6f6c8: stur     x0, [x29, #-0x28]                           
+  0x1c6f6cc: bl       #0xd663ec                                   
+  0x1c6f6d0: ldur     x1, [x29, #-0x20]                           
+  0x1c6f6d4: ldur     x2, [x29, #-0x10]                           
+  0x1c6f6d8: ldur     x3, [x29, #-0x28]                           
+  0x1c6f6dc: mov      x5, x0                                      
+  0x1c6f6e0: ldur     x6, [x29, #-0x18]                           
+  0x1c6f6e4: bl       #0x1c6f6f4                                  
+  0x1c6f6e8: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1c6f6ec: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1c6f6f0: b        #0x1c6f650                                  
+  0x1c6f6f4: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c6f6f8: mov      x29, x15                                    
+  0x1c6f6fc: sub      x15, x15, #0x40                             
+  0x1c6f700: stur     x22, [x29, #-8]                             
+  0x1c6f704: mov      x4, x1                                      
+  0x1c6f708: stur     x1, [x29, #-0x10]                           
+  0x1c6f70c: mov      x1, x3                                      

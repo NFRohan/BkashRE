@@ -1,0 +1,1099 @@
+  0xd728d4: stp      x29, x30, [x15, #-0x10]!                    
+  0xd728d8: mov      x29, x15                                    
+  0xd728dc: sub      x15, x15, #0x30                             
+  0xd728e0: mov      x0, #0x56                                   
+  0xd728e4: mov      x3, x1                                      
+  0xd728e8: stur     x1, [x29, #-8]                              
+  0xd728ec: ldr      x16, [x26, #0x48]                           
+  0xd728f0: cmp      x15, x16                                    
+  0xd728f4: b.ls     #0xd730a4                                   
+  0xd728f8: mov      x2, x0                                      
+  0xd728fc: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72900: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd72904: stur     x0, [x29, #-0x10]                           
+  0xd72908: add      x16, x27, #0x2a, lsl #12                    
+  0xd7290c: ldr      x16, [x16, #0xc0]                             <<< [pp+0x2a0c0] String: "statement/history"
+  0xd72910: stur     w16, [x0, #0xf]                             
+  0xd72914: add      x16, x27, #0x2a, lsl #12                    
+  0xd72918: ldr      x16, [x16, #0xc8]                             <<< [pp+0x2a0c8] String: "auth/refresh-token/v2"
+  0xd7291c: stur     w16, [x0, #0x13]                            
+  0xd72920: add      x16, x27, #0x28, lsl #12                    
+  0xd72924: ldr      x16, [x16, #0x398]                            <<< [pp+0x28398] String: "guest/home-settings/core"
+  0xd72928: stur     w16, [x0, #0x17]                            
+  0xd7292c: add      x16, x27, #0x28, lsl #12                    
+  0xd72930: ldr      x16, [x16, #0x380]                            <<< [pp+0x28380] String: "guest/home-settings/personalized"
+  0xd72934: stur     w16, [x0, #0x1b]                            
+  0xd72938: add      x16, x27, #0x27, lsl #12                    
+  0xd7293c: ldr      x16, [x16, #0xd58]                            <<< [pp+0x27d58] String: "settings/atm-cashout"
+  0xd72940: stur     w16, [x0, #0x1f]                            
+  0xd72944: add      x16, x27, #0x28, lsl #12                    
+  0xd72948: ldr      x16, [x16, #0x3f0]                            <<< [pp+0x283f0] String: "auth/login"
+  0xd7294c: stur     w16, [x0, #0x23]                            
+  0xd72950: add      x16, x27, #0x28, lsl #12                    
+  0xd72954: ldr      x16, [x16, #0x390]                            <<< [pp+0x28390] String: "loggedin/home-settings/core"
+  0xd72958: stur     w16, [x0, #0x27]                            
+  0xd7295c: add      x16, x27, #0x28, lsl #12                    
+  0xd72960: ldr      x16, [x16, #0x378]                            <<< [pp+0x28378] String: "loggedin/home-settings/personalized"
+  0xd72964: stur     w16, [x0, #0x2b]                            
+  0xd72968: add      x16, x27, #0x22, lsl #12                    
+  0xd7296c: ldr      x16, [x16, #0x238]                            <<< [pp+0x22238] String: "notification/update-device-token"
+  0xd72970: stur     w16, [x0, #0x2f]                            
+  0xd72974: add      x16, x27, #0x26, lsl #12                    
+  0xd72978: ldr      x16, [x16, #0x178]                            <<< [pp+0x26178] String: "customerbalance/query"
+  0xd7297c: stur     w16, [x0, #0x33]                            
+  0xd72980: add      x16, x27, #0x1c, lsl #12                    
+  0xd72984: ldr      x16, [x16, #0xbf8]                            <<< [pp+0x1cbf8] String: "auth/app-status"
+  0xd72988: stur     w16, [x0, #0x37]                            
+  0xd7298c: add      x16, x27, #0x27, lsl #12                    
+  0xd72990: ldr      x16, [x16, #0x320]                            <<< [pp+0x27320] String: "/mno/offer-list"
+  0xd72994: stur     w16, [x0, #0x3b]                            
+  0xd72998: add      x16, x27, #0x28, lsl #12                    
+  0xd7299c: ldr      x16, [x16, #0x3d8]                            <<< [pp+0x283d8] String: "auth/logout"
+  0xd729a0: stur     w16, [x0, #0x3f]                            
+  0xd729a4: add      x16, x27, #0x2a, lsl #12                    
+  0xd729a8: ldr      x16, [x16, #0xd0]                             <<< [pp+0x2a0d0] String: "/guest/home-settings/core/banner"
+  0xd729ac: stur     w16, [x0, #0x43]                            
+  0xd729b0: add      x16, x27, #0x2a, lsl #12                    
+  0xd729b4: ldr      x16, [x16, #0xd8]                             <<< [pp+0x2a0d8] String: "/loggedin/home-settings/core/banner"
+  0xd729b8: stur     w16, [x0, #0x47]                            
+  0xd729bc: add      x16, x27, #0x28, lsl #12                    
+  0xd729c0: ldr      x16, [x16, #0x5b0]                            <<< [pp+0x285b0] String: "otp/send"
+  0xd729c4: stur     w16, [x0, #0x4b]                            
+  0xd729c8: add      x16, x27, #0x22, lsl #12                    
+  0xd729cc: ldr      x16, [x16, #0x1a8]                            <<< [pp+0x221a8] String: "settings/welcome-page"
+  0xd729d0: stur     w16, [x0, #0x4f]                            
+  0xd729d4: add      x16, x27, #0x28, lsl #12                    
+  0xd729d8: ldr      x16, [x16, #0x5a0]                            <<< [pp+0x285a0] String: "/send-money/non-bkash-trx/list"
+  0xd729dc: stur     w16, [x0, #0x53]                            
+  0xd729e0: add      x16, x27, #0x2a, lsl #12                    
+  0xd729e4: ldr      x16, [x16, #0xe0]                             <<< [pp+0x2a0e0] String: "/fnf/list"
+  0xd729e8: stur     w16, [x0, #0x57]                            
+  0xd729ec: add      x16, x27, #0x27, lsl #12                    
+  0xd729f0: ldr      x16, [x16, #0xd80]                            <<< [pp+0x27d80] String: "/fnf/settings"
+  0xd729f4: stur     w16, [x0, #0x5b]                            
+  0xd729f8: add      x16, x27, #0x27, lsl #12                    
+  0xd729fc: ldr      x16, [x16, #0xcd0]                            <<< [pp+0x27cd0] String: "auth/device-fingerprint"
+  0xd72a00: stur     w16, [x0, #0x5f]                            
+  0xd72a04: add      x16, x27, #0x28, lsl #12                    
+  0xd72a08: ldr      x16, [x16, #0x2f8]                            <<< [pp+0x282f8] String: "face-match/gesture-failed-event"
+  0xd72a0c: stur     w16, [x0, #0x63]                            
+  0xd72a10: add      x16, x27, #0x27, lsl #12                    
+  0xd72a14: ldr      x16, [x16, #0x338]                            <<< [pp+0x27338] String: "hotkey-settings/query"
+  0xd72a18: stur     w16, [x0, #0x67]                            
+  0xd72a1c: add      x16, x27, #0x26, lsl #12                    
+  0xd72a20: ldr      x16, [x16, #0xf88]                            <<< [pp+0x26f88] String: "request-money/reject"
+  0xd72a24: stur     w16, [x0, #0x6b]                            
+  0xd72a28: add      x16, x27, #0x26, lsl #12                    
+  0xd72a2c: ldr      x16, [x16, #0xf68]                            <<< [pp+0x26f68] String: "save/block-request-money"
+  0xd72a30: stur     w16, [x0, #0x6f]                            
+  0xd72a34: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a38: ldr      x16, [x16, #0xe8]                             <<< [pp+0x2a0e8] String: "global-search/indexes/query"
+  0xd72a3c: stur     w16, [x0, #0x73]                            
+  0xd72a40: add      x16, x27, #0x27, lsl #12                    
+  0xd72a44: ldr      x16, [x16, #0x2a0]                            <<< [pp+0x272a0] String: "bkash-subscription/list/v2"
+  0xd72a48: stur     w16, [x0, #0x77]                            
+  0xd72a4c: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a50: ldr      x16, [x16, #0xf0]                             <<< [pp+0x2a0f0] String: "global-search/speech-to-text"
+  0xd72a54: stur     w16, [x0, #0x7b]                            
+  0xd72a58: add      x16, x27, #0x27, lsl #12                    
+  0xd72a5c: ldr      x16, [x16, #0xbe8]                            <<< [pp+0x27be8] String: "notification/trx-list"
+  0xd72a60: stur     w16, [x0, #0x7f]                            
+  0xd72a64: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a68: ldr      x16, [x16, #0xf8]                             <<< [pp+0x2a0f8] String: "notification/trx-list/search"
+  0xd72a6c: stur     w16, [x0, #0x83]                            
+  0xd72a70: add      x16, x27, #0x2a, lsl #12                    
+  0xd72a74: ldr      x16, [x16, #0x100]                            <<< [pp+0x2a100] String: "notification/custom-list"
+  0xd72a78: stur     w16, [x0, #0x87]                            
+  0xd72a7c: add      x16, x27, #0x27, lsl #12                    
+  0xd72a80: ldr      x16, [x16, #0xd38]                            <<< [pp+0x27d38] String: "trx/special-cash-out"
+  0xd72a84: stur     w16, [x0, #0x8b]                            
+  0xd72a88: add      x16, x27, #0x26, lsl #12                    
+  0xd72a8c: ldr      x16, [x16, #0x380]                            <<< [pp+0x26380] String: "nfc/data"
+  0xd72a90: stur     w16, [x0, #0x8f]                            
+  0xd72a94: add      x16, x27, #0xa, lsl #12                     
+  0xd72a98: ldr      x16, [x16, #0xe80]                            <<< [pp+0xae80] String: "my-bkash/usage-limit"
+  0xd72a9c: stur     w16, [x0, #0x93]                            
+  0xd72aa0: add      x16, x27, #0x27, lsl #12                    
+  0xd72aa4: ldr      x16, [x16, #0xb40]                            <<< [pp+0x27b40] String: "my-challenges/v3/ui-settings"
+  0xd72aa8: stur     w16, [x0, #0x97]                            
+  0xd72aac: add      x16, x27, #0x27, lsl #12                    
+  0xd72ab0: ldr      x16, [x16, #0xb50]                            <<< [pp+0x27b50] String: "my-challenges/v3/campaign-info"
+  0xd72ab4: stur     w16, [x0, #0x9b]                            
+  0xd72ab8: add      x16, x27, #0x26, lsl #12                    
+  0xd72abc: ldr      x16, [x16, #0x238]                            <<< [pp+0x26238] String: "/loyalty/voucher-list"
+  0xd72ac0: stur     w16, [x0, #0x9f]                            
+  0xd72ac4: add      x16, x27, #0x26, lsl #12                    
+  0xd72ac8: ldr      x16, [x16, #0x248]                            <<< [pp+0x26248] String: "/loyalty/claimed-voucher-list"
+  0xd72acc: stur     w16, [x0, #0xa3]                            
+  0xd72ad0: add      x16, x27, #0x29, lsl #12                    
+  0xd72ad4: ldr      x16, [x16, #0xa28]                            <<< [pp+0x29a28] String: "/mobile-recharge/recommended-packs"
+  0xd72ad8: stur     w16, [x0, #0xa7]                            
+  0xd72adc: add      x16, x27, #0xa, lsl #12                     
+  0xd72ae0: ldr      x16, [x16, #0xdb8]                            <<< [pp+0xadb8] String: "mini-program/get-auth-code"
+  0xd72ae4: stur     w16, [x0, #0xab]                            
+  0xd72ae8: add      x16, x27, #0x27, lsl #12                    
+  0xd72aec: ldr      x16, [x16, #0xbd8]                            <<< [pp+0x27bd8] String: "/notification/read-ids"
+  0xd72af0: stur     w16, [x0, #0xaf]                            
+  0xd72af4: add      x16, x27, #0x27, lsl #12                    
+  0xd72af8: ldr      x16, [x16, #0xbc8]                            <<< [pp+0x27bc8] String: "/notification/unread-ids"
+  0xd72afc: stur     w16, [x0, #0xb3]                            
+  0xd72b00: add      x16, x27, #0xa, lsl #12                     
+  0xd72b04: ldr      x16, [x16, #0xd28]                            <<< [pp+0xad28] String: "/qrcode/customer/dynamic-bqr"
+  0xd72b08: stur     w16, [x0, #0xb7]                            
+  0xd72b0c: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72b10: bl       #0x1e2e2b8                                    ; AllocateGrowableArrayStub
+  0xd72b14: mov      x1, x0                                      
+  0xd72b18: ldur     x0, [x29, #-0x10]                           
+  0xd72b1c: stur     w0, [x1, #0xf]                              
+  0xd72b20: mov      x0, #0x56                                   
+  0xd72b24: stur     w0, [x1, #0xb]                              
+  0xd72b28: mov      x0, x1                                      
+  0xd72b2c: ldur     x3, [x29, #-8]                              
+  0xd72b30: stur     w0, [x3, #0xb]                              
+  0xd72b34: ldurb    w16, [x3, #-1]                              
+  0xd72b38: ldurb    w17, [x0, #-1]                              
+  0xd72b3c: and      x16, x17, x16, lsr #2                       
+  0xd72b40: tst      x16, x28, lsr #32                           
+  0xd72b44: b.eq     #0xd72b4c                                   
+  0xd72b48: bl       #0x1e2dab4                                    ; WriteBarrierWrappersStub
+  0xd72b4c: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72b50: mov      x2, #0x42                                   
+  0xd72b54: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd72b58: stur     x0, [x29, #-0x10]                           
+  0xd72b5c: add      x16, x27, #0x2a, lsl #12                    
+  0xd72b60: ldr      x16, [x16, #0xc8]                             <<< [pp+0x2a0c8] String: "auth/refresh-token/v2"
+  0xd72b64: stur     w16, [x0, #0xf]                             
+  0xd72b68: add      x16, x27, #0x27, lsl #12                    
+  0xd72b6c: ldr      x16, [x16, #0xd58]                            <<< [pp+0x27d58] String: "settings/atm-cashout"
+  0xd72b70: stur     w16, [x0, #0x13]                            
+  0xd72b74: add      x16, x27, #0x28, lsl #12                    
+  0xd72b78: ldr      x16, [x16, #0x3f0]                            <<< [pp+0x283f0] String: "auth/login"
+  0xd72b7c: stur     w16, [x0, #0x17]                            
+  0xd72b80: add      x16, x27, #0x28, lsl #12                    
+  0xd72b84: ldr      x16, [x16, #0x3a8]                            <<< [pp+0x283a8] String: "settings/get"
+  0xd72b88: stur     w16, [x0, #0x1b]                            
+  0xd72b8c: add      x16, x27, #0x22, lsl #12                    
+  0xd72b90: ldr      x16, [x16, #0x238]                            <<< [pp+0x22238] String: "notification/update-device-token"
+  0xd72b94: stur     w16, [x0, #0x1f]                            
+  0xd72b98: add      x16, x27, #0x26, lsl #12                    
+  0xd72b9c: ldr      x16, [x16, #0x178]                            <<< [pp+0x26178] String: "customerbalance/query"
+  0xd72ba0: stur     w16, [x0, #0x23]                            
+  0xd72ba4: add      x16, x27, #0x1c, lsl #12                    
+  0xd72ba8: ldr      x16, [x16, #0xbf8]                            <<< [pp+0x1cbf8] String: "auth/app-status"
+  0xd72bac: stur     w16, [x0, #0x27]                            
+  0xd72bb0: add      x16, x27, #0x27, lsl #12                    
+  0xd72bb4: ldr      x16, [x16, #0x320]                            <<< [pp+0x27320] String: "/mno/offer-list"
+  0xd72bb8: stur     w16, [x0, #0x2b]                            
+  0xd72bbc: add      x16, x27, #0x28, lsl #12                    
+  0xd72bc0: ldr      x16, [x16, #0x3d8]                            <<< [pp+0x283d8] String: "auth/logout"
+  0xd72bc4: stur     w16, [x0, #0x2f]                            
+  0xd72bc8: add      x16, x27, #0x2a, lsl #12                    
+  0xd72bcc: ldr      x16, [x16, #0xd0]                             <<< [pp+0x2a0d0] String: "/guest/home-settings/core/banner"
+  0xd72bd0: stur     w16, [x0, #0x33]                            
+  0xd72bd4: add      x16, x27, #0x2a, lsl #12                    
+  0xd72bd8: ldr      x16, [x16, #0xd8]                             <<< [pp+0x2a0d8] String: "/loggedin/home-settings/core/banner"
+  0xd72bdc: stur     w16, [x0, #0x37]                            
+  0xd72be0: add      x16, x27, #0x28, lsl #12                    
+  0xd72be4: ldr      x16, [x16, #0x5b0]                            <<< [pp+0x285b0] String: "otp/send"
+  0xd72be8: stur     w16, [x0, #0x3b]                            
+  0xd72bec: add      x16, x27, #0x28, lsl #12                    
+  0xd72bf0: ldr      x16, [x16, #0x778]                            <<< [pp+0x28778] String: "/auto-recharge/settings"
+  0xd72bf4: stur     w16, [x0, #0x3f]                            
+  0xd72bf8: add      x16, x27, #0x27, lsl #12                    
+  0xd72bfc: ldr      x16, [x16, #0xcd0]                            <<< [pp+0x27cd0] String: "auth/device-fingerprint"
+  0xd72c00: stur     w16, [x0, #0x43]                            
+  0xd72c04: add      x16, x27, #0x27, lsl #12                    
+  0xd72c08: ldr      x16, [x16, #0x358]                            <<< [pp+0x27358] String: "reg/generate-unique-id"
+  0xd72c0c: stur     w16, [x0, #0x47]                            
+  0xd72c10: add      x16, x27, #0x28, lsl #12                    
+  0xd72c14: ldr      x16, [x16, #0x2f8]                            <<< [pp+0x282f8] String: "face-match/gesture-failed-event"
+  0xd72c18: stur     w16, [x0, #0x4b]                            
+  0xd72c1c: add      x16, x27, #0x27, lsl #12                    
+  0xd72c20: ldr      x16, [x16, #0x338]                            <<< [pp+0x27338] String: "hotkey-settings/query"
+  0xd72c24: stur     w16, [x0, #0x4f]                            
+  0xd72c28: add      x16, x27, #0x2a, lsl #12                    
+  0xd72c2c: ldr      x16, [x16, #0xe8]                             <<< [pp+0x2a0e8] String: "global-search/indexes/query"
+  0xd72c30: stur     w16, [x0, #0x53]                            
+  0xd72c34: add      x16, x27, #0x27, lsl #12                    
+  0xd72c38: ldr      x16, [x16, #0x2a0]                            <<< [pp+0x272a0] String: "bkash-subscription/list/v2"
+  0xd72c3c: stur     w16, [x0, #0x57]                            
+  0xd72c40: add      x16, x27, #0x2a, lsl #12                    
+  0xd72c44: ldr      x16, [x16, #0xf0]                             <<< [pp+0x2a0f0] String: "global-search/speech-to-text"
+  0xd72c48: stur     w16, [x0, #0x5b]                            
+  0xd72c4c: add      x16, x27, #0x27, lsl #12                    
+  0xd72c50: ldr      x16, [x16, #0xbe8]                            <<< [pp+0x27be8] String: "notification/trx-list"
+  0xd72c54: stur     w16, [x0, #0x5f]                            
+  0xd72c58: add      x16, x27, #0x2a, lsl #12                    
+  0xd72c5c: ldr      x16, [x16, #0xf8]                             <<< [pp+0x2a0f8] String: "notification/trx-list/search"
+  0xd72c60: stur     w16, [x0, #0x63]                            
+  0xd72c64: add      x16, x27, #0x2a, lsl #12                    
+  0xd72c68: ldr      x16, [x16, #0x100]                            <<< [pp+0x2a100] String: "notification/custom-list"
+  0xd72c6c: stur     w16, [x0, #0x67]                            
+  0xd72c70: add      x16, x27, #0x26, lsl #12                    
+  0xd72c74: ldr      x16, [x16, #0x380]                            <<< [pp+0x26380] String: "nfc/data"
+  0xd72c78: stur     w16, [x0, #0x6b]                            
+  0xd72c7c: add      x16, x27, #0xa, lsl #12                     
+  0xd72c80: ldr      x16, [x16, #0xe80]                            <<< [pp+0xae80] String: "my-bkash/usage-limit"
+  0xd72c84: stur     w16, [x0, #0x6f]                            
+  0xd72c88: add      x16, x27, #0x27, lsl #12                    
+  0xd72c8c: ldr      x16, [x16, #0xb40]                            <<< [pp+0x27b40] String: "my-challenges/v3/ui-settings"
+  0xd72c90: stur     w16, [x0, #0x73]                            
+  0xd72c94: add      x16, x27, #0x27, lsl #12                    
+  0xd72c98: ldr      x16, [x16, #0xb50]                            <<< [pp+0x27b50] String: "my-challenges/v3/campaign-info"
+  0xd72c9c: stur     w16, [x0, #0x77]                            
+  0xd72ca0: add      x16, x27, #0x26, lsl #12                    
+  0xd72ca4: ldr      x16, [x16, #0x238]                            <<< [pp+0x26238] String: "/loyalty/voucher-list"
+  0xd72ca8: stur     w16, [x0, #0x7b]                            
+  0xd72cac: add      x16, x27, #0x26, lsl #12                    
+  0xd72cb0: ldr      x16, [x16, #0x248]                            <<< [pp+0x26248] String: "/loyalty/claimed-voucher-list"
+  0xd72cb4: stur     w16, [x0, #0x7f]                            
+  0xd72cb8: add      x16, x27, #0x29, lsl #12                    
+  0xd72cbc: ldr      x16, [x16, #0xa28]                            <<< [pp+0x29a28] String: "/mobile-recharge/recommended-packs"
+  0xd72cc0: stur     w16, [x0, #0x83]                            
+  0xd72cc4: add      x16, x27, #0xa, lsl #12                     
+  0xd72cc8: ldr      x16, [x16, #0xdb8]                            <<< [pp+0xadb8] String: "mini-program/get-auth-code"
+  0xd72ccc: stur     w16, [x0, #0x87]                            
+  0xd72cd0: add      x16, x27, #0x27, lsl #12                    
+  0xd72cd4: ldr      x16, [x16, #0xbd8]                            <<< [pp+0x27bd8] String: "/notification/read-ids"
+  0xd72cd8: stur     w16, [x0, #0x8b]                            
+  0xd72cdc: add      x16, x27, #0x27, lsl #12                    
+  0xd72ce0: ldr      x16, [x16, #0xbc8]                            <<< [pp+0x27bc8] String: "/notification/unread-ids"
+  0xd72ce4: stur     w16, [x0, #0x8f]                            
+  0xd72ce8: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72cec: bl       #0x1e2e2b8                                    ; AllocateGrowableArrayStub
+  0xd72cf0: mov      x1, x0                                      
+  0xd72cf4: ldur     x0, [x29, #-0x10]                           
+  0xd72cf8: stur     w0, [x1, #0xf]                              
+  0xd72cfc: mov      x0, #0x42                                   
+  0xd72d00: stur     w0, [x1, #0xb]                              
+  0xd72d04: mov      x0, x1                                      
+  0xd72d08: ldur     x3, [x29, #-8]                              
+  0xd72d0c: stur     w0, [x3, #0xf]                              
+  0xd72d10: ldurb    w16, [x3, #-1]                              
+  0xd72d14: ldurb    w17, [x0, #-1]                              
+  0xd72d18: and      x16, x17, x16, lsr #2                       
+  0xd72d1c: tst      x16, x28, lsr #32                           
+  0xd72d20: b.eq     #0xd72d28                                   
+  0xd72d24: bl       #0x1e2dab4                                    ; WriteBarrierWrappersStub
+  0xd72d28: mov      x1, x22                                     
+  0xd72d2c: mov      x2, #8                                      
+  0xd72d30: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd72d34: stur     x0, [x29, #-0x10]                           
+  0xd72d38: add      x16, x27, #0x27, lsl #12                    
+  0xd72d3c: ldr      x16, [x16, #0xbe8]                            <<< [pp+0x27be8] String: "notification/trx-list"
+  0xd72d40: stur     w16, [x0, #0xf]                             
+  0xd72d44: add      x16, x27, #0x2a, lsl #12                    
+  0xd72d48: ldr      x16, [x16, #0xf8]                             <<< [pp+0x2a0f8] String: "notification/trx-list/search"
+  0xd72d4c: stur     w16, [x0, #0x13]                            
+  0xd72d50: add      x16, x27, #0x2a, lsl #12                    
+  0xd72d54: ldr      x16, [x16, #0x100]                            <<< [pp+0x2a100] String: "notification/custom-list"
+  0xd72d58: stur     w16, [x0, #0x17]                            
+  0xd72d5c: add      x16, x27, #0x2a, lsl #12                    
+  0xd72d60: ldr      x16, [x16, #0x108]                            <<< [pp+0x2a108] String: "global-search/settings"
+  0xd72d64: stur     w16, [x0, #0x1b]                            
+  0xd72d68: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72d6c: bl       #0x1e2e2b8                                    ; AllocateGrowableArrayStub
+  0xd72d70: mov      x1, x0                                      
+  0xd72d74: ldur     x0, [x29, #-0x10]                           
+  0xd72d78: stur     w0, [x1, #0xf]                              
+  0xd72d7c: mov      x0, #8                                      
+  0xd72d80: stur     w0, [x1, #0xb]                              
+  0xd72d84: mov      x0, x1                                      
+  0xd72d88: ldur     x3, [x29, #-8]                              
+  0xd72d8c: stur     w0, [x3, #0x13]                             
+  0xd72d90: ldurb    w16, [x3, #-1]                              
+  0xd72d94: ldurb    w17, [x0, #-1]                              
+  0xd72d98: and      x16, x17, x16, lsr #2                       
+  0xd72d9c: tst      x16, x28, lsr #32                           
+  0xd72da0: b.eq     #0xd72da8                                   
+  0xd72da4: bl       #0x1e2dab4                                    ; WriteBarrierWrappersStub
+  0xd72da8: mov      x1, x22                                     
+  0xd72dac: mov      x2, #4                                      
+  0xd72db0: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd72db4: stur     x0, [x29, #-0x10]                           
+  0xd72db8: add      x16, x27, #0x26, lsl #12                    
+  0xd72dbc: ldr      x16, [x16, #0x168]                            <<< [pp+0x26168] String: "auth/pre-init"
+  0xd72dc0: stur     w16, [x0, #0xf]                             
+  0xd72dc4: add      x16, x27, #0x28, lsl #12                    
+  0xd72dc8: ldr      x16, [x16, #0x298]                            <<< [pp+0x28298] String: "reg/user-status-check"
+  0xd72dcc: stur     w16, [x0, #0x13]                            
+  0xd72dd0: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72dd4: bl       #0x1e2e2b8                                    ; AllocateGrowableArrayStub
+  0xd72dd8: mov      x1, x0                                      
+  0xd72ddc: ldur     x0, [x29, #-0x10]                           
+  0xd72de0: stur     w0, [x1, #0xf]                              
+  0xd72de4: mov      x3, #4                                      
+  0xd72de8: stur     w3, [x1, #0xb]                              
+  0xd72dec: mov      x0, x1                                      
+  0xd72df0: ldur     x4, [x29, #-8]                              
+  0xd72df4: stur     w0, [x4, #0x17]                             
+  0xd72df8: ldurb    w16, [x4, #-1]                              
+  0xd72dfc: ldurb    w17, [x0, #-1]                              
+  0xd72e00: and      x16, x17, x16, lsr #2                       
+  0xd72e04: tst      x16, x28, lsr #32                           
+  0xd72e08: b.eq     #0xd72e10                                   
+  0xd72e0c: bl       #0x1e2dad4                                    ; WriteBarrierWrappersStub
+  0xd72e10: mov      x2, x3                                      
+  0xd72e14: mov      x1, x22                                     
+  0xd72e18: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd72e1c: stur     x0, [x29, #-0x10]                           
+  0xd72e20: add      x16, x27, #0x26, lsl #12                    
+  0xd72e24: ldr      x16, [x16, #0x168]                            <<< [pp+0x26168] String: "auth/pre-init"
+  0xd72e28: stur     w16, [x0, #0xf]                             
+  0xd72e2c: add      x16, x27, #0x28, lsl #12                    
+  0xd72e30: ldr      x16, [x16, #0x3e8]                            <<< [pp+0x283e8] String: "reg/login"
+  0xd72e34: stur     w16, [x0, #0x13]                            
+  0xd72e38: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72e3c: bl       #0x1e2e2b8                                    ; AllocateGrowableArrayStub
+  0xd72e40: mov      x1, x0                                      
+  0xd72e44: ldur     x0, [x29, #-0x10]                           
+  0xd72e48: stur     w0, [x1, #0xf]                              
+  0xd72e4c: mov      x0, #4                                      
+  0xd72e50: stur     w0, [x1, #0xb]                              
+  0xd72e54: mov      x0, x1                                      
+  0xd72e58: ldur     x2, [x29, #-8]                              
+  0xd72e5c: stur     w0, [x2, #0x1b]                             
+  0xd72e60: ldurb    w16, [x2, #-1]                              
+  0xd72e64: ldurb    w17, [x0, #-1]                              
+  0xd72e68: and      x16, x17, x16, lsr #2                       
+  0xd72e6c: tst      x16, x28, lsr #32                           
+  0xd72e70: b.eq     #0xd72e78                                   
+  0xd72e74: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xd72e78: ldr      x0, [x27, #0x40]                              <<< [pp+0x40] Sentinel
+  0xd72e7c: stur     w0, [x2, #7]                                
+  0xd72e80: mov      x1, x2                                      
+  0xd72e84: bl       #0xd738f0                                   
+  0xd72e88: mov      x1, x0                                      
+  0xd72e8c: bl       #0x95945c                                   
+  0xd72e90: mov      x3, x0                                      
+  0xd72e94: ldur     x2, [x29, #-8]                              
+  0xd72e98: stur     x3, [x29, #-0x18]                           
+  0xd72e9c: stur     w0, [x2, #7]                                
+  0xd72ea0: ldurb    w16, [x2, #-1]                              
+  0xd72ea4: ldurb    w17, [x0, #-1]                              
+  0xd72ea8: and      x16, x17, x16, lsr #2                       
+  0xd72eac: tst      x16, x28, lsr #32                           
+  0xd72eb0: b.eq     #0xd72eb8                                   
+  0xd72eb4: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xd72eb8: ldur     w0, [x3, #0x13]                             
+  0xd72ebc: add      x0, x0, x28, lsl #32                        
+  0xd72ec0: stur     x0, [x29, #-0x10]                           
+  0xd72ec4: ldr      x1, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0xd72ec8: bl       #0x1bbfed8                                  
+  0xd72ecc: mov      x3, x0                                      
+  0xd72ed0: ldr      x0, [x27, #0x1668]                            <<< [pp+0x1668] _Uint32List(1) [0x0]
+  0xd72ed4: stur     x3, [x29, #-0x20]                           
+  0xd72ed8: stur     w0, [x3, #0x1b]                             
+  0xd72edc: stur     wzr, [x3, #0xb]                             
+  0xd72ee0: ldr      x0, [x27, #0x1670]                            <<< [pp+0x1670] List(0) []
+  0xd72ee4: stur     w0, [x3, #0xf]                              
+  0xd72ee8: stur     wzr, [x3, #0x13]                            
+  0xd72eec: stur     wzr, [x3, #0x17]                            
+  0xd72ef0: mov      x1, x3                                      
+  0xd72ef4: add      x2, x27, #0x28, lsl #12                     
+  0xd72ef8: ldr      x2, [x2, #0x390]                              <<< [pp+0x28390] String: "loggedin/home-settings/core"
+  0xd72efc: bl       #0x1baeac0                                  
+  0xd72f00: ldur     x1, [x29, #-0x20]                           
+  0xd72f04: add      x2, x27, #0x28, lsl #12                     
+  0xd72f08: ldr      x2, [x2, #0x398]                              <<< [pp+0x28398] String: "guest/home-settings/core"
+  0xd72f0c: bl       #0x1baeac0                                  
+  0xd72f10: ldur     x1, [x29, #-0x20]                           
+  0xd72f14: add      x2, x27, #0x28, lsl #12                     
+  0xd72f18: ldr      x2, [x2, #0x378]                              <<< [pp+0x28378] String: "loggedin/home-settings/personalized"
+  0xd72f1c: bl       #0x1baeac0                                  
+  0xd72f20: ldur     x1, [x29, #-0x20]                           
+  0xd72f24: add      x2, x27, #0x28, lsl #12                     
+  0xd72f28: ldr      x2, [x2, #0x380]                              <<< [pp+0x28380] String: "guest/home-settings/personalized"
+  0xd72f2c: bl       #0x1baeac0                                  
+  0xd72f30: bl       #0x1c80c6c                                  
+  0xd72f34: mov      x1, x0                                      
+  0xd72f38: ldur     x0, [x29, #-0x20]                           
+  0xd72f3c: stur     w0, [x1, #0xf]                              
+  0xd72f40: ldur     x0, [x29, #-0x10]                           
+  0xd72f44: stur     w0, [x1, #0x13]                             
+  0xd72f48: add      x0, x27, #0x2a, lsl #12                     
+  0xd72f4c: ldr      x0, [x0, #0x110]                              <<< [pp+0x2a110] Closure: (String) => Future<dynamic> from Function '_tir@3483030771': static. (0x209b5703a40)
+  0xd72f50: stur     w0, [x1, #7]                                
+  0xd72f54: add      x0, x27, #0x2a, lsl #12                     
+  0xd72f58: ldr      x0, [x0, #0x118]                              <<< [pp+0x2a118] Closure: (Object?, {((Object?) => Object?)? Dyh}) => String from Function 'VZf': static. (0x209b57039bc)
+  0xd72f5c: stur     w0, [x1, #0xb]                              
+  0xd72f60: mov      x0, x1                                      
+  0xd72f64: ldur     x1, [x29, #-0x18]                           
+  0xd72f68: stur     w0, [x1, #0x13]                             
+  0xd72f6c: ldurb    w16, [x1, #-1]                              
+  0xd72f70: ldurb    w17, [x0, #-1]                              
+  0xd72f74: and      x16, x17, x16, lsr #2                       
+  0xd72f78: tst      x16, x28, lsr #32                           
+  0xd72f7c: b.eq     #0xd72f84                                   
+  0xd72f80: bl       #0x1e2da74                                    ; WriteBarrierWrappersStub
+  0xd72f84: ldur     x1, [x29, #-8]                              
+  0xd72f88: ldur     w2, [x1, #7]                                
+  0xd72f8c: add      x2, x2, x28, lsl #32                        
+  0xd72f90: ldur     w0, [x2, #7]                                
+  0xd72f94: add      x0, x0, x28, lsl #32                        
+  0xd72f98: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd72f9c: cmp      w0, w16                                     
+  0xd72fa0: b.eq     #0xd730ac                                   
+  0xd72fa4: ldur     w3, [x0, #0x47]                             
+  0xd72fa8: add      x3, x3, x28, lsl #32                        
+  0xd72fac: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd72fb0: cmp      w3, w16                                     
+  0xd72fb4: b.eq     #0xd730b8                                   
+  0xd72fb8: ldr      x0, [x26, #0x78]                            
+  0xd72fbc: ldr      x0, [x0, #0x2b80]                           
+  0xd72fc0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd72fc4: cmp      w0, w16                                     
+  0xd72fc8: b.eq     #0xd730c4                                   
+  0xd72fcc: ldur     w0, [x2, #0xb]                              
+  0xd72fd0: add      x0, x0, x28, lsl #32                        
+  0xd72fd4: stur     x0, [x29, #-0x10]                           
+  0xd72fd8: bl       #0x1c5b440                                  
+  0xd72fdc: add      x1, x27, #0x2a, lsl #12                     
+  0xd72fe0: ldr      x1, [x1, #0x120]                              <<< [pp+0x2a120] AnonymousClosure: (0xd6f3e4), of [QOC] nja
+  0xd72fe4: mov      x2, x22                                     
+  0xd72fe8: stur     x0, [x29, #-0x18]                           
+  0xd72fec: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xd72ff0: mov      x1, x0                                      
+  0xd72ff4: ldur     x0, [x29, #-0x18]                           
+  0xd72ff8: stur     w1, [x0, #7]                                
+  0xd72ffc: add      x1, x27, #0x2a, lsl #12                     
+  0xd73000: ldr      x1, [x1, #0x128]                              <<< [pp+0x2a128] AnonymousClosure: (0xd6f3ac), of [QOC] nja
+  0xd73004: mov      x2, x22                                     
+  0xd73008: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xd7300c: mov      x1, x0                                      
+  0xd73010: ldur     x0, [x29, #-0x18]                           
+  0xd73014: stur     w1, [x0, #0xb]                              
+  0xd73018: add      x1, x27, #0x2a, lsl #12                     
+  0xd7301c: ldr      x1, [x1, #0x130]                              <<< [pp+0x2a130] AnonymousClosure: (0xd6f374), of [QOC] nja
+  0xd73020: mov      x2, x22                                     
+  0xd73024: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xd73028: mov      x1, x0                                      
+  0xd7302c: ldur     x0, [x29, #-0x18]                           
+  0xd73030: stur     w1, [x0, #0xf]                              
+  0xd73034: ldur     x16, [x29, #-0x10]                          
+  0xd73038: stp      x0, x16, [x15]                              
+  0xd7303c: bl       #0x187999c                                  
+  0xd73040: ldur     x0, [x29, #-8]                              
+  0xd73044: ldur     w1, [x0, #7]                                
+  0xd73048: add      x1, x1, x28, lsl #32                        
+  0xd7304c: ldur     w2, [x1, #0xb]                              
+  0xd73050: add      x2, x2, x28, lsl #32                        
+  0xd73054: mov      x1, x0                                      
+  0xd73058: stur     x2, [x29, #-0x10]                           
+  0xd7305c: bl       #0xd73428                                   
+  0xd73060: ldur     x16, [x29, #-0x10]                          
+  0xd73064: stp      x0, x16, [x15]                              
+  0xd73068: bl       #0x187999c                                  
+  0xd7306c: ldur     x1, [x29, #-8]                              
+  0xd73070: ldur     w0, [x1, #7]                                
+  0xd73074: add      x0, x0, x28, lsl #32                        
+  0xd73078: ldur     w2, [x0, #0xb]                              
+  0xd7307c: add      x2, x2, x28, lsl #32                        
+  0xd73080: stur     x2, [x29, #-0x10]                           
+  0xd73084: bl       #0xd730d0                                   
+  0xd73088: ldur     x16, [x29, #-0x10]                          
+  0xd7308c: stp      x0, x16, [x15]                              
+  0xd73090: bl       #0x187999c                                  
+  0xd73094: mov      x0, x22                                     
+  0xd73098: mov      x15, x29                                    
+  0xd7309c: ldp      x29, x30, [x15], #0x10                      
+  0xd730a0: ret                                                  
+  0xd730a4: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd730a8: b        #0xd728f8                                   
+  0xd730ac: add      x9, x27, #0xe, lsl #12                      
+  0xd730b0: ldr      x9, [x9, #0x10]                               <<< [pp+0xe010] Field <_vLc@811344244.options>: late (offset: 0x8)
+  0xd730b4: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd730b8: add      x9, x27, #0xf, lsl #12                      
+  0xd730bc: ldr      x9, [x9, #0xc90]                              <<< [pp+0xfc90] Field <_RLc@806184022._pti@806184022>: late (offset: 0x48)
+  0xd730c0: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd730c4: add      x9, x27, #0xa, lsl #12                      
+  0xd730c8: ldr      x9, [x9, #0xef0]                              <<< [pp+0xaef0] Field <FO.value>: static late (offset: 0x15c0)
+  0xd730cc: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd730d0: stp      x29, x30, [x15, #-0x10]!                    
+  0xd730d4: mov      x29, x15                                    
+  0xd730d8: sub      x15, x15, #0x10                             
+  0xd730dc: stur     x1, [x29, #-8]                              
+  0xd730e0: mov      x1, #1                                      
+  0xd730e4: bl       #0x1e2e2f4                                    ; AllocateContextStub
+  0xd730e8: mov      x1, x0                                      
+  0xd730ec: ldur     x0, [x29, #-8]                              
+  0xd730f0: stur     x1, [x29, #-0x10]                           
+  0xd730f4: stur     w0, [x1, #0xf]                              
+  0xd730f8: bl       #0x1c5b440                                  
+  0xd730fc: ldur     x2, [x29, #-0x10]                           
+  0xd73100: add      x1, x27, #0x2a, lsl #12                     
+  0xd73104: ldr      x1, [x1, #0x140]                              <<< [pp+0x2a140] AnonymousClosure: (0x1c7f488), of [OKC] Ju
+  0xd73108: stur     x0, [x29, #-8]                              
+  0xd7310c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xd73110: mov      x1, x0                                      
+  0xd73114: ldur     x0, [x29, #-8]                              
+  0xd73118: stur     w1, [x0, #7]                                
+  0xd7311c: mov      x15, x29                                    
+  0xd73120: ldp      x29, x30, [x15], #0x10                      
+  0xd73124: ret                                                  
+  0xd73128: stp      x29, x30, [x15, #-0x10]!                    
+  0xd7312c: mov      x29, x15                                    
+  0xd73130: sub      x15, x15, #0x28                             
+  0xd73134: mov      x3, x1                                      
+  0xd73138: stur     x1, [x29, #-8]                              
+  0xd7313c: ldr      x16, [x26, #0x48]                           
+  0xd73140: cmp      x15, x16                                    
+  0xd73144: b.ls     #0xd73358                                   
+  0xd73148: ldur     x0, [x3, #-1]                               
+  0xd7314c: ubfx     x0, x0, #0xc, #0x14                         
+  0xd73150: mov      x1, x3                                      
+  0xd73154: add      x2, x27, #0x2a, lsl #12                     
+  0xd73158: ldr      x2, [x2, #0x1b8]                              <<< [pp+0x2a1b8] String: "privateDnsMode"
+  0xd7315c: mov      x30, x0                                     
+  0xd73160: ldr      x30, [x21, x30, lsl #3]                     
+  0xd73164: blr      x30                                         
+  0xd73168: mov      x3, x0                                      
+  0xd7316c: mov      x2, x22                                     
+  0xd73170: mov      x1, x22                                     
+  0xd73174: stur     x3, [x29, #-0x10]                           
+  0xd73178: mov      x4, #0x3c                                   
+  0xd7317c: tbz      w0, #0, #0xd73188                           
+  0xd73180: ldur     x4, [x0, #-1]                               
+  0xd73184: ubfx     x4, x4, #0xc, #0x14                         
+  0xd73188: sub      x4, x4, #0x5e                               
+  0xd7318c: cmp      x4, #1                                      
+  0xd73190: b.ls     #0xd731a4                                   
+  0xd73194: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xd73198: add      x3, x27, #0x2a, lsl #12                     
+  0xd7319c: ldr      x3, [x3, #0x1c0]                              <<< [pp+0x2a1c0] Null
+  0xd731a0: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xd731a4: ldur     x3, [x29, #-8]                              
+  0xd731a8: ldur     x0, [x3, #-1]                               
+  0xd731ac: ubfx     x0, x0, #0xc, #0x14                         
+  0xd731b0: mov      x1, x3                                      
+  0xd731b4: add      x2, x27, #0x2a, lsl #12                     
+  0xd731b8: ldr      x2, [x2, #0x178]                              <<< [pp+0x2a178] String: "privateDnsHostname"
+  0xd731bc: mov      x30, x0                                     
+  0xd731c0: ldr      x30, [x21, x30, lsl #3]                     
+  0xd731c4: blr      x30                                         
+  0xd731c8: mov      x3, x0                                      
+  0xd731cc: mov      x2, x22                                     
+  0xd731d0: mov      x1, x22                                     
+  0xd731d4: stur     x3, [x29, #-0x18]                           
+  0xd731d8: mov      x4, #0x3c                                   
+  0xd731dc: tbz      w0, #0, #0xd731e8                           
+  0xd731e0: ldur     x4, [x0, #-1]                               
+  0xd731e4: ubfx     x4, x4, #0xc, #0x14                         
+  0xd731e8: sub      x4, x4, #0x5e                               
+  0xd731ec: cmp      x4, #1                                      
+  0xd731f0: b.ls     #0xd73204                                   
+  0xd731f4: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xd731f8: add      x3, x27, #0x2a, lsl #12                     
+  0xd731fc: ldr      x3, [x3, #0x1d0]                              <<< [pp+0x2a1d0] Null
+  0xd73200: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xd73204: ldur     x3, [x29, #-8]                              
+  0xd73208: ldur     x0, [x3, #-1]                               
+  0xd7320c: ubfx     x0, x0, #0xc, #0x14                         
+  0xd73210: mov      x1, x3                                      
+  0xd73214: add      x2, x27, #0x2a, lsl #12                     
+  0xd73218: ldr      x2, [x2, #0x188]                              <<< [pp+0x2a188] String: "networkCountryIso"
+  0xd7321c: mov      x30, x0                                     
+  0xd73220: ldr      x30, [x21, x30, lsl #3]                     
+  0xd73224: blr      x30                                         
+  0xd73228: mov      x3, x0                                      
+  0xd7322c: mov      x2, x22                                     
+  0xd73230: mov      x1, x22                                     
+  0xd73234: stur     x3, [x29, #-0x20]                           
+  0xd73238: mov      x4, #0x3c                                   
+  0xd7323c: tbz      w0, #0, #0xd73248                           
+  0xd73240: ldur     x4, [x0, #-1]                               
+  0xd73244: ubfx     x4, x4, #0xc, #0x14                         
+  0xd73248: sub      x4, x4, #0x5e                               
+  0xd7324c: cmp      x4, #1                                      
+  0xd73250: b.ls     #0xd73264                                   
+  0xd73254: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xd73258: add      x3, x27, #0x2a, lsl #12                     
+  0xd7325c: ldr      x3, [x3, #0x1e0]                              <<< [pp+0x2a1e0] Null
+  0xd73260: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xd73264: ldur     x3, [x29, #-8]                              
+  0xd73268: ldur     x0, [x3, #-1]                               
+  0xd7326c: ubfx     x0, x0, #0xc, #0x14                         
+  0xd73270: mov      x1, x3                                      
+  0xd73274: add      x2, x27, #0x2a, lsl #12                     
+  0xd73278: ldr      x2, [x2, #0x1f0]                              <<< [pp+0x2a1f0] String: "dataRoaming"
+  0xd7327c: mov      x30, x0                                     
+  0xd73280: ldr      x30, [x21, x30, lsl #3]                     
+  0xd73284: blr      x30                                         
+  0xd73288: mov      x3, x0                                      
+  0xd7328c: mov      x2, x22                                     
+  0xd73290: mov      x1, x22                                     
+  0xd73294: stur     x3, [x29, #-0x28]                           
+  0xd73298: mov      x4, #0x3c                                   
+  0xd7329c: tbz      w0, #0, #0xd732a8                           
+  0xd732a0: ldur     x4, [x0, #-1]                               
+  0xd732a4: ubfx     x4, x4, #0xc, #0x14                         
+  0xd732a8: sub      x4, x4, #0x5e                               
+  0xd732ac: cmp      x4, #1                                      
+  0xd732b0: b.ls     #0xd732c4                                   
+  0xd732b4: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xd732b8: add      x3, x27, #0x2a, lsl #12                     
+  0xd732bc: ldr      x3, [x3, #0x1f8]                              <<< [pp+0x2a1f8] Null
+  0xd732c0: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xd732c4: ldur     x1, [x29, #-8]                              
+  0xd732c8: ldur     x0, [x1, #-1]                               
+  0xd732cc: ubfx     x0, x0, #0xc, #0x14                         
+  0xd732d0: add      x2, x27, #0x2a, lsl #12                     
+  0xd732d4: ldr      x2, [x2, #0x208]                              <<< [pp+0x2a208] String: "timeZone"
+  0xd732d8: mov      x30, x0                                     
+  0xd732dc: ldr      x30, [x21, x30, lsl #3]                     
+  0xd732e0: blr      x30                                         
+  0xd732e4: mov      x3, x0                                      
+  0xd732e8: mov      x2, x22                                     
+  0xd732ec: mov      x1, x22                                     
+  0xd732f0: stur     x3, [x29, #-8]                              
+  0xd732f4: mov      x4, #0x3c                                   
+  0xd732f8: tbz      w0, #0, #0xd73304                           
+  0xd732fc: ldur     x4, [x0, #-1]                               
+  0xd73300: ubfx     x4, x4, #0xc, #0x14                         
+  0xd73304: sub      x4, x4, #0x5e                               
+  0xd73308: cmp      x4, #1                                      
+  0xd7330c: b.ls     #0xd73320                                   
+  0xd73310: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0xd73314: add      x3, x27, #0x2a, lsl #12                     
+  0xd73318: ldr      x3, [x3, #0x210]                              <<< [pp+0x2a210] Null
+  0xd7331c: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0xd73320: bl       #0x1c7fc40                                  
+  0xd73324: ldur     x1, [x29, #-0x10]                           
+  0xd73328: stur     w1, [x0, #7]                                
+  0xd7332c: ldur     x1, [x29, #-0x18]                           
+  0xd73330: stur     w1, [x0, #0xb]                              
+  0xd73334: ldur     x1, [x29, #-0x20]                           
+  0xd73338: stur     w1, [x0, #0xf]                              
+  0xd7333c: ldur     x1, [x29, #-0x28]                           
+  0xd73340: stur     w1, [x0, #0x13]                             
+  0xd73344: ldur     x1, [x29, #-8]                              
+  0xd73348: stur     w1, [x0, #0x17]                             
+  0xd7334c: mov      x15, x29                                    
+  0xd73350: ldp      x29, x30, [x15], #0x10                      
+  0xd73354: ret                                                  
+  0xd73358: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd7335c: b        #0xd73148                                   
+  0xd73360: stp      x29, x30, [x15, #-0x10]!                    
+  0xd73364: mov      x29, x15                                    
+  0xd73368: sub      x15, x15, #0x18                             
+  0xd7336c: mov      x0, x1                                      
+  0xd73370: stur     x1, [x29, #-8]                              
+  0xd73374: ldr      x16, [x26, #0x48]                           
+  0xd73378: cmp      x15, x16                                    
+  0xd7337c: b.ls     #0xd73420                                   
+  0xd73380: mov      x1, x22                                     
+  0xd73384: mov      x2, #0x14                                   
+  0xd73388: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd7338c: add      x16, x27, #0x2a, lsl #12                    
+  0xd73390: ldr      x16, [x16, #0x1b8]                            <<< [pp+0x2a1b8] String: "privateDnsMode"
+  0xd73394: stur     w16, [x0, #0xf]                             
+  0xd73398: ldur     x1, [x29, #-8]                              
+  0xd7339c: ldur     w2, [x1, #7]                                
+  0xd733a0: add      x2, x2, x28, lsl #32                        
+  0xd733a4: stur     w2, [x0, #0x13]                             
+  0xd733a8: add      x16, x27, #0x2a, lsl #12                    
+  0xd733ac: ldr      x16, [x16, #0x178]                            <<< [pp+0x2a178] String: "privateDnsHostname"
+  0xd733b0: stur     w16, [x0, #0x17]                            
+  0xd733b4: ldur     w2, [x1, #0xb]                              
+  0xd733b8: add      x2, x2, x28, lsl #32                        
+  0xd733bc: stur     w2, [x0, #0x1b]                             
+  0xd733c0: add      x16, x27, #0x2a, lsl #12                    
+  0xd733c4: ldr      x16, [x16, #0x188]                            <<< [pp+0x2a188] String: "networkCountryIso"
+  0xd733c8: stur     w16, [x0, #0x1f]                            
+  0xd733cc: ldur     w2, [x1, #0xf]                              
+  0xd733d0: add      x2, x2, x28, lsl #32                        
+  0xd733d4: stur     w2, [x0, #0x23]                             
+  0xd733d8: add      x16, x27, #0x2a, lsl #12                    
+  0xd733dc: ldr      x16, [x16, #0x1f0]                            <<< [pp+0x2a1f0] String: "dataRoaming"
+  0xd733e0: stur     w16, [x0, #0x27]                            
+  0xd733e4: ldur     w2, [x1, #0x13]                             
+  0xd733e8: add      x2, x2, x28, lsl #32                        
+  0xd733ec: stur     w2, [x0, #0x2b]                             
+  0xd733f0: add      x16, x27, #0x2a, lsl #12                    
+  0xd733f4: ldr      x16, [x16, #0x208]                            <<< [pp+0x2a208] String: "timeZone"
+  0xd733f8: stur     w16, [x0, #0x2f]                            
+  0xd733fc: ldur     w2, [x1, #0x17]                             
+  0xd73400: add      x2, x2, x28, lsl #32                        
+  0xd73404: stur     w2, [x0, #0x33]                             
+  0xd73408: ldr      x16, [x27, #0x1fe0]                           <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0xd7340c: stp      x0, x16, [x15]                              
+  0xd73410: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xd73414: mov      x15, x29                                    
+  0xd73418: ldp      x29, x30, [x15], #0x10                      
+  0xd7341c: ret                                                  
+  0xd73420: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd73424: b        #0xd73380                                   
+  0xd73428: stp      x29, x30, [x15, #-0x10]!                    
+  0xd7342c: mov      x29, x15                                    
+  0xd73430: sub      x15, x15, #0x10                             
+  0xd73434: stur     x1, [x29, #-8]                              
+  0xd73438: mov      x1, #1                                      
+  0xd7343c: bl       #0x1e2e2f4                                    ; AllocateContextStub
+  0xd73440: mov      x1, x0                                      
+  0xd73444: ldur     x0, [x29, #-8]                              
+  0xd73448: stur     x1, [x29, #-0x10]                           
+  0xd7344c: stur     w0, [x1, #0xf]                              
+  0xd73450: bl       #0x1c5b440                                  
+  0xd73454: ldur     x2, [x29, #-0x10]                           
+  0xd73458: add      x1, x27, #0x2a, lsl #12                     
+  0xd7345c: ldr      x1, [x1, #0x2f0]                              <<< [pp+0x2a2f0] AnonymousClosure: (0x1c80b90), of [OKC] Ju
+  0xd73460: stur     x0, [x29, #-8]                              
+  0xd73464: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xd73468: mov      x1, x0                                      
+  0xd7346c: ldur     x0, [x29, #-8]                              
+  0xd73470: stur     w1, [x0, #7]                                
+  0xd73474: ldur     x2, [x29, #-0x10]                           
+  0xd73478: add      x1, x27, #0x2a, lsl #12                     
+  0xd7347c: ldr      x1, [x1, #0x2f8]                              <<< [pp+0x2a2f8] AnonymousClosure: (0xd73770), of [OKC] Ju
+  0xd73480: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xd73484: mov      x1, x0                                      
+  0xd73488: ldur     x0, [x29, #-8]                              
+  0xd7348c: stur     w1, [x0, #0xb]                              
+  0xd73490: ldur     x2, [x29, #-0x10]                           
+  0xd73494: add      x1, x27, #0x2a, lsl #12                     
+  0xd73498: ldr      x1, [x1, #0x300]                              <<< [pp+0x2a300] AnonymousClosure: (0x1c805a4), of [OKC] Ju
+  0xd7349c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0xd734a0: mov      x1, x0                                      
+  0xd734a4: ldur     x0, [x29, #-8]                              
+  0xd734a8: stur     w1, [x0, #0xf]                              
+  0xd734ac: mov      x15, x29                                    
+  0xd734b0: ldp      x29, x30, [x15], #0x10                      
+  0xd734b4: ret                                                  
+  0xd734b8: stp      x29, x30, [x15, #-0x10]!                    
+  0xd734bc: mov      x29, x15                                    
+  0xd734c0: sub      x15, x15, #0x20                             
+  0xd734c4: stur     x2, [x29, #-8]                              
+  0xd734c8: stur     x3, [x29, #-0x10]                           
+  0xd734cc: ldr      x16, [x26, #0x48]                           
+  0xd734d0: cmp      x15, x16                                    
+  0xd734d4: b.ls     #0xd736b0                                   
+  0xd734d8: add      x16, x27, #0x27, lsl #12                    
+  0xd734dc: ldr      x16, [x16, #0xcd0]                            <<< [pp+0x27cd0] String: "auth/device-fingerprint"
+  0xd734e0: stp      x2, x16, [x15]                              
+  0xd734e4: bl       #0x170fe04                                  
+  0xd734e8: tbnz     w0, #4, #0xd734fc                           
+  0xd734ec: add      x0, x22, #0x30                              
+  0xd734f0: mov      x15, x29                                    
+  0xd734f4: ldp      x29, x30, [x15], #0x10                      
+  0xd734f8: ret                                                  
+  0xd734fc: add      x16, x27, #0x2a, lsl #12                    
+  0xd73500: ldr      x16, [x16, #0x338]                            <<< [pp+0x2a338] String: "biometric/disable-enrolment"
+  0xd73504: ldur     x30, [x29, #-8]                             
+  0xd73508: stp      x30, x16, [x15]                             
+  0xd7350c: bl       #0x170fe04                                  
+  0xd73510: tbnz     w0, #4, #0xd73524                           
+  0xd73514: add      x0, x22, #0x30                              
+  0xd73518: mov      x15, x29                                    
+  0xd7351c: ldp      x29, x30, [x15], #0x10                      
+  0xd73520: ret                                                  
+  0xd73524: add      x16, x27, #0x2a, lsl #12                    
+  0xd73528: ldr      x16, [x16, #0xe8]                             <<< [pp+0x2a0e8] String: "global-search/indexes/query"
+  0xd7352c: ldur     x30, [x29, #-8]                             
+  0xd73530: stp      x30, x16, [x15]                             
+  0xd73534: bl       #0x170fe04                                  
+  0xd73538: tbnz     w0, #4, #0xd7354c                           
+  0xd7353c: add      x0, x22, #0x30                              
+  0xd73540: mov      x15, x29                                    
+  0xd73544: ldp      x29, x30, [x15], #0x10                      
+  0xd73548: ret                                                  
+  0xd7354c: add      x16, x27, #0x26, lsl #12                    
+  0xd73550: ldr      x16, [x16, #0x380]                            <<< [pp+0x26380] String: "nfc/data"
+  0xd73554: ldur     x30, [x29, #-8]                             
+  0xd73558: stp      x30, x16, [x15]                             
+  0xd7355c: bl       #0x170fe04                                  
+  0xd73560: tbnz     w0, #4, #0xd73574                           
+  0xd73564: add      x0, x22, #0x30                              
+  0xd73568: mov      x15, x29                                    
+  0xd7356c: ldp      x29, x30, [x15], #0x10                      
+  0xd73570: ret                                                  
+  0xd73574: add      x16, x27, #0x27, lsl #12                    
+  0xd73578: ldr      x16, [x16, #0xb50]                            <<< [pp+0x27b50] String: "my-challenges/v3/campaign-info"
+  0xd7357c: ldur     x30, [x29, #-8]                             
+  0xd73580: stp      x30, x16, [x15]                             
+  0xd73584: bl       #0x170fe04                                  
+  0xd73588: tbnz     w0, #4, #0xd7359c                           
+  0xd7358c: add      x0, x22, #0x30                              
+  0xd73590: mov      x15, x29                                    
+  0xd73594: ldp      x29, x30, [x15], #0x10                      
+  0xd73598: ret                                                  
+  0xd7359c: add      x16, x27, #0x27, lsl #12                    
+  0xd735a0: ldr      x16, [x16, #0xb40]                            <<< [pp+0x27b40] String: "my-challenges/v3/ui-settings"
+  0xd735a4: ldur     x30, [x29, #-8]                             
+  0xd735a8: stp      x30, x16, [x15]                             
+  0xd735ac: bl       #0x170fe04                                  
+  0xd735b0: tbnz     w0, #4, #0xd735c4                           
+  0xd735b4: add      x0, x22, #0x30                              
+  0xd735b8: mov      x15, x29                                    
+  0xd735bc: ldp      x29, x30, [x15], #0x10                      
+  0xd735c0: ret                                                  
+  0xd735c4: add      x16, x27, #0x26, lsl #12                    
+  0xd735c8: ldr      x16, [x16, #0x238]                            <<< [pp+0x26238] String: "/loyalty/voucher-list"
+  0xd735cc: ldur     x30, [x29, #-8]                             
+  0xd735d0: stp      x30, x16, [x15]                             
+  0xd735d4: bl       #0x170fe04                                  
+  0xd735d8: tbnz     w0, #4, #0xd735ec                           
+  0xd735dc: add      x0, x22, #0x30                              
+  0xd735e0: mov      x15, x29                                    
+  0xd735e4: ldp      x29, x30, [x15], #0x10                      
+  0xd735e8: ret                                                  
+  0xd735ec: add      x16, x27, #0x26, lsl #12                    
+  0xd735f0: ldr      x16, [x16, #0x248]                            <<< [pp+0x26248] String: "/loyalty/claimed-voucher-list"
+  0xd735f4: ldur     x30, [x29, #-8]                             
+  0xd735f8: stp      x30, x16, [x15]                             
+  0xd735fc: bl       #0x170fe04                                  
+  0xd73600: tbnz     w0, #4, #0xd73614                           
+  0xd73604: add      x0, x22, #0x30                              
+  0xd73608: mov      x15, x29                                    
+  0xd7360c: ldp      x29, x30, [x15], #0x10                      
+  0xd73610: ret                                                  
+  0xd73614: add      x16, x27, #0x27, lsl #12                    
+  0xd73618: ldr      x16, [x16, #0x2c0]                            <<< [pp+0x272c0] String: "prevalidation/pay-merchant"
+  0xd7361c: ldur     x30, [x29, #-8]                             
+  0xd73620: stp      x30, x16, [x15]                             
+  0xd73624: bl       #0x170fe04                                  
+  0xd73628: tbnz     w0, #4, #0xd7363c                           
+  0xd7362c: add      x0, x22, #0x30                              
+  0xd73630: mov      x15, x29                                    
+  0xd73634: ldp      x29, x30, [x15], #0x10                      
+  0xd73638: ret                                                  
+  0xd7363c: add      x16, x27, #0x29, lsl #12                    
+  0xd73640: ldr      x16, [x16, #0xa28]                            <<< [pp+0x29a28] String: "/mobile-recharge/recommended-packs"
+  0xd73644: ldur     x30, [x29, #-8]                             
+  0xd73648: stp      x30, x16, [x15]                             
+  0xd7364c: bl       #0x170fe04                                  
+  0xd73650: tbnz     w0, #4, #0xd73664                           
+  0xd73654: add      x0, x22, #0x30                              
+  0xd73658: mov      x15, x29                                    
+  0xd7365c: ldp      x29, x30, [x15], #0x10                      
+  0xd73660: ret                                                  
+  0xd73664: add      x16, x27, #0x2a, lsl #12                    
+  0xd73668: ldr      x16, [x16, #0xc8]                             <<< [pp+0x2a0c8] String: "auth/refresh-token/v2"
+  0xd7366c: ldur     x30, [x29, #-8]                             
+  0xd73670: stp      x30, x16, [x15]                             
+  0xd73674: bl       #0x170fe04                                  
+  0xd73678: tbnz     w0, #4, #0xd736a0                           
+  0xd7367c: ldur     x1, [x29, #-0x10]                           
+  0xd73680: add      x16, x27, #0xe, lsl #12                     
+  0xd73684: ldr      x16, [x16, #0x30]                             <<< [pp+0xe030] Obj!xLc@12df0c1 : {
+  0xd73688: cmp      w1, w16                                     
+  0xd7368c: b.ne     #0xd736a0                                   
+  0xd73690: add      x0, x22, #0x30                              
+  0xd73694: mov      x15, x29                                    
+  0xd73698: ldp      x29, x30, [x15], #0x10                      
+  0xd7369c: ret                                                  
+  0xd736a0: add      x0, x22, #0x20                              
+  0xd736a4: mov      x15, x29                                    
+  0xd736a8: ldp      x29, x30, [x15], #0x10                      
+  0xd736ac: ret                                                  
+  0xd736b0: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd736b4: b        #0xd734d8                                   
+  0xd736b8: stp      x29, x30, [x15, #-0x10]!                    
+  0xd736bc: mov      x29, x15                                    
+  0xd736c0: sub      x15, x15, #0x18                             
+  0xd736c4: ldr      x16, [x26, #0x48]                           
+  0xd736c8: cmp      x15, x16                                    
+  0xd736cc: b.ls     #0xd73768                                   
+  0xd736d0: mov      x1, x22                                     
+  0xd736d4: mov      x2, #4                                      
+  0xd736d8: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd736dc: stur     x0, [x29, #-8]                              
+  0xd736e0: add      x16, x27, #0x2a, lsl #12                    
+  0xd736e4: ldr      x16, [x16, #0xc8]                             <<< [pp+0x2a0c8] String: "auth/refresh-token/v2"
+  0xd736e8: stur     w16, [x0, #0xf]                             
+  0xd736ec: ldr      x0, [x26, #0x78]                            
+  0xd736f0: ldr      x0, [x0, #0x2fd0]                           
+  0xd736f4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd736f8: cmp      w0, w16                                     
+  0xd736fc: b.ne     #0xd7370c                                   
+  0xd73700: add      x2, x27, #0x10, lsl #12                     
+  0xd73704: ldr      x2, [x2, #0x8b8]                              <<< [pp+0x108b8] Field <::.TSp>: static late (offset: 0x17e8)
+  0xd73708: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xd7370c: mov      x1, x0                                      
+  0xd73710: add      x2, x27, #0x2a, lsl #12                     
+  0xd73714: ldr      x2, [x2, #0x340]                              <<< [pp+0x2a340] String: "global.sessionExpiredError"
+  0xd73718: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0xd7371c: bl       #0xb41418                                   
+  0xd73720: ldur     x1, [x29, #-8]                              
+  0xd73724: add      x25, x1, #0x13                              
+  0xd73728: str      w0, [x25]                                   
+  0xd7372c: tbz      w0, #0, #0xd73748                           
+  0xd73730: ldurb    w16, [x1, #-1]                              
+  0xd73734: ldurb    w17, [x0, #-1]                              
+  0xd73738: and      x16, x17, x16, lsr #2                       
+  0xd7373c: tst      x16, x28, lsr #32                           
+  0xd73740: b.eq     #0xd73748                                   
+  0xd73744: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd73748: add      x16, x27, #0xe, lsl #12                     
+  0xd7374c: ldr      x16, [x16, #0xe48]                            <<< [pp+0xee48] TypeArguments: <String, String?>
+  0xd73750: ldur     x30, [x29, #-8]                             
+  0xd73754: stp      x30, x16, [x15]                             
+  0xd73758: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xd7375c: mov      x15, x29                                    
+  0xd73760: ldp      x29, x30, [x15], #0x10                      
+  0xd73764: ret                                                  
+  0xd73768: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd7376c: b        #0xd736d0                                   
+  0xd73770: stp      x29, x30, [x15, #-0x10]!                    
+  0xd73774: mov      x29, x15                                    
+  0xd73778: sub      x15, x15, #8                                
+  0xd7377c: ldr      x0, [x29, #0x20]                            
+  0xd73780: ldur     w3, [x0, #0x17]                             
+  0xd73784: add      x3, x3, x28, lsl #32                        
+  0xd73788: stur     x3, [x29, #-8]                              
+  0xd7378c: ldr      x16, [x26, #0x48]                           
+  0xd73790: cmp      x15, x16                                    
+  0xd73794: b.ls     #0xd73820                                   
+  0xd73798: ldur     w0, [x3, #0xf]                              
+  0xd7379c: add      x0, x0, x28, lsl #32                        
+  0xd737a0: ldur     w1, [x0, #0xf]                              
+  0xd737a4: add      x1, x1, x28, lsl #32                        
+  0xd737a8: ldr      x0, [x29, #0x18]                            
+  0xd737ac: ldur     w2, [x0, #0xf]                              
+  0xd737b0: add      x2, x2, x28, lsl #32                        
+  0xd737b4: ldur     w4, [x2, #0x5b]                             
+  0xd737b8: add      x4, x4, x28, lsl #32                        
+  0xd737bc: mov      x2, x4                                      
+  0xd737c0: bl       #0x1a87c6c                                  
+  0xd737c4: tbz      w0, #4, #0xd737cc                           
+  0xd737c8: bl       #0xd6eb94                                   
+  0xd737cc: ldr      x3, [x29, #0x18]                            
+  0xd737d0: ldur     x0, [x29, #-8]                              
+  0xd737d4: ldur     w1, [x0, #0xf]                              
+  0xd737d8: add      x1, x1, x28, lsl #32                        
+  0xd737dc: ldur     w0, [x1, #0x13]                             
+  0xd737e0: add      x0, x0, x28, lsl #32                        
+  0xd737e4: ldur     w1, [x3, #0xf]                              
+  0xd737e8: add      x1, x1, x28, lsl #32                        
+  0xd737ec: ldur     w2, [x1, #0x5b]                             
+  0xd737f0: add      x2, x2, x28, lsl #32                        
+  0xd737f4: mov      x1, x0                                      
+  0xd737f8: bl       #0x1a87c6c                                  
+  0xd737fc: tbnz     w0, #4, #0xd73804                           
+  0xd73800: bl       #0xd73828                                   
+  0xd73804: ldr      x1, [x29, #0x10]                            
+  0xd73808: ldr      x2, [x29, #0x18]                            
+  0xd7380c: bl       #0x95a0fc                                   
+  0xd73810: mov      x0, x22                                     
+  0xd73814: mov      x15, x29                                    
+  0xd73818: ldp      x29, x30, [x15], #0x10                      
+  0xd7381c: ret                                                  
+  0xd73820: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd73824: b        #0xd73798                                   
+  0xd73828: stp      x29, x30, [x15, #-0x10]!                    
+  0xd7382c: mov      x29, x15                                    
+  0xd73830: sub      x15, x15, #8                                
+  0xd73834: ldr      x16, [x26, #0x48]                           
+  0xd73838: cmp      x15, x16                                    
+  0xd7383c: b.ls     #0xd73878                                   
+  0xd73840: ldr      x0, [x26, #0x78]                            
+  0xd73844: ldr      x0, [x0, #0x2fc0]                           
+  0xd73848: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd7384c: cmp      w0, w16                                     
+  0xd73850: b.eq     #0xd73880                                   
+  0xd73854: stur     x0, [x29, #-8]                              
+  0xd73858: bl       #0x1c4c938                                    ; AllocateKtcStub -> Ktc (size=0x8)
+  0xd7385c: ldur     x1, [x29, #-8]                              
+  0xd73860: mov      x2, x0                                      
+  0xd73864: bl       #0x1bc0ee8                                    ; [] ::__unknown_function__
+  0xd73868: mov      x0, x22                                     
+  0xd7386c: mov      x15, x29                                    
+  0xd73870: ldp      x29, x30, [x15], #0x10                      
+  0xd73874: ret                                                  
+  0xd73878: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd7387c: b        #0xd73840                                   
+  0xd73880: add      x9, x27, #0x2a, lsl #12                     
+  0xd73884: ldr      x9, [x9, #0x330]                              <<< [pp+0x2a330] Field <WO.klp>: static late (offset: 0x17e0)
+  0xd73888: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd7388c: stp      x29, x30, [x15, #-0x10]!                    
+  0xd73890: mov      x29, x15                                    
+  0xd73894: sub      x15, x15, #8                                
+  0xd73898: ldr      x16, [x26, #0x48]                           
+  0xd7389c: cmp      x15, x16                                    
+  0xd738a0: b.ls     #0xd738dc                                   
+  0xd738a4: ldr      x0, [x26, #0x78]                            
+  0xd738a8: ldr      x0, [x0, #0x2fc0]                           
+  0xd738ac: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd738b0: cmp      w0, w16                                     
+  0xd738b4: b.eq     #0xd738e4                                   
+  0xd738b8: stur     x0, [x29, #-8]                              
+  0xd738bc: bl       #0x1c4c96c                                    ; AllocateJtcStub -> Jtc (size=0x8)
+  0xd738c0: ldur     x1, [x29, #-8]                              
+  0xd738c4: mov      x2, x0                                      
+  0xd738c8: bl       #0x1bc0ee8                                    ; [] ::__unknown_function__
+  0xd738cc: mov      x0, x22                                     
+  0xd738d0: mov      x15, x29                                    
+  0xd738d4: ldp      x29, x30, [x15], #0x10                      
+  0xd738d8: ret                                                  
+  0xd738dc: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd738e0: b        #0xd738a4                                   
+  0xd738e4: add      x9, x27, #0x2a, lsl #12                     
+  0xd738e8: ldr      x9, [x9, #0x330]                              <<< [pp+0x2a330] Field <WO.klp>: static late (offset: 0x17e0)
+  0xd738ec: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd738f0: stp      x29, x30, [x15, #-0x10]!                    
+  0xd738f4: mov      x29, x15                                    
+  0xd738f8: sub      x15, x15, #0x20                             
+  0xd738fc: ldr      x16, [x26, #0x48]                           
+  0xd73900: cmp      x15, x16                                    
+  0xd73904: b.ls     #0xd739a8                                   
+  0xd73908: mov      x1, x22                                     
+  0xd7390c: mov      x2, #8                                      
+  0xd73910: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd73914: add      x16, x27, #0x13, lsl #12                    
+  0xd73918: ldr      x16, [x16, #0xac0]                            <<< [pp+0x13ac0] String: "Accept"
+  0xd7391c: stur     w16, [x0, #0xf]                             
+  0xd73920: add      x16, x27, #0xe, lsl #12                     
+  0xd73924: ldr      x16, [x16, #0x3f8]                            <<< [pp+0xe3f8] String: "application/json"
+  0xd73928: stur     w16, [x0, #0x13]                            
+  0xd7392c: add      x16, x27, #0x29, lsl #12                    
+  0xd73930: ldr      x16, [x16, #0xa10]                            <<< [pp+0x29a10] String: "Content-Type"
+  0xd73934: stur     w16, [x0, #0x17]                            
+  0xd73938: add      x16, x27, #0xe, lsl #12                     
+  0xd7393c: ldr      x16, [x16, #0x3f8]                            <<< [pp+0xe3f8] String: "application/json"
+  0xd73940: stur     w16, [x0, #0x1b]                            
+  0xd73944: add      x16, x27, #0xa, lsl #12                     
+  0xd73948: ldr      x16, [x16, #0xe88]                            <<< [pp+0xae88] TypeArguments: <String, String>
+  0xd7394c: stp      x0, x16, [x15]                              
+  0xd73950: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xd73954: mov      x1, x0                                      
+  0xd73958: stur     x1, [x29, #-8]                              
+  0xd7395c: ldr      x0, [x26, #0x78]                            
+  0xd73960: ldr      x0, [x0, #0x2b80]                           
+  0xd73964: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd73968: cmp      w0, w16                                     
+  0xd7396c: b.eq     #0xd739b0                                   
+  0xd73970: bl       #0x1bce2cc                                  
+  0xd73974: stur     x0, [x29, #-0x10]                           
+  0xd73978: add      x16, x27, #0x27, lsl #12                    
+  0xd7397c: ldr      x16, [x16, #0x3f0]                            <<< [pp+0x273f0] String: "https://api.cde.capp.bka.sh/api/"
+  0xd73980: ldur     x30, [x29, #-8]                             
+  0xd73984: stp      x30, x16, [x15]                             
+  0xd73988: mov      x1, x0                                      
+  0xd7398c: add      x4, x27, #0x27, lsl #12                     
+  0xd73990: ldr      x4, [x4, #0x978]                              <<< [pp+0x27978] List(9) [0, 0x3, 0x2, 0x1, "gLh", 0x2, "qti", 0x1, Null]
+  0xd73994: bl       #0x95955c                                   
+  0xd73998: ldur     x0, [x29, #-0x10]                           
+  0xd7399c: mov      x15, x29                                    
+  0xd739a0: ldp      x29, x30, [x15], #0x10                      
+  0xd739a4: ret                                                  
+  0xd739a8: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd739ac: b        #0xd73908                                   
+  0xd739b0: add      x9, x27, #0xa, lsl #12                      
+  0xd739b4: ldr      x9, [x9, #0xef0]                              <<< [pp+0xaef0] Field <FO.value>: static late (offset: 0x15c0)
+  0xd739b8: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd739bc: stp      x29, x30, [x15, #-0x10]!                    
+  0xd739c0: mov      x29, x15                                    
+  0xd739c4: sub      x15, x15, #8                                
+  0xd739c8: ldur     w0, [x4, #0x13]                             
+  0xd739cc: sub      x1, x0, #4                                  
+  0xd739d0: add      x2, x29, w1, sxtw #2                        
+  0xd739d4: ldr      x2, [x2, #0x10]                             
+  0xd739d8: ldur     w1, [x4, #0x1f]                             
+  0xd739dc: add      x1, x1, x28, lsl #32                        
+  0xd739e0: add      x16, x27, #0xe, lsl #12                     
+  0xd739e4: ldr      x16, [x16, #0xa48]                            <<< [pp+0xea48] String: "Dyh"
+  0xd739e8: cmp      w1, w16                                     
+  0xd739ec: b.ne     #0xd73a08                                   
+  0xd739f0: ldur     w1, [x4, #0x23]                             
+  0xd739f4: add      x1, x1, x28, lsl #32                        
+  0xd739f8: sub      w3, w0, w1                                  
+  0xd739fc: add      x0, x29, w3, sxtw #2                        

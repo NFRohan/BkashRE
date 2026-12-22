@@ -1,0 +1,225 @@
+DNS udp 192.168.10.248:53 listening (TC-mode)
+DNS tcp 192.168.10.248:53 listening
+TC-UDP g-fallback.whatsapp.net. qtype=1 from 192.168.10.107
+FWD-TCP g-fallback.whatsapp.net. qtype=1 for 192.168.10.107
+TC-UDP 2.android.pool.ntp.org. qtype=1 from 192.168.10.107
+FWD-TCP 2.android.pool.ntp.org. qtype=1 for 192.168.10.107
+TC-UDP z-m-gateway.facebook.com. qtype=1 from 192.168.10.107
+FWD-TCP z-m-gateway.facebook.com. qtype=1 for 192.168.10.107
+TC-UDP gw.zamcs.com. qtype=1 from 192.168.10.107
+TC-UDP imgs-ac.alipay.com. qtype=1 from 192.168.10.107
+FWD-TCP gw.zamcs.com. qtype=1 for 192.168.10.107
+FWD-TCP imgs-ac.alipay.com. qtype=1 for 192.168.10.107
+TC-UDP app-measurement.com. qtype=1 from 192.168.10.107
+TC-UDP safebrowsing.googleapis.com. qtype=1 from 192.168.10.107
+TC-UDP ohttp-relay-safebrowsing-android.google.fastly-edge.com. qtype=1 from 192.168.10.107
+TC-UDP miniprogram.alipay-eco.com. qtype=1 from 192.168.10.107
+FWD-TCP safebrowsing.googleapis.com. qtype=1 for 192.168.10.107
+FWD-TCP app-measurement.com. qtype=1 for 192.168.10.107
+FWD-TCP ohttp-relay-safebrowsing-android.google.fastly-edge.com. qtype=1 for 192.168.10.107
+FWD-TCP miniprogram.alipay-eco.com. qtype=1 for 192.168.10.107
+TC-UDP imdap-sea.alipay.com. qtype=1 from 192.168.10.107
+FWD-TCP imdap-sea.alipay.com. qtype=1 for 192.168.10.107
+TC-UDP api.cde.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP api.cde.capp.bka.sh. qtype=28 from 192.168.10.107
+    hijacked via upstream: 1 A-record(s) patched
+HIJACK-TCP api.cde.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 0 A-record(s) patched
+HIJACK-TCP api.cde.capp.bka.sh. qtype=28 for 192.168.10.107 (upstream-patched)
+TC-UDP eventapi.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP eventapi.capp.bka.sh. qtype=28 from 192.168.10.107
+TC-UDP example.com. qtype=1 from 192.168.10.107
+    hijacked via upstream: 3 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 0 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=28 for 192.168.10.107 (upstream-patched)
+FWD-TCP example.com. qtype=1 for 192.168.10.107
+TC-UDP eventapi.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP cdn.jsdelivr.net. qtype=1 from 192.168.10.107
+    hijacked via upstream: 3 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+FWD-TCP cdn.jsdelivr.net. qtype=1 for 192.168.10.107
+TC-UDP images.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP images.capp.bka.sh. qtype=28 from 192.168.10.107
+    hijacked via upstream: 4 A-record(s) patched
+HIJACK-TCP images.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 0 A-record(s) patched
+HIJACK-TCP images.capp.bka.sh. qtype=28 for 192.168.10.107 (upstream-patched)
+TC-UDP cmsimages.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP cmsimages.capp.bka.sh. qtype=28 from 192.168.10.107
+    hijacked via upstream: 0 A-record(s) patched
+HIJACK-TCP cmsimages.capp.bka.sh. qtype=28 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 4 A-record(s) patched
+HIJACK-TCP cmsimages.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+TC-UDP connectivitycheck.gstatic.com. qtype=1 from 192.168.10.107
+FWD-TCP www.google.com. qtype=1 for 192.168.10.107
+FWD-TCP connectivitycheck.gstatic.com. qtype=1 for 192.168.10.107
+TC-UDP api.account.samsung.com. qtype=1 from 192.168.10.107
+FWD-TCP api.account.samsung.com. qtype=1 for 192.168.10.107
+TC-UDP userlocation.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP userlocation.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP firebaselogging-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP firebaselogging-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP taskassist-pa.googleapis.com. qtype=1 from 192.168.10.107
+TC-UDP inbox.google.com. qtype=1 from 192.168.10.107
+FWD-TCP taskassist-pa.googleapis.com. qtype=1 for 192.168.10.107
+FWD-TCP inbox.google.com. qtype=1 for 192.168.10.107
+TC-UDP appsgenaiserver-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP appsgenaiserver-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP firebase-settings.crashlytics.com. qtype=1 from 192.168.10.107
+TC-UDP firebaseinstallations.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP firebase-settings.crashlytics.com. qtype=1 for 192.168.10.107
+FWD-TCP firebaseinstallations.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP gw.zamcs.com. qtype=1 from 192.168.10.107
+TC-UDP imgs-ac.alipay.com. qtype=1 from 192.168.10.107
+FWD-TCP gw.zamcs.com. qtype=1 for 192.168.10.107
+FWD-TCP imgs-ac.alipay.com. qtype=1 for 192.168.10.107
+TC-UDP android.apis.google.com. qtype=1 from 192.168.10.107
+FWD-TCP android.apis.google.com. qtype=1 for 192.168.10.107
+TC-UDP miniprogram.alipay-eco.com. qtype=1 from 192.168.10.107
+FWD-TCP miniprogram.alipay-eco.com. qtype=1 for 192.168.10.107
+TC-UDP imdap-sea.alipay.com. qtype=1 from 192.168.10.107
+FWD-TCP imdap-sea.alipay.com. qtype=1 for 192.168.10.107
+TC-UDP g.whatsapp.net. qtype=1 from 192.168.10.107
+TC-UDP api.whatsapp.net. qtype=1 from 192.168.10.107
+FWD-TCP g.whatsapp.net. qtype=1 for 192.168.10.107
+FWD-TCP api.whatsapp.net. qtype=1 for 192.168.10.107
+TC-UDP graph.facebook.com. qtype=1 from 192.168.10.107
+FWD-TCP graph.facebook.com. qtype=1 for 192.168.10.107
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+TC-UDP connectivitycheck.gstatic.com. qtype=1 from 192.168.10.107
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+FWD-TCP www.google.com. qtype=1 for 192.168.10.107
+FWD-TCP connectivitycheck.gstatic.com. qtype=1 for 192.168.10.107
+TC-UDP eventapi.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 3 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP android.clients.google.com. qtype=1 from 192.168.10.107
+FWD-TCP android.clients.google.com. qtype=1 for 192.168.10.107
+TC-UDP play-fe.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP play-fe.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP play.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP play.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP playstoregatewayadapter-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP playstoregatewayadapter-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP prod-lt-playstoregatewayadapter-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP prod-lt-playstoregatewayadapter-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP play-lh.googleusercontent.com. qtype=1 from 192.168.10.107
+FWD-TCP play-lh.googleusercontent.com. qtype=1 for 192.168.10.107
+TC-UDP i.ytimg.com. qtype=1 from 192.168.10.107
+FWD-TCP i.ytimg.com. qtype=1 for 192.168.10.107
+TC-UDP api.cde.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 1 A-record(s) patched
+HIJACK-TCP api.cde.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP cdn.jsdelivr.net. qtype=1 from 192.168.10.107
+FWD-TCP cdn.jsdelivr.net. qtype=1 for 192.168.10.107
+TC-UDP images.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP images.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 4 A-record(s) patched
+HIJACK-TCP images.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 4 A-record(s) patched
+HIJACK-TCP images.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP cmsimages.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP cmsimages.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 4 A-record(s) patched
+HIJACK-TCP cmsimages.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 4 A-record(s) patched
+HIJACK-TCP cmsimages.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP eventapi.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 3 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+TC-UDP graph.facebook.com. qtype=1 from 192.168.10.107
+FWD-TCP graph.facebook.com. qtype=1 for 192.168.10.107
+TC-UDP gql-fed.reddit.com. qtype=1 from 192.168.10.107
+TC-UDP cf.gql-fed.reddit.com. qtype=1 from 192.168.10.107
+TC-UDP v.redd.it. qtype=1 from 192.168.10.107
+TC-UDP gql-fed.reddit.com. qtype=1 from 192.168.10.107
+FWD-TCP v.redd.it. qtype=1 for 192.168.10.107
+FWD-TCP cf.gql-fed.reddit.com. qtype=1 for 192.168.10.107
+FWD-TCP gql-fed.reddit.com. qtype=1 for 192.168.10.107
+FWD-TCP gql-fed.reddit.com. qtype=1 for 192.168.10.107
+TC-UDP matrix.redditspace.com. qtype=1 from 192.168.10.107
+FWD-TCP matrix.redditspace.com. qtype=1 for 192.168.10.107
+TC-UDP 9m71lc.cdn-settings.appsflyersdk.com. qtype=1 from 192.168.10.107
+FWD-TCP 9m71lc.cdn-settings.appsflyersdk.com. qtype=1 for 192.168.10.107
+TC-UDP android.clients.google.com. qtype=1 from 192.168.10.107
+FWD-TCP android.clients.google.com. qtype=1 for 192.168.10.107
+TC-UDP prod-lt-playstoregatewayadapter-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP prod-lt-playstoregatewayadapter-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP firebaseinstallations.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP firebaseinstallations.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP instantmessaging-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP instantmessaging-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP search5-noneu.truecaller.com. qtype=1 from 192.168.10.107
+FWD-TCP search5-noneu.truecaller.com. qtype=1 for 192.168.10.107
+TC-UDP api6-noneu.truecaller.com. qtype=1 from 192.168.10.107
+FWD-TCP api6-noneu.truecaller.com. qtype=1 for 192.168.10.107
+TC-UDP api.cde.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP eventapi.capp.bka.sh. qtype=28 from 192.168.10.107
+    hijacked via upstream: 0 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=28 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 1 A-record(s) patched
+HIJACK-TCP api.cde.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP eventapi.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 3 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP i.ytimg.com. qtype=1 from 192.168.10.107
+FWD-TCP i.ytimg.com. qtype=1 for 192.168.10.107
+TC-UDP instantmessaging-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP instantmessaging-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP eventapi.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 3 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP firebaselogging.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP firebaselogging.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP images.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 4 A-record(s) patched
+HIJACK-TCP images.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+TC-UDP api.account.samsung.com. qtype=1 from 192.168.10.107
+FWD-TCP api.account.samsung.com. qtype=1 for 192.168.10.107
+TC-UDP us-auth2.samsungosp.com. qtype=1 from 192.168.10.107
+FWD-TCP us-auth2.samsungosp.com. qtype=1 for 192.168.10.107
+TC-UDP play.samsungcloud.com. qtype=1 from 192.168.10.107
+FWD-TCP play.samsungcloud.com. qtype=1 for 192.168.10.107
+TC-UDP graph.facebook.com. qtype=1 from 192.168.10.107
+FWD-TCP graph.facebook.com. qtype=1 for 192.168.10.107
+TC-UDP account.bkash.com. qtype=1 from 192.168.10.107
+    hijacked via upstream: 2 A-record(s) patched
+HIJACK-TCP account.bkash.com. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP account.bkash.com. qtype=28 from 192.168.10.107
+    hijacked via upstream: 0 A-record(s) patched
+HIJACK-TCP account.bkash.com. qtype=28 for 192.168.10.107 (upstream-patched)
+TC-UDP api.cde.capp.bka.sh. qtype=1 from 192.168.10.107
+TC-UDP api.cde.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 1 A-record(s) patched
+HIJACK-TCP api.cde.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+    hijacked via upstream: 1 A-record(s) patched
+HIJACK-TCP api.cde.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP premium-noneu.truecaller.com. qtype=1 from 192.168.10.107
+FWD-TCP premium-noneu.truecaller.com. qtype=1 for 192.168.10.107
+TC-UDP android.apis.google.com. qtype=1 from 192.168.10.107
+TC-UDP instantmessaging-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP android.apis.google.com. qtype=1 for 192.168.10.107
+FWD-TCP instantmessaging-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP push-token-noneu.truecaller.com. qtype=1 from 192.168.10.107
+FWD-TCP push-token-noneu.truecaller.com. qtype=1 for 192.168.10.107
+TC-UDP account-noneu.truecaller.com. qtype=1 from 192.168.10.107
+FWD-TCP account-noneu.truecaller.com. qtype=1 for 192.168.10.107
+TC-UDP device-safety-noneu.truecaller.com. qtype=1 from 192.168.10.107
+FWD-TCP device-safety-noneu.truecaller.com. qtype=1 for 192.168.10.107
+TC-UDP crashlyticsreports-pa.googleapis.com. qtype=1 from 192.168.10.107
+FWD-TCP crashlyticsreports-pa.googleapis.com. qtype=1 for 192.168.10.107
+TC-UDP connectivitycheck.gstatic.com. qtype=1 from 192.168.10.107
+FWD-TCP connectivitycheck.gstatic.com. qtype=1 for 192.168.10.107
+TC-UDP api.account.samsung.com. qtype=1 from 192.168.10.107
+FWD-TCP api.account.samsung.com. qtype=1 for 192.168.10.107
+TC-UDP eventapi.capp.bka.sh. qtype=1 from 192.168.10.107
+    hijacked via upstream: 3 A-record(s) patched
+HIJACK-TCP eventapi.capp.bka.sh. qtype=1 for 192.168.10.107 (upstream-patched)
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+TC-UDP www.google.com. qtype=1 from 192.168.10.107
+FWD-TCP www.google.com. qtype=1 for 192.168.10.107

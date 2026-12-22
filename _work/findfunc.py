@@ -1,5 +1,5 @@
 ﻿import os,re,glob
-root=r"E:\Projects\BkashRE\_work\blutter_out\asm"
+root=r"D:\Github\BkashRE\_work\blutter_out\asm"
 funcs=[]
 for path in glob.glob(os.path.join(root,"**","*.dart"), recursive=True):
     try: txt=open(path,encoding="utf-8",errors="ignore").read()

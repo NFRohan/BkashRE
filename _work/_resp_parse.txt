@@ -1,0 +1,76 @@
+﻿  0x975d10: stp      x29, x30, [x15, #-0x10]!                    
+  0x975d14: mov      x29, x15                                    
+  0x975d18: sub      x15, x15, #0xb0                             
+  0x975d1c: stur     x1, [x29, #-8]                              
+  0x975d20: mov      x16, x2                                     
+  0x975d24: mov      x2, x1                                      
+  0x975d28: mov      x1, x16                                     
+  0x975d2c: mov      x0, x5                                      
+  0x975d30: stur     x1, [x29, #-0x10]                           
+  0x975d34: stur     x3, [x29, #-0x18]                           
+  0x975d38: stur     x5, [x29, #-0x20]                           
+  0x975d3c: stur     x6, [x29, #-0x28]                           
+  0x975d40: ldr      x16, [x26, #0x48]                           
+  0x975d44: cmp      x15, x16                                    
+  0x975d48: b.ls     #0x976088                                   
+  0x975d4c: ldr      x16, [x27, #0x1fe0]                           <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0x975d50: ldr      x30, [x26, #0xa0]                           
+  0x975d54: stp      x30, x16, [x15]                             
+  0x975d58: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0x975d5c: mov      x3, x0                                      
+  0x975d60: ldur     x0, [x29, #-0x10]                           
+  0x975d64: stur     x3, [x29, #-0x30]                           
+  0x975d68: ldur     w2, [x0, #0x4b]                             
+  0x975d6c: add      x2, x2, x28, lsl #32                        
+  0x975d70: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975d74: cmp      w2, w16                                     
+  0x975d78: b.eq     #0x976090                                   
+  0x975d7c: mov      x1, x3                                      
+  0x975d80: bl       #0x1ba9144                                  
+  0x975d84: ldur     x1, [x29, #-0x10]                           
+  0x975d88: ldur     w0, [x1, #0xb]                              
+  0x975d8c: add      x0, x0, x28, lsl #32                        
+  0x975d90: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975d94: cmp      w0, w16                                     
+  0x975d98: b.eq     #0x97609c                                   
+  0x975d9c: stp      x0, x22, [x15]                              
+  0x975da0: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x975da4: bl       #0x9582d0                                   
+  0x975da8: mov      x4, x0                                      
+  0x975dac: ldur     x3, [x29, #-8]                              
+  0x975db0: stur     x4, [x29, #-0x38]                           
+  0x975db4: ldur     w2, [x3, #0xb]                              
+  0x975db8: add      x2, x2, x28, lsl #32                        
+  0x975dbc: cmp      w2, w22                                     
+  0x975dc0: b.eq     #0x975ddc                                   
+  0x975dc4: ldur     x0, [x4, #-1]                               
+  0x975dc8: ubfx     x0, x0, #0xc, #0x14                         
+  0x975dcc: mov      x1, x4                                      
+  0x975dd0: sub      x30, x0, #0xea7                             
+  0x975dd4: ldr      x30, [x21, x30, lsl #3]                     
+  0x975dd8: blr      x30                                         
+  0x975ddc: ldur     x3, [x29, #-8]                              
+  0x975de0: ldur     x5, [x29, #-0x10]                           
+  0x975de4: ldur     x4, [x29, #-0x38]                           
+  0x975de8: ldur     x0, [x4, #-1]                               
+  0x975dec: ubfx     x0, x0, #0xc, #0x14                         
+  0x975df0: mov      x1, x4                                      
+  0x975df4: add      x2, x27, #0xe, lsl #12                      
+  0x975df8: ldr      x2, [x2, #0x260]                              <<< [pp+0xe260] String: "content-type"
+  0x975dfc: mov      x30, x0                                     
+  0x975e00: ldr      x30, [x21, x30, lsl #3]                     
+  0x975e04: blr      x30                                         
+  0x975e08: mov      x3, x0                                      
+  0x975e0c: mov      x2, x22                                     
+  0x975e10: mov      x1, x22                                     
+  0x975e14: stur     x3, [x29, #-0x40]                           
+  0x975e18: mov      x4, #0x3c                                   
+  0x975e1c: tbz      w0, #0, #0x975e28                           
+  0x975e20: ldur     x4, [x0, #-1]                               
+  0x975e24: ubfx     x4, x4, #0xc, #0x14                         
+  0x975e28: sub      x4, x4, #0x5e                               
+  0x975e2c: cmp      x4, #1                                      
+  0x975e30: b.ls     #0x975e44                                   
+  0x975e34: ldr      x8, [x27, #0x100]                             <<< [pp+0x100] Type: String?
+  0x975e38: add      x3, x27, #0x10, lsl #12                     
+  0x975e3c: ldr      x3, [x3, #0x100]                              <<< [pp+0x10100] Null

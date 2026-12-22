@@ -1,0 +1,15 @@
+﻿STATUS: 200
+HDR  x-amzn-requestid: bc4cacf2-a5d1-410c-87c4-c43b9ad59aa2
+HDR  connection: keep-alive
+HDR  date: Sat, 19 Dec 2026 06:20:04 GMT
+HDR  content-encoding: gzip
+HDR  content-length: 3999
+HDR  x-amz-apigw-id: InpDVGcnyQ0EMXA=
+HDR  x-amzn-remapped-content-length: 3999
+HDR  content-type: application/json
+TOP-LEVEL KEYS: [morePopupConfiguration, homeSegments, menuItems, profileItems, balanceCheckEnabled, qrScanEnabled, dataVersion, updateTime]
+  profileItems = []
+  balanceCheckEnabled = false
+  qrScanEnabled = true
+  dataVersion = 1540
+  updateTime = "2026-12-19 12:20:04:889 +0600"

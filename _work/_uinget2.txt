@@ -1,0 +1,32 @@
+﻿  0x976e40: stp      x29, x30, [x15, #-0x10]!                    
+  0x976e44: mov      x29, x15                                    
+  0x976e48: sub      x15, x15, #0x10                             
+  0x976e4c: ldr      x16, [x26, #0x48]                           
+  0x976e50: cmp      x15, x16                                    
+  0x976e54: b.ls     #0x976f04                                   
+  0x976e58: bl       #0x976b08                                   
+  0x976e5c: tbnz     w0, #4, #0x976ea4                           
+  0x976e60: ldr      x0, [x26, #0x78]                            
+  0x976e64: ldr      x0, [x0, #0x2b58]                           
+  0x976e68: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x976e6c: cmp      w0, w16                                     
+  0x976e70: b.ne     #0x976e80                                   
+  0x976e74: add      x2, x27, #8, lsl #12                        
+  0x976e78: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x976e7c: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x976e80: add      x16, x27, #8, lsl #12                       
+  0x976e84: ldr      x16, [x16, #0xbe8]                            <<< [pp+0x8be8] TypeArguments: <XP>
+  0x976e88: stp      x0, x16, [x15]                              
+  0x976e8c: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x976e90: bl       #0xabdad8                                   
+  0x976e94: ldur     w1, [x0, #0x73]                             
+  0x976e98: add      x1, x1, x28, lsl #32                        
+  0x976e9c: mov      x0, x1                                      
+  0x976ea0: b        #0x976ef8                                   
+  0x976ea4: bl       #0x9769d0                                   
+  0x976ea8: tbnz     w0, #4, #0x976eec                           
+  0x976eac: ldr      x0, [x26, #0x78]                            
+  0x976eb0: ldr      x0, [x0, #0x2b58]                           
+  0x976eb4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x976eb8: cmp      w0, w16                                     
+  0x976ebc: b.ne     #0x976ecc                                   

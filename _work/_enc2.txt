@@ -1,0 +1,54 @@
+﻿  0x8fbb68: ldr      x0, [x15]                                   
+  0x8fbb6c: ldur     w0, [x0, #7]                                
+  0x8fbb70: cmp      w0, #0                                      
+  0x8fbb74: add      x0, x22, #0x20                              
+  0x8fbb78: add      x16, x22, #0x30                             
+  0x8fbb7c: csel     x0, x16, x0, ne                             
+  0x8fbb80: ret                                                  
+  0x8fbb84: stp      x29, x30, [x15, #-0x10]!                    
+  0x8fbb88: mov      x29, x15                                    
+  0x8fbb8c: sub      x15, x15, #0x20                             
+  0x8fbb90: mov      x6, x1                                      
+  0x8fbb94: mov      x4, x2                                      
+  0x8fbb98: mov      x0, x3                                      
+  0x8fbb9c: stur     x1, [x29, #-8]                              
+  0x8fbba0: stur     x2, [x29, #-0x10]                           
+  0x8fbba4: stur     x3, [x29, #-0x18]                           
+  0x8fbba8: ldr      x16, [x26, #0x48]                           
+  0x8fbbac: cmp      x15, x16                                    
+  0x8fbbb0: b.ls     #0x8fbcd4                                   
+  0x8fbbb4: ldur     w1, [x6, #7]                                
+  0x8fbbb8: sbfx     x3, x1, #1, #0x1f                           
+  0x8fbbbc: mov      x1, #0                                      
+  0x8fbbc0: mov      x2, #0                                      
+  0x8fbbc4: ldr      x5, [x27, #0x6f0]                             <<< [pp+0x6f0] String: "startIndex"
+  0x8fbbc8: ldr      x4, [x27, #0x6f8]                             <<< [pp+0x6f8] List(5) [0, 0x4, 0, 0x4, Null]
+  0x8fbbcc: bl       #0x8eafe0                                   
+  0x8fbbd0: ldur     x1, [x29, #-0x10]                           
+  0x8fbbd4: ldur     x0, [x1, #-1]                               
+  0x8fbbd8: ubfx     x0, x0, #0xc, #0x14                         
+  0x8fbbdc: ldur     x2, [x29, #-8]                              
+  0x8fbbe0: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x8fbbe4: sub      x30, x0, #0xff4                             
+  0x8fbbe8: ldr      x30, [x21, x30, lsl #3]                     
+  0x8fbbec: blr      x30                                         
+  0x8fbbf0: ldur     x1, [x0, #-1]                               
+  0x8fbbf4: ubfx     x1, x1, #0xc, #0x14                         
+  0x8fbbf8: mov      x16, x0                                     
+  0x8fbbfc: mov      x0, x1                                      
+  0x8fbc00: mov      x1, x16                                     
+  0x8fbc04: add      x30, x0, #0xd6c                             
+  0x8fbc08: ldr      x30, [x21, x30, lsl #3]                     
+  0x8fbc0c: blr      x30                                         
+  0x8fbc10: mov      x2, x0                                      
+  0x8fbc14: stur     x2, [x29, #-0x10]                           
+  0x8fbc18: ldur     x0, [x2, #-1]                               
+  0x8fbc1c: ubfx     x0, x0, #0xc, #0x14                         
+  0x8fbc20: mov      x1, x2                                      
+  0x8fbc24: sub      x30, x0, #0x816                             
+  0x8fbc28: ldr      x30, [x21, x30, lsl #3]                     
+  0x8fbc2c: blr      x30                                         
+  0x8fbc30: tbz      w0, #4, #0x8fbc44                           
+  0x8fbc34: ldur     x0, [x29, #-8]                              
+  0x8fbc38: mov      x15, x29                                    
+  0x8fbc3c: ldp      x29, x30, [x15], #0x10                      

@@ -1,0 +1,41 @@
+﻿  0x1be5644: stp      x29, x30, [x15, #-0x10]!                    
+  0x1be5648: mov      x29, x15                                    
+  0x1be564c: sub      x15, x15, #0x10                             
+  0x1be5650: stur     x22, [x29, #-8]                             
+  0x1be5654: stur     x1, [x29, #-0x10]                           
+  0x1be5658: ldr      x16, [x26, #0x48]                           
+  0x1be565c: cmp      x15, x16                                    
+  0x1be5660: b.ls     #0x1be5698                                  
+  0x1be5664: ldr      x0, [x27, #0x58]                              <<< [pp+0x58] TypeArguments: <int>
+  0x1be5668: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1be566c: ldur     x1, [x29, #-0x10]                           
+  0x1be5670: add      x2, x27, #0x1c, lsl #12                     
+  0x1be5674: ldr      x2, [x2, #0xc78]                              <<< [pp+0x1cc78] String: "SIM_SLOT_ONE_SUBSCRIPTION_ID"
+  0x1be5678: bl       #0x1be56a0                                  
+  0x1be567c: mov      x1, x0                                      
+  0x1be5680: stur     x1, [x29, #-0x10]                           
+  0x1be5684: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1be5688: cmp      w0, w22                                     
+  0x1be568c: b.ne     #0x1be5694                                  
+  0x1be5690: mov      x0, #-2                                     
+  0x1be5694: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1be5698: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1be569c: b        #0x1be5664                                  
+  0x1be56a0: stp      x29, x30, [x15, #-0x10]!                    
+  0x1be56a4: mov      x29, x15                                    
+  0x1be56a8: sub      x15, x15, #0x30                             
+  0x1be56ac: stur     x22, [x29, #-8]                             
+  0x1be56b0: stur     x1, [x29, #-0x10]                           
+  0x1be56b4: stur     x2, [x29, #-0x18]                           
+  0x1be56b8: ldr      x16, [x26, #0x48]                           
+  0x1be56bc: cmp      x15, x16                                    
+  0x1be56c0: b.ls     #0x1be5720                                  
+  0x1be56c4: ldr      x0, [x27, #0x1678]                            <<< [pp+0x1678] TypeArguments: <int?>
+  0x1be56c8: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1be56cc: ldr      x0, [x26, #0x78]                            
+  0x1be56d0: ldr      x0, [x0, #0x3448]                           
+  0x1be56d4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1be56d8: cmp      w0, w16                                     
+  0x1be56dc: b.ne     #0x1be56ec                                  
+  0x1be56e0: add      x2, x27, #0x1c, lsl #12                     
+  0x1be56e4: ldr      x2, [x2, #0xc38]                              <<< [pp+0x1cc38] Field <::._bMn@3627304610>: static late (offset: 0x1a24)

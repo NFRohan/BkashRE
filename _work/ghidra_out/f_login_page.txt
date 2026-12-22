@@ -1,0 +1,53 @@
+﻿==== ios_blutter_out\asm\bkash_next\ui\main\onboarding\login_page.dart
+CLASS 4: :: {
+  20: _ invalidateUserInput(/* No info */) @0x227024 size=0xc0
+  96: _ initProceedButton(/* No info */) @0x5f7578 size=0x2c
+  117: _ extractLoginArgs(/* No info */) @0x5f75a4 size=0x138
+  230: _ listeningUserInput(/* No info */) @0xa6ff70 size=0x140
+  349: [closure] void <anonymous closure>(dynamic, ProceedButtonState) @0xa700b0 size=0x1cc
+  523: _ _trackRememberSessionEvent(/* No info */) @0xa702dc size=0x140
+  647: [closure] void <anonymous closure>(dynamic, OnboardingInputState) @0xa70428 size=0x120
+  754: _ initState(/* No info */) @0xa72630 size=0x1f4
+  924: _ dispose(/* No info */) @0xc8d42c size=0x11c
+  1051: _ disableBiometricAuthentication(/* No info */) async @0x5f7ab4 size=0x68
+  1094: _ initState(/* No info */) @0xa725c0 size=0x70
+CLASS 1142: _LoginPageState extends __LoginPageState&State&UserWalletPinMixin&WidgetsBindingObserver&RouteAware&
+  1148: _ didChangeAppLifecycleState(/* No info */) @0x226dac size=0x11c
+  1257: _ _callPreInit(/* No info */) @0x226eec size=0xdc
+  1343: _ didPopNext(/* No info */) @0x246d20 size=0x9c
+  1404: _ didPushNext(/* No info */) @0x261b8c size=0x94
+  1462: _ build(/* No info */) @0x5f7264 size=0x2d8
+  1736: [closure] Future<void> <anonymous closure>(dynamic, BuildContext, LoginState) async @0x5f76dc size=0x2b0
+  1987: _ disableBiometricAuth(/* No info */) async @0x5f79c0 size=0xf4
+  2081: _ _handleCountryBlocked(/* No info */) @0x5fc46c size=0xd0
+  2164: _ showProfileSwitchPrompt(/* No info */) async @0x5fc53c size=0xac
+  2230: [closure] ProfileSwitchWidget <anonymous closure>(dynamic, BuildContext) @0x5fc5e8 size=0x130
+  2344: [closure] void _onUpdateBkashAccount(dynamic) @0x5fc718 size=0x34
+  2367: _ _onUpdateBkashAccount(/* No info */) @0x5fc74c size=0x154
+  2494: [closure] void _onGoWelcomePage(dynamic) @0x5fc8a0 size=0x34
+  2517: _ _onGoWelcomePage(/* No info */) @0x5fc8d4 size=0x134
+  2632: [closure] bool <anonymous closure>(dynamic, void) @0x5fca14 size=0x18
+  2646: _ _sendEventForAssistedPinResetBottomSheetOpen(/* No info */) @0x5fca2c size=0xf4
+  2738: _ _showConversationalPinResetBottomSheet(/* No info */) @0x5fcb20 size=0x98
+  2798: [closure] AssistedPinResetBottomSheet <anonymous closure>(dynamic, BuildContext) @0x5fcbb8 size=0x40
+  2827: _ _resetOnboardingNInputBloc(/* No info */) @0x5fcc04 size=0xb8
+  2900: _ _handleLoginSuccess(/* No info */) async @0x5fccc8 size=0x35c
+  3219: _ _sendEventForLoginAfterTappedOnGiftPush(/* No info */) @0x5fe87c size=0x114
+  3321: [closure] dynamic _navigateToPersonalQrPage(dynamic) @0x5fed88 size=0x34
+  3344: _ _navigateToPersonalQrPage(/* No info */) @0x5fedbc size=0x148
+  3466: _ initState(/* No info */) @0xa6f72c size=0x2f4
+  3731: _ _showBiometricEnrolmentDialog(/* No info */) @0xa6fa2c size=0x11c
+  3834: [closure] Future<void> <anonymous closure>(dynamic, Duration) async @0xa6fb48 size=0xc8
+  3913: [closure] BiometricEnrolmentResponseDialog <anonymous closure>(dynamic, BuildContext) @0xa6fc10 size=0xd8
+  3996: _ _initCustomKeypadSubscription(/* No info */) @0xa6fce8 size=0x194
+  4141: [closure] void <anonymous closure>(dynamic, Duration) @0xa6fe7c size=0x9c
+  4201: [closure] void <anonymous closure>(dynamic, CustomKeypadState) @0xa6ff18 size=0x58
+  4237: [closure] void <anonymous closure>(dynamic, LanguageChangeBaseState) @0xa72ecc size=0x74
+  4284: [closure] Future<void> _startLogin(dynamic) @0xa72f40 size=0x34
+  4307: _ _startLogin(/* No info */) async @0xa72f74 size=0x1f4
+  4495: _ didChangeDependencies(/* No info */) @0xbca2f8 size=0xbc
+  4568: _ _LoginPageState(/* No info */) @0xbfa45c size=0x48
+  4607: _ dispose(/* No info */) @0xc8d2f0 size=0x13c
+CLASS 4724: LoginPage extends StatefulWidget {
+  4726: _ createState(/* No info */) @0xbfa414 size=0x48
+CLASS 4759: LoginPageArgs extends Object {

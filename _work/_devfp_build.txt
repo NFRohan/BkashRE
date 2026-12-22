@@ -1,0 +1,53 @@
+﻿  0xdbbafc: stp      x29, x30, [x15, #-0x10]!                    
+  0xdbbb00: mov      x29, x15                                    
+  0xdbbb04: sub      x15, x15, #0x20                             
+  0xdbbb08: stur     x1, [x29, #-8]                              
+  0xdbbb0c: ldr      x16, [x26, #0x48]                           
+  0xdbbb10: cmp      x15, x16                                    
+  0xdbbb14: b.ls     #0xdbbbd4                                   
+  0xdbbb18: ldr      x0, [x26, #0x78]                            
+  0xdbbb1c: ldr      x0, [x0, #0x2b58]                           
+  0xdbbb20: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xdbbb24: cmp      w0, w16                                     
+  0xdbbb28: b.ne     #0xdbbb38                                   
+  0xdbbb2c: add      x2, x27, #8, lsl #12                        
+  0xdbbb30: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xdbbb34: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xdbbb38: add      x16, x27, #9, lsl #12                       
+  0xdbbb3c: ldr      x16, [x16, #0x58]                             <<< [pp+0x9058] TypeArguments: <Ju>
+  0xdbbb40: stp      x0, x16, [x15]                              
+  0xdbbb44: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdbbb48: bl       #0xabdad8                                   
+  0xdbbb4c: stur     x0, [x29, #-0x10]                           
+  0xdbbb50: ldr      x1, [x26, #0x78]                            
+  0xdbbb54: ldr      x1, [x1, #0x2b58]                           
+  0xdbbb58: add      x16, x27, #0xa, lsl #12                     
+  0xdbbb5c: ldr      x16, [x16, #0xd20]                            <<< [pp+0xad20] TypeArguments: <Lu>
+  0xdbbb60: stp      x1, x16, [x15]                              
+  0xdbbb64: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xdbbb68: bl       #0xabdad8                                   
+  0xdbbb6c: mov      x3, x0                                      
+  0xdbbb70: ldur     x2, [x29, #-8]                              
+  0xdbbb74: add      x1, x27, #0x27, lsl #12                     
+  0xdbbb78: ldr      x1, [x1, #0xcd0]                              <<< [pp+0x27cd0] String: "auth/device-fingerprint"
+  0xdbbb7c: stur     w1, [x2, #0xb]                              
+  0xdbbb80: ldur     x0, [x29, #-0x10]                           
+  0xdbbb84: stur     w0, [x2, #0xf]                              
+  0xdbbb88: ldurb    w16, [x2, #-1]                              
+  0xdbbb8c: ldurb    w17, [x0, #-1]                              
+  0xdbbb90: and      x16, x17, x16, lsr #2                       
+  0xdbbb94: tst      x16, x28, lsr #32                           
+  0xdbbb98: b.eq     #0xdbbba0                                   
+  0xdbbb9c: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xdbbba0: mov      x0, x3                                      
+  0xdbbba4: stur     w0, [x2, #0x13]                             
+  0xdbbba8: tbz      w0, #0, #0xdbbbc4                           
+  0xdbbbac: ldurb    w16, [x2, #-1]                              
+  0xdbbbb0: ldurb    w17, [x0, #-1]                              
+  0xdbbbb4: and      x16, x17, x16, lsr #2                       
+  0xdbbbb8: tst      x16, x28, lsr #32                           
+  0xdbbbbc: b.eq     #0xdbbbc4                                   
+  0xdbbbc0: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xdbbbc4: mov      x0, x22                                     
+  0xdbbbc8: mov      x15, x29                                    
+  0xdbbbcc: ldp      x29, x30, [x15], #0x10                      

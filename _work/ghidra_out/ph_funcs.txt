@@ -1,0 +1,1041 @@
+===== FILTER [isVPNConnected, register, 6handle] | registerWithRegistrar: @ 00004000 =====
+PROTO: void registerWithRegistrar:(ID param_1, SEL param_2, ID param_3)
+
+/* Function Stack Size: 0x18 bytes */
+
+void PluginHardwarePlugin::registerWithRegistrar_(ID param_1,SEL param_2,ID param_3)
+
+{
+  objc_stub::registerWithRegistrar_
+            ((ID)PTR__TtC15plugin_hardware25SwiftPluginHardwarePlugin_00010b38);
+  return;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | _$s15plugin_hardware019SwiftPluginHardwareD0C8register4withySo07FlutterD9Registrar_p_tFZ @ 000045f4 =====
+PROTO: undefined _$s15plugin_hardware019SwiftPluginHardwareD0C8register4withySo07FlutterD9Registrar_p_tFZ()
+
+/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:
+   _objc_retain_fixup */
+/* WARNING: Function: _objc_opt_self replaced with injection: _objc_retain_fixup */
+/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */
+
+undefined8
+__s15plugin_hardware019SwiftPluginHardwareD0C8register4withySo07FlutterD9Registrar_p_tFZ(ID param_1)
+
+{
+  ID IVar1;
+  undefined8 uVar2;
+  ID IVar3;
+  
+  IVar1 = _objc_msgSend(param_1,PTR_s_messenger_00010980);
+  uVar2 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+                    (0xd000000000000029,0x80000000000098b0);
+  IVar3 = FlutterMethodChannel::methodChannelWithName_binaryMessenger_
+                    ((ID)PTR__OBJC_CLASS___FlutterMethodChannel_00010b68,
+                     PTR_s_methodChannelWithName_binaryMess_00010988,uVar2,IVar1);
+  _swift_unknownObjectRelease(IVar1);
+  __s15plugin_hardware019SwiftPluginHardwareD0CMa();
+  IVar1 = _objc_allocWithZone();
+  IVar1 = _objc_msgSend(IVar1,PTR_s_init_00010920);
+  _objc_msgSend(param_1,PTR_s_addMethodCallDelegate_channel__00010990,IVar1,IVar3);
+  return 0;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | registerWithRegistrar: @ 00004618 =====
+PROTO: void registerWithRegistrar:(ID param_1, SEL param_2, ID param_3)
+
+/* Function Stack Size: 0x18 bytes */
+
+void _TtC15plugin_hardware25SwiftPluginHardwarePlugin::registerWithRegistrar_
+               (ID param_1,SEL param_2,ID param_3)
+
+{
+  _swift_unknownObjectRetain(param_3);
+  __s15plugin_hardware019SwiftPluginHardwareD0C8register4withySo07FlutterD9Registrar_p_tFZTf4nd_n
+            (param_3);
+  _swift_unknownObjectRelease(param_3);
+  return;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | _$s15plugin_hardware019SwiftPluginHardwareD0C6handle_6resultySo17FlutterMethodCallC_yypSgctF @ 00004648 =====
+PROTO: undefined _$s15plugin_hardware019SwiftPluginHardwareD0C6handle_6resultySo17FlutterMethodCallC_yypSgctF()
+
+/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:
+   _objc_retain_fixup */
+/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */
+/* WARNING: Function: _objc_opt_self replaced with injection: _objc_retain_fixup */
+
+void __s15plugin_hardware019SwiftPluginHardwareD0C6handle_6resultySo17FlutterMethodCallC_yypSgctF
+               (ID param_1,code *param_2,undefined8 param_3)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  long lVar3;
+  long lVar4;
+  ID IVar5;
+  ulong uVar6;
+  ID IVar7;
+  void *aBlock;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  undefined8 extraout_x1;
+  undefined8 extraout_x1_00;
+  undefined8 uVar11;
+  long extraout_x8;
+  long extraout_x8_00;
+  long extraout_x12;
+  long lVar12;
+  undefined *puVar13;
+  long lVar14;
+  long lVar15;
+  long lVar16;
+  code *pcVar17;
+  undefined1 auVar18 [16];
+  undefined8 local_c0;
+  undefined8 local_b8;
+  code *local_b0;
+  undefined8 uStack_a8;
+  ID local_a0;
+  undefined *local_98;
+  undefined1 local_90 [16];
+  code *local_80;
+  undefined *local_78;
+  code *local_70;
+  long local_68;
+  
+  local_b0 = param_2;
+  uStack_a8 = param_3;
+  lVar3 = __s10Foundation4UUIDVMa(0);
+  lVar14 = *(long *)(lVar3 + -8);
+  (*(code *)PTR____chkstk_darwin_0000c070)(*(undefined8 *)(lVar14 + 0x40));
+  lVar15 = (long)&local_c0 - (extraout_x8 + 0xfU & 0xfffffffffffffff0);
+  lVar4 = ___swift_instantiateConcreteTypeFromMangledNameV2
+                    (&__s10Foundation4UUIDVSgMd,&__s10Foundation4UUIDVSgMR);
+  (*(code *)PTR____chkstk_darwin_0000c070)(*(undefined8 *)(*(long *)(lVar4 + -8) + 0x40));
+  lVar16 = lVar15 - (extraout_x8_00 + 0xfU & 0xfffffffffffffff0);
+  (*(code *)PTR____chkstk_darwin_0000c070)();
+  lVar12 = lVar16 - extraout_x12;
+  local_a0 = param_1;
+  IVar5 = _objc_msgSend(param_1,PTR_s_method_00010928);
+  auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5);
+  lVar4 = auVar18._8_8_;
+  if (auVar18._0_8_ == 0x65536d6953746567 && lVar4 == -0x13ffffff939e968e) {
+    _swift_bridgeObjectRelease(lVar4);
+LAB_000047f8:
+    IVar5 = UIDevice::currentDevice
+                      ((ID)PTR__OBJC_CLASS___UIDevice_00010b58,PTR_s_currentDevice_00010948);
+    IVar7 = UIDevice::identifierForVendor(IVar5,PTR_s_identifierForVendor_00010970);
+    IVar5 = local_a0;
+    if (IVar7 != 0) {
+      __s10Foundation4UUIDV36_unconditionallyBridgeFromObjectiveCyACSo6NSUUIDCSgFZ(lVar16,IVar7);
+    }
+    (**(code **)(lVar14 + 0x38))(lVar16,IVar7 == 0,1,lVar3);
+    __s10Foundation4UUIDVSgWOb(lVar16,lVar12);
+    iVar2 = (**(code **)(lVar14 + 0x30))(lVar12,1,lVar3);
+    if (iVar2 == 1) {
+      __sypSgWOhTm(lVar12,&__s10Foundation4UUIDVSgMd,&__s10Foundation4UUIDVSgMR);
+      auVar18 = ZEXT816(0xe000000000000000) << 0x40;
+    }
+    else {
+      auVar18 = __s10Foundation4UUIDV10uuidStringSSvg();
+      (**(code **)(lVar14 + 8))(lVar12,lVar3);
+    }
+    uVar8 = uStack_a8;
+    pcVar17 = local_b0;
+    local_78 = PTR___sSSN_0000c120;
+    local_90 = auVar18;
+    (*local_b0)(local_90);
+    __sypSgWOhTm(local_90,&__sypSgMd,&__sypSgMR);
+  }
+  else {
+    uVar11 = 0x65536d6953746567;
+    uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (auVar18._0_8_,lVar4,0x65536d6953746567,0xec0000006c616972,0);
+    _swift_bridgeObjectRelease(lVar4);
+    IVar5 = local_a0;
+    if ((uVar6 & 1) != 0) goto LAB_000047f8;
+    IVar7 = _objc_msgSend(local_a0,PTR_s_method_00010928);
+    auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar7);
+    lVar4 = auVar18._8_8_;
+    if ((auVar18._0_8_ == -0x2ffffffffffffff0) && (lVar4 == -0x7fffffffffff6840)) {
+      _swift_bridgeObjectRelease(0x80000000000097c0);
+LAB_00004b54:
+      puVar13 = PTR___swiftEmptyDictionarySingleton_0000c1e8;
+      local_98 = PTR___swiftEmptyDictionarySingleton_0000c1e8;
+      IVar5 = _objc_allocWithZone(PTR__OBJC_CLASS___CTTelephonyNetworkInfo_00010b50);
+      IVar5 = CTTelephonyNetworkInfo::init(IVar5,PTR_s_init_00010920);
+      IVar5 = CTTelephonyNetworkInfo::subscriberCellularProvider
+                        (IVar5,PTR_s_subscriberCellularProvider_00010940);
+      if ((IVar5 == 0) ||
+         (IVar5 = CTTelephonyNetworkInfo::carrierName(IVar5,PTR_s_carrierName_00010968), IVar5 == 0)
+         ) {
+        __sSD8_VariantV11removeValue6forKeyq_Sgx_tFSS_SSTg5(0x6b726f7774656e,0xe700000000000000);
+        _swift_bridgeObjectRelease(extraout_x1);
+      }
+      else {
+        auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5)
+        ;
+        uVar8 = _swift_isUniquelyReferenced_nonNull_native(puVar13);
+        local_90._0_8_ = puVar13;
+        uVar11 = 0x6b726f7774656e;
+        __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                  (auVar18._0_8_,auVar18._8_8_,0x6b726f7774656e,0xe700000000000000,uVar8);
+        local_98 = (undefined *)local_90._0_8_;
+      }
+      auVar18 = __s15plugin_hardware16NetworkIPAddressC08getLocalD0SSSgyFZTf4d_n();
+      puVar13 = local_98;
+      if (auVar18._8_8_ == 0) {
+        __sSD8_VariantV11removeValue6forKeyq_Sgx_tFSS_SSTg5(0x7365726464417069,0xe900000000000073);
+        _swift_bridgeObjectRelease(extraout_x1_00);
+        puVar13 = local_98;
+      }
+      else {
+        uVar8 = _swift_isUniquelyReferenced_nonNull_native(local_98);
+        local_90._0_8_ = puVar13;
+        uVar11 = 0x7365726464417069;
+        __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                  (auVar18._0_8_,auVar18._8_8_,0x7365726464417069,0xe900000000000073,uVar8);
+        puVar13 = (undefined *)local_90._0_8_;
+      }
+      auVar18 = __s9DeviceKit0A0OACycfC();
+      uVar10 = auVar18._0_8_;
+      local_c0 = auVar18._8_8_;
+      uVar8 = _swift_isUniquelyReferenced_nonNull_native(puVar13);
+      local_90._0_8_ = puVar13;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (0x656c707041,0xe500000000000000,0x656b616d,0xe400000000000000,uVar8);
+      uVar8 = local_90._0_8_;
+      local_98 = (undefined *)local_90._0_8_;
+      local_b8 = uVar10;
+      auVar18 = __s9DeviceKit0A0O11descriptionSSvg(uVar10,auVar18._8_8_,uVar11);
+      uVar9 = _swift_isUniquelyReferenced_nonNull_native(uVar8);
+      local_90._0_8_ = uVar8;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0x6c65646f6d,0xe500000000000000,uVar9);
+      uVar8 = local_90._0_8_;
+      local_98 = (undefined *)local_90._0_8_;
+      IVar5 = UIDevice::currentDevice
+                        ((ID)PTR__OBJC_CLASS___UIDevice_00010b58,PTR_s_currentDevice_00010948);
+      IVar5 = UIDevice::systemVersion(IVar5,PTR_s_systemVersion_00010950);
+      auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5);
+      uVar9 = _swift_isUniquelyReferenced_nonNull_native(uVar8);
+      local_90._0_8_ = uVar8;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0x6f6973726556534f,0xe90000000000006e,uVar9);
+      uVar8 = local_90._0_8_;
+      uVar9 = local_c0;
+      local_98 = (undefined *)local_90._0_8_;
+      local_90._0_8_ = __s9DeviceKit0A0O12batteryLevelSivg(uVar10,local_c0,uVar11);
+      auVar18 = __ss23CustomStringConvertibleP11descriptionSSvgTj
+                          (PTR___sSiN_0000c158,PTR___sSis23CustomStringConvertiblesWP_0000c160);
+      uVar10 = _swift_isUniquelyReferenced_nonNull_native(uVar8);
+      local_90._0_8_ = uVar8;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0x4c79726574746162,0xec0000006c657665,uVar10);
+      local_98 = (undefined *)local_90._0_8_;
+      IVar5 = ASIdentifierManager::sharedManager
+                        ((ID)PTR__OBJC_CLASS___ASIdentifierManager_00010b60,
+                         PTR_s_sharedManager_00010958);
+      IVar5 = ASIdentifierManager::advertisingIdentifier(IVar5,PTR_s_advertisingIdentifier_00010960)
+      ;
+      __s10Foundation4UUIDV36_unconditionallyBridgeFromObjectiveCyACSo6NSUUIDCSgFZ(lVar15,IVar5);
+      auVar18 = __s10Foundation4UUIDV10uuidStringSSvg(0);
+      (**(code **)(lVar14 + 8))(lVar15,lVar3);
+      local_90 = auVar18;
+      auVar18 = __sSSySSxcs25LosslessStringConvertibleRzSTRzSJ7ElementSTRtzlufC
+                          (local_90,PTR___sSSN_0000c120,
+                           PTR___sSSs25LosslessStringConvertiblesWP_0000c138,PTR___sSSSTsWP_0000c128
+                          );
+      puVar13 = local_98;
+      uVar8 = _swift_isUniquelyReferenced_nonNull_native(local_98);
+      local_90._0_8_ = puVar13;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0xd000000000000015,0x8000000000009830,uVar8);
+      uVar10 = local_90._0_8_;
+      local_78 = (undefined *)
+                 ___swift_instantiateConcreteTypeFromMangledNameV2(&__sSDyS2SGMd,&__sSDyS2SGMR);
+      uVar8 = uStack_a8;
+      pcVar17 = local_b0;
+      local_90._0_8_ = uVar10;
+      (*local_b0)(local_90);
+      __s9DeviceKit0A0OWOe(local_b8,uVar9,uVar11);
+      __sypSgWOhTm(local_90,&__sypSgMd,&__sypSgMR);
+      IVar5 = local_a0;
+    }
+    else {
+      uVar11 = 0xd000000000000010;
+      uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (auVar18._0_8_,lVar4,0xd000000000000010,0x80000000000097c0,0);
+      _swift_bridgeObjectRelease(lVar4);
+      uVar8 = uStack_a8;
+      pcVar17 = local_b0;
+      if ((uVar6 & 1) != 0) goto LAB_00004b54;
+    }
+  }
+  IVar7 = _objc_msgSend(IVar5,PTR_s_method_00010928);
+  auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar7);
+  lVar3 = auVar18._8_8_;
+  if ((auVar18._0_8_ == -0x2fffffffffffffea) && (lVar3 == -0x7fffffffffff6820)) {
+    _swift_bridgeObjectRelease(0x80000000000097e0);
+  }
+  else {
+    uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (auVar18._0_8_,lVar3,0xd000000000000016,0x80000000000097e0,0);
+    _swift_bridgeObjectRelease(lVar3);
+    if ((uVar6 & 1) == 0) {
+      IVar7 = _objc_msgSend(IVar5,PTR_s_method_00010928);
+      auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar7);
+      lVar3 = auVar18._8_8_;
+      if ((auVar18._0_8_ == -0x2fffffffffffffe4) && (lVar3 == -0x7fffffffffff6800)) {
+        _swift_bridgeObjectRelease(0x8000000000009800);
+LAB_00004a88:
+        puVar13 = PTR__OBJC_CLASS___ATTrackingManager_00010b40;
+        local_68 = _swift_allocObject(&DAT_0000c378,0x20,7);
+        *(code **)(local_68 + 0x10) = pcVar17;
+        *(undefined8 *)(local_68 + 0x18) = uVar8;
+        local_70 = 
+        __s15plugin_hardware28requestTrackingAuthorization33_9B0D3333BDF47D1F1AF15594B62C52E4LL6resultyyypSgc_tFySo017ATTrackingManagerE6StatusVYbcfU_TA
+        ;
+        local_90._0_8_ = PTR___NSConcreteStackBlock_0000c068;
+        local_90._8_8_ = DAT_00008ab8;
+        local_80 = __sSo36ATTrackingManagerAuthorizationStatusVIeghy_ABIeyBhy_TR;
+        local_78 = &_block_descriptor;
+        aBlock = __Block_copy(local_90);
+        lVar3 = local_68;
+        _swift_retain(uVar8);
+        _swift_release(lVar3);
+        ATTrackingManager::requestTrackingAuthorizationWithCompletionHandler_
+                  ((ID)puVar13,PTR_s_requestTrackingAuthorizationWith_00010930,aBlock);
+        __Block_release(aBlock);
+        return;
+      }
+      uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (auVar18._0_8_,lVar3,0xd00000000000001c,0x8000000000009800,0);
+      _swift_bridgeObjectRelease(lVar3);
+      if ((uVar6 & 1) != 0) goto LAB_00004a88;
+      IVar5 = _objc_msgSend(IVar5,PTR_s_method_00010928);
+      auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5);
+      lVar3 = auVar18._8_8_;
+      if ((auVar18._0_8_ == 0x6e6f434e50567369) && (lVar3 == -0x11ff9b9a8b9c9a92)) {
+        _swift_bridgeObjectRelease(0xee0064657463656e);
+      }
+      else {
+        uVar6 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                          (auVar18._0_8_,lVar3,0x6e6f434e50567369,0xee0064657463656e,0);
+        _swift_bridgeObjectRelease(lVar3);
+        if ((uVar6 & 1) == 0) {
+          local_78 = PTR___sSSN_0000c120;
+          local_90._0_8_ = 0x6c706d6920746f4e;
+          local_90._8_8_ = 0xef6465746e656d65;
+          goto LAB_000049cc;
+        }
+      }
+      uVar1 = __s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZTf4d_n();
+      local_78 = PTR___sSbN_0000c150;
+      local_90._0_8_ = CONCAT71(local_90._1_7_,uVar1) & 0xffffffffffffff01;
+      goto LAB_000049cc;
+    }
+  }
+  IVar5 = SFSpeechRecognizer::authorizationStatus
+                    ((ID)PTR__OBJC_CLASS___SFSpeechRecognizer_00010b48,
+                     PTR_s_authorizationStatus_00010938);
+  local_78 = PTR___sSbN_0000c150;
+  local_90[0] = IVar5 == 3;
+LAB_000049cc:
+  (*pcVar17)(local_90);
+  __sypSgWOhTm(local_90,&__sypSgMd,&__sypSgMR);
+  return;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | _$s15plugin_hardware019SwiftPluginHardwareD0C8register4withySo07FlutterD9Registrar_p_tFZTf4nd_n @ 00005bac =====
+PROTO: undefined _$s15plugin_hardware019SwiftPluginHardwareD0C8register4withySo07FlutterD9Registrar_p_tFZTf4nd_n()
+
+/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:
+   _objc_retain_fixup */
+/* WARNING: Function: _objc_opt_self replaced with injection: _objc_retain_fixup */
+/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */
+
+undefined8
+__s15plugin_hardware019SwiftPluginHardwareD0C8register4withySo07FlutterD9Registrar_p_tFZTf4nd_n
+          (ID param_1)
+
+{
+  ID IVar1;
+  undefined8 uVar2;
+  ID IVar3;
+  
+  IVar1 = _objc_msgSend(param_1,PTR_s_messenger_00010980);
+  uVar2 = __sSS10FoundationE19_bridgeToObjectiveCSo8NSStringCyF
+                    (0xd000000000000029,0x80000000000098b0);
+  IVar3 = FlutterMethodChannel::methodChannelWithName_binaryMessenger_
+                    ((ID)PTR__OBJC_CLASS___FlutterMethodChannel_00010b68,
+                     PTR_s_methodChannelWithName_binaryMess_00010988,uVar2,IVar1);
+  _swift_unknownObjectRelease(IVar1);
+  __s15plugin_hardware019SwiftPluginHardwareD0CMa();
+  IVar1 = _objc_allocWithZone();
+  IVar1 = _objc_msgSend(IVar1,PTR_s_init_00010920);
+  _objc_msgSend(param_1,PTR_s_addMethodCallDelegate_channel__00010990,IVar1,IVar3);
+  return 0;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | _$s15plugin_hardware019SwiftPluginHardwareD0C6handle_6resultySo17FlutterMethodCallC_yypSgctF015$syXlSgIeyBy_ypM7Iegn_TRyXlSgIeyBy_Tf1ncn_nTf4ndg_n @ 00005d90 =====
+PROTO: undefined _$s15plugin_hardware019SwiftPluginHardwareD0C6handle_6resultySo17FlutterMethodCallC_yypSgctF015$syXlSgIeyBy_ypM7Iegn_TRyXlSgIeyBy_Tf1ncn_nTf4ndg_n()
+
+/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:
+   _objc_retain_fixup */
+/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */
+/* WARNING: Function: _objc_opt_self replaced with injection: _objc_retain_fixup */
+
+void __s15plugin_hardware019SwiftPluginHardwareD0C6handle_6resultySo17FlutterMethodCallC_yypSgctF015_syXlSgIeyBy_ypM7Iegn_TRyXlSgIeyBy_Tf1ncn_nTf4ndg_n
+               (ID param_1,void *param_2)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  long lVar3;
+  long lVar4;
+  ID IVar5;
+  ID IVar6;
+  undefined8 uVar7;
+  ulong uVar8;
+  undefined8 uVar9;
+  void *pvVar10;
+  undefined8 uVar11;
+  undefined8 uVar12;
+  undefined8 extraout_x1;
+  undefined8 extraout_x1_00;
+  undefined8 extraout_x1_01;
+  undefined8 extraout_x1_02;
+  undefined8 extraout_x1_03;
+  long extraout_x8;
+  long extraout_x8_00;
+  long extraout_x8_01;
+  long extraout_x8_02;
+  long extraout_x8_03;
+  long extraout_x12;
+  long lVar13;
+  undefined *puVar14;
+  long lVar15;
+  undefined1 *puVar16;
+  long lVar17;
+  undefined1 auVar18 [16];
+  undefined8 local_e0;
+  undefined8 local_d8;
+  long local_d0;
+  void *local_c8;
+  ID local_c0;
+  undefined *local_b8;
+  undefined1 local_b0 [16];
+  code *local_a0;
+  undefined *local_98;
+  code *local_90;
+  long local_88;
+  undefined1 auStack_80 [24];
+  long local_68;
+  
+  lVar3 = __s10Foundation4UUIDVMa(0);
+  lVar15 = *(long *)(lVar3 + -8);
+  (*(code *)PTR____chkstk_darwin_0000c070)(*(undefined8 *)(lVar15 + 0x40));
+  puVar16 = auStack_80 + (-0x60 - (extraout_x8 + 0xfU & 0xfffffffffffffff0));
+  lVar4 = ___swift_instantiateConcreteTypeFromMangledNameV2
+                    (&__s10Foundation4UUIDVSgMd,&__s10Foundation4UUIDVSgMR);
+  (*(code *)PTR____chkstk_darwin_0000c070)(*(undefined8 *)(*(long *)(lVar4 + -8) + 0x40));
+  lVar17 = (long)puVar16 - (extraout_x8_00 + 0xfU & 0xfffffffffffffff0);
+  (*(code *)PTR____chkstk_darwin_0000c070)();
+  lVar13 = lVar17 - extraout_x12;
+  local_d0 = _swift_allocObject(&DAT_0000c3c8,0x18,7);
+  *(void **)(local_d0 + 0x10) = param_2;
+  local_c8 = param_2;
+  __Block_copy(param_2);
+  local_c0 = param_1;
+  IVar5 = _objc_msgSend(param_1,PTR_s_method_00010928);
+  auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5);
+  lVar4 = auVar18._8_8_;
+  if ((auVar18._0_8_ == 0x65536d6953746567) && (lVar4 == -0x13ffffff939e968e)) {
+    _swift_bridgeObjectRelease(0xec0000006c616972);
+LAB_00005f04:
+    IVar5 = UIDevice::currentDevice
+                      ((ID)PTR__OBJC_CLASS___UIDevice_00010b58,PTR_s_currentDevice_00010948);
+    IVar6 = UIDevice::identifierForVendor(IVar5,PTR_s_identifierForVendor_00010970);
+    IVar5 = local_c0;
+    if (IVar6 != 0) {
+      __s10Foundation4UUIDV36_unconditionallyBridgeFromObjectiveCyACSo6NSUUIDCSgFZ(lVar17,IVar6);
+    }
+    (**(code **)(lVar15 + 0x38))(lVar17,IVar6 == 0,1,lVar3);
+    __s10Foundation4UUIDVSgWOb(lVar17,lVar13);
+    iVar2 = (**(code **)(lVar15 + 0x30))(lVar13,1,lVar3);
+    if (iVar2 == 1) {
+      __sypSgWOhTm(lVar13,&__s10Foundation4UUIDVSgMd,&__s10Foundation4UUIDVSgMR);
+      auVar18 = ZEXT816(0xe000000000000000) << 0x40;
+    }
+    else {
+      auVar18 = __s10Foundation4UUIDV10uuidStringSSvg();
+      (**(code **)(lVar15 + 8))(lVar13,lVar3);
+    }
+    local_98 = PTR___sSSN_0000c120;
+    local_b0 = auVar18;
+    __sypSgWOc(local_b0,auStack_80);
+    lVar3 = local_68;
+    if (local_68 == 0) {
+      uVar7 = 0;
+    }
+    else {
+      uVar7 = ___swift_project_boxed_opaque_existential_0(auStack_80,local_68);
+      lVar15 = *(long *)(lVar3 + -8);
+      (*(code *)PTR____chkstk_darwin_0000c070)(*(undefined8 *)(lVar15 + 0x40),uVar7,uVar7);
+      lVar4 = lVar13 - (extraout_x8_01 + 0xfU & 0xfffffffffffffff0);
+      (**(code **)(lVar15 + 0x10))(lVar4,extraout_x1,lVar3);
+      uVar7 = __ss27_bridgeAnythingToObjectiveCyyXlxlF(lVar4,lVar3);
+      (**(code **)(lVar15 + 8))(lVar4,lVar3);
+      ___swift_destroy_boxed_opaque_existential_0(auStack_80);
+    }
+    pvVar10 = local_c8;
+    (**(code **)((long)local_c8 + 0x10))(local_c8,uVar7);
+    _swift_unknownObjectRelease(uVar7);
+    __sypSgWOhTm(local_b0,&__sypSgMd,&__sypSgMR);
+  }
+  else {
+    uVar7 = 0x65536d6953746567;
+    uVar8 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (auVar18._0_8_,lVar4,0x65536d6953746567,0xec0000006c616972,0);
+    _swift_bridgeObjectRelease(lVar4);
+    IVar5 = local_c0;
+    if ((uVar8 & 1) != 0) goto LAB_00005f04;
+    IVar6 = _objc_msgSend(local_c0,PTR_s_method_00010928);
+    auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar6);
+    lVar4 = auVar18._8_8_;
+    if ((auVar18._0_8_ == -0x2ffffffffffffff0) && (lVar4 == -0x7fffffffffff6840)) {
+      _swift_bridgeObjectRelease(0x80000000000097c0);
+LAB_00006360:
+      puVar14 = PTR___swiftEmptyDictionarySingleton_0000c1e8;
+      local_b8 = PTR___swiftEmptyDictionarySingleton_0000c1e8;
+      IVar5 = _objc_allocWithZone(PTR__OBJC_CLASS___CTTelephonyNetworkInfo_00010b50);
+      IVar5 = CTTelephonyNetworkInfo::init(IVar5,PTR_s_init_00010920);
+      IVar5 = CTTelephonyNetworkInfo::subscriberCellularProvider
+                        (IVar5,PTR_s_subscriberCellularProvider_00010940);
+      if ((IVar5 == 0) ||
+         (IVar5 = CTTelephonyNetworkInfo::carrierName(IVar5,PTR_s_carrierName_00010968), IVar5 == 0)
+         ) {
+        __sSD8_VariantV11removeValue6forKeyq_Sgx_tFSS_SSTg5(0x6b726f7774656e,0xe700000000000000);
+        _swift_bridgeObjectRelease(extraout_x1_01);
+      }
+      else {
+        auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5)
+        ;
+        uVar9 = _swift_isUniquelyReferenced_nonNull_native(puVar14);
+        local_b0._0_8_ = puVar14;
+        uVar7 = 0x6b726f7774656e;
+        __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                  (auVar18._0_8_,auVar18._8_8_,0x6b726f7774656e,0xe700000000000000,uVar9);
+        local_b8 = (undefined *)local_b0._0_8_;
+      }
+      auVar18 = __s15plugin_hardware16NetworkIPAddressC08getLocalD0SSSgyFZTf4d_n();
+      puVar14 = local_b8;
+      if (auVar18._8_8_ == 0) {
+        __sSD8_VariantV11removeValue6forKeyq_Sgx_tFSS_SSTg5(0x7365726464417069,0xe900000000000073);
+        _swift_bridgeObjectRelease(extraout_x1_02);
+        puVar14 = local_b8;
+      }
+      else {
+        uVar9 = _swift_isUniquelyReferenced_nonNull_native(local_b8);
+        local_b0._0_8_ = puVar14;
+        uVar7 = 0x7365726464417069;
+        __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                  (auVar18._0_8_,auVar18._8_8_,0x7365726464417069,0xe900000000000073,uVar9);
+        puVar14 = (undefined *)local_b0._0_8_;
+      }
+      auVar18 = __s9DeviceKit0A0OACycfC();
+      uVar12 = auVar18._0_8_;
+      local_e0 = auVar18._8_8_;
+      uVar9 = _swift_isUniquelyReferenced_nonNull_native(puVar14);
+      local_b0._0_8_ = puVar14;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (0x656c707041,0xe500000000000000,0x656b616d,0xe400000000000000,uVar9);
+      uVar9 = local_b0._0_8_;
+      local_b8 = (undefined *)local_b0._0_8_;
+      auVar18 = __s9DeviceKit0A0O11descriptionSSvg(uVar12,auVar18._8_8_,uVar7);
+      uVar11 = _swift_isUniquelyReferenced_nonNull_native(uVar9);
+      local_b0._0_8_ = uVar9;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0x6c65646f6d,0xe500000000000000,uVar11);
+      uVar9 = local_b0._0_8_;
+      local_b8 = (undefined *)local_b0._0_8_;
+      IVar5 = UIDevice::currentDevice
+                        ((ID)PTR__OBJC_CLASS___UIDevice_00010b58,PTR_s_currentDevice_00010948);
+      IVar5 = UIDevice::systemVersion(IVar5,PTR_s_systemVersion_00010950);
+      auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5);
+      uVar11 = _swift_isUniquelyReferenced_nonNull_native(uVar9);
+      local_b0._0_8_ = uVar9;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0x6f6973726556534f,0xe90000000000006e,uVar11);
+      uVar11 = local_b0._0_8_;
+      uVar9 = local_e0;
+      local_b8 = (undefined *)local_b0._0_8_;
+      local_d8 = uVar12;
+      local_b0._0_8_ = __s9DeviceKit0A0O12batteryLevelSivg(uVar12,local_e0,uVar7);
+      auVar18 = __ss23CustomStringConvertibleP11descriptionSSvgTj
+                          (PTR___sSiN_0000c158,PTR___sSis23CustomStringConvertiblesWP_0000c160);
+      uVar12 = _swift_isUniquelyReferenced_nonNull_native(uVar11);
+      local_b0._0_8_ = uVar11;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0x4c79726574746162,0xec0000006c657665,uVar12);
+      local_b8 = (undefined *)local_b0._0_8_;
+      IVar5 = ASIdentifierManager::sharedManager
+                        ((ID)PTR__OBJC_CLASS___ASIdentifierManager_00010b60,
+                         PTR_s_sharedManager_00010958);
+      IVar5 = ASIdentifierManager::advertisingIdentifier(IVar5,PTR_s_advertisingIdentifier_00010960)
+      ;
+      __s10Foundation4UUIDV36_unconditionallyBridgeFromObjectiveCyACSo6NSUUIDCSgFZ(puVar16,IVar5);
+      auVar18 = __s10Foundation4UUIDV10uuidStringSSvg(0);
+      (**(code **)(lVar15 + 8))(puVar16,lVar3);
+      local_b0 = auVar18;
+      auVar18 = __sSSySSxcs25LosslessStringConvertibleRzSTRzSJ7ElementSTRtzlufC
+                          (local_b0,PTR___sSSN_0000c120,
+                           PTR___sSSs25LosslessStringConvertiblesWP_0000c138,PTR___sSSSTsWP_0000c128
+                          );
+      puVar14 = local_b8;
+      uVar11 = _swift_isUniquelyReferenced_nonNull_native(local_b8);
+      local_b0._0_8_ = puVar14;
+      __ss17_NativeDictionaryV8setValue_6forKey8isUniqueyq_n_xSbtFSS_SSTg5
+                (auVar18._0_8_,auVar18._8_8_,0xd000000000000015,0x8000000000009830,uVar11);
+      uVar11 = local_b0._0_8_;
+      local_98 = (undefined *)
+                 ___swift_instantiateConcreteTypeFromMangledNameV2(&__sSDyS2SGMd,&__sSDyS2SGMR);
+      local_b0._0_8_ = uVar11;
+      __sypSgWOc(local_b0,auStack_80);
+      lVar3 = local_68;
+      if (local_68 == 0) {
+        uVar11 = 0;
+      }
+      else {
+        uVar11 = ___swift_project_boxed_opaque_existential_0(auStack_80,local_68);
+        lVar15 = *(long *)(lVar3 + -8);
+        (*(code *)PTR____chkstk_darwin_0000c070)(*(undefined8 *)(lVar15 + 0x40),uVar11,uVar11);
+        lVar4 = lVar13 - (extraout_x8_03 + 0xfU & 0xfffffffffffffff0);
+        (**(code **)(lVar15 + 0x10))(lVar4,extraout_x1_03,lVar3);
+        uVar11 = __ss27_bridgeAnythingToObjectiveCyyXlxlF(lVar4,lVar3);
+        (**(code **)(lVar15 + 8))(lVar4,lVar3);
+        ___swift_destroy_boxed_opaque_existential_0(auStack_80);
+      }
+      pvVar10 = local_c8;
+      (**(code **)((long)local_c8 + 0x10))(local_c8,uVar11);
+      _swift_unknownObjectRelease(uVar11);
+      __s9DeviceKit0A0OWOe(local_d8,uVar9,uVar7);
+      __sypSgWOhTm(local_b0,&__sypSgMd,&__sypSgMR);
+      IVar5 = local_c0;
+    }
+    else {
+      uVar7 = 0xd000000000000010;
+      uVar8 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (auVar18._0_8_,lVar4,0xd000000000000010,0x80000000000097c0,0);
+      _swift_bridgeObjectRelease(lVar4);
+      pvVar10 = local_c8;
+      if ((uVar8 & 1) != 0) goto LAB_00006360;
+    }
+  }
+  IVar6 = _objc_msgSend(IVar5,PTR_s_method_00010928);
+  auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar6);
+  lVar3 = auVar18._8_8_;
+  if ((auVar18._0_8_ == -0x2fffffffffffffea) && (lVar3 == -0x7fffffffffff6820)) {
+    _swift_bridgeObjectRelease(0x80000000000097e0);
+LAB_00006150:
+    IVar5 = SFSpeechRecognizer::authorizationStatus
+                      ((ID)PTR__OBJC_CLASS___SFSpeechRecognizer_00010b48,
+                       PTR_s_authorizationStatus_00010938);
+    local_98 = PTR___sSbN_0000c150;
+    local_b0[0] = IVar5 == 3;
+  }
+  else {
+    uVar8 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (auVar18._0_8_,lVar3,0xd000000000000016,0x80000000000097e0,0);
+    _swift_bridgeObjectRelease(lVar3);
+    if ((uVar8 & 1) != 0) goto LAB_00006150;
+    IVar6 = _objc_msgSend(IVar5,PTR_s_method_00010928);
+    auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar6);
+    lVar3 = auVar18._8_8_;
+    if ((auVar18._0_8_ == -0x2fffffffffffffe4) && (lVar3 == -0x7fffffffffff6800)) {
+      _swift_bridgeObjectRelease(0x8000000000009800);
+LAB_00006450:
+      puVar14 = PTR__OBJC_CLASS___ATTrackingManager_00010b40;
+      local_88 = _swift_allocObject(&DAT_0000c3f0,0x20,7);
+      lVar3 = local_d0;
+      *(code **)(local_88 + 0x10) = __syXlSgIeyBy_ypSgIegn_TRTA;
+      *(long *)(local_88 + 0x18) = local_d0;
+      local_90 = 
+      __s15plugin_hardware28requestTrackingAuthorization33_9B0D3333BDF47D1F1AF15594B62C52E4LL6resultyyypSgc_tFySo017ATTrackingManagerE6StatusVYbcfU_TA_8
+      ;
+      local_b0._0_8_ = PTR___NSConcreteStackBlock_0000c068;
+      local_b0._8_8_ = DAT_00008ab8;
+      local_a0 = __sSo36ATTrackingManagerAuthorizationStatusVIeghy_ABIeyBhy_TR;
+      local_98 = &_block_descriptor_11;
+      pvVar10 = __Block_copy(local_b0);
+      lVar4 = local_88;
+      _swift_retain(lVar3);
+      _swift_release(lVar4);
+      ATTrackingManager::requestTrackingAuthorizationWithCompletionHandler_
+                ((ID)puVar14,PTR_s_requestTrackingAuthorizationWith_00010930,pvVar10);
+      __Block_release(pvVar10);
+      goto LAB_0000624c;
+    }
+    uVar8 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                      (auVar18._0_8_,lVar3,0xd00000000000001c,0x8000000000009800,0);
+    _swift_bridgeObjectRelease(lVar3);
+    if ((uVar8 & 1) != 0) goto LAB_00006450;
+    IVar5 = _objc_msgSend(IVar5,PTR_s_method_00010928);
+    auVar18 = __sSS10FoundationE36_unconditionallyBridgeFromObjectiveCySSSo8NSStringCSgFZ(IVar5);
+    lVar3 = auVar18._8_8_;
+    if ((auVar18._0_8_ == 0x6e6f434e50567369) && (lVar3 == -0x11ff9b9a8b9c9a92)) {
+      _swift_bridgeObjectRelease(0xee0064657463656e);
+LAB_000069c0:
+      uVar1 = __s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZTf4d_n();
+      local_98 = PTR___sSbN_0000c150;
+      local_b0._0_8_ = CONCAT71(local_b0._1_7_,uVar1) & 0xffffffffffffff01;
+    }
+    else {
+      uVar8 = __ss27_stringCompareWithSmolCheck__9expectingSbs11_StringGutsV_ADs01_G16ComparisonResultOtF
+                        (auVar18._0_8_,lVar3,0x6e6f434e50567369,0xee0064657463656e,0);
+      _swift_bridgeObjectRelease(lVar3);
+      if ((uVar8 & 1) != 0) goto LAB_000069c0;
+      local_98 = PTR___sSSN_0000c120;
+      local_b0._0_8_ = (undefined *)0x6c706d6920746f4e;
+      local_b0._8_8_ = 0xef6465746e656d65;
+    }
+  }
+  __sypSgWOc(local_b0,auStack_80);
+  if (local_68 == 0) {
+    uVar7 = 0;
+  }
+  else {
+    uVar7 = ___swift_project_boxed_opaque_existential_0(auStack_80,local_68);
+    lVar3 = *(long *)(local_68 + -8);
+    (*(code *)PTR____chkstk_darwin_0000c070)(*(undefined8 *)(lVar3 + 0x40),uVar7,uVar7);
+    lVar13 = lVar13 - (extraout_x8_02 + 0xfU & 0xfffffffffffffff0);
+    (**(code **)(lVar3 + 0x10))(lVar13,extraout_x1_00,local_68);
+    uVar7 = __ss27_bridgeAnythingToObjectiveCyyXlxlF(lVar13,local_68);
+    (**(code **)(lVar3 + 8))(lVar13,local_68);
+    ___swift_destroy_boxed_opaque_existential_0(auStack_80);
+  }
+  (**(code **)((long)pvVar10 + 0x10))(pvVar10,uVar7);
+  _swift_unknownObjectRelease(uVar7);
+  __sypSgWOhTm(local_b0,&__sypSgMd,&__sypSgMR);
+  lVar3 = local_d0;
+LAB_0000624c:
+  _swift_release(lVar3);
+  return;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | _$s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZ @ 00006b3c =====
+PROTO: undefined _$s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZ()
+
+/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:
+   _objc_retain_fixup */
+/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined8 __s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZ(void)
+
+{
+  undefined8 uVar1;
+  undefined *puVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  code *pcVar5;
+  ID IVar6;
+  undefined8 uVar7;
+  ulong uVar8;
+  long lVar9;
+  ulong uVar10;
+  ulong uVar11;
+  undefined8 *puVar12;
+  ID IStack_a8;
+  undefined8 uStack_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  long lStack_88;
+  undefined8 uStack_80;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  long lStack_68;
+  
+  IVar6 = _CFNetworkCopySystemProxySettings();
+  if (IVar6 != 0) {
+    uStack_a0 = 0x4445504f43535f5f;
+    uStack_98 = 0xea00000000005f5f;
+    uVar7 = __ss38_bridgeAnythingNonVerbatimToObjectiveCyyXlxnlF(&uStack_a0,PTR___sSSN_0000c120);
+    IVar6 = _objc_msgSend(IVar6,PTR_s___swift_objectForKeyedSubscript__00010998,uVar7);
+    _swift_unknownObjectRelease(uVar7);
+    if (IVar6 == 0) {
+      uStack_98 = 0;
+      uStack_a0 = 0;
+      lStack_88 = 0;
+      uStack_90 = 0;
+    }
+    else {
+      __ss018_bridgeAnyObjectToB0yypyXlSgF(&uStack_a0,IVar6);
+      _swift_unknownObjectRelease(IVar6);
+    }
+    uStack_78 = uStack_98;
+    uStack_80 = uStack_a0;
+    lStack_68 = lStack_88;
+    uStack_70 = uStack_90;
+    if (lStack_88 == 0) {
+      __sypSgWOh(&uStack_80);
+    }
+    else {
+      uVar7 = __sSo12NSDictionaryCMa(0);
+      puVar2 = PTR___sypN_0000c1d8;
+      uVar8 = _swift_dynamicCast(&IStack_a8,&uStack_80,PTR___sypN_0000c1d8 + 8,uVar7,6);
+      if ((uVar8 & 1) != 0) {
+        IVar6 = _objc_msgSend(IStack_a8,PTR_s_allKeys_000109a0);
+        uVar7 = __sSa10FoundationE36_unconditionallyBridgeFromObjectiveCySayxGSo7NSArrayCSgFZ
+                          (IVar6,puVar2 + 8);
+        lVar9 = __ss21_arrayConditionalCastySayq_GSgSayxGr0_lFyp_SSTg5(uVar7);
+        _swift_bridgeObjectRelease(uVar7);
+        if (lVar9 != 0) {
+          uVar8 = *(ulong *)(lVar9 + 0x10);
+          if (uVar8 != 0) {
+            uVar11 = 0;
+            puVar12 = (undefined8 *)(lVar9 + 0x28);
+            do {
+              if (*(ulong *)(lVar9 + 0x10) <= uVar11) {
+                    /* WARNING: Does not return */
+                pcVar5 = (code *)SoftwareBreakpoint(1,0x7224);
+                (*pcVar5)();
+              }
+              uVar7 = puVar12[-1];
+              uVar1 = *puVar12;
+              _swift_bridgeObjectRetain(uVar1);
+              uVar4 = DAT_00010e80;
+              uVar3 = DAT_00010e78;
+              _swift_bridgeObjectRetain(DAT_00010e80);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010e90;
+              uVar3 = DAT_00010e88;
+              if ((uVar10 & 1) != 0) {
+LAB_000071f8:
+                _swift_bridgeObjectRelease(uVar1);
+                _swift_bridgeObjectRelease(lVar9);
+                return 1;
+              }
+              _swift_bridgeObjectRetain(DAT_00010e90);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010ea0;
+              uVar3 = DAT_00010e98;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010ea0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010eb0;
+              uVar3 = _s_ipsec_00010ea8;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010eb0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010ec0;
+              uVar3 = DAT_00010eb8;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010ec0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010ed0;
+              uVar3 = DAT_00010ec8;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010ed0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              uVar11 = uVar11 + 1;
+              _swift_bridgeObjectRelease(uVar1);
+              puVar12 = puVar12 + 2;
+            } while (uVar8 != uVar11);
+          }
+          _swift_bridgeObjectRelease(lVar9);
+        }
+      }
+    }
+  }
+  return 0;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | _$s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZTf4d_n @ 00006ecc =====
+PROTO: undefined _$s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZTf4d_n()
+
+/* WARNING: Function: _objc_retainAutoreleasedReturnValue replaced with injection:
+   _objc_retain_fixup */
+/* WARNING: Function: _objc_release replaced with injection: _objc_release_fixup */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined8 __s15plugin_hardware8VpnCheckC14isVPNConnectedSbyFZTf4d_n(void)
+
+{
+  undefined8 uVar1;
+  undefined *puVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  code *pcVar5;
+  ID IVar6;
+  undefined8 uVar7;
+  ulong uVar8;
+  long lVar9;
+  ulong uVar10;
+  ulong uVar11;
+  undefined8 *puVar12;
+  ID local_a8;
+  undefined8 local_a0;
+  undefined8 uStack_98;
+  undefined8 uStack_90;
+  long lStack_88;
+  undefined8 local_80;
+  undefined8 uStack_78;
+  undefined8 uStack_70;
+  long local_68;
+  
+  IVar6 = _CFNetworkCopySystemProxySettings();
+  if (IVar6 != 0) {
+    local_a0 = 0x4445504f43535f5f;
+    uStack_98 = 0xea00000000005f5f;
+    uVar7 = __ss38_bridgeAnythingNonVerbatimToObjectiveCyyXlxnlF(&local_a0,PTR___sSSN_0000c120);
+    IVar6 = _objc_msgSend(IVar6,PTR_s___swift_objectForKeyedSubscript__00010998,uVar7);
+    _swift_unknownObjectRelease(uVar7);
+    if (IVar6 == 0) {
+      uStack_98 = 0;
+      local_a0 = 0;
+      lStack_88 = 0;
+      uStack_90 = 0;
+    }
+    else {
+      __ss018_bridgeAnyObjectToB0yypyXlSgF(&local_a0,IVar6);
+      _swift_unknownObjectRelease(IVar6);
+    }
+    uStack_78 = uStack_98;
+    local_80 = local_a0;
+    local_68 = lStack_88;
+    uStack_70 = uStack_90;
+    if (lStack_88 == 0) {
+      __sypSgWOh(&local_80);
+    }
+    else {
+      uVar7 = __sSo12NSDictionaryCMa(0);
+      puVar2 = PTR___sypN_0000c1d8;
+      uVar8 = _swift_dynamicCast(&local_a8,&local_80,PTR___sypN_0000c1d8 + 8,uVar7,6);
+      if ((uVar8 & 1) != 0) {
+        IVar6 = _objc_msgSend(local_a8,PTR_s_allKeys_000109a0);
+        uVar7 = __sSa10FoundationE36_unconditionallyBridgeFromObjectiveCySayxGSo7NSArrayCSgFZ
+                          (IVar6,puVar2 + 8);
+        lVar9 = __ss21_arrayConditionalCastySayq_GSgSayxGr0_lFyp_SSTg5(uVar7);
+        _swift_bridgeObjectRelease(uVar7);
+        if (lVar9 != 0) {
+          uVar8 = *(ulong *)(lVar9 + 0x10);
+          if (uVar8 != 0) {
+            uVar11 = 0;
+            puVar12 = (undefined8 *)(lVar9 + 0x28);
+            do {
+              if (*(ulong *)(lVar9 + 0x10) <= uVar11) {
+                    /* WARNING: Does not return */
+                pcVar5 = (code *)SoftwareBreakpoint(1,0x7224);
+                (*pcVar5)();
+              }
+              uVar7 = puVar12[-1];
+              uVar1 = *puVar12;
+              _swift_bridgeObjectRetain(uVar1);
+              uVar4 = DAT_00010e80;
+              uVar3 = DAT_00010e78;
+              _swift_bridgeObjectRetain(DAT_00010e80);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010e90;
+              uVar3 = DAT_00010e88;
+              if ((uVar10 & 1) != 0) {
+LAB_000071f8:
+                _swift_bridgeObjectRelease(uVar1);
+                _swift_bridgeObjectRelease(lVar9);
+                return 1;
+              }
+              _swift_bridgeObjectRetain(DAT_00010e90);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010ea0;
+              uVar3 = DAT_00010e98;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010ea0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010eb0;
+              uVar3 = _s_ipsec_00010ea8;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010eb0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010ec0;
+              uVar3 = DAT_00010eb8;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010ec0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              uVar4 = DAT_00010ed0;
+              uVar3 = DAT_00010ec8;
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              _swift_bridgeObjectRetain(DAT_00010ed0);
+              uVar10 = __sSTsSQ7ElementRpzrlE6starts4withSbqd___tSTRd__AAQyd__ABRSlFSS_SSTg5
+                                 (uVar3,uVar4,uVar7,uVar1);
+              _swift_bridgeObjectRelease(uVar4);
+              if ((uVar10 & 1) != 0) goto LAB_000071f8;
+              uVar11 = uVar11 + 1;
+              _swift_bridgeObjectRelease(uVar1);
+              puVar12 = puVar12 + 2;
+            } while (uVar8 != uVar11);
+          }
+          _swift_bridgeObjectRelease(lVar9);
+        }
+      }
+    }
+  }
+  return 0;
+}
+
+
+
+===== FILTER [isVPNConnected, register, 6handle] | registerWithRegistrar: @ 00008400 =====
+PROTO: ID registerWithRegistrar:(ID self, ...)
+
+ID __objc_msgSend_stub objc_stub::registerWithRegistrar_(ID self,...)
+
+{
+  ID IVar1;
+  
+  IVar1 = (*(code *)PTR__objc_msgSend_0000c020)(self,PTR_s_registerWithRegistrar__000109a8);
+  return IVar1;
+}
+
+
+
+MATCHED_FUNCTIONS=9

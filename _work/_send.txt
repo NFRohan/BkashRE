@@ -1,0 +1,106 @@
+﻿  0x957a98: stp      x29, x30, [x15, #-0x10]!                    
+  0x957a9c: mov      x29, x15                                    
+  0x957aa0: sub      x15, x15, #0x60                             
+  0x957aa4: ldur     w0, [x4, #0x13]                             
+  0x957aa8: sub      x1, x0, #6                                  
+  0x957aac: add      x3, x29, w1, sxtw #2                        
+  0x957ab0: ldr      x3, [x3, #0x20]                             
+  0x957ab4: stur     x3, [x29, #-0x20]                           
+  0x957ab8: add      x5, x29, w1, sxtw #2                        
+  0x957abc: ldr      x5, [x5, #0x18]                             
+  0x957ac0: stur     x5, [x29, #-0x18]                           
+  0x957ac4: add      x6, x29, w1, sxtw #2                        
+  0x957ac8: ldr      x6, [x6, #0x10]                             
+  0x957acc: stur     x6, [x29, #-0x10]                           
+  0x957ad0: ldur     w1, [x4, #0x1f]                             
+  0x957ad4: add      x1, x1, x28, lsl #32                        
+  0x957ad8: add      x16, x27, #0xb, lsl #12                     
+  0x957adc: ldr      x16, [x16, #0x7c0]                            <<< [pp+0xb7c0] String: "options"
+  0x957ae0: cmp      w1, w16                                     
+  0x957ae4: b.ne     #0x957b04                                   
+  0x957ae8: ldur     w1, [x4, #0x23]                             
+  0x957aec: add      x1, x1, x28, lsl #32                        
+  0x957af0: sub      w2, w0, w1                                  
+  0x957af4: add      x0, x29, w2, sxtw #2                        
+  0x957af8: ldr      x0, [x0, #8]                                
+  0x957afc: mov      x2, x0                                      
+  0x957b00: b        #0x957b08                                   
+  0x957b04: mov      x2, x22                                     
+  0x957b08: ldur     w0, [x4, #0xf]                              
+  0x957b0c: cbnz     w0, #0x957b18                               
+  0x957b10: mov      x0, x22                                     
+  0x957b14: b        #0x957b28                                   
+  0x957b18: ldur     w0, [x4, #0x17]                             
+  0x957b1c: add      x1, x29, w0, sxtw #2                        
+  0x957b20: ldr      x1, [x1, #0x10]                             
+  0x957b24: mov      x0, x1                                      
+  0x957b28: stur     x0, [x29, #-8]                              
+  0x957b2c: ldr      x16, [x26, #0x48]                           
+  0x957b30: cmp      x15, x16                                    
+  0x957b34: b.ls     #0x957b7c                                   
+  0x957b38: add      x1, x27, #0xd, lsl #12                      
+  0x957b3c: ldr      x1, [x1, #0xfe0]                              <<< [pp+0xdfe0] String: "POST"
+  0x957b40: bl       #0x976524                                   
+  0x957b44: ldur     x16, [x29, #-8]                             
+  0x957b48: ldur     x30, [x29, #-0x20]                          
+  0x957b4c: stp      x30, x16, [x15, #0x30]                      
+  0x957b50: ldur     x16, [x29, #-0x18]                          
+  0x957b54: ldur     x30, [x29, #-0x10]                          
+  0x957b58: stp      x30, x16, [x15, #0x20]                      
+  0x957b5c: stp      x22, x0, [x15, #0x10]                       
+  0x957b60: stp      x22, x22, [x15]                             
+  0x957b64: add      x4, x27, #0xd, lsl #12                      
+  0x957b68: ldr      x4, [x4, #0xfe8]                              <<< [pp+0xdfe8] List(11) [0x1, 0x7, 0x7, 0x4, "TKl", 0x6, "UKl", 0x4, "VKl", 0x5, Null]
+  0x957b6c: bl       #0x1bccca0                                  
+  0x957b70: mov      x15, x29                                    
+  0x957b74: ldp      x29, x30, [x15], #0x10                      
+  0x957b78: ret                                                  
+  0x957b7c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x957b80: b        #0x957b38                                   
+  0x957b84: stp      x29, x30, [x15, #-0x10]!                    
+  0x957b88: mov      x29, x15                                    
+  0x957b8c: sub      x15, x15, #0x40                             
+  0x957b90: mov      x0, x3                                      
+  0x957b94: stur     x3, [x29, #-0x18]                           
+  0x957b98: mov      x3, x2                                      
+  0x957b9c: stur     x2, [x29, #-0x10]                           
+  0x957ba0: ldur     w1, [x4, #0x13]                             
+  0x957ba4: ldur     w2, [x4, #0x1f]                             
+  0x957ba8: add      x2, x2, x28, lsl #32                        
+  0x957bac: add      x16, x27, #0xe, lsl #12                     
+  0x957bb0: ldr      x16, [x16, #0x18]                             <<< [pp+0xe018] String: "Hm"
+  0x957bb4: cmp      w2, w16                                     
+  0x957bb8: b.ne     #0x957bd8                                   
+  0x957bbc: ldur     w2, [x4, #0x23]                             
+  0x957bc0: add      x2, x2, x28, lsl #32                        
+  0x957bc4: sub      w4, w1, w2                                  
+  0x957bc8: add      x1, x29, w4, sxtw #2                        
+  0x957bcc: ldr      x1, [x1, #8]                                
+  0x957bd0: mov      x4, x1                                      
+  0x957bd4: b        #0x957bdc                                   
+  0x957bd8: mov      x4, x22                                     
+  0x957bdc: stur     x4, [x29, #-8]                              
+  0x957be0: ldr      x16, [x26, #0x48]                           
+  0x957be4: cmp      x15, x16                                    
+  0x957be8: b.ls     #0x957c68                                   
+  0x957bec: mov      x1, x22                                     
+  0x957bf0: mov      x2, #6                                      
+  0x957bf4: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x957bf8: add      x16, x27, #0xe, lsl #12                     
+  0x957bfc: ldr      x16, [x16, #0x20]                             <<< [pp+0xe020] String: "The connection errored: "
+  0x957c00: stur     w16, [x0, #0xf]                             
+  0x957c04: ldur     x1, [x29, #-0x10]                           
+  0x957c08: stur     w1, [x0, #0x13]                             
+  0x957c0c: add      x16, x27, #0xe, lsl #12                     
+  0x957c10: ldr      x16, [x16, #0x28]                             <<< [pp+0xe028] String: " This indicates an error which most likely cannot be solved by the library."
+  0x957c14: stur     w16, [x0, #0x17]                            
+  0x957c18: str      x0, [x15]                                   
+  0x957c1c: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x957c20: stur     x0, [x29, #-0x10]                           
+  0x957c24: bl       #0x1bcce24                                  
+  0x957c28: stur     x0, [x29, #-0x20]                           
+  0x957c2c: add      x16, x27, #0xe, lsl #12                     
+  0x957c30: ldr      x16, [x16, #0x30]                             <<< [pp+0xe030] Obj!xLc@12df0c1 : {
+  0x957c34: ldur     x30, [x29, #-0x10]                          
+  0x957c38: stp      x30, x16, [x15, #0x10]                      
+  0x957c3c: ldur     x16, [x29, #-8]                             

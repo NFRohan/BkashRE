@@ -1,0 +1,49 @@
+﻿  0xda1fdc: stp      x29, x30, [x15, #-0x10]!                    
+  0xda1fe0: mov      x29, x15                                    
+  0xda1fe4: sub      x15, x15, #0x20                             
+  0xda1fe8: stur     x1, [x29, #-8]                              
+  0xda1fec: ldr      x16, [x26, #0x48]                           
+  0xda1ff0: cmp      x15, x16                                    
+  0xda1ff4: b.ls     #0xda20b4                                   
+  0xda1ff8: ldr      x0, [x26, #0x78]                            
+  0xda1ffc: ldr      x0, [x0, #0x2b58]                           
+  0xda2000: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xda2004: cmp      w0, w16                                     
+  0xda2008: b.ne     #0xda2018                                   
+  0xda200c: add      x2, x27, #8, lsl #12                        
+  0xda2010: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0xda2014: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0xda2018: add      x16, x27, #9, lsl #12                       
+  0xda201c: ldr      x16, [x16, #0x58]                             <<< [pp+0x9058] TypeArguments: <Ju>
+  0xda2020: stp      x0, x16, [x15]                              
+  0xda2024: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xda2028: bl       #0xabdad8                                   
+  0xda202c: stur     x0, [x29, #-0x10]                           
+  0xda2030: ldr      x1, [x26, #0x78]                            
+  0xda2034: ldr      x1, [x1, #0x2b58]                           
+  0xda2038: add      x16, x27, #0xa, lsl #12                     
+  0xda203c: ldr      x16, [x16, #0xd20]                            <<< [pp+0xad20] TypeArguments: <Lu>
+  0xda2040: stp      x1, x16, [x15]                              
+  0xda2044: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0xda2048: bl       #0xabdad8                                   
+  0xda204c: mov      x3, x0                                      
+  0xda2050: ldur     x2, [x29, #-8]                              
+  0xda2054: add      x1, x27, #0x27, lsl #12                     
+  0xda2058: ldr      x1, [x1, #0x248]                              <<< [pp+0x27248] String: "msisdn-switch/finalize"
+  0xda205c: stur     w1, [x2, #0xb]                              
+  0xda2060: ldur     x0, [x29, #-0x10]                           
+  0xda2064: stur     w0, [x2, #0xf]                              
+  0xda2068: ldurb    w16, [x2, #-1]                              
+  0xda206c: ldurb    w17, [x0, #-1]                              
+  0xda2070: and      x16, x17, x16, lsr #2                       
+  0xda2074: tst      x16, x28, lsr #32                           
+  0xda2078: b.eq     #0xda2080                                   
+  0xda207c: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xda2080: mov      x0, x3                                      
+  0xda2084: stur     w0, [x2, #0x13]                             
+  0xda2088: tbz      w0, #0, #0xda20a4                           
+  0xda208c: ldurb    w16, [x2, #-1]                              
+  0xda2090: ldurb    w17, [x0, #-1]                              
+  0xda2094: and      x16, x17, x16, lsr #2                       
+  0xda2098: tst      x16, x28, lsr #32                           
+  0xda209c: b.eq     #0xda20a4                                   

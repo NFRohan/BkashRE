@@ -1,0 +1,8 @@
+﻿  0xdbbac0: ldr      x16, [x26, #0x48]                           
+  0xdbbac4: cmp      x15, x16                                    
+  0xdbbac8: b.ls     #0xdbbaf4                                   
+  0xdbbacc: add      x1, x27, #0x27, lsl #12                     
+  0xdbbad0: ldr      x1, [x1, #0xcc8]                              <<< [pp+0x27cc8] TypeArguments: <CS, DS, vF>
+  0xdbbad4: bl       #0x1ca1eb4                                  
+  0xdbbad8: mov      x1, x0                                      
+  0xdbbadc: stur     x0, [x29, #-8]                              

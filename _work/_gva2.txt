@@ -1,0 +1,45 @@
+﻿  0x1bf5c4c: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf5c50: mov      x29, x15                                    
+  0x1bf5c54: sub      x15, x15, #0x40                             
+  0x1bf5c58: stur     x22, [x29, #-8]                             
+  0x1bf5c5c: stur     x1, [x29, #-0x10]                           
+  0x1bf5c60: stur     x2, [x29, #-0x18]                           
+  0x1bf5c64: ldr      x16, [x26, #0x48]                           
+  0x1bf5c68: cmp      x15, x16                                    
+  0x1bf5c6c: b.ls     #0x1bf5d34                                  
+  0x1bf5c70: mov      x1, #3                                      
+  0x1bf5c74: bl       #0x1e2e2f4                                    ; AllocateContextStub
+  0x1bf5c78: mov      x1, x0                                      
+  0x1bf5c7c: ldur     x0, [x29, #-0x10]                           
+  0x1bf5c80: stur     x1, [x29, #-0x20]                           
+  0x1bf5c84: stur     w0, [x1, #0xf]                              
+  0x1bf5c88: ldur     x0, [x29, #-0x18]                           
+  0x1bf5c8c: stur     w0, [x1, #0x13]                             
+  0x1bf5c90: add      x0, x27, #0x1e, lsl #12                     
+  0x1bf5c94: ldr      x0, [x0, #0xa18]                              <<< [pp+0x1ea18] TypeArguments: <DJ<DS, vF>>
+  0x1bf5c98: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1bf5c9c: ldur     x2, [x29, #-0x20]                           
+  0x1bf5ca0: mov      x0, #2                                      
+  0x1bf5ca4: stur     w0, [x2, #0x17]                             
+  0x1bf5ca8: bl       #0x1bd8a70                                  
+  0x1bf5cac: mov      x3, x0                                      
+  0x1bf5cb0: add      x0, x27, #0x1e, lsl #12                     
+  0x1bf5cb4: ldr      x0, [x0, #0xa20]                              <<< [pp+0x1ea20] Obj!ka@12e9c31 : {
+  0x1bf5cb8: stur     x3, [x29, #-0x10]                           
+  0x1bf5cbc: stur     w0, [x3, #7]                                
+  0x1bf5cc0: fmov     d0, #0.25000000                             
+  0x1bf5cc4: stur     d0, [x3, #0xb]                              
+  0x1bf5cc8: add      x0, x27, #0x10, lsl #12                     
+  0x1bf5ccc: ldr      x0, [x0, #0x7b8]                              <<< [pp+0x107b8] Obj!ka@12e9c11 : {
+  0x1bf5cd0: stur     w0, [x3, #0x13]                             
+  0x1bf5cd4: mov      x0, #3                                      
+  0x1bf5cd8: stur     x0, [x3, #0x17]                             
+  0x1bf5cdc: ldur     x2, [x29, #-0x20]                           
+  0x1bf5ce0: add      x1, x27, #0x1e, lsl #12                     
+  0x1bf5ce4: ldr      x1, [x1, #0xa28]                              <<< [pp+0x1ea28] AnonymousClosure: (0xa1ab94), of [qQC] Vla
+  0x1bf5ce8: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1bf5cec: ldur     x2, [x29, #-0x20]                           
+  0x1bf5cf0: add      x1, x27, #0x1e, lsl #12                     
+  0x1bf5cf4: ldr      x1, [x1, #0xa30]                              <<< [pp+0x1ea30] AnonymousClosure: (0xa1a974), of [qQC] Vla
+  0x1bf5cf8: stur     x0, [x29, #-0x18]                           
+  0x1bf5cfc: bl       #0x1e2e6b8                                    ; AllocateClosureStub

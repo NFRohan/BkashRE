@@ -1,0 +1,36 @@
+﻿  0xd72760: stp      x29, x30, [x15, #-0x10]!                    
+  0xd72764: mov      x29, x15                                    
+  0xd72768: sub      x15, x15, #0x28                             
+  0xd7276c: ldr      x0, [x27, #0x40]                              <<< [pp+0x40] Sentinel
+  0xd72770: stur     x1, [x29, #-8]                              
+  0xd72774: ldr      x16, [x26, #0x48]                           
+  0xd72778: cmp      x15, x16                                    
+  0xd7277c: b.ls     #0xd72808                                   
+  0xd72780: stur     w0, [x1, #7]                                
+  0xd72784: ldr      x0, [x26, #0x78]                            
+  0xd72788: ldr      x0, [x0, #0x2b80]                           
+  0xd7278c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd72790: cmp      w0, w16                                     
+  0xd72794: b.eq     #0xd72810                                   
+  0xd72798: bl       #0x1bce2cc                                  
+  0xd7279c: stur     x0, [x29, #-0x10]                           
+  0xd727a0: add      x16, x27, #0x2a, lsl #12                    
+  0xd727a4: ldr      x16, [x16, #0xa8]                             <<< [pp+0x2a0a8] String: "https://eventapi.capp.bka.sh/event-stream/api/"
+  0xd727a8: add      x30, x27, #0x1e, lsl #12                    
+  0xd727ac: ldr      x30, [x30, #0xf08]                            <<< [pp+0x1ef08] Obj!ka@12e9c41 : {
+  0xd727b0: stp      x30, x16, [x15, #8]                         
+  0xd727b4: add      x16, x27, #0x2a, lsl #12                    
+  0xd727b8: ldr      x16, [x16, #0xb0]                             <<< [pp+0x2a0b0] Obj!ka@12e9d01 : {
+  0xd727bc: str      x16, [x15]                                  
+  0xd727c0: mov      x1, x0                                      
+  0xd727c4: add      x4, x27, #0x29, lsl #12                     
+  0xd727c8: ldr      x4, [x4, #0xfc8]                              <<< [pp+0x29fc8] List(11) [0, 0x4, 0x3, 0x1, "cLl", 0x3, "dMl", 0x2, "qti", 0x1, Null]
+  0xd727cc: bl       #0x95955c                                   
+  0xd727d0: ldur     x1, [x29, #-0x10]                           
+  0xd727d4: bl       #0x95945c                                   
+  0xd727d8: ldur     x1, [x29, #-8]                              
+  0xd727dc: stur     w0, [x1, #7]                                
+  0xd727e0: ldurb    w16, [x1, #-1]                              
+  0xd727e4: ldurb    w17, [x0, #-1]                              
+  0xd727e8: and      x16, x17, x16, lsr #2                       
+  0xd727ec: tst      x16, x28, lsr #32                           

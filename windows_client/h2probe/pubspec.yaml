@@ -1,0 +1,7 @@
+name: h2probe
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  http2: ^2.0.0
+  dio: ^5.0.0
+  dio_http2_adapter: ^2.0.0

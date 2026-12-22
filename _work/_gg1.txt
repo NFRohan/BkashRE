@@ -1,0 +1,49 @@
+﻿  0xd920bc: stp      x29, x30, [x15, #-0x10]!                    
+  0xd920c0: mov      x29, x15                                    
+  0xd920c4: sub      x15, x15, #0x18                             
+  0xd920c8: mov      x0, x1                                      
+  0xd920cc: stur     x1, [x29, #-8]                              
+  0xd920d0: ldr      x16, [x26, #0x48]                           
+  0xd920d4: cmp      x15, x16                                    
+  0xd920d8: b.ls     #0xd9217c                                   
+  0xd920dc: mov      x1, x22                                     
+  0xd920e0: mov      x2, #0x14                                   
+  0xd920e4: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd920e8: add      x16, x27, #0x23, lsl #12                    
+  0xd920ec: ldr      x16, [x16, #0x6d0]                            <<< [pp+0x236d0] String: "simSerial"
+  0xd920f0: stur     w16, [x0, #0xf]                             
+  0xd920f4: ldur     x1, [x29, #-8]                              
+  0xd920f8: ldur     w2, [x1, #0xb]                              
+  0xd920fc: add      x2, x2, x28, lsl #32                        
+  0xd92100: stur     w2, [x0, #0x13]                             
+  0xd92104: add      x16, x27, #0x2c, lsl #12                    
+  0xd92108: ldr      x16, [x16, #0xd60]                            <<< [pp+0x2cd60] String: "userFingerPrintId"
+  0xd9210c: stur     w16, [x0, #0x17]                            
+  0xd92110: ldur     w2, [x1, #0xf]                              
+  0xd92114: add      x2, x2, x28, lsl #32                        
+  0xd92118: stur     w2, [x0, #0x1b]                             
+  0xd9211c: add      x16, x27, #0x25, lsl #12                    
+  0xd92120: ldr      x16, [x16, #0x378]                            <<< [pp+0x25378] String: "userIdentityNumber"
+  0xd92124: stur     w16, [x0, #0x1f]                            
+  0xd92128: ldur     w2, [x1, #0x13]                             
+  0xd9212c: add      x2, x2, x28, lsl #32                        
+  0xd92130: stur     w2, [x0, #0x23]                             
+  0xd92134: add      x16, x27, #0x23, lsl #12                    
+  0xd92138: ldr      x16, [x16, #0x520]                            <<< [pp+0x23520] String: "countryCode"
+  0xd9213c: stur     w16, [x0, #0x27]                            
+  0xd92140: ldur     w2, [x1, #0x17]                             
+  0xd92144: add      x2, x2, x28, lsl #32                        
+  0xd92148: stur     w2, [x0, #0x2b]                             
+  0xd9214c: add      x16, x27, #0x32, lsl #12                    
+  0xd92150: ldr      x16, [x16, #0x300]                            <<< [pp+0x32300] String: "billerFeatureType"
+  0xd92154: stur     w16, [x0, #0x2f]                            
+  0xd92158: ldur     w2, [x1, #0x1b]                             
+  0xd9215c: add      x2, x2, x28, lsl #32                        
+  0xd92160: stur     w2, [x0, #0x33]                             
+  0xd92164: ldr      x16, [x27, #0x1fe0]                           <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0xd92168: stp      x0, x16, [x15]                              
+  0xd9216c: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xd92170: mov      x15, x29                                    
+  0xd92174: ldp      x29, x30, [x15], #0x10                      
+  0xd92178: ret                                                  
+  0xd9217c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub

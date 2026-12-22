@@ -1,0 +1,103 @@
+﻿  0xd79264: stp      x29, x30, [x15, #-0x10]!                    
+  0xd79268: mov      x29, x15                                    
+  0xd7926c: sub      x15, x15, #0x20                             
+  0xd79270: mov      x0, x1                                      
+  0xd79274: stur     x1, [x29, #-8]                              
+  0xd79278: ldr      x16, [x26, #0x48]                           
+  0xd7927c: cmp      x15, x16                                    
+  0xd79280: b.ls     #0xd79538                                   
+  0xd79284: mov      x1, x22                                     
+  0xd79288: mov      x2, #0x24                                   
+  0xd7928c: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0xd79290: stur     x0, [x29, #-0x10]                           
+  0xd79294: add      x16, x27, #0xa, lsl #12                     
+  0xd79298: ldr      x16, [x16, #0xeb8]                            <<< [pp+0xaeb8] String: "x-latitude"
+  0xd7929c: stur     w16, [x0, #0xf]                             
+  0xd792a0: ldur     x1, [x29, #-8]                              
+  0xd792a4: bl       #0x985704                                   
+  0xd792a8: cmp      w0, w22                                     
+  0xd792ac: b.ne     #0xd792b4                                   
+  0xd792b0: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0xd792b4: ldur     x2, [x29, #-0x10]                           
+  0xd792b8: mov      x1, x2                                      
+  0xd792bc: add      x25, x1, #0x13                              
+  0xd792c0: str      w0, [x25]                                   
+  0xd792c4: tbz      w0, #0, #0xd792e0                           
+  0xd792c8: ldurb    w16, [x1, #-1]                              
+  0xd792cc: ldurb    w17, [x0, #-1]                              
+  0xd792d0: and      x16, x17, x16, lsr #2                       
+  0xd792d4: tst      x16, x28, lsr #32                           
+  0xd792d8: b.eq     #0xd792e0                                   
+  0xd792dc: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd792e0: add      x16, x27, #0xa, lsl #12                     
+  0xd792e4: ldr      x16, [x16, #0xec0]                            <<< [pp+0xaec0] String: "x-longitude"
+  0xd792e8: stur     w16, [x2, #0x17]                            
+  0xd792ec: ldur     x1, [x29, #-8]                              
+  0xd792f0: bl       #0x9855e4                                   
+  0xd792f4: cmp      w0, w22                                     
+  0xd792f8: b.ne     #0xd79300                                   
+  0xd792fc: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0xd79300: ldur     x3, [x29, #-8]                              
+  0xd79304: ldur     x2, [x29, #-0x10]                           
+  0xd79308: mov      x1, x2                                      
+  0xd7930c: add      x25, x1, #0x1b                              
+  0xd79310: str      w0, [x25]                                   
+  0xd79314: tbz      w0, #0, #0xd79330                           
+  0xd79318: ldurb    w16, [x1, #-1]                              
+  0xd7931c: ldurb    w17, [x0, #-1]                              
+  0xd79320: and      x16, x17, x16, lsr #2                       
+  0xd79324: tst      x16, x28, lsr #32                           
+  0xd79328: b.eq     #0xd79330                                   
+  0xd7932c: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd79330: add      x16, x27, #8, lsl #12                       
+  0xd79334: ldr      x16, [x16, #0x610]                            <<< [pp+0x8610] String: "appName"
+  0xd79338: stur     w16, [x2, #0x1f]                            
+  0xd7933c: ldur     w4, [x3, #0xb]                              
+  0xd79340: add      x4, x4, x28, lsl #32                        
+  0xd79344: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd79348: cmp      w4, w16                                     
+  0xd7934c: b.eq     #0xd79540                                   
+  0xd79350: ldur     w0, [x4, #7]                                
+  0xd79354: add      x0, x0, x28, lsl #32                        
+  0xd79358: mov      x1, x2                                      
+  0xd7935c: add      x25, x1, #0x23                              
+  0xd79360: str      w0, [x25]                                   
+  0xd79364: tbz      w0, #0, #0xd79380                           
+  0xd79368: ldurb    w16, [x1, #-1]                              
+  0xd7936c: ldurb    w17, [x0, #-1]                              
+  0xd79370: and      x16, x17, x16, lsr #2                       
+  0xd79374: tst      x16, x28, lsr #32                           
+  0xd79378: b.eq     #0xd79380                                   
+  0xd7937c: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd79380: add      x16, x27, #8, lsl #12                       
+  0xd79384: ldr      x16, [x16, #0x628]                            <<< [pp+0x8628] String: "packageName"
+  0xd79388: stur     w16, [x2, #0x27]                            
+  0xd7938c: ldur     w0, [x4, #0xb]                              
+  0xd79390: add      x0, x0, x28, lsl #32                        
+  0xd79394: mov      x1, x2                                      
+  0xd79398: add      x25, x1, #0x2b                              
+  0xd7939c: str      w0, [x25]                                   
+  0xd793a0: tbz      w0, #0, #0xd793bc                           
+  0xd793a4: ldurb    w16, [x1, #-1]                              
+  0xd793a8: ldurb    w17, [x0, #-1]                              
+  0xd793ac: and      x16, x17, x16, lsr #2                       
+  0xd793b0: tst      x16, x28, lsr #32                           
+  0xd793b4: b.eq     #0xd793bc                                   
+  0xd793b8: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd793bc: add      x16, x27, #8, lsl #12                       
+  0xd793c0: ldr      x16, [x16, #0x640]                            <<< [pp+0x8640] String: "version"
+  0xd793c4: stur     w16, [x2, #0x2f]                            
+  0xd793c8: ldur     w0, [x4, #0xf]                              
+  0xd793cc: add      x0, x0, x28, lsl #32                        
+  0xd793d0: mov      x1, x2                                      
+  0xd793d4: add      x25, x1, #0x33                              
+  0xd793d8: str      w0, [x25]                                   
+  0xd793dc: tbz      w0, #0, #0xd793f8                           
+  0xd793e0: ldurb    w16, [x1, #-1]                              
+  0xd793e4: ldurb    w17, [x0, #-1]                              
+  0xd793e8: and      x16, x17, x16, lsr #2                       
+  0xd793ec: tst      x16, x28, lsr #32                           
+  0xd793f0: b.eq     #0xd793f8                                   
+  0xd793f4: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd793f8: add      x16, x27, #8, lsl #12                       
+  0xd793fc: ldr      x16, [x16, #0x658]                            <<< [pp+0x8658] String: "buildNumber"

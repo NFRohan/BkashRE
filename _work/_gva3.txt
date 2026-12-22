@@ -1,0 +1,36 @@
+﻿  0x1bf5d00: add      x16, x27, #0x1e, lsl #12                    
+  0x1bf5d04: ldr      x16, [x16, #0xa18]                            <<< [pp+0x1ea18] TypeArguments: <DJ<DS, vF>>
+  0x1bf5d08: ldur     x30, [x29, #-0x10]                          
+  0x1bf5d0c: stp      x30, x16, [x15, #0x10]                      
+  0x1bf5d10: ldur     x16, [x29, #-0x18]                          
+  0x1bf5d14: stp      x0, x16, [x15]                              
+  0x1bf5d18: add      x4, x27, #0x1e, lsl #12                     
+  0x1bf5d1c: ldr      x4, [x4, #0xa38]                              <<< [pp+0x1ea38] List(7) [0x1, 0x3, 0x3, 0x2, "Cir", 0x2, Null]
+  0x1bf5d20: bl       #0x1bd880c                                  
+  0x1bf5d24: mov      x1, x0                                      
+  0x1bf5d28: stur     x1, [x29, #-0x10]                           
+  0x1bf5d2c: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bf5d30: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1bf5d34: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bf5d38: b        #0x1bf5c70                                  
+  0x1bf5d3c: mov      x2, #0xd11c                                 
+  0x1bf5d40: movk     x2, #0x38b, lsl #16                         
+  0x1bf5d44: b        #0x1e2e26c                                  
+  0x1bf5d48: ldr      x16, [x26, #0x250]                          
+  0x1bf5d4c: br       x16                                         
+  0x1bf5d50: ldur     x16, [x0, #-1]                              
+  0x1bf5d54: ubfx     x16, x16, #0xc, #0x14                       
+  0x1bf5d58: cmp      w5, w16, lsl #1                             
+  0x1bf5d5c: b.ne     #0x1bf5d48                                  
+  0x1bf5d60: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf5d64: mov      x29, x15                                    
+  0x1bf5d68: ldr      x16, [x26, #0x48]                           
+  0x1bf5d6c: cmp      x15, x16                                    
+  0x1bf5d70: b.ls     #0x1bf5d88                                  
+  0x1bf5d74: ldr      x1, [x29, #0x10]                            
+  0x1bf5d78: bl       #0x983aa4                                   
+  0x1bf5d7c: mov      x15, x29                                    
+  0x1bf5d80: ldp      x29, x30, [x15], #0x10                      
+  0x1bf5d84: ret                                                  
+  0x1bf5d88: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bf5d8c: b        #0x1bf5d74                                  

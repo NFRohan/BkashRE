@@ -1,0 +1,18 @@
+{
+    "light": {
+        "containerBackgroundColor": "#FFFFFF",
+        "backgroundColor": "#FFFFFF",
+        "titleBarColor": "#FFFFFF",
+        "titleColor": "#000000",
+        "backButtonColor": "#1F1F1F",
+        "closeButtonColor": "#1F1F1F"
+    },
+    "dark": {
+        "containerBackgroundColor": "#101314",
+        "backgroundColor": "#101314",
+        "titleBarColor": "#101314",
+        "titleColor": "#D3D3D3",
+        "backButtonColor": "#D3D3D3",
+        "closeButtonColor": "#FFFFFF"
+    }
+}

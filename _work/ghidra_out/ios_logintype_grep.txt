@@ -1,0 +1,15 @@
+﻿ios_blutter_out/asm/bkash_next\config\service_locator.dart:2472:     // 0x4d6844: r16 = <LoginUseCase, LoginType, void?>
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:2473:     //     0x4d6844: add             x16, PP, #9, lsl #12  ; [pp+0x9140] TypeArguments: <LoginUseCase, LoginType, void?>
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:15672:     // 0x5110b0: r0 = BiometricLoginUseCase()
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:24891:   [closure] static LoginUseCase <anonymous closure>(dynamic, LoginType, void) {
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:24925:     // 0x54f5c4: r0 = LoginUseCase()
+ios_blutter_out/asm/bkash_next\domain\authentication\use_cases\login_use_case.dart:121:     // 0x54ec6c: r16 = Instance_LoginType
+ios_blutter_out/asm/bkash_next\domain\authentication\use_cases\login_use_case.dart:122:     //     0x54ec6c: add             x16, PP, #0x32, lsl #12  ; [pp+0x32bc8] Obj!LoginType@1451c771
+ios_blutter_out/asm/bkash_next\domain\authentication\use_cases\login_use_case.dart:571: enum LoginType extends _Enum {
+ios_blutter_out/asm/bkash_next\domain\authentication\use_cases\login_use_case.dart:582:     // 0xf86b70: SetupParameters(LoginType this /* r1 => r0, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\domain\authentication\use_cases\login_use_case.dart:595:     // 0xf86b90: r16 = "LoginType."
+ios_blutter_out/asm/bkash_next\domain\authentication\use_cases\login_use_case.dart:596:     //     0xf86b90: add             x16, PP, #0x48, lsl #12  ; [pp+0x48188] "LoginType."
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:3589:     // 0xa6f894: r2 = Instance_LoginType
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login_page.dart:3590:     //     0xa6f894: add             x2, PP, #0x32, lsl #12  ; [pp+0x32bc8] Obj!LoginType@1451c771
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2102:     // 0xa7791c: r2 = Instance_LoginType
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2103:     //     0xa7791c: add             x2, PP, #0x64, lsl #12  ; [pp+0x64780] Obj!LoginType@1451c791

@@ -1,0 +1,26 @@
+﻿  0x985848: ldur     w2, [x1, #0x3b]                             
+  0x98584c: add      x2, x2, x28, lsl #32                        
+  0x985850: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x985854: cmp      w2, w16                                     
+  0x985858: b.eq     #0x985898                                   
+  0x98585c: ldur     w1, [x2, #0x27]                             
+  0x985860: add      x1, x1, x28, lsl #32                        
+  0x985864: cmp      w1, w22                                     
+  0x985868: b.ne     #0x985874                                   
+  0x98586c: mov      x1, x22                                     
+  0x985870: b        #0x985880                                   
+  0x985874: ldur     w2, [x1, #0x1f]                             
+  0x985878: add      x2, x2, x28, lsl #32                        
+  0x98587c: mov      x1, x2                                      
+  0x985880: cmp      w1, w22                                     
+  0x985884: b.ne     #0x985890                                   
+  0x985888: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x98588c: b        #0x985894                                   
+  0x985890: mov      x0, x1                                      
+  0x985894: ret                                                  
+  0x985898: stp      x29, x30, [x15, #-0x10]!                    
+  0x98589c: mov      x29, x15                                    
+  0x9858a0: add      x9, x27, #0x10, lsl #12                     
+  0x9858a4: ldr      x9, [x9, #0x618]                              <<< [pp+0x10618] Field <LIa.tkp>: late (offset: 0x3c)
+  0x9858a8: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0x9858ac: ldur     w2, [x1, #0x3b]                             

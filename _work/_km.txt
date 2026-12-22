@@ -1,0 +1,41 @@
+﻿  0x1bf6fbc: mov      x2, #0x421c                                 
+  0x1bf6fc0: movk     x2, #0x61, lsl #16                          
+  0x1bf6fc4: b        #0x1e2e208                                  
+  0x1bf6fc8: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf6fcc: mov      x29, x15                                    
+  0x1bf6fd0: sub      x15, x15, #0x138                            
+  0x1bf6fd4: ldur     w0, [x4, #0x13]                             
+  0x1bf6fd8: sub      x1, x0, #2                                  
+  0x1bf6fdc: add      x2, x29, w1, sxtw #2                        
+  0x1bf6fe0: ldr      x2, [x2, #0x10]                             
+  0x1bf6fe4: stur     x2, [x29, #-0x10]                           
+  0x1bf6fe8: ldur     w1, [x4, #0x1f]                             
+  0x1bf6fec: add      x1, x1, x28, lsl #32                        
+  0x1bf6ff0: add      x16, x27, #0x2d, lsl #12                    
+  0x1bf6ff4: ldr      x16, [x16, #0x670]                            <<< [pp+0x2d670] String: "AEx"
+  0x1bf6ff8: cmp      w1, w16                                     
+  0x1bf6ffc: b.ne     #0x1bf7008                                  
+  0x1bf7000: mov      x1, #1                                      
+  0x1bf7004: b        #0x1bf700c                                  
+  0x1bf7008: mov      x1, #0                                      
+  0x1bf700c: lsl      x3, x1, #1                                  
+  0x1bf7010: lsl      w5, w3, #1                                  
+  0x1bf7014: add      w6, w5, #8                                  
+  0x1bf7018: add      x16, x4, w6, sxtw #1                        
+  0x1bf701c: ldur     w5, [x16, #0xf]                             
+  0x1bf7020: add      x5, x5, x28, lsl #32                        
+  0x1bf7024: add      x16, x27, #0x2d, lsl #12                    
+  0x1bf7028: ldr      x16, [x16, #0x678]                            <<< [pp+0x2d678] String: "BEx"
+  0x1bf702c: cmp      w5, w16                                     
+  0x1bf7030: b.ne     #0x1bf7040                                  
+  0x1bf7034: add      w1, w3, #2                                  
+  0x1bf7038: sbfx     x3, x1, #1, #0x1f                           
+  0x1bf703c: mov      x1, x3                                      
+  0x1bf7040: lsl      x3, x1, #1                                  
+  0x1bf7044: lsl      w5, w3, #1                                  
+  0x1bf7048: add      w6, w5, #8                                  
+  0x1bf704c: add      x16, x4, w6, sxtw #1                        
+  0x1bf7050: ldur     w5, [x16, #0xf]                             
+  0x1bf7054: add      x5, x5, x28, lsl #32                        
+  0x1bf7058: ldr      x16, [x27, #0x45d0]                           <<< [pp+0x45d0] String: "CSh"
+  0x1bf705c: cmp      w5, w16                                     

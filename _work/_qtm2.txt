@@ -1,0 +1,60 @@
+﻿  0xa1b470: stp      x29, x30, [x15, #-0x10]!                    
+  0xa1b474: mov      x29, x15                                    
+  0xa1b478: sub      x15, x15, #0x20                             
+  0xa1b47c: mov      x0, #2                                      
+  0xa1b480: mov      x3, x1                                      
+  0xa1b484: stur     x1, [x29, #-8]                              
+  0xa1b488: ldr      x16, [x26, #0x48]                           
+  0xa1b48c: cmp      x15, x16                                    
+  0xa1b490: b.ls     #0xa1b5fc                                   
+  0xa1b494: ldur     w1, [x3, #7]                                
+  0xa1b498: sbfx     x2, x1, #1, #0x1f                           
+  0xa1b49c: sdiv     x1, x2, x0                                  
+  0xa1b4a0: mov      x2, x1                                      
+  0xa1b4a4: ldr      x1, [x27, #0x58]                              <<< [pp+0x58] TypeArguments: <int>
+  0xa1b4a8: bl       #0x8e91ec                                   
+  0xa1b4ac: stur     x0, [x29, #-0x18]                           
+  0xa1b4b0: mov      x3, #0                                      
+  0xa1b4b4: stur     x3, [x29, #-0x10]                           
+  0xa1b4b8: ldr      x16, [x26, #0x48]                           
+  0xa1b4bc: cmp      x15, x16                                    
+  0xa1b4c0: b.ls     #0xa1b604                                   
+  0xa1b4c4: ldur     w1, [x0, #0xb]                              
+  0xa1b4c8: sbfx     x2, x1, #1, #0x1f                           
+  0xa1b4cc: cmp      x3, x2                                      
+  0xa1b4d0: b.ge     #0xa1b58c                                   
+  0xa1b4d4: lsl      x1, x3, #1                                  
+  0xa1b4d8: add      x2, x1, #2                                  
+  0xa1b4dc: lsl      x4, x1, #1                                  
+  0xa1b4e0: lsl      x1, x2, #1                                  
+  0xa1b4e4: str      x1, [x15]                                   
+  0xa1b4e8: ldur     x1, [x29, #-8]                              
+  0xa1b4ec: mov      x2, x4                                      
+  0xa1b4f0: ldr      x4, [x27, #0x300]                             <<< [pp+0x300] List(5) [0, 0x3, 0x1, 0x3, Null]
+  0xa1b4f4: bl       #0x8e9274                                   
+  0xa1b4f8: mov      x16, #0x20                                  
+  0xa1b4fc: str      x16, [x15]                                  
+  0xa1b500: mov      x1, x0                                      
+  0xa1b504: add      x4, x27, #0xe, lsl #12                      
+  0xa1b508: ldr      x4, [x4, #0xb38]                              <<< [pp+0xeb38] List(7) [0, 0x2, 0x1, 0x1, "jo", 0x1, Null]
+  0xa1b50c: bl       #0x8faaa4                                   
+  0xa1b510: mov      x3, x0                                      
+  0xa1b514: ldur     x2, [x29, #-0x18]                           
+  0xa1b518: ldur     w0, [x2, #0xb]                              
+  0xa1b51c: sbfx     x1, x0, #1, #0x1f                           
+  0xa1b520: mov      x0, x1                                      
+  0xa1b524: ldur     x1, [x29, #-0x10]                           
+  0xa1b528: cmp      x1, x0                                      
+  0xa1b52c: b.hs     #0xa1b60c                                   
+  0xa1b530: ldur     w4, [x2, #0xf]                              
+  0xa1b534: add      x4, x4, x28, lsl #32                        
+  0xa1b538: sbfiz    x0, x3, #1, #0x1f                           
+  0xa1b53c: cmp      x3, x0, asr #1                              
+  0xa1b540: b.eq     #0xa1b54c                                   
+  0xa1b544: bl       #0x1e2f60c                                    ; AllocateMintSharedWithoutFPURegsStub
+  0xa1b548: stur     x3, [x0, #7]                                
+  0xa1b54c: mov      x1, x4                                      
+  0xa1b550: ldur     x3, [x29, #-0x10]                           
+  0xa1b554: add      x25, x1, x3, lsl #2                         
+  0xa1b558: add      x25, x25, #0xf                              
+  0xa1b55c: str      w0, [x25]                                   

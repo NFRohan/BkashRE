@@ -1,0 +1,36 @@
+﻿  0x1bba6d0: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bba6d4: mov      x29, x15                                    
+  0x1bba6d8: sub      x15, x15, #0x10                             
+  0x1bba6dc: str      x22, [x15]                                  
+  0x1bba6e0: mov      x2, x15                                     
+  0x1bba6e4: mov      x1, #0                                      
+  0x1bba6e8: ldr      x5, [x27, #0xc40]                             <<< [pp+0xc40] NativeFn: [no name] at 0x7ff707a26bd0
+  0x1bba6ec: ldr      x30, [x27, #0xc48]                            <<< [pp+0xc48] Stub: CallBootstrapNative (0x8e3f54)
+  0x1bba6f0: ldur     x30, [x30, #7]                              
+  0x1bba6f4: blr      x30                                         
+  0x1bba6f8: ldr      x0, [x15]                                   
+  0x1bba6fc: mov      x3, x0                                      
+  0x1bba700: mov      x2, x22                                     
+  0x1bba704: mov      x1, x22                                     
+  0x1bba708: stur     x3, [x29, #-8]                              
+  0x1bba70c: mov      x4, #0x3c                                   
+  0x1bba710: tbz      w0, #0, #0x1bba71c                          
+  0x1bba714: ldur     x4, [x0, #-1]                               
+  0x1bba718: ubfx     x4, x4, #0xc, #0x14                         
+  0x1bba71c: cmp      x4, #0x4d                                   
+  0x1bba720: b.eq     #0x1bba744                                  
+  0x1bba724: cmp      x4, #0x2d1                                  
+  0x1bba728: b.eq     #0x1bba744                                  
+  0x1bba72c: mov      x17, #0x5284                                
+  0x1bba730: cmp      x4, x17                                     
+  0x1bba734: b.eq     #0x1bba744                                  
+  0x1bba738: ldr      x8, [x27, #0xc50]                             <<< [pp+0xc50] Type: Ia
+  0x1bba73c: ldr      x3, [x27, #0xc58]                             <<< [pp+0xc58] Null
+  0x1bba740: bl       #0x1e2d27c                                    ; DefaultTypeTestStub
+  0x1bba744: ldur     x0, [x29, #-8]                              
+  0x1bba748: mov      x15, x29                                    
+  0x1bba74c: ldp      x29, x30, [x15], #0x10                      
+  0x1bba750: ret                                                  
+  0x1bba754: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bba758: mov      x29, x15                                    
+  0x1bba75c: sub      x15, x15, #0x10                             

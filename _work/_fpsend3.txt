@@ -1,0 +1,62 @@
+﻿  0x1bf5368: bl       #0x1bf588c                                  
+  0x1bf536c: mov      x1, x0                                      
+  0x1bf5370: stur     x1, [x29, #-0x30]                           
+  0x1bf5374: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bf5378: ldur     x0, [x29, #-0x10]                           
+  0x1bf537c: ldur     w1, [x0, #0x3b]                             
+  0x1bf5380: add      x1, x1, x28, lsl #32                        
+  0x1bf5384: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1bf5388: cmp      w1, w16                                     
+  0x1bf538c: b.eq     #0x1bf57f0                                  
+  0x1bf5390: bl       #0xa19ddc                                   
+  0x1bf5394: ldur     x2, [x29, #-0x10]                           
+  0x1bf5398: ldur     w0, [x2, #0x2b]                             
+  0x1bf539c: add      x0, x0, x28, lsl #32                        
+  0x1bf53a0: cmp      w0, w22                                     
+  0x1bf53a4: b.ne     #0x1bf53b8                                  
+  0x1bf53a8: ldur     w0, [x2, #0x13]                             
+  0x1bf53ac: add      x0, x0, x28, lsl #32                        
+  0x1bf53b0: mov      x1, x0                                      
+  0x1bf53b4: b        #0x1bf53bc                                  
+  0x1bf53b8: mov      x1, x0                                      
+  0x1bf53bc: ldur     x0, [x1, #-1]                               
+  0x1bf53c0: ubfx     x0, x0, #0xc, #0x14                         
+  0x1bf53c4: sub      x30, x0, #0xfc7                             
+  0x1bf53c8: ldr      x30, [x21, x30, lsl #3]                     
+  0x1bf53cc: blr      x30                                         
+  0x1bf53d0: mov      x3, x0                                      
+  0x1bf53d4: ldur     x2, [x29, #-0x10]                           
+  0x1bf53d8: stur     x3, [x29, #-0x30]                           
+  0x1bf53dc: ldur     w0, [x2, #0x2b]                             
+  0x1bf53e0: add      x0, x0, x28, lsl #32                        
+  0x1bf53e4: cmp      w0, w22                                     
+  0x1bf53e8: b.ne     #0x1bf53fc                                  
+  0x1bf53ec: ldur     w0, [x2, #0x13]                             
+  0x1bf53f0: add      x0, x0, x28, lsl #32                        
+  0x1bf53f4: mov      x1, x0                                      
+  0x1bf53f8: b        #0x1bf5400                                  
+  0x1bf53fc: mov      x1, x0                                      
+  0x1bf5400: ldur     x0, [x1, #-1]                               
+  0x1bf5404: ubfx     x0, x0, #0xc, #0x14                         
+  0x1bf5408: sub      x30, x0, #1, lsl #12                        
+  0x1bf540c: ldr      x30, [x21, x30, lsl #3]                     
+  0x1bf5410: blr      x30                                         
+  0x1bf5414: mov      x4, x0                                      
+  0x1bf5418: ldur     x3, [x29, #-0x10]                           
+  0x1bf541c: stur     x4, [x29, #-0x58]                           
+  0x1bf5420: ldur     w0, [x3, #0x3b]                             
+  0x1bf5424: add      x0, x0, x28, lsl #32                        
+  0x1bf5428: ldur     w5, [x0, #0x27]                             
+  0x1bf542c: add      x5, x5, x28, lsl #32                        
+  0x1bf5430: stur     x5, [x29, #-0x50]                           
+  0x1bf5434: ldur     w6, [x4, #7]                                
+  0x1bf5438: add      x6, x6, x28, lsl #32                        
+  0x1bf543c: stur     x6, [x29, #-0x48]                           
+  0x1bf5440: ldur     w7, [x4, #0xb]                              
+  0x1bf5444: add      x7, x7, x28, lsl #32                        
+  0x1bf5448: stur     x7, [x29, #-0x40]                           
+  0x1bf544c: ldur     w8, [x4, #0xf]                              
+  0x1bf5450: add      x8, x8, x28, lsl #32                        
+  0x1bf5454: stur     x8, [x29, #-0x38]                           
+  0x1bf5458: add      x16, x27, #0xb, lsl #12                     
+  0x1bf545c: ldr      x16, [x16, #0x150]                            <<< [pp+0xb150] Obj!Ipe@12a6271 : {

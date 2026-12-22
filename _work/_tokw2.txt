@@ -1,0 +1,52 @@
+﻿  0x9816c0: add      x2, x27, #0x10, lsl #12                     
+  0x9816c4: ldr      x2, [x2, #0x6f0]                              <<< [pp+0x106f0] Obj!Wdc@12e21a1 : {
+  0x9816c8: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x9816cc: bl       #0x1bd866c                                    ; [] ::__unknown_function__
+  0x9816d0: ldur     x1, [x29, #-8]                              
+  0x9816d4: ldr      x0, [x26, #0x78]                            
+  0x9816d8: ldr      x0, [x0, #0x2b58]                           
+  0x9816dc: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x9816e0: cmp      w0, w16                                     
+  0x9816e4: b.ne     #0x9816f4                                   
+  0x9816e8: add      x2, x27, #8, lsl #12                        
+  0x9816ec: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x9816f0: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x9816f4: add      x16, x27, #0x10, lsl #12                    
+  0x9816f8: ldr      x16, [x16, #0x6f8]                            <<< [pp+0x106f8] TypeArguments: <zmb>
+  0x9816fc: stp      x0, x16, [x15]                              
+  0x981700: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x981704: bl       #0xabdad8                                   
+  0x981708: mov      x1, x0                                      
+  0x98170c: bl       #0x98404c                                   
+  0x981710: ldur     x1, [x29, #-8]                              
+  0x981714: bl       #0x1bd80c0                                  
+  0x981718: ldur     x0, [x29, #-8]                              
+  0x98171c: ldur     w1, [x0, #0x63]                             
+  0x981720: add      x1, x1, x28, lsl #32                        
+  0x981724: bl       #0x9839e0                                   
+  0x981728: ldur     x0, [x29, #-8]                              
+  0x98172c: ldur     w1, [x0, #0x67]                             
+  0x981730: add      x1, x1, x28, lsl #32                        
+  0x981734: bl       #0x983960                                   
+  0x981738: bl       #0x1bd8048                                  
+  0x98173c: mov      x2, x0                                      
+  0x981740: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x981744: stur     x2, [x29, #-0x10]                           
+  0x981748: stur     w0, [x2, #7]                                
+  0x98174c: stur     w0, [x2, #0xb]                              
+  0x981750: stur     wzr, [x2, #0xf]                             
+  0x981754: add      x1, x22, #0x20                              
+  0x981758: stur     w1, [x2, #0x13]                             
+  0x98175c: stur     w1, [x2, #0x17]                             
+  0x981760: stur     w0, [x2, #0x1b]                             
+  0x981764: stur     w0, [x2, #0x1f]                             
+  0x981768: add      x16, x22, #0x20                             
+  0x98176c: str      x16, [x15]                                  
+  0x981770: ldur     x1, [x29, #-8]                              
+  0x981774: add      x4, x27, #0x10, lsl #12                     
+  0x981778: ldr      x4, [x4, #0x700]                              <<< [pp+0x10700] List(7) [0, 0x2, 0x1, 0x1, "slp", 0x1, Null]
+  0x98177c: bl       #0x9837cc                                   
+  0x981780: ldur     x0, [x29, #-8]                              
+  0x981784: ldur     w1, [x0, #0x3b]                             
+  0x981788: add      x1, x1, x28, lsl #32                        
+  0x98178c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel

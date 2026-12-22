@@ -1,0 +1,5 @@
+Ghidra/
+_work/ghidra_proj/
+_work/ios_blutter_build*.log
+__pycache__/
+*.pyc

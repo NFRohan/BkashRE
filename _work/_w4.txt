@@ -1,0 +1,38 @@
+﻿  0xa9e908: bl       #0x1bd8048                                  
+  0xa9e90c: mov      x1, x0                                      
+  0xa9e910: ldur     x0, [x29, #-0x30]                           
+  0xa9e914: stur     w0, [x1, #7]                                
+  0xa9e918: ldur     x0, [x29, #-0x28]                           
+  0xa9e91c: stur     w0, [x1, #0xb]                              
+  0xa9e920: ldur     x0, [x29, #-0x20]                           
+  0xa9e924: stur     w0, [x1, #0xf]                              
+  0xa9e928: ldur     x0, [x29, #-0x18]                           
+  0xa9e92c: stur     w0, [x1, #0x13]                             
+  0xa9e930: ldur     x0, [x29, #-0x10]                           
+  0xa9e934: stur     w0, [x1, #0x17]                             
+  0xa9e938: ldur     x0, [x29, #-8]                              
+  0xa9e93c: stur     w0, [x1, #0x1b]                             
+  0xa9e940: ldr      x0, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0xa9e944: stur     w0, [x1, #0x1f]                             
+  0xa9e948: add      x16, x27, #0x1e, lsl #12                    
+  0xa9e94c: ldr      x16, [x16, #0x9b0]                            <<< [pp+0x1e9b0] Closure: (_yac) => _yac from Function '_bNn@3652112053': static. (0x209b6215d48)
+  0xa9e950: stp      x1, x16, [x15]                              
+  0xa9e954: add      x0, x27, #0x1e, lsl #12                     
+  0xa9e958: ldr      x0, [x0, #0x9b0]                              <<< [pp+0x1e9b0] Closure: (_yac) => _yac from Function '_bNn@3652112053': static. (0x209b6215d48)
+  0xa9e95c: ldr      x4, [x27, #0x148]                             <<< [pp+0x148] List(5) [0, 0x2, 0x2, 0x2, Null]
+  0xa9e960: ldur     x2, [x0, #0x1f]                             
+  0xa9e964: blr      x2                                          
+  0xa9e968: mov      x2, x0                                      
+  0xa9e96c: ldur     x1, [x29, #-0x38]                           
+  0xa9e970: bl       #0x1940600                                  
+  0xa9e974: mov      x0, x22                                     
+  0xa9e978: mov      x15, x29                                    
+  0xa9e97c: ldp      x29, x30, [x15], #0x10                      
+  0xa9e980: ret                                                  
+  0xa9e984: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xa9e988: b        #0xa9e8a8                                   
+  0xa9e98c: stp      x29, x30, [x15, #-0x10]!                    
+  0xa9e990: mov      x29, x15                                    
+  0xa9e994: sub      x15, x15, #0x10                             
+  0xa9e998: mov      x2, x1                                      
+  0xa9e99c: stur     x1, [x29, #-8]                              

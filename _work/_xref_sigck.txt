@@ -1,0 +1,4 @@
+﻿=== pp+0x67c40 String: "getSignature" : 1 refs
+   0x1d74edc  (pro 0x1d74ea0)   
+=== pp+0x67c48 String: "getChecksum" : 1 refs
+   0x1d75070  (pro 0x1d75034)   

@@ -1,0 +1,171 @@
+common.action.allow = "Allow";
+common.action.doNotAllow = "Don't Allow";
+common.action.cancel = "Cancel";
+common.action.done = "Done";
+common.action.complete = "Complete";
+common.action.select = "Please select";
+common.action.refuse = "Refuse";
+common.action.open = "Open";
+common.action.sure = "sure";
+common.action.back = "back";
+common.action.disappear = "disappear";
+common.action.close = "Close";
+common.action.ok = "OK";
+
+common.option.camera = "Camera";
+common.option.album = "Album";
+
+common.tip.saveFailed = "Save failed";
+common.tip.saveSuccessfully = "Save successfully";
+common.action.saveToAlbum = "Save to Album";
+common.action.record = "Recording";
+
+common.title.error = "Error";
+
+appAuth.msg.title = "Allow this app to";
+appAuth.msg.location = "access your current location";
+appAuth.msg.album = "access your album";
+appAuth.msg.camera = "access your camera";
+appAuth.msg.audio = "access your audio";
+appAuth.msg.audioRecord = "access microphone";
+appAuth.msg.bluetooth = "access your bluetooth";
+appAuth.msg.clipboard = "access your clipboard";
+appAuth.msg.contact = "access your contact";
+appAuth.msg.albumAndCamera = "access your album and camera";
+appAuth.keepChoice = "Keep my choice and do not ask again";
+appAuth.tip.camera = "Please open the camera access rights of this application in Settings - > Camera";
+appAuth.tip.album = "Please open the album access rights of this application in Settings - > Album";
+
+appAuth.item.location = "Location";
+appAuth.item.album = "Album";
+appAuth.item.camera = "Camera";
+appAuth.item.audio = "Microphone";
+appAuth.item.bluetooth = "Bluetooth";
+appAuth.item.clipboard = "Clipboard";
+appAuth.item.contact = "Contact";
+
+moreMenu.item.share = "Share";
+moreMenu.item.setting = "Setting";
+moreMenu.item.about = "About";
+moreMenu.item.reopen = "Reopen";
+moreMenu.item.subscribe = "Subscribe";
+moreMenu.item.feedback = "Feedback";
+
+griver_rating_to_be_rated = "To be Rated";
+griver_tips_string = "Tips";
+griver_rating_out_of = "out of 5";
+
+settings.title = "Settings";
+settings.subtitle = "Allow \"%@\" to access my";
+settings.item.userInformation = "User Information";
+settings.message.noItem = "\"%@\" didn't ask for any permission";
+
+share.title = "Share";
+share.item.messages = "Messages";
+share.item.copyLink = "Copy Link";
+share.item.more = "More";
+share.tip.RequestFailed = "Request failed,please try again later.";
+share.tip.copied = "Link has been copied";
+
+splashView.action.reload = "Reload";
+splashView.title = "Mini Program";
+splashView.errorMessage = "Failed to open Mini Program, please check the network and try again";
+splashView.errorCodePrefix = "Error:";
+
+about.title = "About";
+about.item.email = "Email";
+about.item.customerServicePhone = "Customer Service Phone";
+about.item.serviceStatement = "Service Statement";
+about.item.version = "Version";
+about.item.serviceStatementDetail = "The Mini Program Service Provider is responsible for the trustworthiness, legality and validity of the information and data in this service and other operational services.";
+
+loading.title = "loading";
+
+openFile.tip = "Mini Program is unable to open this type of file, you can try with another app.";
+openFile.action = "Open File With";
+openFile.title = "Open document";
+
+griver_open_specific_permission = "Enable %@ permission";
+griver_device_go_to_permission_settings_to_enable = "Go to permission settings to enable?";
+griver_cancel = "Cancel";
+griver_open_settings = "Open Settings";
+griver_microphone_lower = "microphone";
+griver_location_lower = "location";
+griver_contact_lower = "contact";
+griver_camera_lower = "camera";
+griver_album_lower = "album";
+griver_select = "Select";
+
+addPhoneContact.item.createNew = "Create New Contact";
+addPhoneContact.item.add = "Add to Existing Contact";
+addPhoneContact.item.contactNumber = "Contact number";
+addPhoneContact.item.officeFax = "Office fax";
+addPhoneContact.item.officeTelephone = "Office telephone";
+addPhoneContact.item.companyTelephone = "Company telephone";
+addPhoneContact.item.residentialFax = "Residential fax";
+addPhoneContact.item.residentialTelephone = "Residential telephone";
+addPhoneContact.item.email = "email";
+addPhoneContact.item.alipay = "Alipay";
+addPhoneContact.item.personalHomepage = "Personal homepage";
+addPhoneContact.tip = "The application does not have access to the address book, please go to [Settings] to open the address book permission.";
+
+web-view.providedBy = "Page provided by";
+
+location.message = "Authorization for location is required.";
+location.tip = "Location service is unavailable now. Please try again later.";
+location.position = "Position";
+
+errorPage.unknown = "Unknown error";
+errorPage.failedOpen = "Failed to open this page";
+errorPage.loadingFail = "Loading Failed";
+errorPage.mNotExist = "The Mini Program does not exist.";
+errorPage.mHasBeenRemoved = "The Mini Program has been removed.";
+errorPage.mLoadFailed = "Load Mini Program failed.";
+errorPage.noPermission = "No permission to load.";
+errorPage.notAllowed = "The page is not allowed to load.";
+errorPage.canNotBeLoaded = "The app can't be loaded.";
+errorPage.aNotExist = "The app does not exist.";
+errorPage.aHasBeenRemoved = "The app has been removed.";
+errorPage.aLoadFailed = "Load app failed.";
+
+operation.item.addFavorite = "Add to Favorites";
+operation.item.removeFavorite = "Remove from Favorites";
+operation.item.subscribe = "Subscribe";
+operation.item.notification = "Notification";
+operation.item.feedback = "Feedback";
+operation.message.favorityMax = "You\'ve reached the max quantity of favorites";
+operation.message.addFavourite = "Added to Favorites";
+operation.message.removeFavorite = "Removed from Favorites";
+
+promot.message.enterContent = "Enter contents here";
+
+inspect.toast = "You're in inspection mode. Proceed to review the mini program's contents.";
+inspect.float.snapshot = "Screenshot";
+inspect.float.finish.report = "Upload Report";
+inspect.snapshot.fail = "Failed to take screenshot. Please try again.";
+inspect.snapshot.success = "Captured successfully";
+inspect.snapshot.toast.empty = "Take at least 1 screenshot to proceed.";
+inspect.select.title = "Select Screenshots";
+inspect.select.apply = "Selected: %lu/%lu";
+inspect.select.next.step = "Next";
+inspect.select.null.toast = "Select at least 1 screenshot to proceed.";
+inspect.dialog.title = "Upload inspection report";
+inspect.dialog.message = "Screenshot Count: %lu";
+inspect.choose.risk.level = "Choose the risk level of this mini program";
+inspect.dialog.low.risk = "Low";
+inspect.dialog.high.risk = "High";
+inspect.dialog.upload = "Upload";
+inspect.toast.loading = "Uploading...";
+inspect.rpc.error = "Network error. Please try again.";
+inspect.result.title = "Report Upload Result";
+inspect.result.exit = "Exit Mini Program";
+inspect.result.message.success = "Your report has been uploaded with all %lu screenshots successfully.";
+inspect.result.message.fail = "Failed to upload your report. Some of the %lu selected screenshots failed to upload.\nClick Retry to reupload the report.";
+inspect.result.success = "Success: %lu";
+inspect.result.fail = "Failed: %lu";
+inspect.result.retry = "Retry";
+inspect.result.report.message.fail = "Failed to upload your report. Please click Retry to try again.";
+inspect.result.report.message.fail.backup = "Failed to upload your report.";
+inspection.splashView.errorMessage = "Inspection mode unavailable. Integrate the Inspection component of the IAPMiniProgram SDK into your app first.";
+inspection.splashView.goback = "Go Back";
+

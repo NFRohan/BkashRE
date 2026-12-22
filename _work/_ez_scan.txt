@@ -1,0 +1,35 @@
+﻿scanning 284 functions ...
+CANDIDATE 0x1106900: array=0x34 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'term', 'depositFrequency', 'amount', 'targetAmount', 'filterType', 'savingsType', 'organizationType', 'depositAmount', 'profitDisbursementFrequency']
+CANDIDATE 0x1194b80: array=0x2c keys=['billReferenceNumber', 'businessShortCode', 'limit', 'trxTime', 'userIdentityNumber', 'simSerial', 'userFingerPrintId', 'fingerPrintId', 'msisdn', 'meterNo', 'countryCode']
+CANDIDATE 0x11bc588: array=0x28 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'contactType', 'accountNumber', 'reference', 'name', 'amount', 'currency']
+  ... 40/284 scanned
+CANDIDATE 0x11cdbb0: array=0x10 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'businessShortCode', 'coverageLowRange', 'coverageHighRange', 'paymentFrequency', 'insuranceType', 'pageNo', 'sortingInfo', 'selfAgeRange']
+CANDIDATE 0x11d0d50: array=0x24 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'carrierShortCode', 'carrierCode', 'referenceName', 'inputFields', 'displayFieldList', 'labelId', 'type']
+CANDIDATE 0x11d401c: array=0x24 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'carrierPolicyNo', 'businessShortCode', 'onlyMissedPremiumPlans', 'startDate', 'endDate']
+CANDIDATE 0x11e2260: array=0x14 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'status', 'userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode']
+CANDIDATE 0x121cf7c: array=0x1c keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'orgShortCode', 'amount', 'inputFields', 'userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode']
+  ... 80/284 scanned
+CANDIDATE 0x122b404: array=0x14 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'transferMode', 'dataVersion', 'mfsDataVersion', 'banks', 'mfsList', 'termsAndConditions', 'updateTime', 'pspDataVersion', 'pspList']
+CANDIDATE 0x1259504: array=0x20 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'attemptId', 'questionId', 'answerId', 'answerTimeStamp', 'answerValid', 'remainingAttemptCount', 'correctAnswerTime', 'correctAnswerCount', 'updateTime']
+CANDIDATE 0x125fdb4: array=0x2c keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'statementType', 'statementFeatureCategory', 'rangeCategory', 'startDate', 'endDate', 'daysCount']
+CANDIDATE 0x126d5d0: array=0x28 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'featureName', 'transactionFrequency', 'subscriptionReference', 'amount', 'startDate', 'dataMap']
+CANDIDATE 0x1277ea8: array=0x24 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'organizationCode', 'organizationType', 'autoRenewEnabled', 'renewScheme', 'product']
+CANDIDATE 0x1393dcc: array=0x30 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'middlewareMessageId', 'responseCode', 'responseDescription', 'bankTransactionId', 'signatureValue', 'bankCode', 'timeStamp', 'params']
+  ... 120/284 scanned
+CANDIDATE 0x976f0c: array=0x1c keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'accessToken', 'encryptedAccessToken', 'active', 'userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode']
+CANDIDATE 0xa36054: array=0x18 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'featureName', 'beyeSessionId', 'userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'status', 'stepDataList']
+CANDIDATE 0xce9874: array=0x14 keys=['simSerial', 'userIdentityNumber', 'userFingerPrintId', 'provider', 'countryCode', 'token', 'redirection', 'redirectUrl', 'updateTime']
+  ... 160/284 scanned
+CANDIDATE 0xd77c7c: array=0x18 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'wallet', 'status', 'userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'requestPaymentId']
+CANDIDATE 0xd77e10: array=0x14 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'requestPaymentId', 'userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'requestPaymentLinkId']
+  ... 200/284 scanned
+CANDIDATE 0xdbcb00: array=0x14 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'telcoName', 'active', 'rechargeAmount', 'lastSubscriptionUpdateTime', 'updateTime']
+CANDIDATE 0xdc5da0: array=0x30 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'responseCode', 'responseDescription', 'middlewareMessageId', 'token', 'signatureValue', 'bankCode', 'timeStamp', 'params']
+CANDIDATE 0xdc6cb4: array=0x30 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'googlePlayIntegrityData', 'appVersion', 'screenName', 'appData', 'appData2', 'appData3', 'appData4', 'appData5']
+  ... 240/284 scanned
+CANDIDATE 0xdc7cac: array=0x30 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'firstName', 'lastName', 'preferredLanguage', 'pushNotificationEnabled', 'fastRechargeStatus', 'nfcPaymentStatus', 'libraryThemeId', 'libraryThemeSelected']
+CANDIDATE 0xdc852c: array=0x24 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'otpCode', 'appData', 'appData2', 'appData3', 'appData4']
+CANDIDATE 0xdc92c8: array=0x28 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'imageByte', 'contentType', 'featureName', 'oldUserIdentityNumber', 'ekycId', 'sessionId']
+CANDIDATE 0xdcc77c: array=0x24 keys=['userIdentityNumber', 'simSerial', 'userFingerPrintId', 'countryCode', 'encryptedAccountNo', 'accountRef', 'bankCode', 'accountType', 'pinNonce']
+  ... 280/284 scanned
+done: 26 candidates

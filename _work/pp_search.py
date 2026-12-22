@@ -1,5 +1,5 @@
 import re, sys
-lines = open(r"E:\Projects\BkashRE\_work\blutter_out\pp.txt", encoding="utf-8", errors="ignore").read().splitlines()
+lines = open(r"D:\Github\BkashRE\_work\blutter_out\pp.txt", encoding="utf-8", errors="ignore").read().splitlines()
 pats = sys.argv[1:]
 for p in pats:
     print("\n=== %s" % p)

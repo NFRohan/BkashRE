@@ -1,6 +1,6 @@
 ﻿from capstone import *
 from capstone.arm64 import *
-p=r"E:\Projects\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so"
+p=r"D:\Github\BkashRE\_work\arm64\lib\arm64-v8a\libapp.so"
 d=open(p,"rb").read()
 text_off=0x8d0000; text_size=0x15697a0
 code=d[text_off:text_off+text_size]

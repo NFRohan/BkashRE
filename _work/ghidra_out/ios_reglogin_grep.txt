@@ -1,0 +1,32 @@
+﻿ios_blutter_out/asm/bkash_next\config\service_locator.dart:1552:     // 0x4d5ed8: r16 = <RegLoginApi>
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:1553:     //     0x4d5ed8: add             x16, PP, #8, lsl #12  ; [pp+0x8e88] TypeArguments: <RegLoginApi>
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:26238:   [closure] static RegLoginApi <anonymous closure>(dynamic) {
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:26252:     // 0x55852c: r0 = RegLoginApi()
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:26253:     //     0x55852c: bl              #0x558634  ; AllocateRegLoginApiStub -> RegLoginApi (size=0x28)
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:26256:     // 0x558538: r0 = RegLoginApi()
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:26257:     //     0x558538: bl              #0x558554  ; [package:bkash_next/data/network/apis.dart] RegLoginApi::RegLoginApi
+ios_blutter_out/asm/bkash_next\data\network\apis.dart:6862: class RegLoginApi extends BaseApi<dynamic, dynamic, dynamic> {
+ios_blutter_out/asm/bkash_next\data\network\apis.dart:6864:   _ RegLoginApi(/* No info */) {
+ios_blutter_out/asm/bkash_next\data\network\apis.dart:6871:     // 0x558560: SetupParameters(RegLoginApi this /* r1 => r1, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\data\network\apis.dart:6909:     // 0x5585cc: r1 = "reg/login"
+ios_blutter_out/asm/bkash_next\data\network\apis.dart:6910:     //     0x5585cc: add             x1, PP, #0x25, lsl #12  ; [pp+0x25e58] "reg/login"
+ios_blutter_out/asm/bkash_next\data\repositories\authentication_repository\data_sources\login_logout_remote_data_source.dart:149:     // 0x54ef10: r16 = <RegLoginApi>
+ios_blutter_out/asm/bkash_next\data\repositories\authentication_repository\data_sources\login_logout_remote_data_source.dart:150:     //     0x54ef10: add             x16, PP, #8, lsl #12  ; [pp+0x8e88] TypeArguments: <RegLoginApi>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1268:     // 0x6042fc: r1 = <RegLoginBloc, LoginState>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:1269:     //     0x6042fc: add             x1, PP, #0x64, lsl #12  ; [pp+0x646e8] TypeArguments: <RegLoginBloc, LoginState>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2099:     // 0xa77914: r0 = RegLoginBloc()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2100:     //     0xa77914: bl              #0xa78268  ; AllocateRegLoginBlocStub -> RegLoginBloc (size=0xa8)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2110:     //     0xa77930: bl              #0xa78174  ; [package:bkash_next/ui/main/onboarding/reg_login/reg_login_bloc.dart] RegLoginBloc::_registerEvents
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2144:     // 0xa779a0: r1 = Function '_startRegLogin@3054128827':.
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2145:     //     0xa779a0: add             x1, PP, #0x64, lsl #12  ; [pp+0x64788] AnonymousClosure: (0xa78448), in [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_startRegLogin (0xa78
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2448:   [closure] void _startRegLogin(dynamic) {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2460:     // 0xa78464: r0 = _startRegLogin()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2461:     //     0xa78464: bl              #0xa7847c  ; [package:bkash_next/ui/main/onboarding/onboarding_pin_page.dart] _OnBoardingPinPageState::_startRegLogin
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_pin_page.dart:2471:   _ _startRegLogin(/* No info */) {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login\login_bloc.dart:2037:     // 0xa71cb8: r16 = "RegLoginBloc setLoginParams  : rsaKey: "
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\login\login_bloc.dart:2038:     //     0xa71cb8: add             x16, PP, #0x64, lsl #12  ; [pp+0x64808] "RegLoginBloc setLoginParams  : rsaKey: "
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\reg_login\reg_login_bloc.dart:1: // lib: , url: package:bkash_next/ui/main/onboarding/reg_login/reg_login_bloc.dart
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\reg_login\reg_login_bloc.dart:8: class RegLoginBloc extends LoginBloc {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\reg_login\reg_login_bloc.dart:17:     // 0xa78180: SetupParameters(RegLoginBloc this /* r1 => r1, fp-0x8 */)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\reg_login\reg_login_bloc.dart:33:     //     0xa781a8: add             x1, PP, #0x64, lsl #12  ; [pp+0x647f8] AnonymousClosure: (0xa781e8), in [package:bkash_next/ui/main/onboarding/reg_login/reg_login_bloc.dart] RegLoginBloc::_registerEvents (0xa78174)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\reg_login\reg_login_bloc.dart:119:     // 0x119c898: SetupParameters(RegLoginBloc this /* r1 => r3, fp-0x18 */, dynamic _ /* r3 => r1, fp-0x20 */)

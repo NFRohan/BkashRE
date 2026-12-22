@@ -1,0 +1,47 @@
+﻿  0x1c6f8e4: ldr      x2, [x27, #0x2d0]                             <<< [pp+0x2d0] String: ""
+  0x1c6f8e8: ldur     x0, [x29, #-0x18]                           
+  0x1c6f8ec: ldur     x1, [x29, #-0x28]                           
+  0x1c6f8f0: stur     x2, [x29, #-0x10]                           
+  0x1c6f8f4: bl       #0x8fa094                                   
+  0x1c6f8f8: mov      x1, x22                                     
+  0x1c6f8fc: mov      x2, #4                                      
+  0x1c6f900: stur     x0, [x29, #-0x28]                           
+  0x1c6f904: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1c6f908: mov      x1, x0                                      
+  0x1c6f90c: ldur     x0, [x29, #-0x28]                           
+  0x1c6f910: stur     w0, [x1, #0xf]                              
+  0x1c6f914: ldur     x0, [x29, #-0x10]                           
+  0x1c6f918: stur     w0, [x1, #0x13]                             
+  0x1c6f91c: str      x1, [x15]                                   
+  0x1c6f920: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1c6f924: mov      x3, x0                                      
+  0x1c6f928: ldur     x0, [x29, #-0x18]                           
+  0x1c6f92c: stur     x3, [x29, #-0x28]                           
+  0x1c6f930: ldur     w4, [x0, #7]                                
+  0x1c6f934: add      x4, x4, x28, lsl #32                        
+  0x1c6f938: mov      x1, x4                                      
+  0x1c6f93c: ldur     x2, [x29, #-0x20]                           
+  0x1c6f940: stur     x4, [x29, #-0x10]                           
+  0x1c6f944: bl       #0x1bad018                                  
+  0x1c6f948: mov      x2, x0                                      
+  0x1c6f94c: sbfiz    x0, x2, #1, #0x1f                           
+  0x1c6f950: cmp      x2, x0, asr #1                              
+  0x1c6f954: b.eq     #0x1c6f960                                  
+  0x1c6f958: bl       #0x1e2f60c                                    ; AllocateMintSharedWithoutFPURegsStub
+  0x1c6f95c: stur     x2, [x0, #7]                                
+  0x1c6f960: ldur     x1, [x29, #-0x10]                           
+  0x1c6f964: ldur     x2, [x29, #-0x20]                           
+  0x1c6f968: ldur     x3, [x29, #-0x28]                           
+  0x1c6f96c: mov      x5, x0                                      
+  0x1c6f970: bl       #0x1bab9ec                                  
+  0x1c6f974: ldur     x1, [x29, #-0x28]                           
+  0x1c6f978: ldur     x2, [x29, #-0x30]                           
+  0x1c6f97c: bl       #0x1c64364                                  
+  0x1c6f980: mov      x1, x0                                      
+  0x1c6f984: stur     x1, [x29, #-0x10]                           
+  0x1c6f988: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1c6f98c: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1c6f990: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1c6f994: b        #0x1c6f81c                                  
+  0x1c6f998: stp      x29, x30, [x15, #-0x10]!                    
+  0x1c6f99c: mov      x29, x15                                    

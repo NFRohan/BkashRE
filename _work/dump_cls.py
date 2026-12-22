@@ -1,5 +1,5 @@
 import re, sys
-f = r"E:\Projects\BkashRE\_work\blutter_out\asm\sAC.dart"
+f = r"D:\Github\BkashRE\_work\blutter_out\asm\sAC.dart"
 targets = set(sys.argv[1:]) or {"kG","zca","zR","Lda","ica"}
 lines = open(f, encoding="utf-8", errors="ignore").read().splitlines()
 classes = []

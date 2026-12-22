@@ -1,0 +1,36 @@
+﻿  0xa9e7a0: stur     x2, [x29, #-0x48]                           
+  0xa9e7a4: ldur     w3, [x0, #0xb]                              
+  0xa9e7a8: add      x3, x3, x28, lsl #32                        
+  0xa9e7ac: stur     x3, [x29, #-0x40]                           
+  0xa9e7b0: ldur     w4, [x0, #0xf]                              
+  0xa9e7b4: add      x4, x4, x28, lsl #32                        
+  0xa9e7b8: stur     x4, [x29, #-0x38]                           
+  0xa9e7bc: ldur     w5, [x0, #0x13]                             
+  0xa9e7c0: add      x5, x5, x28, lsl #32                        
+  0xa9e7c4: stur     x5, [x29, #-0x30]                           
+  0xa9e7c8: ldur     w6, [x0, #0x17]                             
+  0xa9e7cc: add      x6, x6, x28, lsl #32                        
+  0xa9e7d0: stur     x6, [x29, #-0x28]                           
+  0xa9e7d4: add      x16, x27, #0xb, lsl #12                     
+  0xa9e7d8: ldr      x16, [x16, #0x150]                            <<< [pp+0xb150] Obj!Ipe@12a6271 : {
+  0xa9e7dc: cmp      w1, w16                                     
+  0xa9e7e0: b.ne     #0xa9e7ec                                   
+  0xa9e7e4: ldur     w1, [x0, #0x1b]                             
+  0xa9e7e8: add      x1, x1, x28, lsl #32                        
+  0xa9e7ec: stur     x1, [x29, #-0x20]                           
+  0xa9e7f0: ldur     w7, [x0, #0x1f]                             
+  0xa9e7f4: add      x7, x7, x28, lsl #32                        
+  0xa9e7f8: stur     x7, [x29, #-0x18]                           
+  0xa9e7fc: bl       #0x1bd8048                                  
+  0xa9e800: mov      x1, x0                                      
+  0xa9e804: ldur     x0, [x29, #-0x48]                           
+  0xa9e808: stur     w0, [x1, #7]                                
+  0xa9e80c: ldur     x0, [x29, #-0x40]                           
+  0xa9e810: stur     w0, [x1, #0xb]                              
+  0xa9e814: ldur     x0, [x29, #-0x38]                           
+  0xa9e818: stur     w0, [x1, #0xf]                              
+  0xa9e81c: ldur     x0, [x29, #-0x30]                           
+  0xa9e820: stur     w0, [x1, #0x13]                             
+  0xa9e824: ldur     x0, [x29, #-0x28]                           
+  0xa9e828: stur     w0, [x1, #0x17]                             
+  0xa9e82c: ldur     x0, [x29, #-0x20]                           

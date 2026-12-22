@@ -1,7 +1,7 @@
 import re, os, sys
 # show functions in a specific asm file with addr and referenced strings (comments)
 f = sys.argv[1]
-root = r"E:\Projects\BkashRE\_work\blutter_out\asm"
+root = r"D:\Github\BkashRE\_work\blutter_out\asm"
 path = f if os.path.isabs(f) else os.path.join(root, f)
 txt = open(path, encoding="utf-8", errors="ignore").read()
 lines = txt.splitlines()

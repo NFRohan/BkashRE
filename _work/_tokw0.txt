@@ -1,0 +1,60 @@
+﻿  0x9af9f0: mov      x1, x22                                     
+  0x9af9f4: mov      x4, #0x3c                                   
+  0x9af9f8: tbz      w0, #0, #0x9afa04                           
+  0x9af9fc: ldur     x4, [x0, #-1]                               
+  0x9afa00: ubfx     x4, x4, #0xc, #0x14                         
+  0x9afa04: mov      x17, #-0x33a1                               
+  0x9afa08: add      x4, x4, x17                                 
+  0x9afa0c: cmp      x4, #0x36                                   
+  0x9afa10: b.ls     #0x9afa28                                   
+  0x9afa14: add      x8, x27, #0x23, lsl #12                     
+  0x9afa18: ldr      x8, [x8, #0x3d8]                              <<< [pp+0x233d8] Type: OIa
+  0x9afa1c: add      x3, x27, #0x23, lsl #12                     
+  0x9afa20: ldr      x3, [x3, #0x3e0]                              <<< [pp+0x233e0] Null
+  0x9afa24: bl       #0x1bd9748                                  
+  0x9afa28: ldur     x1, [x29, #-8]                              
+  0x9afa2c: ldur     x0, [x1, #-1]                               
+  0x9afa30: ubfx     x0, x0, #0xc, #0x14                         
+  0x9afa34: sub      x30, x0, #0x293                             
+  0x9afa38: ldr      x30, [x21, x30, lsl #3]                     
+  0x9afa3c: blr      x30                                         
+  0x9afa40: mov      x15, x29                                    
+  0x9afa44: ldp      x29, x30, [x15], #0x10                      
+  0x9afa48: ret                                                  
+  0x9afa4c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x9afa50: b        #0x9af9e8                                   
+  0x9afa54: stp      x29, x30, [x15, #-0x10]!                    
+  0x9afa58: mov      x29, x15                                    
+  0x9afa5c: sub      x15, x15, #0x48                             
+  0x9afa60: ldr      x0, [x29, #0x18]                            
+  0x9afa64: ldur     w4, [x0, #0x17]                             
+  0x9afa68: add      x4, x4, x28, lsl #32                        
+  0x9afa6c: stur     x4, [x29, #-8]                              
+  0x9afa70: ldr      x16, [x26, #0x48]                           
+  0x9afa74: cmp      x15, x16                                    
+  0x9afa78: b.ls     #0x9afc20                                   
+  0x9afa7c: ldur     w1, [x4, #0xf]                              
+  0x9afa80: add      x1, x1, x28, lsl #32                        
+  0x9afa84: ldr      x0, [x29, #0x10]                            
+  0x9afa88: ldur     w2, [x0, #0x17]                             
+  0x9afa8c: add      x2, x2, x28, lsl #32                        
+  0x9afa90: ldur     w3, [x4, #0x13]                             
+  0x9afa94: add      x3, x3, x28, lsl #32                        
+  0x9afa98: bl       #0x9afcc4                                   
+  0x9afa9c: ldur     x0, [x29, #-8]                              
+  0x9afaa0: ldur     w1, [x0, #0xf]                              
+  0x9afaa4: add      x1, x1, x28, lsl #32                        
+  0x9afaa8: ldr      x2, [x29, #0x10]                            
+  0x9afaac: stur     x1, [x29, #-0x40]                           
+  0x9afab0: ldur     w3, [x2, #0xb]                              
+  0x9afab4: add      x3, x3, x28, lsl #32                        
+  0x9afab8: stur     x3, [x29, #-0x38]                           
+  0x9afabc: ldur     w4, [x2, #0xf]                              
+  0x9afac0: add      x4, x4, x28, lsl #32                        
+  0x9afac4: stur     x4, [x29, #-0x30]                           
+  0x9afac8: ldur     w5, [x2, #0x13]                             
+  0x9afacc: add      x5, x5, x28, lsl #32                        
+  0x9afad0: stur     x5, [x29, #-0x28]                           
+  0x9afad4: ldur     w6, [x2, #0x17]                             
+  0x9afad8: add      x6, x6, x28, lsl #32                        
+  0x9afadc: stur     x6, [x29, #-0x20]                           

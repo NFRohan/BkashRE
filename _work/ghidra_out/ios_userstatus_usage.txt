@@ -1,0 +1,38 @@
+﻿ios_blutter_out/asm/bkash_next\config\service_locator.dart:2192:     // 0x4d656c: r16 = <CheckUserStatusUseCase>
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:2193:     //     0x4d656c: add             x16, PP, #9, lsl #12  ; [pp+0x9060] TypeArguments: <CheckUserStatusUseCase>
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:25340:   [closure] static CheckUserStatusUseCase <anonymous closure>(dynamic) {
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:25374:     // 0x555480: r0 = CheckUserStatusUseCase()
+ios_blutter_out/asm/bkash_next\config\service_locator.dart:25375:     //     0x555480: bl              #0x5554a0  ; AllocateCheckUserStatusUseCaseStub -> CheckUserStatusUseCase (size=0x18)
+ios_blutter_out/asm/bkash_next\domain\onboarding\use_cases\check_user_status_use_case.dart:9: class CheckUserStatusUseCase extends BaseUseCase<dynamic, dynamic> {
+ios_blutter_out/asm/bkash_next\domain\onboarding\use_cases\check_user_status_use_case.dart:11:   Future<Either<UserStatus, ErrorDataModel>> call(CheckUserStatusUseCase, UserStatusQuery) {
+ios_blutter_out/asm/bkash_next\domain\onboarding\use_cases\check_user_status_use_case.dart:23:     //     0x5548bc: bl              #0x5548d4  ; [package:bkash_next/domain/onboarding/use_cases/check_user_status_use_case.dart] CheckUserStatusUseCase::call
+ios_blutter_out/asm/bkash_next\domain\onboarding\use_cases\check_user_status_use_case.dart:33:   Future<Either<UserStatus, ErrorDataModel>> call(CheckUserStatusUseCase, UserStatusQuery) async {
+ios_blutter_out/asm/bkash_next\domain\onboarding\use_cases\check_user_status_use_case.dart:40:     // 0x5548e0: SetupParameters(CheckUserStatusUseCase this /* r1 => r4, fp-0x10 */, dynamic _ /* r2 => r3, fp-0x18 */)
+ios_blutter_out/asm/bkash_next\ui\main\app_state\app_bloc.dart:2058:     // 0xfb350: r16 = <UpdateUserStatusChangedEvent>
+ios_blutter_out/asm/bkash_next\ui\main\app_state\app_bloc.dart:2059:     //     0xfb350: add             x16, PP, #0xa, lsl #12  ; [pp+0xad38] TypeArguments: <UpdateUserStatusChangedEvent>
+ios_blutter_out/asm/bkash_next\ui\main\app_state\app_bloc.dart:10327:   [closure] Null <anonymous closure>(dynamic, UpdateUserStatusChangedEvent, Emitter<AppState>) {
+ios_blutter_out/asm/bkash_next\ui\main\app_state\app_bloc.dart:17644:     // 0xa717e4: r0 = UpdateUserStatusChangedEvent()
+ios_blutter_out/asm/bkash_next\ui\main\app_state\app_bloc.dart:17645:     //     0xa717e4: bl              #0xa71824  ; AllocateUpdateUserStatusChangedEventStub -> UpdateUserStatusChangedEvent (size=0x18)
+ios_blutter_out/asm/bkash_next\ui\main\app_state\app_bloc_event.dart:12: class UpdateUserStatusChangedEvent extends AppBlocBaseEvent {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_page.dart:3903:     // 0xa771d0: r0 = InitiateUserStatusCheck()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_page.dart:3904:     //     0xa771d0: bl              #0xa7736c  ; AllocateInitiateUserStatusCheckStub -> InitiateUserStatusCheck (size=0x30)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_page.dart:3910:     // 0xa771e8: r0 = InitiateUserStatusCheck()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\onboarding_page.dart:3911:     //     0xa771e8: bl              #0xa77258  ; [package:bkash_next/ui/main/onboarding/user_status_bloc/user_status_event.dart] InitiateUserStatusCheck::InitiateUserStatusCheck
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:100:     // 0xa6e0b4: r16 = <InitiateUserStatusCheck>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:101:     //     0xa6e0b4: add             x16, PP, #0x64, lsl #12  ; [pp+0x64c98] TypeArguments: <InitiateUserStatusCheck>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:117:     // 0xa6e0e0: r16 = <UpdateUserStatus>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:118:     //     0xa6e0e0: add             x16, PP, #0x64, lsl #12  ; [pp+0x64ca8] TypeArguments: <UpdateUserStatus>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:138:   [closure] Null <anonymous closure>(dynamic, UpdateUserStatus, Emitter<UserStatusState>) {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:183:   [closure] Future<void> <anonymous closure>(dynamic, InitiateUserStatusCheck, Emitter<UserStatusState>) async {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:1053:     // 0xa6f060: r0 = UpdateUserStatus()
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:1054:     //     0xa6f060: bl              #0xa6f0a0  ; AllocateUpdateUserStatusStub -> UpdateUserStatus (size=0x28)
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:1122:     // 0xa6f160: r16 = <CheckUserStatusUseCase>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:1123:     //     0xa6f160: add             x16, PP, #9, lsl #12  ; [pp+0x9060] TypeArguments: <CheckUserStatusUseCase>
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_bloc.dart:1133:     //     0xa6f17c: bl              #0x5548d4  ; [package:bkash_next/domain/onboarding/use_cases/check_user_status_use_case.dart] CheckUserStatusUseCase::call
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_event.dart:12: class UpdateUserStatus extends UserStatusEvent {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_event.dart:31:     // 0xeedb78: r16 = "UpdateUserStatus{selfRegistrationContent: "
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_event.dart:32:     //     0xeedb78: add             x16, PP, #0x7b, lsl #12  ; [pp+0x7b918] "UpdateUserStatus{selfRegistrationContent: "
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_event.dart:199: class InitiateUserStatusCheck extends UserStatusEvent {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_event.dart:201:   _ InitiateUserStatusCheck(/* No info */) {
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_event.dart:297:     // 0xeedae4: r0 = "InitiateUserStatusCheck"
+ios_blutter_out/asm/bkash_next\ui\main\onboarding\user_status_bloc\user_status_event.dart:298:     //     0xeedae4: add             x0, PP, #0x7b, lsl #12  ; [pp+0x7b928] "InitiateUserStatusCheck"

@@ -1,0 +1,48 @@
+﻿  0x9affa0: ldur     w0, [x2, #0x2b]                             
+  0x9affa4: add      x0, x0, x28, lsl #32                        
+  0x9affa8: cmp      w0, w22                                     
+  0x9affac: b.ne     #0x9affc0                                   
+  0x9affb0: ldur     w0, [x2, #0x13]                             
+  0x9affb4: add      x0, x0, x28, lsl #32                        
+  0x9affb8: mov      x1, x0                                      
+  0x9affbc: b        #0x9affc4                                   
+  0x9affc0: mov      x1, x0                                      
+  0x9affc4: ldur     x0, [x1, #-1]                               
+  0x9affc8: ubfx     x0, x0, #0xc, #0x14                         
+  0x9affcc: sub      x30, x0, #1, lsl #12                        
+  0x9affd0: ldr      x30, [x21, x30, lsl #3]                     
+  0x9affd4: blr      x30                                         
+  0x9affd8: ldur     w1, [x0, #0x13]                             
+  0x9affdc: add      x1, x1, x28, lsl #32                        
+  0x9affe0: cmp      w1, w22                                     
+  0x9affe4: b.ne     #0x9b0000                                   
+  0x9affe8: bl       #0x1bd8048                                  
+  0x9affec: mov      x1, x0                                      
+  0x9afff0: add      x0, x22, #0x30                              
+  0x9afff4: stur     w0, [x1, #0x17]                             
+  0x9afff8: mov      x3, x1                                      
+  0x9afffc: b        #0x9b0008                                   
+  0x9b0000: add      x0, x22, #0x30                              
+  0x9b0004: mov      x3, x1                                      
+  0x9b0008: ldur     x2, [x29, #-8]                              
+  0x9b000c: stur     x3, [x29, #-0x10]                           
+  0x9b0010: add      x1, x27, #0xa, lsl #12                      
+  0x9b0014: ldr      x1, [x1, #0xf10]                              <<< [pp+0xaf10] TypeArguments: <rac?>
+  0x9b0018: bl       #0x1c133a0                                  
+  0x9b001c: mov      x1, x0                                      
+  0x9b0020: ldur     x2, [x29, #-0x10]                           
+  0x9b0024: stur     x0, [x29, #-0x10]                           
+  0x9b0028: bl       #0xaa8414                                   
+  0x9b002c: ldur     x0, [x29, #-0x10]                           
+  0x9b0030: ldur     x2, [x29, #-8]                              
+  0x9b0034: stur     w0, [x2, #0x3b]                             
+  0x9b0038: ldurb    w16, [x2, #-1]                              
+  0x9b003c: ldurb    w17, [x0, #-1]                              
+  0x9b0040: and      x16, x17, x16, lsr #2                       
+  0x9b0044: tst      x16, x28, lsr #32                           
+  0x9b0048: b.eq     #0x9b0050                                   
+  0x9b004c: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0x9b0050: ldur     w0, [x2, #0x2b]                             
+  0x9b0054: add      x0, x0, x28, lsl #32                        
+  0x9b0058: cmp      w0, w22                                     
+  0x9b005c: b.ne     #0x9b0070                                   

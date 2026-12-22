@@ -1,0 +1,160 @@
+﻿  0xd79400: stur     w16, [x2, #0x37]                            
+  0xd79404: ldur     w0, [x4, #0x13]                             
+  0xd79408: add      x0, x0, x28, lsl #32                        
+  0xd7940c: mov      x1, x2                                      
+  0xd79410: add      x25, x1, #0x3b                              
+  0xd79414: str      w0, [x25]                                   
+  0xd79418: tbz      w0, #0, #0xd79434                           
+  0xd7941c: ldurb    w16, [x1, #-1]                              
+  0xd79420: ldurb    w17, [x0, #-1]                              
+  0xd79424: and      x16, x17, x16, lsr #2                       
+  0xd79428: tst      x16, x28, lsr #32                           
+  0xd7942c: b.eq     #0xd79434                                   
+  0xd79430: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd79434: add      x16, x27, #0xa, lsl #12                     
+  0xd79438: ldr      x16, [x16, #0xec8]                            <<< [pp+0xaec8] String: "deviceIdentifier"
+  0xd7943c: stur     w16, [x2, #0x3f]                            
+  0xd79440: ldur     w0, [x3, #7]                                
+  0xd79444: add      x0, x0, x28, lsl #32                        
+  0xd79448: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd7944c: cmp      w0, w16                                     
+  0xd79450: b.eq     #0xd7954c                                   
+  0xd79454: ldur     w1, [x0, #0xf]                              
+  0xd79458: add      x1, x1, x28, lsl #32                        
+  0xd7945c: mov      x0, x1                                      
+  0xd79460: mov      x1, x2                                      
+  0xd79464: add      x25, x1, #0x43                              
+  0xd79468: str      w0, [x25]                                   
+  0xd7946c: tbz      w0, #0, #0xd79488                           
+  0xd79470: ldurb    w16, [x1, #-1]                              
+  0xd79474: ldurb    w17, [x0, #-1]                              
+  0xd79478: and      x16, x17, x16, lsr #2                       
+  0xd7947c: tst      x16, x28, lsr #32                           
+  0xd79480: b.eq     #0xd79488                                   
+  0xd79484: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd79488: add      x16, x27, #0xa, lsl #12                     
+  0xd7948c: ldr      x16, [x16, #0xed0]                            <<< [pp+0xaed0] String: "deviceFingerPrintId"
+  0xd79490: stur     w16, [x2, #0x47]                            
+  0xd79494: mov      x1, x3                                      
+  0xd79498: bl       #0x98578c                                   
+  0xd7949c: ldur     x1, [x29, #-0x10]                           
+  0xd794a0: add      x25, x1, #0x4b                              
+  0xd794a4: str      w0, [x25]                                   
+  0xd794a8: tbz      w0, #0, #0xd794c4                           
+  0xd794ac: ldurb    w16, [x1, #-1]                              
+  0xd794b0: ldurb    w17, [x0, #-1]                              
+  0xd794b4: and      x16, x17, x16, lsr #2                       
+  0xd794b8: tst      x16, x28, lsr #32                           
+  0xd794bc: b.eq     #0xd794c4                                   
+  0xd794c0: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd794c4: ldur     x2, [x29, #-0x10]                           
+  0xd794c8: add      x16, x27, #0xa, lsl #12                     
+  0xd794cc: ldr      x16, [x16, #0xed8]                            <<< [pp+0xaed8] String: "x-appVersion"
+  0xd794d0: stur     w16, [x2, #0x4f]                            
+  0xd794d4: ldr      x0, [x26, #0x78]                            
+  0xd794d8: ldr      x0, [x0, #0x2b80]                           
+  0xd794dc: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0xd794e0: cmp      w0, w16                                     
+  0xd794e4: b.eq     #0xd79558                                   
+  0xd794e8: ldur     w1, [x0, #0x53]                             
+  0xd794ec: add      x1, x1, x28, lsl #32                        
+  0xd794f0: mov      x0, x1                                      
+  0xd794f4: mov      x1, x2                                      
+  0xd794f8: add      x25, x1, #0x53                              
+  0xd794fc: str      w0, [x25]                                   
+  0xd79500: tbz      w0, #0, #0xd7951c                           
+  0xd79504: ldurb    w16, [x1, #-1]                              
+  0xd79508: ldurb    w17, [x0, #-1]                              
+  0xd7950c: and      x16, x17, x16, lsr #2                       
+  0xd79510: tst      x16, x28, lsr #32                           
+  0xd79514: b.eq     #0xd7951c                                   
+  0xd79518: bl       #0x1e2d630                                    ; ArrayWriteBarrierStub
+  0xd7951c: add      x16, x27, #0xa, lsl #12                     
+  0xd79520: ldr      x16, [x16, #0xe88]                            <<< [pp+0xae88] TypeArguments: <String, String>
+  0xd79524: stp      x2, x16, [x15]                              
+  0xd79528: bl       #0x8ed5fc                                     ; [dart:core] Map::Map._fromLiteral
+  0xd7952c: mov      x15, x29                                    
+  0xd79530: ldp      x29, x30, [x15], #0x10                      
+  0xd79534: ret                                                  
+  0xd79538: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd7953c: b        #0xd79284                                   
+  0xd79540: add      x9, x27, #0xa, lsl #12                      
+  0xd79544: ldr      x9, [x9, #0xee0]                              <<< [pp+0xaee0] Field <Xdc.iTn>: late (offset: 0xc)
+  0xd79548: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd7954c: add      x9, x27, #0xa, lsl #12                      
+  0xd79550: ldr      x9, [x9, #0xee8]                              <<< [pp+0xaee8] Field <Xdc.cLm>: late (offset: 0x8)
+  0xd79554: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd79558: add      x9, x27, #0xa, lsl #12                      
+  0xd7955c: ldr      x9, [x9, #0xef0]                              <<< [pp+0xaef0] Field <FO.value>: static late (offset: 0x15c0)
+  0xd79560: bl       #0x1e2fd9c                                    ; LateInitializationErrorSharedWithoutFPURegsStub
+  0xd79564: stp      x29, x30, [x15, #-0x10]!                    
+  0xd79568: mov      x29, x15                                    
+  0xd7956c: sub      x15, x15, #8                                
+  0xd79570: ldr      x16, [x26, #0x48]                           
+  0xd79574: cmp      x15, x16                                    
+  0xd79578: b.ls     #0xd7959c                                   
+  0xd7957c: bl       #0x1c84708                                  
+  0xd79580: mov      x1, x0                                      
+  0xd79584: stur     x0, [x29, #-8]                              
+  0xd79588: bl       #0xd795a4                                   
+  0xd7958c: ldur     x0, [x29, #-8]                              
+  0xd79590: mov      x15, x29                                    
+  0xd79594: ldp      x29, x30, [x15], #0x10                      
+  0xd79598: ret                                                  
+  0xd7959c: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0xd795a0: b        #0xd7957c                                   
+  0xd795a4: stp      x29, x30, [x15, #-0x10]!                    
+  0xd795a8: mov      x29, x15                                    
+  0xd795ac: sub      x15, x15, #0x10                             
+  0xd795b0: stur     x1, [x29, #-8]                              
+  0xd795b4: ldr      x16, [x26, #0x48]                           
+  0xd795b8: cmp      x15, x16                                    
+  0xd795bc: b.ls     #0xd7968c                                   
+  0xd795c0: stur     xzr, [x1, #0x13]                            
+  0xd795c4: bl       #0x1c846b4                                  
+  0xd795c8: mov      x1, x0                                      
+  0xd795cc: stur     x0, [x29, #-0x10]                           
+  0xd795d0: bl       #0xd79720                                   
+  0xd795d4: ldur     x0, [x29, #-0x10]                           
+  0xd795d8: ldur     x2, [x29, #-8]                              
+  0xd795dc: stur     w0, [x2, #0xb]                              
+  0xd795e0: ldurb    w16, [x2, #-1]                              
+  0xd795e4: ldurb    w17, [x0, #-1]                              
+  0xd795e8: and      x16, x17, x16, lsr #2                       
+  0xd795ec: tst      x16, x28, lsr #32                           
+  0xd795f0: b.eq     #0xd795f8                                   
+  0xd795f4: bl       #0x1e2da94                                    ; WriteBarrierWrappersStub
+  0xd795f8: add      x1, x27, #0x26, lsl #12                     
+  0xd795fc: ldr      x1, [x1, #0xd0]                               <<< [pp+0x260d0] TypeArguments: <BBa>
+  0xd79600: bl       #0x1bbfed8                                  
+  0xd79604: mov      x1, x0                                      
+  0xd79608: ldr      x0, [x27, #0x1668]                            <<< [pp+0x1668] _Uint32List(1) [0x0]
+  0xd7960c: stur     w0, [x1, #0x1b]                             
+  0xd79610: stur     wzr, [x1, #0xb]                             
+  0xd79614: ldr      x0, [x27, #0x1670]                            <<< [pp+0x1670] List(0) []
+  0xd79618: stur     w0, [x1, #0xf]                              
+  0xd7961c: stur     wzr, [x1, #0x13]                            
+  0xd79620: stur     wzr, [x1, #0x17]                            
+  0xd79624: mov      x0, x1                                      
+  0xd79628: ldur     x1, [x29, #-8]                              
+  0xd7962c: stur     w0, [x1, #0xf]                              
+  0xd79630: ldurb    w16, [x1, #-1]                              
+  0xd79634: ldurb    w17, [x0, #-1]                              
+  0xd79638: and      x16, x17, x16, lsr #2                       
+  0xd7963c: tst      x16, x28, lsr #32                           
+  0xd79640: b.eq     #0xd79648                                   
+  0xd79644: bl       #0x1e2da74                                    ; WriteBarrierWrappersStub
+  0xd79648: bl       #0x1c84684                                  
+  0xd7964c: mov      x1, x0                                      
+  0xd79650: stur     x0, [x29, #-0x10]                           
+  0xd79654: bl       #0xd79694                                   
+  0xd79658: ldur     x0, [x29, #-0x10]                           
+  0xd7965c: ldur     x1, [x29, #-8]                              
+  0xd79660: stur     w0, [x1, #0x1b]                             
+  0xd79664: ldurb    w16, [x1, #-1]                              
+  0xd79668: ldurb    w17, [x0, #-1]                              
+  0xd7966c: and      x16, x17, x16, lsr #2                       
+  0xd79670: tst      x16, x28, lsr #32                           
+  0xd79674: b.eq     #0xd7967c                                   
+  0xd79678: bl       #0x1e2da74                                    ; WriteBarrierWrappersStub
+  0xd7967c: mov      x0, x22                                     

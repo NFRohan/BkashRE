@@ -1,0 +1,68 @@
+﻿  0x180d7f0: stp      x29, x30, [x15, #-0x10]!                    
+  0x180d7f4: mov      x29, x15                                    
+  0x180d7f8: sub      x15, x15, #0x70                             
+  0x180d7fc: mov      x3, x1                                      
+  0x180d800: stur     x1, [x29, #-8]                              
+  0x180d804: ldr      x16, [x26, #0x48]                           
+  0x180d808: cmp      x15, x16                                    
+  0x180d80c: b.ls     #0x180de14                                  
+  0x180d810: ldur     x0, [x3, #-1]                               
+  0x180d814: ubfx     x0, x0, #0xc, #0x14                         
+  0x180d818: mov      x1, x3                                      
+  0x180d81c: add      x2, x27, #0x3d, lsl #12                     
+  0x180d820: ldr      x2, [x2, #0xaa8]                              <<< [pp+0x3daa8] String: "userRegistered"
+  0x180d824: mov      x30, x0                                     
+  0x180d828: ldr      x30, [x21, x30, lsl #3]                     
+  0x180d82c: blr      x30                                         
+  0x180d830: mov      x3, x0                                      
+  0x180d834: mov      x2, x22                                     
+  0x180d838: mov      x1, x22                                     
+  0x180d83c: stur     x3, [x29, #-0x10]                           
+  0x180d840: mov      x4, #0x3c                                   
+  0x180d844: tbz      w0, #0, #0x180d850                          
+  0x180d848: ldur     x4, [x0, #-1]                               
+  0x180d84c: ubfx     x4, x4, #0xc, #0x14                         
+  0x180d850: cmp      x4, #0x3f                                   
+  0x180d854: b.eq     #0x180d868                                  
+  0x180d858: ldr      x8, [x27, #0x78f0]                            <<< [pp+0x78f0] Type: bool?
+  0x180d85c: add      x3, x27, #0x3d, lsl #12                     
+  0x180d860: ldr      x3, [x3, #0xab0]                              <<< [pp+0x3dab0] Null
+  0x180d864: bl       #0x1bbe3d8                                    ; IsType_bool?_Stub
+  0x180d868: ldur     x3, [x29, #-8]                              
+  0x180d86c: ldur     x0, [x3, #-1]                               
+  0x180d870: ubfx     x0, x0, #0xc, #0x14                         
+  0x180d874: mov      x1, x3                                      
+  0x180d878: add      x2, x27, #0x38, lsl #12                     
+  0x180d87c: ldr      x2, [x2, #0x5d8]                              <<< [pp+0x385d8] String: "otpLength"
+  0x180d880: mov      x30, x0                                     
+  0x180d884: ldr      x30, [x21, x30, lsl #3]                     
+  0x180d888: blr      x30                                         
+  0x180d88c: mov      x3, x0                                      
+  0x180d890: mov      x2, x22                                     
+  0x180d894: mov      x1, x22                                     
+  0x180d898: stur     x3, [x29, #-0x18]                           
+  0x180d89c: tbz      w0, #0, #0x180d8c8                          
+  0x180d8a0: ldur     x4, [x0, #-1]                               
+  0x180d8a4: ubfx     x4, x4, #0xc, #0x14                         
+  0x180d8a8: sub      x4, x4, #0x3c                               
+  0x180d8ac: cmp      x4, #2                                      
+  0x180d8b0: b.ls     #0x180d8c8                                  
+  0x180d8b4: add      x8, x27, #0xb, lsl #12                      
+  0x180d8b8: ldr      x8, [x8, #0xe88]                              <<< [pp+0xbe88] Type: num?
+  0x180d8bc: add      x3, x27, #0x3d, lsl #12                     
+  0x180d8c0: ldr      x3, [x3, #0xac0]                              <<< [pp+0x3dac0] Null
+  0x180d8c4: bl       #0x1e2d264                                    ; DefaultNullableTypeTestStub
+  0x180d8c8: ldur     x0, [x29, #-0x18]                           
+  0x180d8cc: cmp      w0, w22                                     
+  0x180d8d0: b.ne     #0x180d8dc                                  
+  0x180d8d4: mov      x4, x22                                     
+  0x180d8d8: b        #0x180d904                                  
+  0x180d8dc: mov      x1, #0x3c                                   
+  0x180d8e0: tbz      w0, #0, #0x180d8ec                          
+  0x180d8e4: ldur     x1, [x0, #-1]                               
+  0x180d8e8: ubfx     x1, x1, #0xc, #0x14                         
+  0x180d8ec: str      x0, [x15]                                   
+  0x180d8f0: mov      x0, x1                                      
+  0x180d8f4: mov      x30, x0                                     
+  0x180d8f8: ldr      x30, [x21, x30, lsl #3]                     
+  0x180d8fc: blr      x30                                         

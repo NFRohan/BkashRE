@@ -1,0 +1,52 @@
+﻿  0x1bf5f90: add      x4, x27, #0x1e, lsl #12                     
+  0x1bf5f94: ldr      x4, [x4, #0xa50]                              <<< [pp+0x1ea50] List(7) [0, 0x3, 0x1, 0x2, "qtm", 0x2, Null]
+  0x1bf5f98: bl       #0xa1b15c                                   
+  0x1bf5f9c: ldur     w3, [x0, #7]                                
+  0x1bf5fa0: add      x3, x3, x28, lsl #32                        
+  0x1bf5fa4: ldur     x1, [x29, #-0x60]                           
+  0x1bf5fa8: mov      x2, x3                                      
+  0x1bf5fac: stur     x3, [x29, #-0x88]                           
+  0x1bf5fb0: bl       #0xa1ae84                                   
+  0x1bf5fb4: ldur     x0, [x29, #-0x60]                           
+  0x1bf5fb8: ldur     w1, [x0, #0x17]                             
+  0x1bf5fbc: add      x1, x1, x28, lsl #32                        
+  0x1bf5fc0: bl       #0xae4368                                   
+  0x1bf5fc4: b        #0x1bf6084                                  
+  0x1bf5fc8: sub      x15, x29, #0x90                             
+  0x1bf5fcc: mov      x4, x0                                      
+  0x1bf5fd0: mov      x3, x1                                      
+  0x1bf5fd4: stur     x0, [x29, #-0x68]                           
+  0x1bf5fd8: stur     x1, [x29, #-0x70]                           
+  0x1bf5fdc: mov      x2, x22                                     
+  0x1bf5fe0: mov      x1, x22                                     
+  0x1bf5fe4: cmp      w0, w22                                     
+  0x1bf5fe8: b.eq     #0x1bf6074                                  
+  0x1bf5fec: tbz      w0, #0, #0x1bf6074                          
+  0x1bf5ff0: ldur     x3, [x0, #-1]                               
+  0x1bf5ff4: ubfx     x3, x3, #0xc, #0x14                         
+  0x1bf5ff8: ldur     x4, [x0, #-1]                               
+  0x1bf5ffc: ubfx     x4, x4, #0xc, #0x14                         
+  0x1bf6000: ldr      x3, [x26, #0x670]                           
+  0x1bf6004: ldr      x3, [x3, #0x18]                             
+  0x1bf6008: ldr      x3, [x3, x4, lsl #3]                        
+  0x1bf600c: ldur     w3, [x3, #0x2b]                             
+  0x1bf6010: add      x3, x3, x28, lsl #32                        
+  0x1bf6014: cmp      w3, w22                                     
+  0x1bf6018: b.eq     #0x1bf6074                                  
+  0x1bf601c: ldur     w3, [x3, #0xf]                              
+  0x1bf6020: lsr      x3, x3, #3                                  
+  0x1bf6024: mov      x17, #0x5306                                
+  0x1bf6028: cmp      x3, x17                                     
+  0x1bf602c: b.eq     #0x1bf607c                                  
+  0x1bf6030: add      x3, x27, #0x1e, lsl #12                     
+  0x1bf6034: ldr      x3, [x3, #0xa58]                              <<< [pp+0x1ea58] SubtypeTestCache
+  0x1bf6038: ldr      x30, [x27, #0x330]                            <<< [pp+0x330] Stub: Subtype1TestCache (0x8e2f34)
+  0x1bf603c: ldur     x30, [x30, #7]                              
+  0x1bf6040: blr      x30                                         
+  0x1bf6044: cmp      w7, w22                                     
+  0x1bf6048: b.eq     #0x1bf6054                                  
+  0x1bf604c: tbnz     w7, #4, #0x1bf6074                          
+  0x1bf6050: b        #0x1bf607c                                  
+  0x1bf6054: add      x8, x27, #0x1e, lsl #12                     
+  0x1bf6058: ldr      x8, [x8, #0xa60]                              <<< [pp+0x1ea60] Type: ra
+  0x1bf605c: add      x3, x27, #0x1e, lsl #12                     

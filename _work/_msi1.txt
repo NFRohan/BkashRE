@@ -1,0 +1,9 @@
+﻿  0xda2190: ldr      x16, [x26, #0x48]                           
+  0xda2194: cmp      x15, x16                                    
+  0xda2198: b.ls     #0xda21c4                                   
+  0xda219c: add      x1, x27, #0x27, lsl #12                     
+  0xda21a0: ldr      x1, [x1, #0x250]                              <<< [pp+0x27250] TypeArguments: <KY, LY, vF>
+  0xda21a4: bl       #0x1c9938c                                  
+  0xda21a8: mov      x1, x0                                      
+  0xda21ac: stur     x0, [x29, #-8]                              
+  0xda21b0: bl       #0xda21cc                                   

@@ -1,0 +1,44 @@
+﻿  0x1bf60e8: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf60ec: mov      x29, x15                                    
+  0x1bf60f0: sub      x15, x15, #0x30                             
+  0x1bf60f4: stur     x22, [x29, #-8]                             
+  0x1bf60f8: stur     x1, [x29, #-0x10]                           
+  0x1bf60fc: stur     x2, [x29, #-0x18]                           
+  0x1bf6100: ldr      x16, [x26, #0x48]                           
+  0x1bf6104: cmp      x15, x16                                    
+  0x1bf6108: b.ls     #0x1bf6190                                  
+  0x1bf610c: ldr      x0, [x27, #0x3e8]                             <<< [pp+0x3e8] TypeArguments: <String>
+  0x1bf6110: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1bf6114: add      x1, x27, #0x1e, lsl #12                     
+  0x1bf6118: ldr      x1, [x1, #0xab0]                              <<< [pp+0x1eab0] AnonymousClosure: (0xa1bd18), of [dart:convert] Ff
+  0x1bf611c: add      x2, x27, #0xe, lsl #12                      
+  0x1bf6120: ldr      x2, [x2, #0x280]                              <<< [pp+0xe280] Obj!Ff@12d1b61 : {
+  0x1bf6124: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1bf6128: add      x16, x27, #0x1e, lsl #12                    
+  0x1bf612c: ldr      x16, [x16, #0x918]                            <<< [pp+0x1e918] TypeArguments: <Map<String, dynamic>, String>
+  0x1bf6130: stp      x0, x16, [x15, #8]                          
+  0x1bf6134: ldur     x16, [x29, #-0x18]                          
+  0x1bf6138: str      x16, [x15]                                  
+  0x1bf613c: ldr      x4, [x27, #0x1530]                            <<< [pp+0x1530] List(5) [0x2, 0x2, 0x2, 0x2, Null]
+  0x1bf6140: bl       #0x95a5a4                                   
+  0x1bf6144: mov      x1, x0                                      
+  0x1bf6148: stur     x1, [x29, #-0x18]                           
+  0x1bf614c: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1bf6150: mov      x1, x22                                     
+  0x1bf6154: mov      x2, #4                                      
+  0x1bf6158: stur     x0, [x29, #-0x10]                           
+  0x1bf615c: bl       #0x1e2f384                                    ; AllocateArrayStub
+  0x1bf6160: add      x16, x27, #0x1e, lsl #12                    
+  0x1bf6164: ldr      x16, [x16, #0xab8]                            <<< [pp+0x1eab8] String: "Custom fingerPrint value: "
+  0x1bf6168: stur     w16, [x0, #0xf]                             
+  0x1bf616c: ldur     x1, [x29, #-0x10]                           
+  0x1bf6170: stur     w1, [x0, #0x13]                             
+  0x1bf6174: str      x0, [x15]                                   
+  0x1bf6178: bl       #0x8e781c                                     ; [dart:core] _StringBase::_interpolate
+  0x1bf617c: mov      x1, x0                                      
+  0x1bf6180: ldr      x4, [x27, #0xf0]                              <<< [pp+0xf0] List(5) [0, 0x1, 0, 0x1, Null]
+  0x1bf6184: bl       #0x980a24                                   
+  0x1bf6188: ldur     x0, [x29, #-0x10]                           
+  0x1bf618c: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1bf6190: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1bf6194: b        #0x1bf610c                                  

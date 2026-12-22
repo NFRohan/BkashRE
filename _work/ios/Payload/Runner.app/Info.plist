@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>Would like to access location</string>
+    <key>DTPlatformVersion</key>
+    <string>26.2</string>
+    <key>MGLMapboxAccessToken</key>
+    <string>pk.eyJ1Ijoic2h1dnJvMDUiLCJhIjoiY2twY2thams4MTcyZDJ1bnp3b3B0Ymx5ZyJ9.50Wjk4RqCoeJr6vUAEHy9g</string>
+    <key>DTSDKBuild</key>
+    <string>23C57</string>
+    <key>NFCReaderUsageDescription</key>
+    <string>This app uses NFC to check if your device supports it.</string>
+    <key>CFBundleIcons~ipad</key>
+    <dict>
+      <key>CFBundlePrimaryIcon</key>
+      <dict>
+        <key>CFBundleIconFiles</key>
+        <array>
+          <string>APPICON_PRODUCTION60x60</string>
+          <string>APPICON_PRODUCTION76x76</string>
+        </array>
+        <key>CFBundleIconName</key>
+        <string>APPICON_PRODUCTION</string>
+      </dict>
+    </dict>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>NSCameraUsageDescription</key>
+    <string>Give access to camera to scan QR codes and take photos for account registration and profile picture</string>
+    <key>LSSupportsOpeningDocumentsInPlace</key>
+    <true/>
+    <key>CFBundleDisplayName</key>
+    <string>bKash</string>
+    <key>DTXcodeBuild</key>
+    <string>17C529</string>
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>CFBundleIdentifier</key>
+    <string>com.bKash.customerapp</string>
+    <key>UIFileSharingEnabled</key>
+    <true/>
+    <key>LSApplicationCategoryType</key>
+    <string></string>
+    <key>UIDeviceFamily</key>
+    <array>
+      <integer>1</integer>
+    </array>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+      <string>tel</string>
+      <string>telprompt</string>
+      <string>itms</string>
+    </array>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleIcons</key>
+    <dict>
+      <key>CFBundlePrimaryIcon</key>
+      <dict>
+        <key>CFBundleIconFiles</key>
+        <array>
+          <string>APPICON_PRODUCTION60x60</string>
+        </array>
+        <key>CFBundleIconName</key>
+        <string>APPICON_PRODUCTION</string>
+      </dict>
+    </dict>
+    <key>CFBundleSupportedPlatforms</key>
+    <array>
+      <string>iPhoneOS</string>
+    </array>
+    <key>NSUserTrackingUsageDescription</key>
+    <string>We use this data to show you personalized and meaningful ads to enrich your bKash experience.</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+    <key>NSMotionUsageDescription</key>
+    <string>Your app uses the device motion tracking hardware</string>
+    <key>MinimumOSVersion</key>
+    <string>15.6</string>
+    <key>CFBundleName</key>
+    <string>bkash_next</string>
+    <key>CFBundleShortVersionString</key>
+    <string>7.2.0</string>
+    <key>UIBackgroundModes</key>
+    <array>
+      <string>audio</string>
+      <string>remote-notification</string>
+    </array>
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+      <string>arm64</string>
+    </array>
+    <key>CFBundleExecutable</key>
+    <string>Runner</string>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+      <string>UIInterfaceOrientationPortrait</string>
+      <string>UIInterfaceOrientationPortraitUpsideDown</string>
+    </array>
+    <key>NSAppleMusicUsageDescription</key>
+    <string>Your app uses Apple Music integration</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Your app uses speech recognition</string>
+    <key>DTAppStoreToolsBuild</key>
+    <string>17F41</string>
+    <key>BuildMachineOSBuild</key>
+    <string>25D125</string>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+    <key>NSCalendarsUsageDescription</key>
+    <string>Your app uses or modifies the user's calendar information</string>
+    <key>DTPlatformName</key>
+    <string>iphoneos</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Can I use the mic please?</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Give access to location to get location-specific offers and services</string>
+    <key>DTCompiler</key>
+    <string>com.apple.compilers.llvm.clang.1_0</string>
+    <key>CFBundleVersion</key>
+    <string>39008696</string>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>FlutterDeepLinkingEnabled</key>
+    <false/>
+    <key>CFBundleURLTypes</key>
+    <array>
+      <dict>
+        <key>CFBundleTypeRole</key>
+        <string>Editor</string>
+        <key>CFBundleURLName</key>
+        <string>bka.sh</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+          <string>https</string>
+        </array>
+      </dict>
+    </array>
+    <key>PermissionGroupNotification</key>
+    <string>Give access to notification to receive notifications</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Give access to location to get location-specific offers and services</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>bKash requires access to Face ID</string>
+    <key>DTSDKName</key>
+    <string>iphoneos26.2</string>
+    <key>DTPlatformBuild</key>
+    <string>23C57</string>
+    <key>NSContactsUsageDescription</key>
+    <string>Give access to your contacts to view and select them for faster transactions</string>
+    <key>DTXcode</key>
+    <string>2630</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Give access to photos so that you can choose a profile picture</string>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+      <string>UIInterfaceOrientationLandscapeLeft</string>
+      <string>UIInterfaceOrientationLandscapeRight</string>
+      <string>UIInterfaceOrientationPortrait</string>
+    </array>
+  </dict>
+</plist>

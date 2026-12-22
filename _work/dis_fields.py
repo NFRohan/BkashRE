@@ -1,7 +1,7 @@
 import sys, re, os
 from capstone import *
 
-ROOT = r"E:\Projects\BkashRE\_work"
+ROOT = r"D:\Github\BkashRE\_work"
 LIBAPP = os.path.join(ROOT, r"arm64\lib\arm64-v8a\libapp.so")
 pp = {}
 for line in open(os.path.join(ROOT, r"blutter_out\pp.txt"), encoding="utf-8", errors="ignore"):

@@ -1,0 +1,45 @@
+﻿  0x1238d7c: ldur     x0, [x29, #-8]                              
+  0x1238d80: ldur     w1, [x0, #0xf]                              
+  0x1238d84: add      x1, x1, x28, lsl #32                        
+  0x1238d88: bl       #0x1238f3c                                  
+  0x1238d8c: tbnz     w0, #4, #0x1238e20                          
+  0x1238d90: ldur     x0, [x29, #-8]                              
+  0x1238d94: ldur     w1, [x0, #0xf]                              
+  0x1238d98: add      x1, x1, x28, lsl #32                        
+  0x1238d9c: ldur     w2, [x1, #0x27]                             
+  0x1238da0: add      x2, x2, x28, lsl #32                        
+  0x1238da4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1238da8: cmp      w2, w16                                     
+  0x1238dac: b.eq     #0x1238f28                                  
+  0x1238db0: stur     x2, [x29, #-0x18]                           
+  0x1238db4: ldur     w3, [x1, #0x57]                             
+  0x1238db8: add      x3, x3, x28, lsl #32                        
+  0x1238dbc: stur     x3, [x29, #-0x10]                           
+  0x1238dc0: ldr      x1, [x26, #0x78]                            
+  0x1238dc4: ldr      x1, [x1, #0x2b58]                           
+  0x1238dc8: add      x16, x27, #0xa, lsl #12                     
+  0x1238dcc: ldr      x16, [x16, #0xd08]                            <<< [pp+0xad08] TypeArguments: <LIa>
+  0x1238dd0: stp      x1, x16, [x15]                              
+  0x1238dd4: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1238dd8: bl       #0xabdad8                                   
+  0x1238ddc: mov      x1, x0                                      
+  0x1238de0: bl       #0x976c80                                   
+  0x1238de4: ldr      x0, [x26, #0x78]                            
+  0x1238de8: ldr      x0, [x0, #0x2b58]                           
+  0x1238dec: add      x16, x27, #0xa, lsl #12                     
+  0x1238df0: ldr      x16, [x16, #0xd08]                            <<< [pp+0xad08] TypeArguments: <LIa>
+  0x1238df4: stp      x0, x16, [x15]                              
+  0x1238df8: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x1238dfc: bl       #0xabdad8                                   
+  0x1238e00: mov      x1, x0                                      
+  0x1238e04: bl       #0x976c14                                   
+  0x1238e08: bl       #0x9767a0                                   
+  0x1238e0c: ldur     x1, [x29, #-0x18]                           
+  0x1238e10: mov      x2, x0                                      
+  0x1238e14: ldur     x3, [x29, #-0x10]                           
+  0x1238e18: bl       #0x1d781c4                                  
+  0x1238e1c: b        #0x1238ec8                                  
+  0x1238e20: ldur     x0, [x29, #-8]                              
+  0x1238e24: ldur     w1, [x0, #0xf]                              
+  0x1238e28: add      x1, x1, x28, lsl #32                        
+  0x1238e2c: ldur     w2, [x1, #0x2f]                             

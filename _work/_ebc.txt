@@ -1,0 +1,53 @@
+﻿  0x1bf5ebc: mov      x2, #0x511c                                 
+  0x1bf5ec0: movk     x2, #0x35e, lsl #16                         
+  0x1bf5ec4: b        #0x1e2e26c                                  
+  0x1bf5ec8: stp      x29, x30, [x15, #-0x10]!                    
+  0x1bf5ecc: mov      x29, x15                                    
+  0x1bf5ed0: sub      x15, x15, #0x90                             
+  0x1bf5ed4: mov      x3, x1                                      
+  0x1bf5ed8: mov      x0, x2                                      
+  0x1bf5edc: stur     x1, [x29, #-0x60]                           
+  0x1bf5ee0: stur     x2, [x29, #-0x68]                           
+  0x1bf5ee4: ldr      x16, [x26, #0x48]                           
+  0x1bf5ee8: cmp      x15, x16                                    
+  0x1bf5eec: b.ls     #0x1bf60b8                                  
+  0x1bf5ef0: mov      x2, x0                                      
+  0x1bf5ef4: ldr      x1, [x27, #0x8f8]                             <<< [pp+0x8f8] Obj!ig@12d1c71 : {
+  0x1bf5ef8: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1bf5efc: bl       #0x1797b3c                                  
+  0x1bf5f00: mov      x3, x0                                      
+  0x1bf5f04: ldur     x0, [x29, #-0x60]                           
+  0x1bf5f08: stur     x3, [x29, #-0x70]                           
+  0x1bf5f0c: ldur     w1, [x0, #0x17]                             
+  0x1bf5f10: add      x1, x1, x28, lsl #32                        
+  0x1bf5f14: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1bf5f18: cmp      w1, w16                                     
+  0x1bf5f1c: b.eq     #0x1bf60c0                                  
+  0x1bf5f20: mov      x2, x3                                      
+  0x1bf5f24: bl       #0x8e9e74                                   
+  0x1bf5f28: mov      x1, x0                                      
+  0x1bf5f2c: ldur     x3, [x29, #-0x60]                           
+  0x1bf5f30: stur     w0, [x3, #0x17]                             
+  0x1bf5f34: ldurb    w16, [x3, #-1]                              
+  0x1bf5f38: ldurb    w17, [x0, #-1]                              
+  0x1bf5f3c: and      x16, x17, x16, lsr #2                       
+  0x1bf5f40: tst      x16, x28, lsr #32                           
+  0x1bf5f44: b.eq     #0x1bf5f4c                                  
+  0x1bf5f48: bl       #0x1e2dab4                                    ; WriteBarrierWrappersStub
+  0x1bf5f4c: mov      x2, x1                                      
+  0x1bf5f50: ldr      x1, [x27, #0x8e0]                             <<< [pp+0x8e0] Obj!hg@12d1ba1 : {
+  0x1bf5f54: ldr      x4, [x27, #0xc8]                              <<< [pp+0xc8] List(5) [0, 0x2, 0, 0x2, Null]
+  0x1bf5f58: bl       #0x18895b0                                  
+  0x1bf5f5c: ldur     x1, [x29, #-0x60]                           
+  0x1bf5f60: stur     x0, [x29, #-0x78]                           
+  0x1bf5f64: bl       #0xa1b244                                   
+  0x1bf5f68: mov      x3, x0                                      
+  0x1bf5f6c: ldur     x0, [x29, #-0x60]                           
+  0x1bf5f70: stur     x3, [x29, #-0x80]                           
+  0x1bf5f74: ldur     w1, [x0, #0xf]                              
+  0x1bf5f78: add      x1, x1, x28, lsl #32                        
+  0x1bf5f7c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x1bf5f80: cmp      w1, w16                                     
+  0x1bf5f84: b.eq     #0x1bf60cc                                  
+  0x1bf5f88: str      x3, [x15]                                   
+  0x1bf5f8c: ldur     x2, [x29, #-0x78]                           

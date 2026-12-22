@@ -1,0 +1,148 @@
+﻿  0x975e40: bl       #0x1bb5bf4                                    ; IsType_String?_Stub
+  0x975e44: ldur     x0, [x29, #-0x10]                           
+  0x975e48: ldur     w2, [x0, #0x2b]                             
+  0x975e4c: add      x2, x2, x28, lsl #32                        
+  0x975e50: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975e54: cmp      w2, w16                                     
+  0x975e58: b.eq     #0x9760a8                                   
+  0x975e5c: ldr      x1, [x27, #0x1fe0]                            <<< [pp+0x1fe0] TypeArguments: <String, dynamic>
+  0x975e60: bl       #0x976320                                   
+  0x975e64: mov      x3, x0                                      
+  0x975e68: ldur     x0, [x29, #-8]                              
+  0x975e6c: stur     x3, [x29, #-0x48]                           
+  0x975e70: ldur     w2, [x0, #0x2b]                             
+  0x975e74: add      x2, x2, x28, lsl #32                        
+  0x975e78: cmp      w2, w22                                     
+  0x975e7c: b.eq     #0x975e88                                   
+  0x975e80: mov      x1, x3                                      
+  0x975e84: bl       #0x1ba9144                                  
+  0x975e88: ldur     x1, [x29, #-8]                              
+  0x975e8c: ldur     w0, [x1, #7]                                
+  0x975e90: add      x0, x0, x28, lsl #32                        
+  0x975e94: cmp      w0, w22                                     
+  0x975e98: b.ne     #0x975eb8                                   
+  0x975e9c: ldur     x2, [x29, #-0x10]                           
+  0x975ea0: ldur     w0, [x2, #7]                                
+  0x975ea4: add      x0, x0, x28, lsl #32                        
+  0x975ea8: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975eac: cmp      w0, w16                                     
+  0x975eb0: b.eq     #0x9760b4                                   
+  0x975eb4: b        #0x975ebc                                   
+  0x975eb8: ldur     x2, [x29, #-0x10]                           
+  0x975ebc: ldur     x3, [x0, #-1]                               
+  0x975ec0: ubfx     x3, x3, #0xc, #0x14                         
+  0x975ec4: str      x0, [x15]                                   
+  0x975ec8: mov      x0, x3                                      
+  0x975ecc: sub      x30, x0, #0xffa                             
+  0x975ed0: ldr      x30, [x21, x30, lsl #3]                     
+  0x975ed4: blr      x30                                         
+  0x975ed8: ldur     x1, [x29, #-0x10]                           
+  0x975edc: stur     x0, [x29, #-0x70]                           
+  0x975ee0: ldur     w2, [x1, #0x47]                             
+  0x975ee4: add      x2, x2, x28, lsl #32                        
+  0x975ee8: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975eec: cmp      w2, w16                                     
+  0x975ef0: b.eq     #0x9760c0                                   
+  0x975ef4: stur     x2, [x29, #-0x68]                           
+  0x975ef8: ldur     w3, [x1, #0xf]                              
+  0x975efc: add      x3, x3, x28, lsl #32                        
+  0x975f00: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975f04: cmp      w3, w16                                     
+  0x975f08: b.eq     #0x9760cc                                   
+  0x975f0c: ldur     w3, [x1, #0x4f]                             
+  0x975f10: add      x3, x3, x28, lsl #32                        
+  0x975f14: ldur     x4, [x29, #-8]                              
+  0x975f18: stur     x3, [x29, #-0x60]                           
+  0x975f1c: ldur     w5, [x4, #0x13]                             
+  0x975f20: add      x5, x5, x28, lsl #32                        
+  0x975f24: cmp      w5, w22                                     
+  0x975f28: b.ne     #0x975f34                                   
+  0x975f2c: ldur     w5, [x1, #0x13]                             
+  0x975f30: add      x5, x5, x28, lsl #32                        
+  0x975f34: stur     x5, [x29, #-0x58]                           
+  0x975f38: ldur     w6, [x4, #0x17]                             
+  0x975f3c: add      x6, x6, x28, lsl #32                        
+  0x975f40: cmp      w6, w22                                     
+  0x975f44: b.ne     #0x975f50                                   
+  0x975f48: ldur     w6, [x1, #0x17]                             
+  0x975f4c: add      x6, x6, x28, lsl #32                        
+  0x975f50: stur     x6, [x29, #-0x50]                           
+  0x975f54: ldur     w7, [x4, #0x1f]                             
+  0x975f58: add      x7, x7, x28, lsl #32                        
+  0x975f5c: cmp      w7, w22                                     
+  0x975f60: b.ne     #0x975f7c                                   
+  0x975f64: ldur     w4, [x1, #0x1f]                             
+  0x975f68: add      x4, x4, x28, lsl #32                        
+  0x975f6c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975f70: cmp      w4, w16                                     
+  0x975f74: b.eq     #0x9760d8                                   
+  0x975f78: mov      x7, x4                                      
+  0x975f7c: ldur     x4, [x29, #-0x40]                           
+  0x975f80: stur     x7, [x29, #-8]                              
+  0x975f84: ldur     w8, [x1, #0x23]                             
+  0x975f88: add      x8, x8, x28, lsl #32                        
+  0x975f8c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975f90: cmp      w8, w16                                     
+  0x975f94: b.eq     #0x9760e4                                   
+  0x975f98: ldur     w8, [x1, #0x27]                             
+  0x975f9c: add      x8, x8, x28, lsl #32                        
+  0x975fa0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975fa4: cmp      w8, w16                                     
+  0x975fa8: b.eq     #0x9760f0                                   
+  0x975fac: ldur     w8, [x1, #0x2f]                             
+  0x975fb0: add      x8, x8, x28, lsl #32                        
+  0x975fb4: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975fb8: cmp      w8, w16                                     
+  0x975fbc: b.eq     #0x9760fc                                   
+  0x975fc0: ldur     w8, [x1, #0x33]                             
+  0x975fc4: add      x8, x8, x28, lsl #32                        
+  0x975fc8: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975fcc: cmp      w8, w16                                     
+  0x975fd0: b.eq     #0x976108                                   
+  0x975fd4: ldur     w8, [x1, #0x37]                             
+  0x975fd8: add      x8, x8, x28, lsl #32                        
+  0x975fdc: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975fe0: cmp      w8, w16                                     
+  0x975fe4: b.eq     #0x976114                                   
+  0x975fe8: ldur     w8, [x1, #0x43]                             
+  0x975fec: add      x8, x8, x28, lsl #32                        
+  0x975ff0: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x975ff4: cmp      w8, w16                                     
+  0x975ff8: b.eq     #0x976120                                   
+  0x975ffc: cmp      w4, w22                                     
+  0x976000: b.ne     #0x976008                                   
+  0x976004: mov      x4, x22                                     
+  0x976008: cmp      w4, w22                                     
+  0x97600c: b.ne     #0x97601c                                   
+  0x976010: bl       #0x97626c                                   
+  0x976014: mov      x5, x0                                      
+  0x976018: b        #0x976020                                   
+  0x97601c: mov      x5, x4                                      
+  0x976020: stur     x5, [x29, #-0x10]                           
+  0x976024: bl       #0x1bd77a4                                  
+  0x976028: stur     x0, [x29, #-0x40]                           
+  0x97602c: ldur     x16, [x29, #-0x38]                          
+  0x976030: ldur     x30, [x29, #-0x70]                          
+  0x976034: stp      x30, x16, [x15, #0x30]                      
+  0x976038: ldur     x16, [x29, #-0x18]                          
+  0x97603c: ldur     x30, [x29, #-0x30]                          
+  0x976040: stp      x30, x16, [x15, #0x20]                      
+  0x976044: ldur     x16, [x29, #-0x50]                          
+  0x976048: ldur     x30, [x29, #-8]                             
+  0x97604c: stp      x30, x16, [x15, #0x10]                      
+  0x976050: ldur     x16, [x29, #-0x58]                          
+  0x976054: ldur     x30, [x29, #-0x28]                          
+  0x976058: stp      x30, x16, [x15]                             
+  0x97605c: mov      x1, x0                                      
+  0x976060: ldur     x2, [x29, #-0x68]                           
+  0x976064: ldur     x3, [x29, #-0x60]                           
+  0x976068: ldur     x5, [x29, #-0x10]                           
+  0x97606c: ldur     x6, [x29, #-0x20]                           
+  0x976070: ldur     x7, [x29, #-0x48]                           
+  0x976074: bl       #0x97612c                                   
+  0x976078: ldur     x0, [x29, #-0x40]                           
+  0x97607c: mov      x15, x29                                    
+  0x976080: ldp      x29, x30, [x15], #0x10                      
+  0x976084: ret                                                  
+  0x976088: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x97608c: b        #0x975d4c                                   

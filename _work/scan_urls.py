@@ -1,5 +1,5 @@
 ﻿import re
-lines=open(r"E:\Projects\BkashRE\_work\dex_strings.txt",encoding="utf-8",errors="ignore").read().splitlines()
+lines=open(r"D:\Github\BkashRE\_work\dex_strings.txt",encoding="utf-8",errors="ignore").read().splitlines()
 urls=set()
 for l in lines:
     for m in re.findall(r"https?://[^\s\"'<>\)]+", l):

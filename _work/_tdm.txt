@@ -1,0 +1,43 @@
+﻿  0x1be5784: stp      x29, x30, [x15, #-0x10]!                    
+  0x1be5788: mov      x29, x15                                    
+  0x1be578c: sub      x15, x15, #0x10                             
+  0x1be5790: stur     x22, [x29, #-8]                             
+  0x1be5794: stur     x1, [x29, #-0x10]                           
+  0x1be5798: ldr      x16, [x26, #0x48]                           
+  0x1be579c: cmp      x15, x16                                    
+  0x1be57a0: b.ls     #0x1be57d8                                  
+  0x1be57a4: ldr      x0, [x27, #0x58]                              <<< [pp+0x58] TypeArguments: <int>
+  0x1be57a8: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1be57ac: ldur     x1, [x29, #-0x10]                           
+  0x1be57b0: add      x2, x27, #0x1c, lsl #12                     
+  0x1be57b4: ldr      x2, [x2, #0xc30]                              <<< [pp+0x1cc30] String: "OTP_SIM_SUBSCRIPTION_ID"
+  0x1be57b8: bl       #0x1be56a0                                  
+  0x1be57bc: mov      x1, x0                                      
+  0x1be57c0: stur     x1, [x29, #-0x10]                           
+  0x1be57c4: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1be57c8: cmp      w0, w22                                     
+  0x1be57cc: b.ne     #0x1be57d4                                  
+  0x1be57d0: mov      x0, #-2                                     
+  0x1be57d4: b        #0x1bc5ef4                                    ; ReturnAsyncStub
+  0x1be57d8: bl       #0x1e2f48c                                    ; StackOverflowSharedWithoutFPURegsStub
+  0x1be57dc: b        #0x1be57a4                                  
+  0x1be57e0: stp      x29, x30, [x15, #-0x10]!                    
+  0x1be57e4: mov      x29, x15                                    
+  0x1be57e8: sub      x15, x15, #0x70                             
+  0x1be57ec: stur     x22, [x29, #-8]                             
+  0x1be57f0: stur     x1, [x29, #-0x10]                           
+  0x1be57f4: mov      x16, x2                                     
+  0x1be57f8: mov      x2, x1                                      
+  0x1be57fc: mov      x1, x16                                     
+  0x1be5800: stur     x1, [x29, #-0x18]                           
+  0x1be5804: ldr      x16, [x26, #0x48]                           
+  0x1be5808: cmp      x15, x16                                    
+  0x1be580c: b.ls     #0x1be5b54                                  
+  0x1be5810: ldr      x0, [x27, #0x240]                             <<< [pp+0x240] TypeArguments: <void?>
+  0x1be5814: bl       #0x1bbfbf4                                    ; InitAsyncStub
+  0x1be5818: ldur     x1, [x29, #-0x10]                           
+  0x1be581c: bl       #0x1be25d4                                  
+  0x1be5820: mov      x1, x0                                      
+  0x1be5824: stur     x1, [x29, #-0x20]                           
+  0x1be5828: bl       #0x1bbf9b8                                    ; AwaitStub
+  0x1be582c: ldur     x1, [x29, #-0x10]                           

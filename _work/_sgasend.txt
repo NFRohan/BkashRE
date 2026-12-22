@@ -1,0 +1,72 @@
+﻿  0x1c74920: bl       #0xd74560                                   
+  0x1c74924: add      x1, x27, #9, lsl #12                        
+  0x1c74928: ldr      x1, [x1, #0x740]                              <<< [pp+0x9740] AnonymousClosure: static (0xdbc360), of [izC] 
+  0x1c7492c: mov      x2, x22                                     
+  0x1c74930: stur     x0, [x29, #-0x10]                           
+  0x1c74934: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1c74938: add      x16, x27, #9, lsl #12                       
+  0x1c7493c: ldr      x16, [x16, #0x748]                            <<< [pp+0x9748] TypeArguments: <Uqa, String, String>
+  0x1c74940: ldur     x30, [x29, #-0x10]                          
+  0x1c74944: stp      x30, x16, [x15, #8]                         
+  0x1c74948: str      x0, [x15]                                   
+  0x1c7494c: ldr      x4, [x27, #0x1588]                            <<< [pp+0x1588] List(5) [0x3, 0x2, 0x2, 0x2, Null]
+  0x1c74950: bl       #0xcf28f4                                   
+  0x1c74954: bl       #0xd74560                                   
+  0x1c74958: add      x1, x27, #9, lsl #12                        
+  0x1c7495c: ldr      x1, [x1, #0x750]                              <<< [pp+0x9750] AnonymousClosure: static (0xdbbab4), of [izC] 
+  0x1c74960: mov      x2, x22                                     
+  0x1c74964: stur     x0, [x29, #-0x10]                           
+  0x1c74968: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1c7496c: add      x16, x27, #9, lsl #12                       
+  0x1c74970: ldr      x16, [x16, #0x758]                            <<< [pp+0x9758] TypeArguments: <sga>
+  0x1c74974: ldur     x30, [x29, #-0x10]                          
+  0x1c74978: stp      x30, x16, [x15, #8]                         
+  0x1c7497c: str      x0, [x15]                                   
+  0x1c74980: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0x1c74984: bl       #0xce5798                                   
+  0x1c74988: bl       #0xd74560                                   
+  0x1c7498c: add      x1, x27, #9, lsl #12                        
+  0x1c74990: ldr      x1, [x1, #0x760]                              <<< [pp+0x9760] AnonymousClosure: static (0xdbba1c), of [izC] 
+  0x1c74994: mov      x2, x22                                     
+  0x1c74998: stur     x0, [x29, #-0x10]                           
+  0x1c7499c: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1c749a0: add      x16, x27, #9, lsl #12                       
+  0x1c749a4: ldr      x16, [x16, #0x768]                            <<< [pp+0x9768] TypeArguments: <Ula>
+  0x1c749a8: ldur     x30, [x29, #-0x10]                          
+  0x1c749ac: stp      x30, x16, [x15, #8]                         
+  0x1c749b0: str      x0, [x15]                                   
+  0x1c749b4: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0x1c749b8: bl       #0xce5798                                   
+  0x1c749bc: bl       #0xd74560                                   
+  0x1c749c0: add      x1, x27, #9, lsl #12                        
+  0x1c749c4: ldr      x1, [x1, #0x770]                              <<< [pp+0x9770] AnonymousClosure: static (0xdbb984), of [izC] 
+  0x1c749c8: mov      x2, x22                                     
+  0x1c749cc: stur     x0, [x29, #-0x10]                           
+  0x1c749d0: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1c749d4: add      x16, x27, #9, lsl #12                       
+  0x1c749d8: ldr      x16, [x16, #0x778]                            <<< [pp+0x9778] TypeArguments: <Xla>
+  0x1c749dc: ldur     x30, [x29, #-0x10]                          
+  0x1c749e0: stp      x30, x16, [x15, #8]                         
+  0x1c749e4: str      x0, [x15]                                   
+  0x1c749e8: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0x1c749ec: bl       #0xce5798                                   
+  0x1c749f0: bl       #0xd74560                                   
+  0x1c749f4: add      x1, x27, #9, lsl #12                        
+  0x1c749f8: ldr      x1, [x1, #0x780]                              <<< [pp+0x9780] AnonymousClosure: static (0xdbb90c), of [izC] 
+  0x1c749fc: mov      x2, x22                                     
+  0x1c74a00: stur     x0, [x29, #-0x10]                           
+  0x1c74a04: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1c74a08: add      x16, x27, #9, lsl #12                       
+  0x1c74a0c: ldr      x16, [x16, #0x788]                            <<< [pp+0x9788] TypeArguments: <Hva>
+  0x1c74a10: ldur     x30, [x29, #-0x10]                          
+  0x1c74a14: stp      x30, x16, [x15, #8]                         
+  0x1c74a18: str      x0, [x15]                                   
+  0x1c74a1c: ldr      x4, [x27, #0x48]                              <<< [pp+0x48] List(5) [0x1, 0x2, 0x2, 0x2, Null]
+  0x1c74a20: bl       #0xce5798                                   
+  0x1c74a24: bl       #0xd74560                                   
+  0x1c74a28: add      x1, x27, #9, lsl #12                        
+  0x1c74a2c: ldr      x1, [x1, #0x790]                              <<< [pp+0x9790] AnonymousClosure: static (0xdbb874), of [izC] 
+  0x1c74a30: mov      x2, x22                                     
+  0x1c74a34: stur     x0, [x29, #-0x10]                           
+  0x1c74a38: bl       #0x1e2e6b8                                    ; AllocateClosureStub
+  0x1c74a3c: add      x16, x27, #9, lsl #12                       

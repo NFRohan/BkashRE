@@ -1,0 +1,95 @@
+﻿  0x976524: stp      x29, x30, [x15, #-0x10]!                    
+  0x976528: mov      x29, x15                                    
+  0x97652c: sub      x15, x15, #8                                
+  0x976530: mov      x0, x1                                      
+  0x976534: stur     x1, [x29, #-8]                              
+  0x976538: cmp      w2, w22                                     
+  0x97653c: b.ne     #0x97654c                                   
+  0x976540: bl       #0x1bd77b0                                  
+  0x976544: mov      x1, x0                                      
+  0x976548: b        #0x976550                                   
+  0x97654c: mov      x1, x2                                      
+  0x976550: ldur     x0, [x29, #-8]                              
+  0x976554: stur     w0, [x1, #7]                                
+  0x976558: ldurb    w16, [x1, #-1]                              
+  0x97655c: ldurb    w17, [x0, #-1]                              
+  0x976560: and      x16, x17, x16, lsr #2                       
+  0x976564: tst      x16, x28, lsr #32                           
+  0x976568: b.eq     #0x976570                                   
+  0x97656c: bl       #0x1e2da74                                    ; WriteBarrierWrappersStub
+  0x976570: mov      x0, x1                                      
+  0x976574: mov      x15, x29                                    
+  0x976578: ldp      x29, x30, [x15], #0x10                      
+  0x97657c: ret                                                  
+  0x976580: stp      x29, x30, [x15, #-0x10]!                    
+  0x976584: mov      x29, x15                                    
+  0x976588: sub      x15, x15, #0x20                             
+  0x97658c: stur     x1, [x29, #-0x10]                           
+  0x976590: ldur     w0, [x4, #0x13]                             
+  0x976594: ldur     w2, [x4, #0x1f]                             
+  0x976598: add      x2, x2, x28, lsl #32                        
+  0x97659c: add      x16, x27, #0x10, lsl #12                    
+  0x9765a0: ldr      x16, [x16, #0x160]                            <<< [pp+0x10160] String: "Xci"
+  0x9765a4: cmp      w2, w16                                     
+  0x9765a8: b.ne     #0x9765cc                                   
+  0x9765ac: ldur     w2, [x4, #0x23]                             
+  0x9765b0: add      x2, x2, x28, lsl #32                        
+  0x9765b4: sub      w3, w0, w2                                  
+  0x9765b8: add      x2, x29, w3, sxtw #2                        
+  0x9765bc: ldr      x2, [x2, #8]                                
+  0x9765c0: mov      x3, x2                                      
+  0x9765c4: mov      x2, #1                                      
+  0x9765c8: b        #0x9765d4                                   
+  0x9765cc: mov      x3, x22                                     
+  0x9765d0: mov      x2, #0                                      
+  0x9765d4: stur     x3, [x29, #-8]                              
+  0x9765d8: lsl      x5, x2, #1                                  
+  0x9765dc: lsl      w2, w5, #1                                  
+  0x9765e0: add      w5, w2, #8                                  
+  0x9765e4: add      x16, x4, w5, sxtw #1                        
+  0x9765e8: ldur     w6, [x16, #0xf]                             
+  0x9765ec: add      x6, x6, x28, lsl #32                        
+  0x9765f0: add      x16, x27, #0x10, lsl #12                    
+  0x9765f4: ldr      x16, [x16, #0x168]                            <<< [pp+0x10168] String: "Xdm"
+  0x9765f8: cmp      w6, w16                                     
+  0x9765fc: b.ne     #0x976620                                   
+  0x976600: add      w5, w2, #0xa                                
+  0x976604: add      x16, x4, w5, sxtw #1                        
+  0x976608: ldur     w2, [x16, #0xf]                             
+  0x97660c: add      x2, x2, x28, lsl #32                        
+  0x976610: sub      w4, w0, w2                                  
+  0x976614: add      x0, x29, w4, sxtw #2                        
+  0x976618: ldr      x0, [x0, #8]                                
+  0x97661c: b        #0x976624                                   
+  0x976620: mov      x0, x22                                     
+  0x976624: ldr      x16, [x26, #0x48]                           
+  0x976628: cmp      x15, x16                                    
+  0x97662c: b.ls     #0x976798                                   
+  0x976630: cmp      w0, w22                                     
+  0x976634: b.ne     #0x976670                                   
+  0x976638: ldr      x0, [x26, #0x78]                            
+  0x97663c: ldr      x0, [x0, #0x2b58]                           
+  0x976640: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
+  0x976644: cmp      w0, w16                                     
+  0x976648: b.ne     #0x976658                                   
+  0x97664c: add      x2, x27, #8, lsl #12                        
+  0x976650: ldr      x2, [x2, #0x2f8]                              <<< [pp+0x82f8] Field <::.Sna>: static late (offset: 0x15ac)
+  0x976654: bl       #0x1e2d534                                    ; InitLateStaticFieldStub
+  0x976658: add      x16, x27, #9, lsl #12                       
+  0x97665c: ldr      x16, [x16, #0xef0]                            <<< [pp+0x9ef0] TypeArguments: <sFa>
+  0x976660: stp      x0, x16, [x15]                              
+  0x976664: ldr      x4, [x27, #0x680]                             <<< [pp+0x680] List(5) [0x1, 0x1, 0x1, 0x1, Null]
+  0x976668: bl       #0xabdad8                                   
+  0x97666c: bl       #0x976cec                                   
+  0x976670: ldur     x1, [x29, #-0x10]                           
+  0x976674: ldur     x2, [x29, #-8]                              
+  0x976678: stur     w0, [x1, #0xb]                              
+  0x97667c: ldurb    w16, [x1, #-1]                              
+  0x976680: ldurb    w17, [x0, #-1]                              
+  0x976684: and      x16, x17, x16, lsr #2                       
+  0x976688: tst      x16, x28, lsr #32                           
+  0x97668c: b.eq     #0x976694                                   
+  0x976690: bl       #0x1e2da74                                    ; WriteBarrierWrappersStub
+  0x976694: ldr      x0, [x26, #0x78]                            
+  0x976698: ldr      x0, [x0, #0x2b58]                           
+  0x97669c: ldr      x16, [x27, #0x40]                             <<< [pp+0x40] Sentinel
