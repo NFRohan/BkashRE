@@ -1,0 +1,288 @@
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse; (super Ljava/lang/Object;) =====
+  FIELD private executionStatus Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;
+  FIELD private functionCallIdentifier J
+  FIELD private processingEnd J
+  FIELD private processingStart J
+  FIELD private validityPeriod J
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getExecutionStatus()Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->executionStatus Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;
+      0004: return-object          v0
+
+  METHOD public getFunctionCallIdentifier()J
+      0000: iget-wide              v0, v2, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->functionCallIdentifier J
+      0004: return-wide            v0
+
+  METHOD public getProcessingEnd()J
+      0000: iget-wide              v0, v2, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->processingEnd J
+      0004: return-wide            v0
+
+  METHOD public getProcessingStart()J
+      0000: iget-wide              v0, v2, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->processingStart J
+      0004: return-wide            v0
+
+  METHOD public getValidityPeriod()J
+      0000: iget-wide              v0, v2, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->validityPeriod J
+      0004: return-wide            v0
+
+  METHOD public setExecutionStatus(Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->executionStatus Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;
+      0004: return-void            
+
+  METHOD public setFunctionCallIdentifier(J)V
+      0000: iput-wide              v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->functionCallIdentifier J
+      0004: return-void            
+
+  METHOD public setProcessingEnd(J)V
+      0000: iput-wide              v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->processingEnd J
+      0004: return-void            
+
+  METHOD public setProcessingStart(J)V
+      0000: iput-wide              v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->processingStart J
+      0004: return-void            
+
+  METHOD public setValidityPeriod(J)V
+      0000: iput-wide              v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;->validityPeriod J
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/common/ErrorCodes; (super Ljava/lang/Object;) =====
+  FIELD public static final REASON_MAP Ljava/util/Map;
+  FIELD public static final SUBJECT_MAP Ljava/util/Map;
+
+  METHOD static constructor <clinit>()V
+      0000: new-instance           v0, Ljava/util/HashMap;
+      0004: invoke-direct          v0, Ljava/util/HashMap;-><init>()V
+      000a: sput-object            v0, Lcom/konasl/konapayment/sdk/map/client/common/ErrorCodes;->SUBJECT_MAP Ljava/util/Map;
+      000e: new-instance           v1, Ljava/util/HashMap;
+      0012: invoke-direct          v1, Ljava/util/HashMap;-><init>()V
+      0018: sput-object            v1, Lcom/konasl/konapayment/sdk/map/client/common/ErrorCodes;->REASON_MAP Ljava/util/Map;
+      001c: const-string           v2, "User Registration"
+      0020: const-string           v3, "1"
+      0024: invoke-interface       v0, v3, v2, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+      002a: const-string           v0, "Validation Error"
+      002e: invoke-interface       v1, v3, v0, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+      0034: const-string           v0, "2"
+      0038: const-string           v2, "Duplicate Resource"
+      003c: invoke-interface       v1, v0, v2, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+      0042: const-string           v0, "3"
+      0046: const-string           v2, "Unknown"
+      004a: invoke-interface       v1, v0, v2, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+      0050: return-void            
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus; (super Ljava/lang/Object;) =====
+  FIELD private statusCodeData Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;
+  FIELD private statusType Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getStatusCodeData()Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;->statusCodeData Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;
+      0004: return-object          v0
+
+  METHOD public getStatusType()Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;->statusType Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0004: return-object          v0
+
+  METHOD public setStatusCodeData(Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;->statusCodeData Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;
+      0004: return-void            
+
+  METHOD public setStatusType(Lcom/konasl/konapayment/sdk/map/client/common/StatusType;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/ExecutionStatus;->statusType Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/common/ServerConstructionResponse; (super Ljava/lang/Object;) =====
+  FIELD private contents Ljava/lang/String;
+  FIELD private return_status Ljava/lang/String;
+  FIELD private title Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getContents()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/ServerConstructionResponse;->contents Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getReturn_status()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/ServerConstructionResponse;->return_status Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getTitle()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/ServerConstructionResponse;->title Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setContents(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/ServerConstructionResponse;->contents Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setReturn_status(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/ServerConstructionResponse;->return_status Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setTitle(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/ServerConstructionResponse;->title Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData; (super Ljava/lang/Object;) =====
+  FIELD private message Ljava/lang/String;
+  FIELD private reason Ljava/lang/String;
+  FIELD private subject Ljava/lang/String;
+  FIELD private subjectIdentifier Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getMessage()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->message Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getReason()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->reason Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getSubject()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->subject Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getSubjectIdentifier()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->subjectIdentifier Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setMessage(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->message Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setReason(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->reason Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setSubject(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->subject Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setSubjectIdentifier(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusCodeData;->subjectIdentifier Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/common/StatusType; (super Ljava/lang/Enum;) =====
+  FIELD private static final synthetic $VALUES [Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+  FIELD public static final enum EXECUTED_SUCCESS Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+  FIELD public static final enum EXECUTED_WITH_WARNING Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+  FIELD public static final enum EXPIRED Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+  FIELD public static final enum FAILED Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+
+  METHOD private static synthetic $values()[Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0000: const/4                v0, 4
+      0002: new-array              v0, v0, [Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0006: sget-object            v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->EXECUTED_SUCCESS Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      000a: const/4                v2, 0
+      000c: aput-object            v1, v0, v2
+      0010: sget-object            v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->EXECUTED_WITH_WARNING Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0014: const/4                v2, 1
+      0016: aput-object            v1, v0, v2
+      001a: sget-object            v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->FAILED Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      001e: const/4                v2, 2
+      0020: aput-object            v1, v0, v2
+      0024: sget-object            v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->EXPIRED Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0028: const/4                v2, 3
+      002a: aput-object            v1, v0, v2
+      002e: return-object          v0
+
+  METHOD static constructor <clinit>()V
+      0000: new-instance           v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0004: const-string           v1, "EXECUTED_SUCCESS"
+      0008: const/4                v2, 0
+      000a: invoke-direct          v0, v1, v2, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;-><init>(Ljava/lang/String; I)V
+      0010: sput-object            v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->EXECUTED_SUCCESS Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0014: new-instance           v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0018: const-string           v1, "EXECUTED_WITH_WARNING"
+      001c: const/4                v2, 1
+      001e: invoke-direct          v0, v1, v2, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;-><init>(Ljava/lang/String; I)V
+      0024: sput-object            v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->EXECUTED_WITH_WARNING Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0028: new-instance           v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      002c: const-string           v1, "FAILED"
+      0030: const/4                v2, 2
+      0032: invoke-direct          v0, v1, v2, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;-><init>(Ljava/lang/String; I)V
+      0038: sput-object            v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->FAILED Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      003c: new-instance           v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0040: const-string           v1, "EXPIRED"
+      0044: const/4                v2, 3
+      0046: invoke-direct          v0, v1, v2, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;-><init>(Ljava/lang/String; I)V
+      004c: sput-object            v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->EXPIRED Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0050: invoke-static          Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->$values()[Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0056: move-result-object     v0
+      0058: sput-object            v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->$VALUES [Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      005c: return-void            
+
+  METHOD private constructor <init>(Ljava/lang/String; I)V
+      0000: invoke-direct          v0, v1, v2, Ljava/lang/Enum;-><init>(Ljava/lang/String; I)V
+      0006: return-void            
+
+  METHOD public static fromValue(Ljava/lang/String;)Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0000: invoke-static          v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->valueOf(Ljava/lang/String;)Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0006: move-result-object     v0
+      0008: return-object          v0
+
+  METHOD public static valueOf(Ljava/lang/String;)Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0000: const-class            v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0004: invoke-static          v0, v1, Ljava/lang/Enum;->valueOf(Ljava/lang/Class; Ljava/lang/String;)Ljava/lang/Enum;
+      000a: move-result-object     v1
+      000c: check-cast             v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0010: return-object          v1
+
+  METHOD public static values()[Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0000: sget-object            v0, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->$VALUES [Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0004: invoke-virtual         v0, [Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->clone()Ljava/lang/Object;
+      000a: move-result-object     v0
+      000c: check-cast             v0, [Lcom/konasl/konapayment/sdk/map/client/common/StatusType;
+      0010: return-object          v0
+
+  METHOD public toString()Ljava/lang/String;
+      0000: invoke-virtual         v1, Lcom/konasl/konapayment/sdk/map/client/common/StatusType;->value()Ljava/lang/String;
+      0006: move-result-object     v0
+      0008: return-object          v0
+
+  METHOD public value()Ljava/lang/String;
+      0000: invoke-virtual         v1, Ljava/lang/Enum;->name()Ljava/lang/String;
+      0006: move-result-object     v0
+      0008: return-object          v0
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/enums/ApiResponseReasonCode$ComponentCode; (super Ljava/lang/Object;) =====
+  FIELD public static final SPG Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000200CD3A5FA0>
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/enums/ApiResponseReasonCode$ReasonCode; (super Ljava/lang/Object;) =====
+  FIELD public static final RPI_NOT_ACTIVE Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000200CD3A60F0>
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/enums/ApiResponseReasonCode; (super Ljava/lang/Object;) =====
+  FIELD public static final CODE_SEPARATOR Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000200CD3A6240>

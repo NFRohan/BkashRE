@@ -1,0 +1,1617 @@
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary; (super Ljava/lang/Object;) =====
+  FIELD public static final STATUS_SECURE I
+
+  METHOD public abstract checkRootedDevice()I
+
+  METHOD public abstract checkRootedFiles()I
+
+  METHOD public abstract checkSuperUserDetection()I
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/nativepackage/Utility; (super Ljava/lang/Object;) =====
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public static getStringFromByteArray([B)Ljava/lang/String;
+      0000: new-instance           v0, Ljava/lang/String;
+      0004: invoke-direct          v0, v1, Ljava/lang/String;-><init>([B)V
+      000a: return-object          v0
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/CryptoUtil; (super Ljava/lang/Object;) =====
+  FIELD public static final CERTIFICATE_TYPE Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000201249C17C0>
+  FIELD public static final ENCRYPTION_ALGORITHM Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000201249C1850>
+  FIELD public static final KEYPAIR_GENERATOR_ALG Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000201249C18B0>
+  FIELD public static final KEY_SIZE I = <androguard.core.dex.EncodedValue object at 0x00000201249C1940>
+  FIELD public static final SHA_256 Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000201249C19A0>
+  FIELD private static final SHA_256_SALT_VALUE Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000201249C1A30>
+  FIELD public static final sharedPrefKey [B
+
+  METHOD static constructor <clinit>()V
+      0000: const/16               v0, 32
+      0004: new-array              v0, v0, [B
+      0008: fill-array-data        v0, +0000006h
+      000e: sput-object            v0, Lkonashield/security/konasl/com/konashield/security/CryptoUtil;->sharedPrefKey [B
+      0012: return-void            
+      0014: fill-array-data-payload b'+~\x15\x16(\xae\xd2\xa6\xab\xf7\x15\x88\t\xcfO<+~\x15\x16(\xae\xd2\xa6\xab\xf7\x15\x88\t\xcfO<' | \x2b\x7e\x15\x16\x28\xae\xd2\xa6\xab\xf7\x15\x88\x09\xcf\x4f\x3c\x2b\x7e\x15\x16\x28\xae\xd2\xa6\xab\xf7\x15\x88\x09\xcf\x4f\x3c
+
+  METHOD constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public static getHash([B)[B
+      0000: const-string           v0, "SHA-256"
+      0004: invoke-static          v1, v0, Lkonashield/security/konasl/com/konashield/security/CryptoUtil;->getHash([B Ljava/lang/String;)[B
+      000a: move-result-object     v1
+      000c: return-object          v1
+
+  METHOD public static getHash([B Ljava/lang/String;)[B
+      0000: invoke-static          v1, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+      0006: move-result-object     v1
+      0008: goto                   +2h
+      000a: const/4                v1, 0
+      000c: invoke-virtual         v1, Ljava/security/MessageDigest;->reset()V
+      0012: invoke-virtual         v1, v0, Ljava/security/MessageDigest;->digest([B)[B
+      0018: move-result-object     v0
+      001a: return-object          v0
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker; (super Ljava/lang/Object;) =====
+
+  METHOD public abstract isAppOnDebugMode()Z
+
+  METHOD public abstract isAppRunningOnEmulator()Z
+
+  METHOD public abstract isUsbDebugOn()Z
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/HookChecker; (super Ljava/lang/Object;) =====
+
+  METHOD public abstract isApplicationHooked()Z
+
+  METHOD public abstract isHookedApplicationInstalled()Z
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener; (super Ljava/lang/Object;) =====
+
+  METHOD public abstract onDebugDetected()V
+
+  METHOD public abstract onEmulatorDetected()V
+
+  METHOD public abstract onHookApplicationInstalled()V
+
+  METHOD public abstract onHookDetected()V
+
+  METHOD public abstract onMalwareScanPerformed(Ljava/util/List;)V
+
+  METHOD public abstract onRootDetected()V
+
+  METHOD public abstract onShieldInitialized()V
+
+  METHOD public abstract onTamperDetected()V
+
+  METHOD public abstract onUsbDebugOn()V
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/KonaShieldManager; (super Ljava/lang/Object;) =====
+  FIELD private static appSignature Ljava/lang/String;
+  FIELD private static konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+  FIELD private context Landroid/content/Context;
+  FIELD private deviceCompatibilityChecker Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;
+  FIELD private hookChecker Lkonashield/security/konasl/com/konashield/security/HookChecker;
+  FIELD  intent Landroid/content/Intent;
+  FIELD private isCrashEnabledOnDebugDetected Z
+  FIELD private isCrashEnabledOnEmulatorDetected Z
+  FIELD private isCrashEnabledOnHookDetected Z
+  FIELD private isCrashEnabledOnRootDetected Z
+  FIELD  isRoutineCheckEnabled Z
+  FIELD  konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+  FIELD private malwareScanner Lkonashield/security/konasl/com/konashield/security/MalwareScanner;
+  FIELD  routineCheckTimeInterval J
+  FIELD private tamperChecker Lkonashield/security/konasl/com/konashield/security/TamperChecker;
+
+  METHOD static constructor <clinit>()V
+      0000: return-void            
+
+  METHOD private constructor <init>(Landroid/content/Context;)V
+      0000: invoke-direct          v2, Ljava/lang/Object;-><init>()V
+      0006: const/4                v0, 1
+      0008: iput-boolean           v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isRoutineCheckEnabled Z
+      000c: const-wide/16          v0, 5000
+      0010: iput-wide              v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->routineCheckTimeInterval J
+      0014: const/4                v0, 0
+      0016: iput-boolean           v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnRootDetected Z
+      001a: iput-boolean           v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnDebugDetected Z
+      001e: iput-boolean           v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnHookDetected Z
+      0022: iput-boolean           v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnEmulatorDetected Z
+      0026: iput-object            v3, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->context Landroid/content/Context;
+      002a: sput-object            v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      002e: new-instance           v0, Lkonashield/security/konasl/com/konashield/security/TamperCheckerImpl;
+      0032: invoke-direct          v0, Lkonashield/security/konasl/com/konashield/security/TamperCheckerImpl;-><init>()V
+      0038: iput-object            v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->tamperChecker Lkonashield/security/konasl/com/konashield/security/TamperChecker;
+      003c: new-instance           v0, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;
+      0040: invoke-direct          v0, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;-><init>()V
+      0046: iput-object            v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->deviceCompatibilityChecker Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;
+      004a: new-instance           v0, Lkonashield/security/konasl/com/konashield/security/MalwareScannerImpl;
+      004e: invoke-direct          v0, v3, Lkonashield/security/konasl/com/konashield/security/MalwareScannerImpl;-><init>(Landroid/content/Context;)V
+      0054: iput-object            v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->malwareScanner Lkonashield/security/konasl/com/konashield/security/MalwareScanner;
+      0058: new-instance           v3, Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl;
+      005c: invoke-direct          v3, Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl;-><init>()V
+      0062: iput-object            v3, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->hookChecker Lkonashield/security/konasl/com/konashield/security/HookChecker;
+      0066: return-void            
+
+  METHOD private constructor <init>(Landroid/content/Context; Ljava/lang/String;)V
+      0000: invoke-direct          v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;-><init>(Landroid/content/Context;)V
+      0006: sput-object            v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->appSignature Ljava/lang/String;
+      000a: return-void            
+
+  METHOD public static getAppSignature()Ljava/lang/String;
+      0000: sget-object            v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->appSignature Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public static getInstance()Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0000: sget-object            v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0004: if-eqz                 v0, +003h
+      0008: return-object          v0
+      000a: new-instance           v0, Ljava/lang/RuntimeException;
+      000e: const-string           v1, "KonaShieldManager is not created yet. Use getInstance(context) method to create"
+      0012: invoke-direct          v0, v1, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+      0018: throw                  v0
+
+  METHOD public static getInstance(Landroid/content/Context;)Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0000: sget-object            v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0004: if-nez                 v0, +009h
+      0008: new-instance           v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      000c: invoke-direct          v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;-><init>(Landroid/content/Context;)V
+      0012: sput-object            v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0016: sget-object            v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      001a: return-object          v1
+
+  METHOD public static getInstance(Landroid/content/Context; Ljava/lang/String;)Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0000: sget-object            v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0004: if-nez                 v0, +007h
+      0008: new-instance           v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      000c: invoke-direct          v0, v1, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;-><init>(Landroid/content/Context; Ljava/lang/String;)V
+      0012: sget-object            v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0016: return-object          v1
+
+  METHOD private isCrashEnabledOnDebugDetected()Z
+      0000: iget-boolean           v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnDebugDetected Z
+      0004: return                 v0
+
+  METHOD private isCrashEnabledOnEmulatorDetected()Z
+      0000: iget-boolean           v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnEmulatorDetected Z
+      0004: return                 v0
+
+  METHOD private isCrashEnabledOnRootDetected()Z
+      0000: iget-boolean           v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnRootDetected Z
+      0004: return                 v0
+
+  METHOD private setCrashEnabledOnDebugDetected(Z)V
+      0000: iput-boolean           v1, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnDebugDetected Z
+      0004: return-void            
+
+  METHOD private setCrashEnabledOnEmulatorDetected(Z)V
+      0000: iput-boolean           v1, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnEmulatorDetected Z
+      0004: return-void            
+
+  METHOD private setCrashEnabledOnRootDetected(Z)V
+      0000: iput-boolean           v1, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnRootDetected Z
+      0004: return-void            
+
+  METHOD public checkForHook()Z
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->hookChecker Lkonashield/security/konasl/com/konashield/security/HookChecker;
+      0004: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/HookChecker;->isApplicationHooked()Z
+      000a: move-result            v0
+      000c: if-eqz                 v0, +00bh
+      0010: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0014: if-eqz                 v0, +005h
+      0018: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onHookDetected()V
+      001e: const/4                v0, 1
+      0020: return                 v0
+      0022: const/4                v0, 0
+      0024: return                 v0
+
+  METHOD public getContext()Landroid/content/Context;
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->context Landroid/content/Context;
+      0004: return-object          v0
+
+  METHOD public getKonaShieldActionListener()Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0004: return-object          v0
+
+  METHOD public isCrashEnabledOnHookDetected()Z
+      0000: iget-boolean           v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnHookDetected Z
+      0004: return                 v0
+
+  METHOD public isHookedApplicationInstalled()Z
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->hookChecker Lkonashield/security/konasl/com/konashield/security/HookChecker;
+      0004: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/HookChecker;->isHookedApplicationInstalled()Z
+      000a: move-result            v0
+      000c: if-eqz                 v0, +00bh
+      0010: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0014: if-eqz                 v0, +005h
+      0018: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onHookApplicationInstalled()V
+      001e: const/4                v0, 1
+      0020: return                 v0
+      0022: const/4                v0, 0
+      0024: return                 v0
+
+  METHOD public runDebugCheck()Z
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->deviceCompatibilityChecker Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;
+      0004: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;->isAppOnDebugMode()Z
+      000a: move-result            v0
+      000c: if-eqz                 v0, +00bh
+      0010: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0014: if-eqz                 v0, +005h
+      0018: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onDebugDetected()V
+      001e: const/4                v0, 1
+      0020: return                 v0
+      0022: const/4                v0, 0
+      0024: return                 v0
+
+  METHOD public runEmulatorCheck()Z
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->deviceCompatibilityChecker Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;
+      0004: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;->isAppRunningOnEmulator()Z
+      000a: move-result            v0
+      000c: if-eqz                 v0, +00bh
+      0010: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0014: if-eqz                 v0, +005h
+      0018: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onEmulatorDetected()V
+      001e: const/4                v0, 1
+      0020: return                 v0
+      0022: const/4                v0, 0
+      0024: return                 v0
+
+  METHOD public runRootingCheck()I
+      0000: invoke-static          Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->getInstance()Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;
+      0006: move-result-object     v0
+      0008: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;->checkRootedDevice()I
+      000e: move-result            v1
+      0010: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;->checkSuperUserDetection()I
+      0016: move-result            v2
+      0018: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;->checkRootedFiles()I
+      001e: move-result            v0
+      0020: filled-new-array       v1, v2, v0, [I
+      0026: move-result-object     v0
+      0028: const/4                v1, 0
+      002a: const/4                v2, 0
+      002c: const/4                v3, 3
+      002e: if-ge                  v1, v3, +00ch
+      0032: if-nez                 v2, +004h
+      0036: aget                   v2, v0, v1
+      003a: if-lez                 v2, +003h
+      003e: goto                   +4h
+      0040: add-int/lit8           v1, v1, 1
+      0044: goto                   -ch
+      0046: if-lez                 v2, +009h
+      004a: iget-object            v0, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      004e: if-eqz                 v0, +005h
+      0052: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onRootDetected()V
+      0058: return                 v2
+
+  METHOD public runTamperCheck()Z
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->tamperChecker Lkonashield/security/konasl/com/konashield/security/TamperChecker;
+      0004: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/TamperChecker;->isApplicationTampered()Z
+      000a: move-result            v0
+      000c: if-eqz                 v0, +00bh
+      0010: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0014: if-eqz                 v0, +005h
+      0018: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onTamperDetected()V
+      001e: const/4                v0, 1
+      0020: return                 v0
+      0022: const/4                v0, 0
+      0024: return                 v0
+
+  METHOD public runUsbDebugOn()Z
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->deviceCompatibilityChecker Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;
+      0004: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityChecker;->isUsbDebugOn()Z
+      000a: move-result            v0
+      000c: if-eqz                 v0, +00bh
+      0010: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0014: if-eqz                 v0, +005h
+      0018: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onUsbDebugOn()V
+      001e: const/4                v0, 1
+      0020: return                 v0
+      0022: const/4                v0, 0
+      0024: return                 v0
+
+  METHOD public scanForMalwares()Ljava/util/List;
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0004: invoke-direct          v0, Ljava/util/ArrayList;-><init>()V
+      000a: iget-object            v1, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->malwareScanner Lkonashield/security/konasl/com/konashield/security/MalwareScanner;
+      000e: invoke-interface       v1, Lkonashield/security/konasl/com/konashield/security/MalwareScanner;->scanForMalwares()Ljava/util/List;
+      0014: move-result-object     v1
+      0016: invoke-interface       v1, Ljava/util/List;->iterator()Ljava/util/Iterator;
+      001c: move-result-object     v2
+      001e: invoke-interface       v2, Ljava/util/Iterator;->hasNext()Z
+      0024: move-result            v3
+      0026: if-eqz                 v3, +00ch
+      002a: invoke-interface       v2, Ljava/util/Iterator;->next()Ljava/lang/Object;
+      0030: move-result-object     v3
+      0032: check-cast             v3, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;
+      0036: invoke-interface       v0, v3, Ljava/util/List;->add(Ljava/lang/Object;)Z
+      003c: goto                   -fh
+      003e: iget-object            v2, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0042: if-eqz                 v2, +005h
+      0046: invoke-interface       v2, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onMalwareScanPerformed(Ljava/util/List;)V
+      004c: return-object          v0
+
+  METHOD public setActionListener(Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;)V
+      0000: iput-object            v1, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->konaShieldActionListener Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      0004: return-void            
+
+  METHOD public setCrashEnabledOnHookDetected(Z)V
+      0000: iput-boolean           v1, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnHookDetected Z
+      0004: return-void            
+
+  METHOD public setRoutineCheckEnabled(Z J)V
+      0000: iput-boolean           v1, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isRoutineCheckEnabled Z
+      0004: iput-wide              v2, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->routineCheckTimeInterval J
+      0008: return-void            
+
+  METHOD public startService()V
+      0000: new-instance           v0, Landroid/content/Intent;
+      0004: iget-object            v1, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->context Landroid/content/Context;
+      0008: const-class            v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;
+      000c: invoke-direct          v0, v1, v2, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+      0012: iput-object            v0, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->intent Landroid/content/Intent;
+      0016: const-string           v1, "isRoutineCheckEnabled"
+      001a: iget-boolean           v2, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isRoutineCheckEnabled Z
+      001e: invoke-virtual         v0, v1, v2, Landroid/content/Intent;->putExtra(Ljava/lang/String; Z)Landroid/content/Intent;
+      0024: iget-object            v0, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->intent Landroid/content/Intent;
+      0028: const-string           v1, "routineCheckTimeInterval"
+      002c: iget-wide              v2, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->routineCheckTimeInterval J
+      0030: invoke-virtual         v0, v1, v2, v3, Landroid/content/Intent;->putExtra(Ljava/lang/String; J)Landroid/content/Intent;
+      0036: iget-object            v0, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->context Landroid/content/Context;
+      003a: iget-object            v1, v4, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->intent Landroid/content/Intent;
+      003e: invoke-virtual         v0, v1, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
+      0044: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/KonaShieldService$1; (super Ljava/util/TimerTask;) =====
+  FIELD final synthetic this$0 Lkonashield/security/konasl/com/konashield/security/KonaShieldService;
+
+  METHOD constructor <init>(Lkonashield/security/konasl/com/konashield/security/KonaShieldService;)V
+      0000: iput-object            v1, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldService$1;->this$0 Lkonashield/security/konasl/com/konashield/security/KonaShieldService;
+      0004: invoke-direct          v0, Ljava/util/TimerTask;-><init>()V
+      000a: return-void            
+
+  METHOD public run()V
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService$1;->this$0 Lkonashield/security/konasl/com/konashield/security/KonaShieldService;
+      0004: invoke-static          v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->access$000(Lkonashield/security/konasl/com/konashield/security/KonaShieldService;)V
+      000a: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/KonaShieldService; (super Landroid/app/Service;) =====
+  FIELD public static final IS_ROUTINE_CHECK_ENABLED Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000201249C1B80>
+  FIELD public static final ROUTINE_CHECK_TIME_INTERVAL Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x00000201249C1BE0>
+  FIELD public static isServiceRunning Z = <androguard.core.dex.EncodedValue object at 0x00000201249C1C40>
+  FIELD  isRoutineCheckEnabled Z
+  FIELD private konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+  FIELD  routineCheckTimeInterval J
+  FIELD  timer Ljava/util/Timer;
+  FIELD  timerTask Ljava/util/TimerTask;
+
+  METHOD static constructor <clinit>()V
+      0000: return-void            
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v2, Landroid/app/Service;-><init>()V
+      0006: const-wide/16          v0, 5000
+      000a: iput-wide              v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->routineCheckTimeInterval J
+      000e: const/4                v0, 0
+      0010: iput-boolean           v0, v2, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->isRoutineCheckEnabled Z
+      0014: return-void            
+
+  METHOD static synthetic access$000(Lkonashield/security/konasl/com/konashield/security/KonaShieldService;)V
+      0000: invoke-direct          v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->runRoutineCheck()V
+      0006: return-void            
+
+  METHOD private runRoutineCheck()V
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0004: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->runTamperCheck()Z
+      000a: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      000e: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->runDebugCheck()Z
+      0014: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0018: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->runUsbDebugOn()Z
+      001e: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0022: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->runEmulatorCheck()Z
+      0028: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      002c: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->checkForHook()Z
+      0032: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0036: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isHookedApplicationInstalled()Z
+      003c: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0040: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->runRootingCheck()I
+      0046: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      004a: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->scanForMalwares()Ljava/util/List;
+      0050: return-void            
+
+  METHOD public onBind(Landroid/content/Intent;)Landroid/os/IBinder;
+      0000: new-instance           v2, Ljava/lang/UnsupportedOperationException;
+      0004: const-string           v0, "Not Supported"
+      0008: invoke-direct          v2, v0, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+      000e: throw                  v2
+
+  METHOD public onCreate()V
+      0000: invoke-super           v1, Landroid/app/Service;->onCreate()V
+      0006: const/4                v0, 1
+      0008: sput-boolean           v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->isServiceRunning Z
+      000c: return-void            
+
+  METHOD public onDestroy()V
+      0000: invoke-super           v1, Landroid/app/Service;->onDestroy()V
+      0006: const/4                v0, 0
+      0008: sput-boolean           v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->isServiceRunning Z
+      000c: return-void            
+
+  METHOD public onStartCommand(Landroid/content/Intent; I I)I
+      0000: if-eqz                 v9, +060h
+      0004: invoke-virtual         v9, Landroid/content/Intent;->getExtras()Landroid/os/Bundle;
+      000a: move-result-object     v0
+      000c: if-nez                 v0, +003h
+      0010: goto                   +58h
+      0012: invoke-virtual         v8, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+      0018: move-result-object     v0
+      001a: invoke-static          v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getInstance(Landroid/content/Context;)Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0020: move-result-object     v0
+      0022: iput-object            v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0026: new-instance           v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldService$1;
+      002a: invoke-direct          v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService$1;-><init>(Lkonashield/security/konasl/com/konashield/security/KonaShieldService;)V
+      0030: iput-object            v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->timerTask Ljava/util/TimerTask;
+      0034: invoke-virtual         v9, Landroid/content/Intent;->getExtras()Landroid/os/Bundle;
+      003a: move-result-object     v0
+      003c: const-string           v1, "isRoutineCheckEnabled"
+      0040: invoke-virtual         v0, v1, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
+      0046: move-result            v1
+      0048: iput-boolean           v1, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->isRoutineCheckEnabled Z
+      004c: const-string           v1, "routineCheckTimeInterval"
+      0050: invoke-virtual         v0, v1, Landroid/os/BaseBundle;->getLong(Ljava/lang/String;)J
+      0056: move-result-wide       v0
+      0058: iput-wide              v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->routineCheckTimeInterval J
+      005c: new-instance           v2, Ljava/util/Timer;
+      0060: invoke-direct          v2, Ljava/util/Timer;-><init>()V
+      0066: iput-object            v2, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->timer Ljava/util/Timer;
+      006a: iget-boolean           v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->isRoutineCheckEnabled Z
+      006e: if-eqz                 v0, +00ch
+      0072: iget-object            v3, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->timerTask Ljava/util/TimerTask;
+      0076: const-wide/16          v4, 1000
+      007a: iget-wide              v6, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->routineCheckTimeInterval J
+      007e: invoke-virtual/range   v2 ... v7, Ljava/util/Timer;->scheduleAtFixedRate(Ljava/util/TimerTask; J J)V
+      0084: goto                   +8h
+      0086: iget-object            v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->timerTask Ljava/util/TimerTask;
+      008a: const-wide/16          v3, 1000
+      008e: invoke-virtual         v2, v0, v3, v4, Ljava/util/Timer;->schedule(Ljava/util/TimerTask; J)V
+      0094: iget-object            v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0098: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getKonaShieldActionListener()Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      009e: move-result-object     v0
+      00a0: if-eqz                 v0, +00bh
+      00a4: iget-object            v0, v8, Lkonashield/security/konasl/com/konashield/security/KonaShieldService;->konaShieldManager Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      00a8: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getKonaShieldActionListener()Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;
+      00ae: move-result-object     v0
+      00b0: invoke-interface       v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;->onShieldInitialized()V
+      00b6: invoke-super           v8, v9, v10, v11, Landroid/app/Service;->onStartCommand(Landroid/content/Intent; I I)I
+      00bc: move-result            v9
+      00be: return                 v9
+      00c0: invoke-virtual         v8, Landroid/app/Service;->stopSelf()V
+      00c6: invoke-super           v8, v9, v10, v11, Landroid/app/Service;->onStartCommand(Landroid/content/Intent; I I)I
+      00cc: move-result            v9
+      00ce: return                 v9
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/MalwareScanResult; (super Ljava/lang/Object;) =====
+  FIELD private description Ljava/lang/String;
+  FIELD private packageName Ljava/lang/String;
+
+  METHOD public constructor <init>(Ljava/lang/String; Ljava/lang/String;)V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: iput-object            v1, v0, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;->packageName Ljava/lang/String;
+      000a: iput-object            v2, v0, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;->description Ljava/lang/String;
+      000e: return-void            
+
+  METHOD public getDescription()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;->description Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getPackageName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;->packageName Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setDescription(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;->description Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setPackageName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;->packageName Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/MalwareScanner; (super Ljava/lang/Object;) =====
+
+  METHOD public abstract scanForMalwares()Ljava/util/List;
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/RootChecker; (super Ljava/lang/Object;) =====
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/TamperChecker; (super Ljava/lang/Object;) =====
+
+  METHOD public abstract isApplicationTampered()Z
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl; (super Ljava/lang/Object;) =====
+  FIELD private static shieldNativeLibrary Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;
+  FIELD  SHIELD_LIB Ljava/lang/String;
+
+  METHOD private constructor <init>()V
+      0000: invoke-direct          v1, Ljava/lang/Object;-><init>()V
+      0006: const-string           v0, "shield"
+      000a: iput-object            v0, v1, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->SHIELD_LIB Ljava/lang/String;
+      000e: invoke-static          v0, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+      0014: return-void            
+
+  METHOD public static getInstance()Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;
+      0000: sget-object            v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->shieldNativeLibrary Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;
+      0004: if-nez                 v0, +009h
+      0008: new-instance           v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;
+      000c: invoke-direct          v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;-><init>()V
+      0012: sput-object            v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->shieldNativeLibrary Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;
+      0016: sget-object            v0, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->shieldNativeLibrary Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibrary;
+      001a: return-object          v0
+
+  METHOD public checkRootedDevice()I
+      0000: invoke-virtual         v1, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->rDk()I
+      0006: move-result            v0
+      0008: return                 v0
+
+  METHOD public checkRootedFiles()I
+      0000: invoke-virtual         v1, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->fDr()I
+      0006: move-result            v0
+      0008: return                 v0
+
+  METHOD public checkSuperUserDetection()I
+      0000: invoke-virtual         v1, Lkonashield/security/konasl/com/konashield/nativepackage/ShieldNativeLibraryImpl;->uDs()I
+      0006: move-result            v0
+      0008: return                 v0
+
+  METHOD public native fDr()I
+
+  METHOD public native rDk()I
+
+  METHOD public native uDs()I
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl; (super Ljava/lang/Object;) =====
+  FIELD private static final TAG Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x0000020124A357C0>
+  FIELD private context Landroid/content/Context;
+
+  METHOD static constructor <clinit>()V
+      0000: return-void            
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v1, Ljava/lang/Object;-><init>()V
+      0006: invoke-static          Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getInstance()Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      000c: move-result-object     v0
+      000e: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getContext()Landroid/content/Context;
+      0014: move-result-object     v0
+      0016: iput-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->context Landroid/content/Context;
+      001a: return-void            
+
+  METHOD private getSystemProperty(Ljava/lang/String;)Ljava/lang/String;
+      0000: const-string           v0, "android.os.SystemProperties"
+      0004: invoke-static          v0, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+      000a: move-result-object     v0
+      000c: const/4                v1, 1
+      000e: new-array              v2, v1, [Ljava/lang/Class;
+      0012: const-class            v3, Ljava/lang/String;
+      0016: const/4                v4, 0
+      0018: aput-object            v3, v2, v4
+      001c: const-string           v3, "get"
+      0020: invoke-virtual         v0, v3, v2, Ljava/lang/Class;->getMethod(Ljava/lang/String; [Ljava/lang/Class;)Ljava/lang/reflect/Method;
+      0026: move-result-object     v2
+      0028: new-array              v1, v1, [Ljava/lang/Object;
+      002c: aput-object            v6, v1, v4
+      0030: invoke-virtual         v2, v0, v1, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object; [Ljava/lang/Object;)Ljava/lang/Object;
+      0036: move-result-object     v6
+      0038: check-cast             v6, Ljava/lang/String;
+      003c: return-object          v6
+
+  METHOD public isAppOnDebugMode()Z
+      0000: iget-object            v0, v4, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->context Landroid/content/Context;
+      0004: invoke-virtual         v0, Landroid/content/Context;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+      000a: move-result-object     v0
+      000c: iget                   v0, v0, Landroid/content/pm/ApplicationInfo;->flags I
+      0010: sget-object            v1, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->TAG Ljava/lang/String;
+      0014: new-instance           v2, Ljava/lang/StringBuilder;
+      0018: invoke-direct          v2, Ljava/lang/StringBuilder;-><init>()V
+      001e: const-string           v3, " Debug flag "
+      0022: invoke-virtual         v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0028: invoke-virtual         v2, v0, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      002e: const-string           v3, "  Debuggable : "
+      0032: invoke-virtual         v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0038: const/4                v3, 2
+      003a: invoke-virtual         v2, v3, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+      0040: invoke-virtual         v2, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0046: move-result-object     v2
+      0048: invoke-static          v1, v2, Landroid/util/Log;->d(Ljava/lang/String; Ljava/lang/String;)I
+      004e: and-int/2addr          v0, v3
+      0050: if-eqz                 v0, +004h
+      0054: const/4                v0, 1
+      0056: goto                   +2h
+      0058: const/4                v0, 0
+      005a: return                 v0
+
+  METHOD public isAppRunningOnEmulator()Z
+      0000: const/4                v0, 0
+      0002: const-string           v1, "ro.hardware"
+      0006: invoke-direct          v7, v1, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->getSystemProperty(Ljava/lang/String;)Ljava/lang/String;
+      000c: move-result-object     v1
+      000e: const-string           v2, "goldfish"
+      0012: invoke-virtual         v1, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0018: move-result            v1
+      001a: const-string           v2, "ro.product.model"
+      001e: invoke-direct          v7, v2, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->getSystemProperty(Ljava/lang/String;)Ljava/lang/String;
+      0024: move-result-object     v2
+      0026: const-string           v3, "sdk"
+      002a: invoke-virtual         v2, v3, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+      0030: move-result            v2
+      0032: const/4                v3, 1
+      0034: if-nez                 v1, +00dh
+      0038: if-eqz                 v2, +003h
+      003c: goto                   +9h
+      003e: invoke-virtual         v7, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->isEmulator()Z
+      0044: move-result            v1
+      0046: if-eqz                 v1, +003h
+      004a: return                 v3
+      004c: return                 v0
+      004e: sget-object            v4, Ljava/lang/System;->out Ljava/io/PrintStream;
+      0052: new-instance           v5, Ljava/lang/StringBuilder;
+      0056: invoke-direct          v5, Ljava/lang/StringBuilder;-><init>()V
+      005c: const-string           v6, "AppRunningOnEmulator : goldfish -"
+      0060: invoke-virtual         v5, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0066: invoke-virtual         v5, v1, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+      006c: const-string           v1, " sdk -"
+      0070: invoke-virtual         v5, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0076: invoke-virtual         v5, v2, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+      007c: invoke-virtual         v5, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0082: move-result-object     v1
+      0084: invoke-virtual         v4, v1, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+      008a: return                 v3
+      008c: return                 v0
+
+  METHOD public isDeveloperOptionEnabled()Z
+      0000: const/4                v0, 0
+      0002: iget-object            v1, v3, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->context Landroid/content/Context;
+      0006: invoke-virtual         v1, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+      000c: move-result-object     v1
+      000e: const-string           v2, "development_settings_enabled"
+      0012: invoke-static          v1, v2, Landroid/provider/Settings$Global;->getInt(Landroid/content/ContentResolver; Ljava/lang/String;)I
+      0018: move-result            v1
+      001a: goto                   +6h
+      001c: move-exception         v1
+      001e: invoke-virtual         v1, Ljava/lang/Throwable;->printStackTrace()V
+      0024: const/4                v1, 0
+      0026: const/4                v2, 1
+      0028: if-ne                  v1, v2, +003h
+      002c: const/4                v0, 1
+      002e: return                 v0
+
+  METHOD public isEmulator()Z
+      0000: sget-object            v0, Landroid/os/Build;->FINGERPRINT Ljava/lang/String;
+      0004: const-string           v1, "google/sdk_gphone_"
+      0008: invoke-virtual         v0, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      000e: move-result            v1
+      0010: if-eqz                 v1, +030h
+      0014: const-string           v1, ":user/release-keys"
+      0018: invoke-virtual         v0, v1, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+      001e: move-result            v1
+      0020: if-eqz                 v1, +028h
+      0024: const-string           v1, "Google"
+      0028: sget-object            v2, Landroid/os/Build;->MANUFACTURER Ljava/lang/String;
+      002c: invoke-virtual         v1, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0032: move-result            v1
+      0034: if-eqz                 v1, +01eh
+      0038: sget-object            v1, Landroid/os/Build;->PRODUCT Ljava/lang/String;
+      003c: const-string           v2, "sdk_gphone"
+      0040: invoke-virtual         v1, v2, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0046: move-result            v1
+      0048: if-eqz                 v1, +014h
+      004c: const-string           v1, "google"
+      0050: sget-object            v3, Landroid/os/Build;->BRAND Ljava/lang/String;
+      0054: invoke-virtual         v1, v3, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      005a: move-result            v1
+      005c: if-eqz                 v1, +00ah
+      0060: sget-object            v1, Landroid/os/Build;->MODEL Ljava/lang/String;
+      0064: invoke-virtual         v1, v2, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      006a: move-result            v1
+      006c: if-nez                 v1, +393h
+      0070: const-string           v1, "generic"
+      0074: invoke-virtual         v0, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      007a: move-result            v2
+      007c: if-nez                 v2, +38bh
+      0080: const-string           v2, "unknown"
+      0084: invoke-virtual         v0, v2, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      008a: move-result            v2
+      008c: if-nez                 v2, +383h
+      0090: sget-object            v2, Landroid/os/Build;->HARDWARE Ljava/lang/String;
+      0094: const-string           v3, "goldfish"
+      0098: invoke-virtual         v2, v3, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      009e: move-result            v3
+      00a0: if-nez                 v3, +379h
+      00a4: const-string           v3, "ranchu"
+      00a8: invoke-virtual         v2, v3, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      00ae: move-result            v3
+      00b0: if-nez                 v3, +371h
+      00b4: sget-object            v3, Landroid/os/Build;->MODEL Ljava/lang/String;
+      00b8: const-string           v4, "google_sdk"
+      00bc: invoke-virtual         v3, v4, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      00c2: move-result            v5
+      00c4: if-nez                 v5, +367h
+      00c8: const-string           v5, "Emulator"
+      00cc: invoke-virtual         v3, v5, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      00d2: move-result            v5
+      00d4: if-nez                 v5, +35fh
+      00d8: const-string           v5, "Android SDK"
+      00dc: invoke-virtual         v3, v5, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      00e2: move-result            v5
+      00e4: if-nez                 v5, +357h
+      00e8: const-string           v5, "Android SDK built for x86"
+      00ec: invoke-virtual         v3, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      00f2: move-result            v5
+      00f4: if-nez                 v5, +34fh
+      00f8: const-string           v5, "Build2"
+      00fc: sget-object            v6, Landroid/os/Build;->HOST Ljava/lang/String;
+      0100: invoke-virtual         v5, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0106: move-result            v5
+      0108: if-nez                 v5, +345h
+      010c: sget-object            v5, Landroid/os/Build;->BRAND Ljava/lang/String;
+      0110: invoke-virtual         v5, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0116: move-result            v5
+      0118: if-eqz                 v5, +00ah
+      011c: sget-object            v5, Landroid/os/Build;->DEVICE Ljava/lang/String;
+      0120: invoke-virtual         v5, v1, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+      0126: move-result            v1
+      0128: if-nez                 v1, +335h
+      012c: sget-object            v1, Landroid/os/Build;->PRODUCT Ljava/lang/String;
+      0130: invoke-virtual         v4, v1, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0136: move-result            v4
+      0138: if-nez                 v4, +32dh
+      013c: const-string           v4, "sdk"
+      0140: invoke-virtual         v1, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0146: move-result            v4
+      0148: if-nez                 v4, +325h
+      014c: const-string           v4, "sdk_x86"
+      0150: invoke-virtual         v1, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0156: move-result            v4
+      0158: if-nez                 v4, +31dh
+      015c: const-string           v4, "sdk_x86_64"
+      0160: invoke-virtual         v1, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0166: move-result            v4
+      0168: if-nez                 v4, +315h
+      016c: const-string           v4, "vbox86p"
+      0170: invoke-virtual         v1, v4, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0176: move-result            v5
+      0178: if-nez                 v5, +30dh
+      017c: const-string           v5, "emulator"
+      0180: invoke-virtual         v1, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0186: move-result            v5
+      0188: if-nez                 v5, +305h
+      018c: const-string           v5, "simulator"
+      0190: invoke-virtual         v1, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0196: move-result            v5
+      0198: if-nez                 v5, +2fdh
+      019c: sget-object            v5, Landroid/os/Build;->MANUFACTURER Ljava/lang/String;
+      01a0: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      01a6: move-result-object     v6
+      01a8: const-string           v7, "bluestacks"
+      01ac: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01b2: move-result            v6
+      01b4: if-nez                 v6, +2efh
+      01b8: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      01be: move-result-object     v6
+      01c0: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01c6: move-result            v6
+      01c8: if-nez                 v6, +2e5h
+      01cc: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      01d2: move-result-object     v6
+      01d4: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01da: move-result            v6
+      01dc: if-nez                 v6, +2dbh
+      01e0: invoke-virtual         v2, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      01e6: move-result-object     v6
+      01e8: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01ee: move-result            v6
+      01f0: if-nez                 v6, +2d1h
+      01f4: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      01fa: move-result-object     v6
+      01fc: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0202: move-result            v6
+      0204: if-nez                 v6, +2c7h
+      0208: const-string           v6, "Nox"
+      020c: invoke-virtual         v6, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0212: move-result            v7
+      0214: if-nez                 v7, +2bfh
+      0218: invoke-virtual         v3, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      021e: move-result            v7
+      0220: if-nez                 v7, +2b9h
+      0224: invoke-virtual         v1, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      022a: move-result            v7
+      022c: if-nez                 v7, +2b3h
+      0230: const-string           v7, "nox"
+      0234: invoke-virtual         v2, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      023a: move-result            v7
+      023c: if-nez                 v7, +2abh
+      0240: invoke-virtual         v0, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0246: move-result            v6
+      0248: if-nez                 v6, +2a5h
+      024c: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0252: move-result-object     v6
+      0254: const-string           v7, "bignox"
+      0258: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      025e: move-result            v6
+      0260: if-nez                 v6, +299h
+      0264: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      026a: move-result-object     v6
+      026c: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0272: move-result            v6
+      0274: if-nez                 v6, +28fh
+      0278: const-string           v6, "LDPlayer"
+      027c: invoke-virtual         v6, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0282: move-result            v7
+      0284: if-nez                 v7, +287h
+      0288: invoke-virtual         v3, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      028e: move-result            v7
+      0290: if-nez                 v7, +281h
+      0294: invoke-virtual         v1, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      029a: move-result            v7
+      029c: if-nez                 v7, +27bh
+      02a0: const-string           v7, "ldplayer"
+      02a4: invoke-virtual         v2, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      02aa: move-result            v7
+      02ac: if-nez                 v7, +273h
+      02b0: invoke-virtual         v0, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      02b6: move-result            v6
+      02b8: if-nez                 v6, +26dh
+      02bc: const-string           v6, "MEmu"
+      02c0: invoke-virtual         v6, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      02c6: move-result            v7
+      02c8: if-nez                 v7, +265h
+      02cc: invoke-virtual         v3, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      02d2: move-result            v7
+      02d4: if-nez                 v7, +25fh
+      02d8: invoke-virtual         v1, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      02de: move-result            v7
+      02e0: if-nez                 v7, +259h
+      02e4: invoke-virtual         v0, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      02ea: move-result            v6
+      02ec: if-nez                 v6, +253h
+      02f0: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      02f6: move-result-object     v6
+      02f8: const-string           v7, "gameloop"
+      02fc: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0302: move-result            v6
+      0304: if-nez                 v6, +247h
+      0308: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      030e: move-result-object     v6
+      0310: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0316: move-result            v6
+      0318: if-nez                 v6, +23dh
+      031c: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0322: move-result-object     v6
+      0324: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      032a: move-result            v6
+      032c: if-nez                 v6, +233h
+      0330: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0336: move-result-object     v6
+      0338: const-string           v7, "tencent"
+      033c: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0342: move-result            v6
+      0344: if-nez                 v6, +227h
+      0348: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      034e: move-result-object     v6
+      0350: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0356: move-result            v6
+      0358: if-nez                 v6, +21dh
+      035c: const-string           v6, "Genymotion"
+      0360: invoke-virtual         v6, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0366: move-result            v7
+      0368: if-nez                 v7, +215h
+      036c: invoke-virtual         v3, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0372: move-result            v7
+      0374: if-nez                 v7, +20fh
+      0378: invoke-virtual         v1, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      037e: move-result            v7
+      0380: if-nez                 v7, +209h
+      0384: const-string           v7, "genymotion"
+      0388: invoke-virtual         v2, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      038e: move-result            v7
+      0390: if-nez                 v7, +201h
+      0394: invoke-virtual         v0, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      039a: move-result            v6
+      039c: if-nez                 v6, +1fbh
+      03a0: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      03a6: move-result-object     v6
+      03a8: const-string           v7, "google play games"
+      03ac: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      03b2: move-result            v6
+      03b4: if-nez                 v6, +1efh
+      03b8: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      03be: move-result-object     v6
+      03c0: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      03c6: move-result            v6
+      03c8: if-nez                 v6, +1e5h
+      03cc: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      03d2: move-result-object     v6
+      03d4: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      03da: move-result            v6
+      03dc: if-nez                 v6, +1dbh
+      03e0: invoke-virtual         v2, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      03e6: move-result-object     v6
+      03e8: const-string           v7, "houdini"
+      03ec: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      03f2: move-result            v6
+      03f4: if-nez                 v6, +1cfh
+      03f8: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      03fe: move-result-object     v6
+      0400: const-string           v7, "netease"
+      0404: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      040a: move-result            v6
+      040c: const-string           v7, "mumu"
+      0410: if-eqz                 v6, +00ch
+      0414: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      041a: move-result-object     v6
+      041c: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0422: move-result            v6
+      0424: if-nez                 v6, +1b7h
+      0428: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      042e: move-result-object     v6
+      0430: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0436: move-result            v6
+      0438: if-nez                 v6, +1adh
+      043c: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0442: move-result-object     v6
+      0444: invoke-virtual         v6, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      044a: move-result            v6
+      044c: if-nez                 v6, +1a3h
+      0450: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0456: move-result-object     v6
+      0458: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      045e: move-result            v6
+      0460: if-nez                 v6, +199h
+      0464: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      046a: move-result-object     v6
+      046c: const-string           v7, "smartgaga"
+      0470: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0476: move-result            v6
+      0478: if-nez                 v6, +18dh
+      047c: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0482: move-result-object     v6
+      0484: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      048a: move-result            v6
+      048c: if-nez                 v6, +183h
+      0490: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0496: move-result-object     v6
+      0498: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      049e: move-result            v6
+      04a0: if-nez                 v6, +179h
+      04a4: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      04aa: move-result-object     v6
+      04ac: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      04b2: move-result            v6
+      04b4: if-nez                 v6, +16fh
+      04b8: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      04be: move-result-object     v6
+      04c0: const-string           v7, "msi"
+      04c4: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      04ca: move-result            v6
+      04cc: if-nez                 v6, +163h
+      04d0: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      04d6: move-result-object     v6
+      04d8: const-string           v8, "msi app player"
+      04dc: invoke-virtual         v6, v8, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      04e2: move-result            v6
+      04e4: if-nez                 v6, +157h
+      04e8: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      04ee: move-result-object     v6
+      04f0: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      04f6: move-result            v6
+      04f8: if-nez                 v6, +14dh
+      04fc: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0502: move-result-object     v6
+      0504: const-string           v7, "andy"
+      0508: invoke-virtual         v6, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      050e: move-result            v6
+      0510: if-nez                 v6, +141h
+      0514: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      051a: move-result-object     v6
+      051c: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0522: move-result            v6
+      0524: if-nez                 v6, +137h
+      0528: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      052e: move-result-object     v6
+      0530: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0536: move-result            v6
+      0538: if-nez                 v6, +12dh
+      053c: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0542: move-result-object     v6
+      0544: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      054a: move-result            v6
+      054c: if-nez                 v6, +123h
+      0550: const-string           v6, "Droid4X"
+      0554: invoke-virtual         v6, v5, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      055a: move-result            v7
+      055c: if-nez                 v7, +11bh
+      0560: invoke-virtual         v3, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0566: move-result            v7
+      0568: if-nez                 v7, +115h
+      056c: invoke-virtual         v1, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0572: move-result            v7
+      0574: if-nez                 v7, +10fh
+      0578: invoke-virtual         v0, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      057e: move-result            v6
+      0580: if-nez                 v6, +109h
+      0584: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      058a: move-result-object     v6
+      058c: const-string           v7, "microsoft"
+      0590: invoke-virtual         v6, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0596: move-result            v6
+      0598: if-eqz                 v6, +00eh
+      059c: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      05a2: move-result-object     v6
+      05a4: const-string           v7, "subsystem for android"
+      05a8: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      05ae: move-result            v6
+      05b0: if-nez                 v6, +0f1h
+      05b4: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      05ba: move-result-object     v6
+      05bc: const-string           v7, "windows_subsystem"
+      05c0: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      05c6: move-result            v6
+      05c8: if-nez                 v6, +0e5h
+      05cc: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      05d2: move-result-object     v6
+      05d4: const-string           v7, "waydroid"
+      05d8: invoke-virtual         v7, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      05de: move-result            v6
+      05e0: if-nez                 v6, +0d9h
+      05e4: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      05ea: move-result-object     v6
+      05ec: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      05f2: move-result            v6
+      05f4: if-nez                 v6, +0cfh
+      05f8: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      05fe: move-result-object     v6
+      0600: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0606: move-result            v6
+      0608: if-nez                 v6, +0c5h
+      060c: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0612: move-result-object     v6
+      0614: const-string           v7, "anbox"
+      0618: invoke-virtual         v7, v6, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      061e: move-result            v6
+      0620: if-nez                 v6, +0b9h
+      0624: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      062a: move-result-object     v6
+      062c: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0632: move-result            v6
+      0634: if-nez                 v6, +0afh
+      0638: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      063e: move-result-object     v6
+      0640: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0646: move-result            v6
+      0648: if-nez                 v6, +0a5h
+      064c: invoke-virtual         v2, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0652: move-result-object     v6
+      0654: const-string           v7, "qemu"
+      0658: invoke-virtual         v6, v7, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      065e: move-result            v6
+      0660: if-nez                 v6, +099h
+      0664: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      066a: move-result-object     v6
+      066c: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0672: move-result            v6
+      0674: if-nez                 v6, +08fh
+      0678: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      067e: move-result-object     v6
+      0680: invoke-virtual         v6, v7, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0686: move-result            v6
+      0688: if-nez                 v6, +085h
+      068c: invoke-virtual         v2, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0692: move-result-object     v6
+      0694: invoke-virtual         v6, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      069a: move-result            v6
+      069c: if-nez                 v6, +07bh
+      06a0: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      06a6: move-result-object     v6
+      06a8: invoke-virtual         v6, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      06ae: move-result            v4
+      06b0: if-nez                 v4, +071h
+      06b4: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      06ba: move-result-object     v4
+      06bc: const-string           v6, "vbox"
+      06c0: invoke-virtual         v4, v6, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      06c6: move-result            v4
+      06c8: if-nez                 v4, +065h
+      06cc: invoke-virtual         v2, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      06d2: move-result-object     v2
+      06d4: const-string           v4, "vmware"
+      06d8: invoke-virtual         v2, v4, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      06de: move-result            v2
+      06e0: if-nez                 v2, +059h
+      06e4: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      06ea: move-result-object     v2
+      06ec: invoke-virtual         v2, v4, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      06f2: move-result            v2
+      06f4: if-nez                 v2, +04fh
+      06f8: invoke-virtual         v0, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      06fe: move-result-object     v0
+      0700: invoke-virtual         v0, v4, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0706: move-result            v0
+      0708: if-nez                 v0, +045h
+      070c: const-string           v0, "ro.kernel.qemu"
+      0710: invoke-static          v0, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+      0716: move-result-object     v0
+      0718: const-string           v2, "1"
+      071c: invoke-virtual         v2, v0, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0722: move-result            v0
+      0724: if-nez                 v0, +037h
+      0728: const-string           v0, "ro.debuggable"
+      072c: invoke-static          v0, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+      0732: move-result-object     v0
+      0734: const-string           v2, "1"
+      0738: invoke-virtual         v2, v0, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      073e: move-result            v0
+      0740: if-nez                 v0, +029h
+      0744: invoke-virtual         v5, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      074a: move-result-object     v0
+      074c: const-string           v2, "xiaomi"
+      0750: invoke-virtual         v0, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0756: move-result            v0
+      0758: if-eqz                 v0, +01bh
+      075c: invoke-virtual         v3, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0762: move-result-object     v0
+      0764: const-string           v2, "mi app player"
+      0768: invoke-virtual         v0, v2, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      076e: move-result            v0
+      0770: if-nez                 v0, +011h
+      0774: invoke-virtual         v1, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      077a: move-result-object     v0
+      077c: const-string           v1, "mi app player"
+      0780: invoke-virtual         v0, v1, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0786: move-result            v0
+      0788: if-eqz                 v0, +003h
+      078c: goto                   +3h
+      078e: const/4                v0, 0
+      0790: goto                   +2h
+      0792: const/4                v0, 1
+      0794: return                 v0
+
+  METHOD public isPlugged()Z
+      0000: iget-object            v0, v4, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->context Landroid/content/Context;
+      0004: new-instance           v1, Landroid/content/IntentFilter;
+      0008: const-string           v2, "android.intent.action.BATTERY_CHANGED"
+      000c: invoke-direct          v1, v2, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
+      0012: const/4                v2, 0
+      0014: invoke-virtual         v0, v2, v1, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver; Landroid/content/IntentFilter;)Landroid/content/Intent;
+      001a: move-result-object     v0
+      001c: const-string           v1, "plugged"
+      0020: const/4                v2, -1
+      0022: invoke-virtual         v0, v1, v2, Landroid/content/Intent;->getIntExtra(Ljava/lang/String; I)I
+      0028: move-result            v0
+      002a: const/4                v1, 0
+      002c: const/4                v2, 1
+      002e: if-eq                  v0, v2, +008h
+      0032: const/4                v3, 2
+      0034: if-ne                  v0, v3, +003h
+      0038: goto                   +3h
+      003a: const/4                v3, 0
+      003c: goto                   +2h
+      003e: const/4                v3, 1
+      0040: if-nez                 v3, +005h
+      0044: const/4                v3, 4
+      0046: if-ne                  v0, v3, +003h
+      004a: const/4                v1, 1
+      004c: sget-object            v0, Ljava/lang/System;->out Ljava/io/PrintStream;
+      0050: new-instance           v2, Ljava/lang/StringBuilder;
+      0054: invoke-direct          v2, Ljava/lang/StringBuilder;-><init>()V
+      005a: const-string           v3, "Cable Plugged in device ? :"
+      005e: invoke-virtual         v2, v3, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0064: invoke-virtual         v2, v1, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+      006a: invoke-virtual         v2, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0070: move-result-object     v2
+      0072: invoke-virtual         v0, v2, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+      0078: return                 v1
+
+  METHOD public isUsbDebugOn()Z
+      0000: invoke-virtual         v1, Lkonashield/security/konasl/com/konashield/security/DeviceCompatibilityCheckerImpl;->isDeveloperOptionEnabled()Z
+      0006: move-result            v0
+      0008: return                 v0
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl; (super Ljava/lang/Object;) =====
+  FIELD private static final TAG Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x0000020124A358E0>
+  FIELD private context Landroid/content/Context;
+  FIELD  isCrashEnabledOnHookDetected Z
+
+  METHOD static constructor <clinit>()V
+      0000: return-void            
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v1, Ljava/lang/Object;-><init>()V
+      0006: const/4                v0, 0
+      0008: iput-boolean           v0, v1, Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl;->isCrashEnabledOnHookDetected Z
+      000c: invoke-static          Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getInstance()Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0012: move-result-object     v0
+      0014: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getContext()Landroid/content/Context;
+      001a: move-result-object     v0
+      001c: iput-object            v0, v1, Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl;->context Landroid/content/Context;
+      0020: invoke-static          Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getInstance()Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0026: move-result-object     v0
+      0028: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->isCrashEnabledOnHookDetected()Z
+      002e: move-result            v0
+      0030: iput-boolean           v0, v1, Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl;->isCrashEnabledOnHookDetected Z
+      0034: return-void            
+
+  METHOD public isApplicationHooked()Z
+      0000: new-instance           v0, Ljava/lang/Exception;
+      0004: const-string           v1, "KSL"
+      0008: invoke-direct          v0, v1, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+      000e: throw                  v0
+      0010: move-exception         v0
+      0012: invoke-virtual         v0, Ljava/lang/Throwable;->getStackTrace()[Ljava/lang/StackTraceElement;
+      0018: move-result-object     v0
+      001a: array-length           v1, v0
+      001c: const/4                v2, 0
+      001e: const/4                v3, 0
+      0020: const/4                v4, 0
+      0022: const/4                v5, 0
+      0024: if-ge                  v3, v1, +11ah
+      0028: aget-object            v6, v0, v3
+      002c: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      0032: move-result-object     v7
+      0034: const-string           v8, "com.android.internal.os.ZygoteInit"
+      0038: invoke-virtual         v7, v8, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      003e: move-result            v7
+      0040: const-string           v8, "HookDetection"
+      0044: const/4                v9, 1
+      0046: if-eqz                 v7, +00dh
+      004a: add-int/lit8           v5, v5, 1
+      004e: const/4                v7, 2
+      0050: if-ne                  v5, v7, +008h
+      0054: const-string           v4, "Substrate is active on the device."
+      0058: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      005e: const/4                v4, 1
+      0060: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      0066: move-result-object     v7
+      0068: const-string           v10, "com.saurik.substrate.MS$2"
+      006c: invoke-virtual         v7, v10, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0072: move-result            v7
+      0074: if-eqz                 v7, +014h
+      0078: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getMethodName()Ljava/lang/String;
+      007e: move-result-object     v7
+      0080: const-string           v10, "invoked"
+      0084: invoke-virtual         v7, v10, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      008a: move-result            v7
+      008c: if-eqz                 v7, +008h
+      0090: const-string           v4, "A method on the stack trace has been hooked using Substrate."
+      0094: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      009a: const/4                v4, 1
+      009c: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      00a2: move-result-object     v7
+      00a4: const-string           v10, "de.robv.android.xposed.XposedBridge"
+      00a8: invoke-virtual         v7, v10, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      00ae: move-result            v7
+      00b0: if-eqz                 v7, +014h
+      00b4: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getMethodName()Ljava/lang/String;
+      00ba: move-result-object     v7
+      00bc: const-string           v11, "main"
+      00c0: invoke-virtual         v7, v11, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      00c6: move-result            v7
+      00c8: if-eqz                 v7, +008h
+      00cc: const-string           v4, "Xposed is active on the device."
+      00d0: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      00d6: const/4                v4, 1
+      00d8: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      00de: move-result-object     v7
+      00e0: invoke-virtual         v7, v10, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      00e6: move-result            v7
+      00e8: if-eqz                 v7, +014h
+      00ec: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getMethodName()Ljava/lang/String;
+      00f2: move-result-object     v7
+      00f4: const-string           v10, "handleHookedMethod"
+      00f8: invoke-virtual         v7, v10, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      00fe: move-result            v7
+      0100: if-eqz                 v7, +008h
+      0104: const-string           v4, "A method on the stack trace has been hooked using Xposed."
+      0108: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      010e: const/4                v4, 1
+      0110: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      0116: move-result-object     v7
+      0118: const-string           v10, "frida"
+      011c: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0122: move-result            v7
+      0124: if-nez                 v7, +010h
+      0128: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      012e: move-result-object     v7
+      0130: invoke-virtual         v7, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0136: move-result-object     v7
+      0138: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      013e: move-result            v7
+      0140: if-eqz                 v7, +008h
+      0144: const-string           v4, "Frida is active."
+      0148: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      014e: const/4                v4, 1
+      0150: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      0156: move-result-object     v7
+      0158: const-string           v10, "riru"
+      015c: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0162: move-result            v7
+      0164: if-nez                 v7, +010h
+      0168: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      016e: move-result-object     v7
+      0170: invoke-virtual         v7, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0176: move-result-object     v7
+      0178: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      017e: move-result            v7
+      0180: if-eqz                 v7, +008h
+      0184: const-string           v4, "Riru module detected."
+      0188: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      018e: const/4                v4, 1
+      0190: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      0196: move-result-object     v7
+      0198: const-string           v10, "lsposed"
+      019c: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01a2: move-result            v7
+      01a4: if-nez                 v7, +010h
+      01a8: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      01ae: move-result-object     v7
+      01b0: invoke-virtual         v7, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      01b6: move-result-object     v7
+      01b8: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01be: move-result            v7
+      01c0: if-eqz                 v7, +008h
+      01c4: const-string           v4, "LSPosed module active."
+      01c8: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      01ce: const/4                v4, 1
+      01d0: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      01d6: move-result-object     v7
+      01d8: const-string           v10, "edxp"
+      01dc: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01e2: move-result            v7
+      01e4: if-nez                 v7, +010h
+      01e8: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      01ee: move-result-object     v7
+      01f0: invoke-virtual         v7, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      01f6: move-result-object     v7
+      01f8: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      01fe: move-result            v7
+      0200: if-eqz                 v7, +008h
+      0204: const-string           v4, "EdXposed module active."
+      0208: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      020e: const/4                v4, 1
+      0210: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      0216: move-result-object     v7
+      0218: const-string           v10, "zygisk"
+      021c: invoke-virtual         v7, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      0222: move-result            v7
+      0224: if-nez                 v7, +010h
+      0228: invoke-virtual         v6, Ljava/lang/StackTraceElement;->getClassName()Ljava/lang/String;
+      022e: move-result-object     v6
+      0230: invoke-virtual         v6, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
+      0236: move-result-object     v6
+      0238: invoke-virtual         v6, v10, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+      023e: move-result            v6
+      0240: if-eqz                 v6, +008h
+      0244: const-string           v4, "Zygisk module active."
+      0248: invoke-static          v8, v4, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      024e: const/4                v4, 1
+      0250: add-int/lit8           v3, v3, 1
+      0254: goto/16                -118h
+      0258: if-eqz                 v4, +009h
+      025c: iget-boolean           v0, v12, Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl;->isCrashEnabledOnHookDetected Z
+      0260: if-eqz                 v0, +005h
+      0264: invoke-static          v2, Ljava/lang/System;->exit(I)V
+      026a: return                 v2
+
+  METHOD public isHookedApplicationInstalled()Z
+      0000: const-string           v8, "eu.chainfire.supersu"
+      0004: const-string           v9, "com.topjohnwu.magisk"
+      0008: const-string           v0, "de.robv.android.xposed.installer"
+      000c: const-string           v1, "com.saurik.substrate"
+      0010: const-string           v2, "io.github.lsposed.manager"
+      0014: const-string           v3, "org.lsposed.manager"
+      0018: const-string           v4, "org.meowcat.edxposed.manager"
+      001c: const-string           v5, "com.devadvance.rootcloak"
+      0020: const-string           v6, "com.frida.frida-server"
+      0024: const-string           v7, "com.noshufou.android.su"
+      0028: filled-new-array/range v0 ... v9, [Ljava/lang/String;
+      002e: move-result-object     v0
+      0030: iget-object            v1, v10, Lkonashield/security/konasl/com/konashield/security/HookCheckerImpl;->context Landroid/content/Context;
+      0034: invoke-virtual         v1, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+      003a: move-result-object     v1
+      003c: const/16               v2, 128
+      0040: invoke-virtual         v1, v2, Landroid/content/pm/PackageManager;->getInstalledApplications(I)Ljava/util/List;
+      0046: move-result-object     v1
+      0048: invoke-interface       v1, Ljava/util/List;->iterator()Ljava/util/Iterator;
+      004e: move-result-object     v1
+      0050: invoke-interface       v1, Ljava/util/Iterator;->hasNext()Z
+      0056: move-result            v2
+      0058: const/4                v3, 0
+      005a: if-eqz                 v2, +031h
+      005e: invoke-interface       v1, Ljava/util/Iterator;->next()Ljava/lang/Object;
+      0064: move-result-object     v2
+      0066: check-cast             v2, Landroid/content/pm/ApplicationInfo;
+      006a: const/16               v4, 10
+      006e: if-ge                  v3, v4, -00fh
+      0072: aget-object            v4, v0, v3
+      0076: iget-object            v5, v2, Landroid/content/pm/ApplicationInfo;->packageName Ljava/lang/String;
+      007a: invoke-virtual         v5, v4, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      0080: move-result            v5
+      0082: if-eqz                 v5, +01ah
+      0086: new-instance           v0, Ljava/lang/StringBuilder;
+      008a: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      0090: const-string           v1, "Detected hooking/rooting tool: "
+      0094: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      009a: invoke-virtual         v0, v4, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      00a0: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      00a6: move-result-object     v0
+      00a8: const-string           v1, "HookDetection"
+      00ac: invoke-static          v1, v0, Landroid/util/Log;->v(Ljava/lang/String; Ljava/lang/String;)I
+      00b2: const/4                v0, 1
+      00b4: return                 v0
+      00b6: add-int/lit8           v3, v3, 1
+      00ba: goto                   -28h
+      00bc: return                 v3
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/MalwareScannerImpl; (super Ljava/lang/Object;) =====
+  FIELD private final context Landroid/content/Context;
+
+  METHOD public constructor <init>(Landroid/content/Context;)V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: iput-object            v1, v0, Lkonashield/security/konasl/com/konashield/security/MalwareScannerImpl;->context Landroid/content/Context;
+      000a: return-void            
+
+  METHOD public scanForMalwares()Ljava/util/List;
+      0000: new-instance           v0, Ljava/util/ArrayList;
+      0004: invoke-direct          v0, Ljava/util/ArrayList;-><init>()V
+      000a: const-string           v5, "com.hacktool.frida"
+      000e: const-string           v6, "com.dangerous.trojan"
+      0012: const-string           v1, "com.example.malware"
+      0016: const-string           v2, "com.fake.bankapp"
+      001a: const-string           v3, "com.android.spyware"
+      001e: const-string           v4, "com.malicious.keylogger"
+      0022: filled-new-array/range v1 ... v6, [Ljava/lang/String;
+      0028: move-result-object     v1
+      002a: iget-object            v2, v7, Lkonashield/security/konasl/com/konashield/security/MalwareScannerImpl;->context Landroid/content/Context;
+      002e: invoke-virtual         v2, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+      0034: move-result-object     v2
+      0036: const/16               v3, 128
+      003a: invoke-virtual         v2, v3, Landroid/content/pm/PackageManager;->getInstalledApplications(I)Ljava/util/List;
+      0040: move-result-object     v2
+      0042: invoke-interface       v2, Ljava/util/List;->iterator()Ljava/util/Iterator;
+      0048: move-result-object     v2
+      004a: invoke-interface       v2, Ljava/util/Iterator;->hasNext()Z
+      0050: move-result            v3
+      0052: if-eqz                 v3, +024h
+      0056: invoke-interface       v2, Ljava/util/Iterator;->next()Ljava/lang/Object;
+      005c: move-result-object     v3
+      005e: check-cast             v3, Landroid/content/pm/ApplicationInfo;
+      0062: iget-object            v3, v3, Landroid/content/pm/ApplicationInfo;->packageName Ljava/lang/String;
+      0066: const/4                v4, 0
+      0068: const/4                v5, 6
+      006a: if-ge                  v4, v5, -010h
+      006e: aget-object            v5, v1, v4
+      0072: invoke-virtual         v3, v5, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+      0078: move-result            v5
+      007a: if-eqz                 v5, +00dh
+      007e: new-instance           v4, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;
+      0082: const-string           v5, "Known malware package"
+      0086: invoke-direct          v4, v3, v5, Lkonashield/security/konasl/com/konashield/security/MalwareScanResult;-><init>(Ljava/lang/String; Ljava/lang/String;)V
+      008c: invoke-interface       v0, v4, Ljava/util/List;->add(Ljava/lang/Object;)Z
+      0092: goto                   -24h
+      0094: add-int/lit8           v4, v4, 1
+      0098: goto                   -18h
+      009a: return-object          v0
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/RootCheckerImpl; (super Ljava/lang/Object;) =====
+  FIELD private static final TAG Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x0000020124A35A00>
+
+  METHOD static constructor <clinit>()V
+      0000: return-void            
+
+  METHOD constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public static checkRootedDevice(Ljava/lang/String;)Z
+      0000: invoke-static          Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
+      0006: move-result-object     v0
+      0008: invoke-virtual         v0, v1, Ljava/lang/Runtime;->exec(Ljava/lang/String;)Ljava/lang/Process;
+      000e: const/4                v1, 1
+      0010: return                 v1
+      0012: const/4                v1, 0
+      0014: return                 v1
+
+########## classes2.dex ##########
+
+===== CLASS Lkonashield/security/konasl/com/konashield/security/TamperCheckerImpl; (super Ljava/lang/Object;) =====
+  FIELD private static final TAG Ljava/lang/String; = <androguard.core.dex.EncodedValue object at 0x0000020124A35B20>
+
+  METHOD static constructor <clinit>()V
+      0000: return-void            
+
+  METHOD constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD private isAppSignatureVerified()Z
+      0000: invoke-static          Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getInstance()Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0006: move-result-object     v0
+      0008: const/4                v1, 1
+      000a: if-nez                 v0, +003h
+      000e: return                 v1
+      0010: invoke-static          Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getInstance()Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      0016: move-result-object     v0
+      0018: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getContext()Landroid/content/Context;
+      001e: move-result-object     v0
+      0020: invoke-virtual         v0, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+      0026: move-result-object     v2
+      0028: invoke-virtual         v0, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+      002e: move-result-object     v0
+      0030: const/16               v3, 64
+      0034: invoke-virtual         v2, v0, v3, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+      003a: move-result-object     v0
+      003c: iget-object            v0, v0, Landroid/content/pm/PackageInfo;->signatures [Landroid/content/pm/Signature;
+      0040: array-length           v2, v0
+      0042: const/4                v3, 0
+      0044: const/4                v4, 0
+      0046: if-ge                  v4, v2, +01fh
+      004a: aget-object            v5, v0, v4
+      004e: invoke-virtual         v5, Landroid/content/pm/Signature;->toByteArray()[B
+      0054: move-result-object     v5
+      0056: invoke-static          v5, Lkonashield/security/konasl/com/konashield/security/CryptoUtil;->getHash([B)[B
+      005c: move-result-object     v5
+      005e: const/4                v6, 2
+      0060: invoke-static          v5, v6, Landroid/util/Base64;->encodeToString([B I)Ljava/lang/String;
+      0066: move-result-object     v5
+      0068: invoke-static          Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getAppSignature()Ljava/lang/String;
+      006e: move-result-object     v6
+      0070: invoke-virtual         v5, v6, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+      0076: move-result            v5
+      0078: if-eqz                 v5, +003h
+      007c: return                 v1
+      007e: add-int/lit8           v4, v4, 1
+      0082: goto                   -1eh
+      0084: return                 v3
+
+  METHOD public isApplicationTampered()Z
+      0000: invoke-direct          v1, Lkonashield/security/konasl/com/konashield/security/TamperCheckerImpl;->isAppSignatureVerified()Z
+      0006: move-result            v0
+      0008: xor-int/lit8           v0, v0, 1
+      000c: return                 v0
+      000e: const/4                v0, 0
+      0010: return                 v0

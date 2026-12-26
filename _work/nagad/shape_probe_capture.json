@@ -1,0 +1,120 @@
+{
+ "captured_at": "2026-12-26T15:09:31.116561",
+ "target": "https://app.mynagad.com:20002",
+ "authorization": "owner-authorized shape probe 2026-12-26 (dummy identity)",
+ "fingerprint_hex": "69B2B7067D4183DC6711EA45EFDFAFD9D6414353F7EE2D9E0D65302F9729606B",
+ "calls": [
+  {
+   "call": "check-user-status",
+   "method": "GET",
+   "path": "/api/user/check-user-status-for-log-in?msisdn=01000000000",
+   "request_headers": [
+    [
+     "X-KM-User-AspId",
+     "100012345612345"
+    ],
+    [
+     "X-KM-User-Agent",
+     "ANDROID/2117"
+    ],
+    [
+     "X-KM-DEVICE-FGP",
+     "69B2B7067D4183DC6711EA45EFDFAFD9D6414353F7EE2D9E0D65302F9729606B"
+    ],
+    [
+     "X-KM-Accept-language",
+     "bn"
+    ],
+    [
+     "X-KM-AppCode",
+     "01"
+    ]
+   ],
+   "status": 404,
+   "response_headers": {
+    "Expires": "0",
+    "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+    "Access-Control-Allow-Headers": "Origin, X-Requested-With, Content-Type, Accept,If-Modified-Since,Cache-Control,Pragma",
+    "X-XSS-Protection": "1; mode=block",
+    "Pragma": "no-cache",
+    "Date": "Sat, 26 Dec 2026 09:09:31 GMT",
+    "Connection": "keep-alive",
+    "X-KM-Correlation-Id": "261226150931-4c333e8",
+    "Access-Control-Allow-Methods": "POST, GET, OPTIONS, PUT, DELETE, HEAD",
+    "X-Frame-Options": "DENY",
+    "Access-Control-Allow-Origin": "*",
+    "X-KM-User-AccessChannel": "APP",
+    "X-KM-ReqAccessTime": "20261226150931.034",
+    "X-KM-User-AspId": "100012345612345",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Content-Length": "434",
+    "X-Application-Context": "application:dev:20002",
+    "Set-Cookie": "TS01da71b7=011a16d1302961ecb6e4a90cd0a04a3fe7bd4f5e4e4809f1d540d1237d80737c9f300f3639e4fa33345434e13a7c315afea4c6deb4f211dfebd1d71248d98f913a497fe006; Path=/; Domain=.app.mynagad.com"
+   },
+   "body": "{\"reason\":\"11_0016_008\",\"message\":\"আপনার কোন নগদ অ্যাকাউন্ট নেই। নগদ অ্যাকাউন্ট খুলতে নিকটস্থ নগদ উদ্যোক্তার সাথে যোগাযোগ করুন অথবা ১৬১৬৭ এ কল করুন।\",\"devMessage\":\"Registration service failed. Wallet user not found. No entity found for query.\"}"
+  },
+  {
+   "call": "login",
+   "method": "POST",
+   "path": "/api/login",
+   "request_headers": [
+    [
+     "Content-Type",
+     "application/json; charset=UTF-8"
+    ],
+    [
+     "X-KM-User-AspId",
+     "100012345612345"
+    ],
+    [
+     "X-KM-User-Agent",
+     "ANDROID/2117"
+    ],
+    [
+     "X-KM-DEVICE-FGP",
+     "69B2B7067D4183DC6711EA45EFDFAFD9D6414353F7EE2D9E0D65302F9729606B"
+    ],
+    [
+     "X-KM-DEVICE-FGP",
+     "69B2B7067D4183DC6711EA45EFDFAFD9D6414353F7EE2D9E0D65302F9729606B"
+    ],
+    [
+     "X-KM-Accept-language",
+     "bn"
+    ],
+    [
+     "X-KM-AppCode",
+     "01"
+    ]
+   ],
+   "request_body": {
+    "aspId": "100012345612345",
+    "mpaId": null,
+    "password": "91B4D142823F7D20C5F08DF69122DE43F35F057A988D9619F6D3138485C9A203",
+    "username": "01000000000"
+   },
+   "status": 401,
+   "response_headers": {
+    "Expires": "0",
+    "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+    "Access-Control-Allow-Headers": "Origin, X-Requested-With, Content-Type, Accept,If-Modified-Since,Cache-Control,Pragma",
+    "X-XSS-Protection": "1; mode=block",
+    "Pragma": "no-cache",
+    "X-Frame-Options": "DENY",
+    "Date": "Sat, 26 Dec 2026 09:09:31 GMT",
+    "Connection": "keep-alive",
+    "Access-Control-Allow-Origin": "*",
+    "X-KM-ReqAccessTime": "20261226150931.130",
+    "X-KM-Correlation-Id": "261226150931-db41711",
+    "X-Content-Type-Options": "nosniff",
+    "Content-Type": "application/json;charset=UTF-8",
+    "Content-Length": "439",
+    "X-Application-Context": "application:dev:20001",
+    "Access-Control-Allow-Methods": "POST, GET, OPTIONS, PUT, DELETE, HEAD",
+    "Set-Cookie": "TS01da71b7=011a16d1308b57fd3e991352d646d7744d2ceadcad428a610a90f18b6df978716b91531c8140feaa444600b348633dd534433fcedbb491d0b2aa54c0b8936e481c3c5062f9; Path=/; Domain=.app.mynagad.com"
+   },
+   "body": "{\"reason\":\"11_0036_008\",\"message\":\"আপনার কোন নগদ অ্যাকাউন্ট নেই। নগদ অ্যাকাউন্ট খুলতে নিকটস্থ নগদ উদ্যোক্তার সাথে যোগাযোগ করুন অথবা ১৬১৬৭ এ কল করুন।\",\"loginAttemptLeft\":-1,\"loginAttempts\":0,\"devMessage\":\"Wallet login failed. Wallet user not found.\"}"
+  }
+ ]
+}

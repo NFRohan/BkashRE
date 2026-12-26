@@ -1,0 +1,117 @@
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/model/data/H; (super Ljava/lang/Object;) =====
+  FIELD private a Ljava/lang/String;
+  FIELD private b Ljava/lang/String;
+  FIELD private c Ljava/lang/String;
+  FIELD private d Ljava/lang/String;
+  FIELD private e Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getServiceId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/H;->a Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getServiceImgUrl()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/H;->d Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getServiceName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/H;->b Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getServiceShortDesc()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/H;->c Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getServiceThumbnailUrl()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/H;->e Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setServiceId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/model/data/H;->a Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setServiceImgUrl(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/model/data/H;->d Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setServiceName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/model/data/H;->b Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setServiceShortDesc(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/model/data/H;->c Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setServiceThumbnailUrl(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/model/data/H;->e Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/model/data/h; (super Ljava/lang/Object;) =====
+  FIELD private a Ljava/lang/String;
+  FIELD private b Ljava/lang/String;
+  FIELD private c Ljava/lang/String;
+  FIELD private d Ljava/lang/String;
+  FIELD private e Ljava/lang/String;
+  FIELD private f Ljava/lang/String;
+  FIELD private g Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v1, Ljava/lang/Object;-><init>()V
+      0006: const-string           v0, "KonaWallet"
+      000a: iput-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/h;->a Ljava/lang/String;
+      000e: iput-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/h;->b Ljava/lang/String;
+      0012: iput-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/h;->c Ljava/lang/String;
+      0016: const-string           v0, "test"
+      001a: iput-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/h;->d Ljava/lang/String;
+      001e: iput-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/h;->e Ljava/lang/String;
+      0022: iput-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/h;->f Ljava/lang/String;
+      0026: const-string           v0, "test@test.com"
+      002a: iput-object            v0, v1, Lcom/konasl/konapayment/sdk/model/data/h;->g Ljava/lang/String;
+      002e: return-void            
+
+  METHOD public setEmailAddress(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/model/data/h;->g Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public toString()Ljava/lang/String;
+      0000: new-instance           v0, Ljava/lang/StringBuilder;
+      0004: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      000a: const-string           v1, "CN="
+      000e: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0014: iget-object            v1, v2, Lcom/konasl/konapayment/sdk/model/data/h;->a Ljava/lang/String;
+      0018: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      001e: const-string           v1, ", OU="
+      0022: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0028: iget-object            v1, v2, Lcom/konasl/konapayment/sdk/model/data/h;->c Ljava/lang/String;
+      002c: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0032: const-string           v1, ", O="
+      0036: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      003c: iget-object            v1, v2, Lcom/konasl/konapayment/sdk/model/data/h;->b Ljava/lang/String;
+      0040: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0046: const-string           v1, ", L="
+      004a: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0050: iget-object            v1, v2, Lcom/konasl/konapayment/sdk/model/data/h;->d Ljava/lang/String;
+      0054: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      005a: const-string           v1, ", ST="
+      005e: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0064: iget-object            v1, v2, Lcom/konasl/konapayment/sdk/model/data/h;->e Ljava/lang/String;
+      0068: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      006e: const-string           v1, ", C="
+      0072: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0078: iget-object            v1, v2, Lcom/konasl/konapayment/sdk/model/data/h;->f Ljava/lang/String;
+      007c: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0082: const-string           v1, ", EMAILADDRESS="
+      0086: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      008c: iget-object            v1, v2, Lcom/konasl/konapayment/sdk/model/data/h;->g Ljava/lang/String;
+      0090: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0096: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      009c: move-result-object     v0
+      009e: return-object          v0

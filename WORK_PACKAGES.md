@@ -224,3 +224,99 @@ After each DeepSeek run, I will: (1) read the new KB section; (2) spot-check 2�
 | 8 | iOS USSD/login state machine → WP-5 execution sequence | **COMPLETE & REVIEWED** (KB §31; the §31.4 sequence is the operative WP-5 runbook; spot-checks passed) |
 | 9 | 7.4.0 diff automation (pre-stage WP-4) | **COMPLETE & REVIEWED** (KB §33; zero-diff self + real-change cross-platform sanities verified from saved outputs) |
 | 10 | FACE_MATCHING_REQUIRED contingency DTOs | QUEUED — optional DeepSeek; §31's dispatch map already covers the primary contingency reading (`ussdOptInDoneMessage` wins over the face gate) |
+
+---
+
+# NAGAD TRACK (new target, started 2026-12-26)
+
+Target: `com.konasl.nagad` v2.1.17.03 — APK at `Nagad\`, extracts at `_work\nagad\`,
+**Nagad KB at `_work/nagad/KB.md`** (separate source of truth for this target; same conventions).
+Mission-level context: the bKash Android path died on Play Integrity (KB bKash §28.5/§29.1);
+this track exists to answer the same question for Nagad EARLY, before any deep investment.
+GLM's triage recon (Nagad KB §N1, 2026-12-26): **no Play Integrity in this version — and N1.5 verifies this IS the current latest release (2.1.17.03, uploaded Dec 25, 2026; versionName decoded from the manifest; AGP 8.4.2 build chain)** — instead an in-house Kona stack: **KonaShield** RASP (`libshield.so`,
+obfuscated natives `fDr`/`rDk`/`uDs`) + **KonaWBC white-box crypto** (`wbcEncrypt`/`wbcDecrypt`,
+1.65 MB table file `assets/datafile.txt`, `kwbc.mode=DUAL`) + a `deviceFingerPrint` identity field.
+
+## WP-N1 — Nagad attestation & device-gate triage [STATIC, READY — DeepSeek]
+
+**Question (answer in ONE sentence at the top of the deliverable): can a fresh Windows-client identity
+log into Nagad, or is there a gate that is unproducible off-device (bKash's Play-Integrity problem)?**
+
+**Tasks (all static, `_work\nagad\` extracts; no network, no live calls):**
+1. **Confirm the Play-Integrity negative rigorously:** enumerate every security/integrity-related
+   namespace in both DEX class trees (e.g. `dex_dump.py`-style listing; the bKash tooling is at
+   `_work/dex_dump.py` — port/adjust for these DEXes or use a fresh listing script). Check for dynamic
+   loading escape hatches: `DexClassLoader`/`PathClassLoader`/reflection (`Class.forName`) of any
+   integrity/safetynet class names; `AndroidManifest.xml` metadata entries mentioning integrity/attest;
+   any Google API host strings (`*.googleapis.com` integrity-family, `playstoregatewayadapter`).
+2. **Map KonaShield (the actual gate candidate):** in `classes2.dex`, decompile/map
+   `KonaShieldManager`/`KonaShieldService`/`ShieldNativeLibrary` — what checks exist (root? emulator?
+   debugger? hooking/Frida? tamper? SSL-pinning?), how results are consumed (callback → which app code),
+   and **how/whether they reach the server** (which request field/header carries a shield verdict).
+   For `libshield.so` natives `fDr`/`rDk`/`uDs`: map inputs/outputs (Ghidra/REA is available; the
+   library is only 9.7 KB). Verdict: is KonaShield client-side-only (forgeable) or server-verified?
+3. **Map the identity/device-binding model:** where does `deviceFingerPrint` come from (generation
+   inputs — IMEI? ANDROID_ID? install UUID?), where is it stored, and which login/registration request
+   fields carry it. Identify the login-family endpoints (URLs, headers, request schemas) from the DEX
+   strings + okhttp interceptors. Is there a bKash-2094/2095-style binding error vocabulary (search
+   error-code strings around the login/registration paths)?
+4. **KonaWBC note (do NOT port yet):** just record the API surface (`KonaWbc` methods, where the app
+   calls `wbcEncrypt`/`wbcDecrypt` — which request fields are white-box-encrypted) and whether the WBC
+   tables (`assets/datafile.txt`) + `libkonacipher.so` are self-contained (no network). Porting is a
+   LATER package, only if WP-N1's verdict is "no unproducible gate".
+
+**Deliverable:** Nagad KB §N2 (with cited DEX string indices/class names and, for natives, function
+offsets) + the one-sentence verdict. Mirror summary into `_work/nagad/KB.md` only (keep the bKash KB
+untouched). No live calls. Standing constraints apply (this is a different bank: no account values
+exist yet — but the same "no live calls without owner authorization" rule).
+
+**Acceptance:** (1) the verdict sentence classifies the gate: [none found | client-side forgeable |
+server-verified unproducible]; (2) every claim cited (string index or class/method, native offsets);
+(3) KonaShield checks enumerated with their consumers; (4) login-family endpoint list with identity
+fields; (5) explicit statement of what was searched and NOT found (bounded negative searches marked).
+
+## WP-N2 — Nagad login-family wire harness (Windows-client transport + request builders) [STATIC, READY — DeepSeek]
+
+**Why:** WP-N1's verdict was GO — every gate signal is client-computed and forgeable, no Play Integrity, no unproducible attestation. The blocker now is purely engineering: build the offline wire harness (the Nagad equivalent of `_work/ios_login_wire.py`) so that the FIRST authorized live exchange is one command, not a scramble. All primitives are already mapped in Nagad KB §N2 (base URL, header stack, fingerprint formula, login-family endpoint table, token headers, error vocabulary) — this package ports them into a selftested Python harness and closes the remaining flow-order and RNS-scope questions statically.
+
+**Tasks (all static, `_work\nagad\`; no network — dry-run default like all bKash harnesses):**
+
+1. **Transport layer port.** Base `https://app.mynagad.com:20002` (KB N2.3). Extract the pinned server certificate from the APK (`R.raw.nagad_server_certificate` — locate the raw resource via `resources.arsc`/`res/raw/`, pull the bytes, identify type (PEM/DER/CA) and how the app uses it — custom trust manager vs OkHttp `sslSocketFactory` vs `networkSecurityConfig` (@7F170005 — decode it too)). Document the TLS shape the harness must reproduce. Also record MQTT `tcp://app.mynagad.com:1883` usage scope (push only? `topicList` handling) — no port, just classify.
+2. **Fingerprint generator port.** `A.getDeviceFingerPrint()` (KB N2.3 formula, exact concatenation order + ANDROID_ID twice + MAC constant + nfc boolean) → SHA-256 → 64-char lowercase hex. Include a deterministic selftest vector; parameterize every input (Windows client chooses them all).
+3. **Exhaustive interceptor port.** Re-derive the COMPLETE header set for each login-family route from `KonaPaymentRequestHeaderInterceptor`, `sdk.interceptor.b` (auth-token exemption list, AppCode `01`, PKCS7 only for `/api/dfs/*`), `sdk.interceptor.a` (401→`/api/refreshToken` retry), and `ApiRequestHeaderProviderImpl` — as a route→headers table. Verify the JSON converter (Retrofit/Gson? exact `Content-Type`, field order preservation) so harness bodies are byte-faithful.
+4. **Request/response builders** for the login family (KB N2.3 table): `/api/login` (trace what `model.data.m.password` IS — the login-screen PIN? and `registrationUserId` provenance — MSISDN? — cite the UI/service chain), `/api/wallet/login` (`PasswordAuthenticateRequest` — map `loginCase`, `pinType`, `autoLoginStatus`, `newVerificationData` vocabularies), `GET /api/user/check-user-status-for-log-in`, the OTP family (`/api/user/check-otp`, `/api/user-info/send-otp` + blink/gp variants — map when each variant is chosen), `/api/refreshToken`, the **device-change family** (`regenerate-authCode`/`verify-authCode`/`changeDevice` — map `TokenReceptionMode` values and the full UI state machine: which screen calls what, in what order, on `11_0036_180`), and `/api/wallet/initializeWallet` (RSA-512 keypair `utils.e.generateKeyPair` + CSR construction — port the CSR builder; map `proposedRnsId`/`rnsProviderType`/`wspId` defaults).
+5. **Flow-order map (the N-§26.6 equivalent).** From the service factory + activities: the EXISTING-ACCOUNT/NEW-DEVICE sequence — what a fresh install with an already-registered MSISDN does, endpoint by endpoint (splash → login screen → `/api/login` with fresh `X-KM-DEVICE-FGP` → tokens directly? or which code/event routes to device-change?). Explicitly resolve: does `/api/login` with empty `mpaId` + fresh fingerprint have a static path to success, or is `initializeWallet`/device-change always required first? Cite the branching code.
+6. **RNS scope decision (static).** `SecureCommunicationManager` (RNS session, `sessionKeyConf`/`sessionKeyMac`): map its exact URL predicate — is ANY login-family or balance-check route inside `/secure-filter/` or `/rm/`? If yes, port its handshake; if no, record "not needed for login→balance" and scope it for a later package. Cite the predicate code.
+7. **Balance endpoint (map only).** Find the balance-check request (UI "One-Tap Balance Check" → DAO method) — endpoint + body + headers; record in the endpoint table (a builder can follow in N3 if the login flow needs it).
+
+**Deliverable:** `_work/nagad/nagad_login_wire.py` (dry-run default; `--live` gated and requiring owner authorization per the standing rules; offline `selftest` with key-order/header-set/fingerprint-vector/CSR assertions) + Nagad KB §N3 (flow map + cited addresses + the RNS scope decision) + the extracted pinned cert saved as `_work/nagad/pinned_cert.pem` (or `.der`) with its SHA-256 recorded.
+
+**Acceptance:** (1) `python _work/nagad/nagad_login_wire.py selftest` passes fully offline; (2) fingerprint vector, header-per-route table, and every DTO key order asserted against the DEX/smali evidence (cited); (3) flow-order map answers task 5's explicit question with cited branching code; (4) RNS scope decided with the predicate cited; (5) pinned cert extracted + hashed; (6) no network in default mode; `[U]`s marked with exactly what evidence would settle them. bKash artifacts untouched; bKash KB untouched; APK in `Nagad\` untouched (read-only).
+
+## Nagad package status
+
+| WP | Title | Status |
+|---|---|---|
+| N1 | Attestation & device-gate triage | **COMPLETE & REVIEWED** (Nagad KB §N2; GLM re-ran the URL decrypt independently + verified X-KM-DEVICE-FGP/endpoints/libshield strings; verdict: **no unproducible-off-device gate — client-side forgeable**) |
+| N2 | Login-family wire harness | **COMPLETE & REVIEWED** (KB §N3; selftest 181/181 offline re-run by GLM; see review log below) |
+| N3 | Live probes: shape probe (dummy) + fingerprint-policy exchange (real account) | **STEP 1 COMPLETE** (KB §N4): shape probe passed — TLS pin + headers + body + fingerprint all accepted at the app tier (404 no-account / 401 wallet-not-found on dummy identity); TLS fix (explicit pin verification) patched into the harness, selftest 181/181. **STEP 2 BLOCKED — no Nagad account exists** (owner would need to register: NID + selfie via app/agent) |
+
+### WP-N2 — REVIEWED & ACCEPTED (GLM, 2026-12-26)
+- **Selftest re-run by GLM: 181 assertions passed, fully offline** ✓.
+- **Spot-checks passed:** (1) harness `pinned_cert.der` (SHA-256 `d45029e8…`) is **byte-identical to the APK's `res/IO.cer`** (1685 B, DER, `*.mynagad.com`) ✓; (2) the duplicate-`X-KM-DEVICE-FGP` quirk verified structurally in `KonaPaymentRequestHeaderInterceptor.smali` (single const at :400; early-branch addHeader at :440 after the `mpaId`-empty test at :392; path-branch addHeader at :538 after the `/api/login` endsWith at :494) ✓; (3) the N3.0.1 uppercase-hex self-correction verified at `CardSdkUtil.smali:396` (`add-int/lit8 v3, v3, 0x37` → nibbles 10–15 = 'A'–'F') ✓.
+- **Key outcomes:** flow-order question answered (NO direct Home path for fresh device: `/api/login` success → device-change OTP → `verify-authCode` → `initializeWallet(reInitialization=true)` → card download → Home — Nagad's `*247#`-analog is a built-in OTP device-change flow, entirely PIN/OTP-driven); **RNS session NOT needed for login→balance** (predicate `contains("/secure-filter/") || contains("/rm/")`; no login-family route matches); balance = `POST /api/getBalanceList` `{parList:[{par:BasicCardPar}]}` (BasicCardPar is server-provisioned); MQTT classified as push-only; TLS = pinned-leaf-only OkHttp trust manager (pinned cert extracted + hashed); RSA-512 CSR builder ported with a deterministic DER vector.
+- **Remaining `[U]`s are all server-policy** (KB N3.9): the response to fresh-fingerprint `/api/login`, the initial device-change OTP delivery mechanism, the verify-authCode header quirk, CSR byte-fidelity vs Android runtime — each settleable with the first authorized live exchange.
+
+## Nagad next step — first live exchange (owner-gated, NEW production host)
+
+Everything static is done. The decisive experiment mirrors bKash WP-2c→WP-5 but at a much earlier, cheaper point:
+1. **Shape probe (dummy identity):** `GET /api/user/check-user-status-for-log-in?msisdn=01000000000` then one `POST /api/login` (dummy MSISDN, dummy PIN hash) against `https://app.mynagad.com:20002` — settles the transport/TLS/shape/WAF layer (does the pinned cert work from Python; does the server accept the header/body shape and return an app-tier credential error rather than 403/shape rejection).
+2. **Fingerprint-policy probe (needs the owner's real Nagad account):** the real flow per KB N3.5 with the owner reading the device-change OTP — settles whether a fresh Windows-chosen fingerprint is accepted and whether the OTP arrives after `/api/login` or requires `regenerate-authCode` first.
+Constraint reminder: this is a NEW production host (mynagad.com) — standing rule applies: no live call without explicit owner authorization for each specific call.
+
+### WP-N1 — REVIEWED & ACCEPTED (GLM, 2026-12-26)
+- **Verdict (KB N2, top sentence): no unproducible-off-device gate exists in Nagad 2.1.17.03.** Play Integrity/SafetyNet/key-attestation absent (exhaustively bounded: all 5,125 APK entries, 175 dynamic-load methods swept, zero Google integrity hosts, no dynamic features — `bundle.properties` is Paho MQTT's). Every device/root/identity signal is **client-computed and client-reported**: `X-KM-DEVICE-FGP` header (always on `/api/login`), `rooted` boolean, `deviceFingerPrint` body field. **The bKash killer does not exist here.**
+- **Spot-checks passed:** (1) re-ran `decrypt_urls.py` — `https://app.mynagad.com:20002` / MQTT `tcp://app.mynagad.com:1883` / aspId `100012345612345` / KonaShield signature hash all decrypt correctly ✓; (2) `X-KM-DEVICE-FGP`, `/api/login`, `/api/device/update-device-info`, `/api/wallet/initializeWallet` byte-verified in classes2.dex ✓; (3) libshield.so contains the exact su-path list + `RootCheckerImpl`/`checkRootedDevice` strings matching the disasm ✓.
+- **Key facts beyond the verdict:** KonaShield is ~90% dormant (routine-check service has zero callers; only the root check runs, feeding a forgeable `rooted` boolean; `WalletInitializationRequest.rooted` is hardcoded FALSE); `deviceFingerPrint` = SHA-256(Build props + ANDROID_ID + constants) — **no IMEI/SIM serial/TelephonyManager device IDs anywhere**; device-change is a **PIN/OTP workflow** (the bKash `*247#` analog — a designed new-device path, not a wall); KonaWBC is local-storage-only (no wire field uses it); PIN login password = uppercaseHex(SHA-256(PIN)); tokens come back as response HEADERS (`X-KM-AUTH-TOKEN`/`X-KM-REFRESH-TOKEN`/`X-KM-AUTH-SESSION`).
+- **Remaining `[U]` = server POLICY only** (KB N2.5): whether a fresh client-chosen fingerprint at `/api/login` gets tokens or the device-change OTP challenge — settleable with ONE authorized live exchange; plus minor rooted-reaction and /secure-filter/ session questions.
+- **Strategic consequence:** Nagad is a GO for a Windows client — unlike bKash, every gate signal is reproducible offline; the only open question is which business workflow the server routes a new fingerprint through (OTP/PIN device-change = usable, like bKash's `*247#`).

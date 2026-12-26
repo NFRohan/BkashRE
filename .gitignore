@@ -3,3 +3,13 @@ _work/ghidra_proj/
 _work/ios_blutter_build*.log
 __pycache__/
 *.pyc
+
+# Nagad: raw extracts re-derivable in seconds from the committed APK
+# (Nagad/*.apk) using the committed scripts (dex_tool.py, SmaliDump.java).
+# Keep the APK as the source of truth; keep scripts/KB/harness/outputs.
+_work/nagad/smali1/
+_work/nagad/smali2/
+_work/nagad/classes.dex
+_work/nagad/classes2.dex
+_work/nagad/lib/
+_work/nagad/assets/

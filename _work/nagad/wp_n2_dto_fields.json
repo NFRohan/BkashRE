@@ -1,0 +1,1435 @@
+{
+ "LoginRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "aspId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mpaId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "password",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "username",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "PasswordAuthenticateRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/PasswordAuthenticateRequest;",
+   ".super Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;"
+  ],
+  "fields": [
+   {
+    "name": "authCode",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "autoLoginStatus",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "loginCase",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mpaId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "newVerificationData",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "pinType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registrationUserId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "walletPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "LogoutRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/LogoutRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": []
+ },
+ "UpdateDeviceInfoRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "osFirmwireBuild",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "osVersion",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "rooted",
+    "type": "Ljava/lang/Boolean;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "WalletInitializationRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "activationCode",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "activationId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "csr",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "deviceFingerPrint",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "deviceInfo",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "email",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mnoName",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "msisdn",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "osFirmwireBuild",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "osVersion",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "paymentPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "proposedRnsId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "reInitialization",
+    "type": "Z",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "rnsProviderType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "rooted",
+    "type": "Ljava/lang/Boolean;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "wspId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "VerifyAuthCodeRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyAuthCodeRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "authCode",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "event",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "uid",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "GenerateDeviceChangeTokenRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "email",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "initiator",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "receptionMode",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/enums/TokenReceptionMode;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "walletPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "GenerateDeviceChangeTokenRequestV2.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequestV2;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "ChangeDeviceRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "email",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "token",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "walletPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "ChangeDeviceRequestV2.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequestV2;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "registrationUserId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registrationUserIdType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "token",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "walletPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "wspId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "VerifyMobileNumberRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyMobileNumberRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "mobileNumber",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mpaId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "walletPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BaseConversionActivationOtpRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/BaseConversionActivationOtpRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "customerSegment",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mobileNo",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "operator",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "ActivationOtpForRobiBaseRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivationOtpForRobiBaseRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "mobileNo",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registrationMethod",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "RobiOtpVerifyRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/RobiOtpVerifyRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "mobileNo",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "otp",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registrationMethod",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "ResendAuthenticationDataRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendAuthenticationDataRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "event",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registrationUserId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "wspId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "ResendActivationDataRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendActivationDataRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "email",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BalanceInquiryRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "parList",
+    "type": "Ljava/util/List;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BiometricLoginRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "signature",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "username",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BiometricLoginNonceRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "username",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BiometricRegistrationRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricRegistrationRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "publicKey",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "signature",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BiometricVerifyPinRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricVerifyPinRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "intent",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "pinHash",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BiometricDisableRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricDisableRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "UserRegistrationRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "address",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "aspAdditionalData",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/AspAdditionalData;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "aspId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "customerSegment",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "dateOfBirth",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "email",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "fatherName",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "gender",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "interestBearingAccount",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "kycTrackingNo",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "locale",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mnoName",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "motherName",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "msisdn",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "name",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "nationality",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "paymentPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "photoId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "photoIdType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "recommenderCode",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registeredBy",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registrationPurpose",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registrationUserId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "tcidList",
+    "type": "Ljava/util/List;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "username",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "verificationData",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "walletPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "NonceRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/NonceRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "operation",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "ResetWalletRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/ResetWalletRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "deleteReason",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "initiator",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mode",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mpaId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "walletPin",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "WipeSoftSESUKRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/requests/WipeSoftSESUKRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "cardId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mpaId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "sukName",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "DeviceInformation.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "deviceId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "manufacturer",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mfgFingerPrint",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "model",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "nfcSupport",
+    "type": "Z",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "osName",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "processorName",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "processorNumber",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "processorSpeed",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "product",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "BaseRequest.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "functionCallIdentifier",
+    "type": "J",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "validityPeriod",
+    "type": "J",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "CheckAccountStatusResponse.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/responses/CheckAccountStatusResponse;",
+   ".super Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;"
+  ],
+  "fields": [
+   {
+    "name": "rbBase",
+    "type": "Z",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "status",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "verificationStatus",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "LoginBaseResponse.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/responses/LoginBaseResponse;",
+   ".super Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;"
+  ],
+  "fields": [
+   {
+    "name": "authTokenInfo",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/AuthTokenInfo;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "customerSegment",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "faceMatchingStatus",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "isInterestBearingAccount",
+    "type": "Z",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "loginAttemptLeft",
+    "type": "I",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "loginAttempts",
+    "type": "I",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "merchantType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "operator",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "profileType",
+    "type": "I",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "topicList",
+    "type": "Ljava/util/ArrayList;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "upgradeProfile",
+    "type": "Z",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "WalletInitializationResponse.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/responses/WalletInitializationResponse;",
+   ".super Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;"
+  ],
+  "fields": [
+   {
+    "name": "cardInfoList",
+    "type": "Ljava/util/List;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "certificate",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "customerSegment",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "isInterestBearingAccount",
+    "type": "Z",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "merchantType",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mobileKeysDetails",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/MobileKeysDetails;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "mpaId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "operator",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "profileType",
+    "type": "I",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registeredAt",
+    "type": "Ljava/lang/Long;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "registeredRnsId",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "topicList",
+    "type": "Ljava/util/ArrayList;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "urlRm",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/UrlRm;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "userInfo",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/UserInformationData;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "ApiGateWayResponse.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "devMessage",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "message",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "reason",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "TokenPair.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/map/client/model/TokenPair;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "authToken",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "refreshToken",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "session",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ },
+ "i.smali": {
+  "header": [
+   ".class public Lcom/konasl/konapayment/sdk/model/data/I;",
+   ".super Ljava/lang/Object;"
+  ],
+  "fields": [
+   {
+    "name": "a",
+    "type": "Z",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "b",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   },
+   {
+    "name": "c",
+    "type": "Ljava/lang/String;",
+    "access": "private",
+    "init": "",
+    "serialized": null
+   }
+  ]
+ }
+}

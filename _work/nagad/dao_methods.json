@@ -1,0 +1,3918 @@
+[
+ {
+  "name": "DfsNPSBFundTransfer",
+  "verb": "POST",
+  "path": "/secure-filter/api/dfs/app/npsb-transfer",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DfsNPSBFTRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "acknowledgeCash",
+  "verb": "POST",
+  "path": "/api/external/acknowledge",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CashAcknowlwdgementRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "activateCard",
+  "verb": "POST",
+  "path": "/api/wallet/activateCard",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivateCardRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-CardId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "activateCardHce",
+  "verb": "POST",
+  "path": "/api/rm/wallet/activateCard/hce",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivateCardRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-CardId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "activateCardSe",
+  "verb": "POST",
+  "path": "/api/wallet/activateCard/se",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivateCardRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-CardId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "activityProof",
+  "verb": "POST",
+  "path": "/api/activityproof",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivityProofRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "activityProofV2",
+  "verb": "POST",
+  "path": "/api/wallet/v2/activityproof",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivityProofRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "addAgentToFavorite",
+  "verb": "POST",
+  "path": "/api/external/favorite",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavoriteAgentUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "addFavoritePayment",
+  "verb": "POST",
+  "path": "/api/external/favorite-merchant/payment",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavoritePaymentRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "addMerchantToFavorite",
+  "verb": "POST",
+  "path": "/api/external/favorite-merchant",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavouriteMerchantUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "b2bToChild",
+  "verb": "POST",
+  "path": "/api/dfs/b2b-to-child",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "b2bToParent",
+  "verb": "POST",
+  "path": "/api/dfs/b2b-to-parent",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "b2mToChild",
+  "verb": "POST",
+  "path": "/api/dfs/app/b2m/child",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/B2mRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "biometricLogin",
+  "verb": "POST",
+  "path": "/api/biometric/login",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-User-AspId"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "cashIn",
+  "verb": "POST",
+  "path": "/api/dfs/cash-in",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CashInRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "cashOut",
+  "verb": "POST",
+  "path": "/api/dfs/cash-out",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CashOutRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "changeDevice",
+  "verb": "POST",
+  "path": "/api/wallet/changeDevice",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "changeDeviceV2",
+  "verb": "POST",
+  "path": "/api/wallet/changeDevice",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequestV2;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "changeDpoStatus",
+  "verb": "POST",
+  "path": "/api/dfs/dpo/change-status-by-range",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoStatusChangeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "changePin",
+  "verb": "POST",
+  "path": "/wallet/changePin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeCredentialRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "changePin",
+  "verb": "POST",
+  "path": "/wallet/changePin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeCredentialRequestV2;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "changeUserInfo",
+  "verb": "POST",
+  "path": "/api/user/changeUserInfo",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeUserInfoRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "changeUserState",
+  "verb": "POST",
+  "path": "/api/user/changeUserStatus",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeUserStateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "checkAccountStatus",
+  "verb": "GET",
+  "path": "/api/user/check-user-status-for-log-in",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "msisdn"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "checkIn",
+  "verb": "POST",
+  "path": "/api/external/checkin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CheckInRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "checkOtp",
+  "verb": "GET",
+  "path": "/api/user/check-otp",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "userId"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "event"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "authCode"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "checkReferralEligibility",
+  "verb": "POST",
+  "path": "/api/user-referral/check-eligibility",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ReferralEligibilityRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "checkReferralRecipientEligibility",
+  "verb": "GET",
+  "path": "/api/user/getRefereeEligibilityInfo",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNo"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "checkRegistrationId",
+  "verb": "POST",
+  "path": "/api/user/checkRegistrationId",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/CheckRegistrationIdRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "checkUssdOtp",
+  "verb": "GET",
+  "path": "/api/user/check-ussd-otp",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "msisdn"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "ussdOtp"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "closeSession",
+  "verb": "POST",
+  "path": "/api/rm/wallet/session/close",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/SessionCloseRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "completeServiceRequest",
+  "verb": "POST",
+  "path": "/api/wallet/completeServiceRequest",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CompleteServiceRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "connectHceServiceWithCardSe",
+  "verb": "POST",
+  "path": "/api/card-copy/copy-hce-to-card-se",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ConnectHceServiceWithCardSeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "customerSelfRegistration",
+  "verb": "POST",
+  "path": "/api/external/kyc/v2/register-dkyc-customer",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-MOBILE"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACTION"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACT-FGP"
+   },
+   {
+    "param": "p4",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "deLinkAccount",
+  "verb": "POST",
+  "path": "/api/account/delink",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DeLinkAccountRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "deleteCardMpgs",
+  "verb": "POST",
+  "path": "/api/dfs/recharge/mpgs/delete-card",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DeleteCardMpgsRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "deleteFavoritePayment",
+  "verb": "POST",
+  "path": "/api/external/favorite-merchant/payment/delete",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavoritePaymentRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "deleteNpsbBeneficiary",
+  "verb": "DELETE",
+  "path": "/api/dfs/npsb-beneficiary/delete/{id}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "J",
+    "ann": "Path",
+    "value": "id"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dfsChangePin",
+  "verb": "PUT",
+  "path": "/api/dfs/user/{msisdn}/change-pin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "msisdn"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDfsPinRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "disableBiometric",
+  "verb": "POST",
+  "path": "/api/biometric/disable",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricDisableRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "disconnectHceServiceFromCardSe",
+  "verb": "POST",
+  "path": "/api/card-copy/disconnect-hce-from-card-se",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DisconnectHceServiceFromCardSeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dmoCreate",
+  "verb": "POST",
+  "path": "/api/dfs/dmo/create",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoCreateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dmoRedeem",
+  "verb": "POST",
+  "path": "/api/dfs/dmo/redeem",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoRedeemRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dmoVerify",
+  "verb": "POST",
+  "path": "/api/dfs/dmo/verify",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoVerifyRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "downloadCardService",
+  "verb": "POST",
+  "path": "/api/wallet/downloadCardService",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DownloadCardServiceRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "downloadDfsCard",
+  "verb": "POST",
+  "path": "/secure-filter/api/wallet/reDownloadCard",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DfsCardDownloadRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dpoRedeem",
+  "verb": "POST",
+  "path": "/api/dfs/dpo/redeem",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoRedeemRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dpoVerify",
+  "verb": "POST",
+  "path": "/api/dfs/dpo/verify",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoVerifyRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dpsProductPurchase",
+  "verb": "POST",
+  "path": "/api/dfs/scheme/purchase/app",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpsPurchaseRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "dpsRedeem",
+  "verb": "POST",
+  "path": "/api/dfs/scheme/redeem/app",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpsRedeemRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "extendCardsExpiryDate",
+  "verb": "POST",
+  "path": "/api/cards/extend",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CardExpireDateExtendRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "fetchNewXAuthToken",
+  "verb": "GET",
+  "path": "/api/refreshToken",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-REFRESH-TOKEN"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateBlinkOtp",
+  "verb": "GET",
+  "path": "/api/user-info/blink/send-otp",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNumber"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "deviceType"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateGpOtp",
+  "verb": "GET",
+  "path": "/api/user-info/gp/send-otp",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNumber"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "deviceType"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateMnoOtp",
+  "verb": "GET",
+  "path": "/api/user-info/send-otp",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNumber"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "deviceType"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "operator"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateMobileNumberChangeToken",
+  "verb": "POST",
+  "path": "/api/wallet/verifyMobileNumber",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyMobileNumberRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateRobiOtp",
+  "verb": "GET",
+  "path": "/api/dfs/user/robi/send-otp",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNumber"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "deviceType"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateSecurityToken",
+  "verb": "POST",
+  "path": "/api/wallet/regenerate-authCode/device-change",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateSecurityTokenV2",
+  "verb": "POST",
+  "path": "/api/wallet/regenerate-authCode/device-change",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequestV2;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserId"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserName"
+   },
+   {
+    "param": "p4",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-AUTH-SESSION"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateSetPassToken",
+  "verb": "POST",
+  "path": "/api/wallet/generate-set-pass-token",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "generateSetPassTokenV2",
+  "verb": "POST",
+  "path": "/api/wallet/generate-set-pass-token",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequestV2;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getAgentInfo",
+  "verb": "POST",
+  "path": "/api/external/agent/details",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/AgentInfoRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getAgentListByLocation",
+  "verb": "POST",
+  "path": "/api/external/agent/location",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/AgentListByLocationRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getAllBannerList",
+  "verb": "GET",
+  "path": "/api/app-banner/{customerSegment}/{imageWidth}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "customerSegment"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "imageWidth"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getAllFavoriteBillList",
+  "verb": "GET",
+  "path": "/api/dfs/favorite/product/list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "productType"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "lastUpdateTime"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getAllMerchantBranch",
+  "verb": "GET",
+  "path": "/api/merchant-hierarchy/branches/{merchant_no}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "merchant_no"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getAllTouchPoint",
+  "verb": "GET",
+  "path": "/api/touch-point/wallet/list",
+  "params": [],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getBalanceList",
+  "verb": "POST",
+  "path": "/api/getBalanceList",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getBillByQuery",
+  "verb": "GET",
+  "path": "/api/dfs/product/biller-search",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "searchProduct"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "categoryCode"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getBillDetail",
+  "verb": "GET",
+  "path": "/api/dfs/product/{id}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "id"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "locale"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getBillPayCategoryList",
+  "verb": "GET",
+  "path": "/api/dfs/product-category",
+  "params": [
+   {
+    "param": "p1",
+    "type": "J",
+    "ann": "Query",
+    "value": "pageSize"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "status"
+   },
+   {
+    "param": "p4",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "productTypeIn"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getBillerList",
+  "verb": "GET",
+  "path": "/api/dfs/product/all",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "categoryCode"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "categoryCodeIn"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "categoryCodeNotIn"
+   },
+   {
+    "param": "p4",
+    "type": "J",
+    "ann": "Query",
+    "value": "page"
+   },
+   {
+    "param": "p6",
+    "type": "J",
+    "ann": "Query",
+    "value": "pageSize"
+   },
+   {
+    "param": "p8",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "category"
+   },
+   {
+    "param": "p9",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "merchantId"
+   },
+   {
+    "param": "p10",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "status"
+   },
+   {
+    "param": "p11",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "productTypeIn"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getBillerReceiptList",
+  "verb": "GET",
+  "path": "/api/dfs/bill-payment/receipt/all",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "par"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "month"
+   },
+   {
+    "param": "p3",
+    "type": "I",
+    "ann": "Query",
+    "value": "page"
+   },
+   {
+    "param": "p4",
+    "type": "I",
+    "ann": "Query",
+    "value": "pageSize"
+   },
+   {
+    "param": "p5",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "productType"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getBiometricLoginNonce",
+  "verb": "POST",
+  "path": "/api/biometric/login/nonce",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-User-AspId"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getChargeInfo",
+  "verb": "GET",
+  "path": "/api/get-charge-info/{userId}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "userId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getCheckOfferList",
+  "verb": "POST",
+  "path": "/api/external/mno/check-offer/list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CheckOfferListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getCheckStatusMpgs",
+  "verb": "POST",
+  "path": "/api/dfs/recharge/mpgs/check-status",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CheckStatusMpgsRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getChildAccountList",
+  "verb": "POST",
+  "path": "/api/external/partner",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getConnectedCardSeTokenList",
+  "verb": "POST",
+  "path": "/api/card-copy/get-connected-cardse-token",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CardSeTokenListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getConnectedHceCard",
+  "verb": "POST",
+  "path": "/api/card-copy/get-connected-card",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/HceCardRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getCreateUpdateSessionMpgs",
+  "verb": "POST",
+  "path": "/api/dfs/recharge/mpgs/create-and-update-session",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CreateUpdateSessionMpgsRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getCustomerData",
+  "verb": "POST",
+  "path": "/api/external/kyc/customer-data",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CustomerInfoRetrievalRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getCustomerDataInCustomerApp",
+  "verb": "POST",
+  "path": "/api/external/kyc/customer-data-for-resubmit",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CustomerInfoRetrievalRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getDfsCharge",
+  "verb": "GET",
+  "path": "/api/dfs/charge-info",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "userSegment"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getDisbursementTypeTitleById",
+  "verb": "GET",
+  "path": "/api/title-type/get-by-keyId/{keyId}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "keyId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getDisbursementTypeTitles",
+  "verb": "GET",
+  "path": "/api/title-type/app/get-all",
+  "params": [],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getDpoList",
+  "verb": "POST",
+  "path": "/api/external/dpo",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getDpsAccountList",
+  "verb": "GET",
+  "path": "/api/dfs/scheme/all",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "ownerAccNo"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "status"
+   },
+   {
+    "param": "p3",
+    "type": "I",
+    "ann": "Query",
+    "value": "page"
+   },
+   {
+    "param": "p4",
+    "type": "I",
+    "ann": "Query",
+    "value": "pageSize"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getDpsProductByProductId",
+  "verb": "GET",
+  "path": "/api/product/get-info/{productId}/client",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "productId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getDpsProductList",
+  "verb": "GET",
+  "path": "/api/product/get-info-list/client",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "productCategory"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "status"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getFavoriteAgentList",
+  "verb": "POST",
+  "path": "/api/external/favorite/list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavoriteAgentListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getFavoriteMerchantList",
+  "verb": "POST",
+  "path": "/api/external/favorite-merchant/list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavoriteMerchantListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getFeeCommissionBalance",
+  "verb": "GET",
+  "path": "/api/dfs/user/get-fee-commission",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNo"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "destinationMobileNo"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "amount"
+   },
+   {
+    "param": "p4",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "transactionType"
+   },
+   {
+    "param": "p5",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "merchantId"
+   },
+   {
+    "param": "p6",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "productId"
+   },
+   {
+    "param": "p7",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "depositAccNo"
+   },
+   {
+    "param": "p8",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "m2MType"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getKycList",
+  "verb": "POST",
+  "path": "/api/external/kyc",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/KycListInquiryRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getLimit",
+  "verb": "GET",
+  "path": "/api/dfs/user/get-limits/app/{par}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "par"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getLinkedAccountList",
+  "verb": "GET",
+  "path": "/api/account/search",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "merchantId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getMerchantInfo",
+  "verb": "POST",
+  "path": "/api/external/merchant/details",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/MerchantInfoRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getMerchantListByDonationType",
+  "verb": "GET",
+  "path": "/api/merchant/by-type",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "type"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getMessageBundle",
+  "verb": "GET",
+  "path": "/api/error_code_message",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/Long;",
+    "ann": "Header",
+    "value": "X-If-Modified-Since"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "locale"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getMnoBundle",
+  "verb": "POST",
+  "path": "/api/external/mno/v2/bundle/mobile-app/list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getModifyCardMpgs",
+  "verb": "POST",
+  "path": "/api/dfs/recharge/mpgs/modify-card",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ModifyCardMpgsRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getMyOfferList",
+  "verb": "POST",
+  "path": "/api/external/mno/v2/my-offer/mobile-app/list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getNewXAuthTokenSynchronously",
+  "verb": "GET",
+  "path": "/api/refreshToken",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-REFRESH-TOKEN"
+   }
+  ],
+  "ret": "Lretrofit/client/Response;",
+  "resp": ""
+ },
+ {
+  "name": "getNonce",
+  "verb": "POST",
+  "path": "/api/external/kyc/get-nonce-dkyc",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-MOBILE"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACTION"
+   },
+   {
+    "param": "p3",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/NonceRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getNpsbBeneficiaryList",
+  "verb": "GET",
+  "path": "/api/dfs/npsb-beneficiary/list/{userId}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "userId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getNpsbMemberList",
+  "verb": "GET",
+  "path": "/api/dfs/npsb-member/list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "memberType"
+   },
+   {
+    "param": "p2",
+    "type": "I",
+    "ann": "Query",
+    "value": "size"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getNpsbRecentTransactions",
+  "verb": "GET",
+  "path": "/api/dfs/app/npsb-recent-transactions",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "transferType"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getParentPartnerInfo",
+  "verb": "POST",
+  "path": "/api/external/partner/parent-partner-info",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ParentPartnerInfoRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getPartnerInfo",
+  "verb": "GET",
+  "path": "/api/external/partner/{userId}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "userId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getProductRechargeHistory",
+  "verb": "GET",
+  "path": "/api/dfs/scheme/recharge/all",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/util/Map;",
+    "ann": null,
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getReferralList",
+  "verb": "GET",
+  "path": "/api/dfs/scheme/refer/all",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "userId"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/util/List;",
+    "ann": "Query",
+    "value": "referralStatusIn"
+   },
+   {
+    "param": "p3",
+    "type": "I",
+    "ann": "Query",
+    "value": "pageSize"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getRegInfoDetails",
+  "verb": "GET",
+  "path": "/api/external/kyc/registration-history",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "requestorId"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "startDate"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "endDate"
+   },
+   {
+    "param": "p4",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "page"
+   },
+   {
+    "param": "p5",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "pageSize"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getRegSummary",
+  "verb": "GET",
+  "path": "/api/external/kyc/registration-summary",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "requestorId"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "startDate"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "endDate"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getSavedCardMpgs",
+  "verb": "GET",
+  "path": "/api/dfs/recharge/mpgs/get-saved-card",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "merchantId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getSecurityQuestions",
+  "verb": "GET",
+  "path": "/api/wspSecurityQuestionsForWallet",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "locale"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "wspId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getServiceList",
+  "verb": "POST",
+  "path": "/wallet/getServiceList",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CardIssuerCompanyListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getServiceListWithShortInfo",
+  "verb": "POST",
+  "path": "/api/wallet/services/all",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ServiceListWithShortInfoRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getServiceSlimList",
+  "verb": "POST",
+  "path": "/wallet/getServiceList",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CardIssuerCompanyListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getSlimServicesDiff",
+  "verb": "POST",
+  "path": "/api/wallet/services/slim/diff",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/Long;",
+    "ann": "Header",
+    "value": "X-If-Modified-Since"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/SlimServiceListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getSpecificBillReceipt",
+  "verb": "GET",
+  "path": "/api/dfs/bill-payment/receipt",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "par"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/Long;",
+    "ann": "Query",
+    "value": "approvalDate"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "txnId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getSpecificDpsAccountInfo",
+  "verb": "GET",
+  "path": "/api/dfs/scheme/{ownerAccNo}/{dpsNumber}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "ownerAccNo"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "dpsNumber"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getTaggedDhList",
+  "verb": "POST",
+  "path": "/api/external/partner/tagged-distributor-list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getTaggedMerchantList",
+  "verb": "POST",
+  "path": "/api/external/merchant/tagged-merchant-list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getTermsAndConditions",
+  "verb": "POST",
+  "path": "/api/user/getTermsAndConditions",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PolicyRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getTokenForOcr",
+  "verb": "POST",
+  "path": "/api/external/ocr/getToken",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/TokenForOcrRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getTransactionDetails",
+  "verb": "GET",
+  "path": "/api/dfs/user/get-txn-details",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "txnId"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "approvalDate"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getTransactionSummary",
+  "verb": "GET",
+  "path": "/api/bk-ofc/transaction-summary/v2/",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "par"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getTrustedMerchantList",
+  "verb": "GET",
+  "path": "/api/dfs/purchase/authorization/merchant",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "accountNo"
+   },
+   {
+    "param": "p2",
+    "type": "I",
+    "ann": "Query",
+    "value": "page"
+   },
+   {
+    "param": "p3",
+    "type": "I",
+    "ann": "Query",
+    "value": "pageSize"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getUserAccountInfo",
+  "verb": "GET",
+  "path": "/user/account/{mobileNo}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "mobileNo"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getUserBasicInfo",
+  "verb": "GET",
+  "path": "/api/user/getUserBasicInfo",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNo"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getUserInfo",
+  "verb": "GET",
+  "path": "/api/user/getUserInfo",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "mobileNo"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "get_add_money_type",
+  "verb": "POST",
+  "path": "/api/merchant/by-type-list",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/AddMoneyTypeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "getpProductFeeCommissionWithBalance",
+  "verb": "GET",
+  "path": "/api/dfs/scheme/balance/app",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "ownerAccNo"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "dpsNumber"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "initAuthMpgs",
+  "verb": "POST",
+  "path": "/api/dfs/recharge/mpgs/initiate-authentication",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/InitAuthMpgsRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "initializeCardSE",
+  "verb": "POST",
+  "path": "/api/wallet/initializeCardSE",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/InitializeCardSERequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "initializeWallet",
+  "verb": "POST",
+  "path": "/api/wallet/initializeWallet",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-AUTH-TOKEN"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-AUTH-SESSION"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "initiateRecharge",
+  "verb": "POST",
+  "path": "/api/dfs/ecom/recharge/initiate",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/InitiateRechargeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "inquiryChildBalanceInfo",
+  "verb": "GET",
+  "path": "/api/dfs/user/get-child-balance",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "parentMobileNo"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "childMobileNos"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "inquiryDfsTransactionLog",
+  "verb": "GET",
+  "path": "/api/dfs/user/get-transaction-history",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "searchParams"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "inquiryTransactionLog",
+  "verb": "POST",
+  "path": "/secure-filter/api/service/transactionLog",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/TransactionLogInquiryRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "linkAccount",
+  "verb": "POST",
+  "path": "/api/account/link",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/LinkAccountRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "login",
+  "verb": "POST",
+  "path": "/api/login",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "logout",
+  "verb": "POST",
+  "path": "/api/logout",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/LogoutRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "m2bTransaction",
+  "verb": "POST",
+  "path": "/api/dfs/app/m2b/parent",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/M2BRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "m2mTransaction",
+  "verb": "POST",
+  "path": "/api/dfs/app/m2m",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/M2MRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "makeBanglaQRPayment",
+  "verb": "POST",
+  "path": "/secure-filter/api/dfs/app/external-purchase",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "makeDonation",
+  "verb": "POST",
+  "path": "/api/dfs/app/donation",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "makePayment",
+  "verb": "POST",
+  "path": "/secure-filter/api/dfs/app/purchase",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "notifyMAP",
+  "verb": "POST",
+  "path": "/api/genericnotification",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/NotificationRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "notifyRecharge",
+  "verb": "POST",
+  "path": "/api/dfs/ecom/recharge/notify",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/NotifyRechargeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "p2pTransaction",
+  "verb": "POST",
+  "path": "/api/dfs/p2p",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "passwordAuthenticate",
+  "verb": "POST",
+  "path": "/api/wallet/login",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PasswordAuthenticateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "payBill",
+  "verb": "POST",
+  "path": "/secure-filter/api/dfs/app/bill-pay",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BillPayRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "performDMO2",
+  "verb": "POST",
+  "path": "/api/dfs/app/dmo2",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/Dmo2Request;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "pullMOneyFromBank",
+  "verb": "POST",
+  "path": "/api/link-account/pull-money",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PullMoneyRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "pushNotificationList",
+  "verb": "GET",
+  "path": "/api/km/notifications/push",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/util/Map;",
+    "ann": null,
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "reSetPin",
+  "verb": "PUT",
+  "path": "/api/dfs/user/reset-pin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ResetPinRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "readLoyaltyPoint",
+  "verb": "POST",
+  "path": "/api/loyalty/read",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ReadLoyaltyPointRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-CardId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "receiveKYC",
+  "verb": "POST",
+  "path": "/api/external/kyc/{kycTrackingNo}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "kycTrackingNo"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ReceivedKycRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "rechargeDpsProduct",
+  "verb": "POST",
+  "path": "/api/dfs/scheme/recharge/app",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpsRechargeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "referDps",
+  "verb": "POST",
+  "path": "/api/dfs/scheme/refer/app",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpsReferRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "referralTransaction",
+  "verb": "POST",
+  "path": "/api/dfs/refer-with-transaction",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "referralTransaction",
+  "verb": "POST",
+  "path": "/api/dfs/app/agent-referral",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ReferRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "registerBiometric",
+  "verb": "POST",
+  "path": "/api/biometric/registration",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricRegistrationRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "registerCardSe",
+  "verb": "POST",
+  "path": "/api/wallet/registerCardSE",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterCardSeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "registerDFSUser",
+  "verb": "POST",
+  "path": "/api/external/kyc/v2/register-dkyc-customer",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-MOBILE"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACTION"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACT-FGP"
+   },
+   {
+    "param": "p4",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "registerDFSUserPhysical",
+  "verb": "POST",
+  "path": "/api/user/register",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "registerWalletUser",
+  "verb": "POST",
+  "path": "/user/register",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "rejectReferral",
+  "verb": "POST",
+  "path": "/api/dfs/scheme/refer/app/reject/{id}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "id"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpsReferRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "rejectToExtend",
+  "verb": "POST",
+  "path": "/api/external/cis/api/card/rejectExpiryDateExtension",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CardExpireRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "reloadAllService",
+  "verb": "POST",
+  "path": "/api/wallet/reloadAllCards",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ReloadAllServiceRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "removeAgentFromFavorite",
+  "verb": "POST",
+  "path": "/api/external/favorite/delete",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavoriteAgentUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "removeFavoriteProduct",
+  "verb": "DELETE",
+  "path": "/api/dfs/favorite/product/remove/{favouriteProductId}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "favouriteProductId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "removeMerchantFromFavorite",
+  "verb": "POST",
+  "path": "/api/external/favorite-merchant/delete",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/FavouriteMerchantUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "removeTrustedMerchant",
+  "verb": "DELETE",
+  "path": "/api/dfs/purchase/authorization/internal/cancel",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "id"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Query",
+    "value": "channel"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "replenishKeySet",
+  "verb": "POST",
+  "path": "/secure-filter/api/cards/replenishCard",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/TransactionKeyReplenishRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-CardId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "replenishMobileKeys",
+  "verb": "POST",
+  "path": "/api/replenishKeys/getKeys",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/MobileKeysReplenishRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "requestForNonPaymentServiceStateChange",
+  "verb": "POST",
+  "path": "/api/service/changeservicestate/nonpayment",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ServiceStateChangeRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-CardId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "requestForPaymentServiceStateChange",
+  "verb": "POST",
+  "path": "/api/service/changeservicestate/request",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ServiceStateChangeRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-CardId"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "requestNonPaymentService",
+  "verb": "POST",
+  "path": "/api/wallet/requestCardService/nonpayment",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivateNonPaymentServiceRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "resendActivationData",
+  "verb": "POST",
+  "path": "/api/user/resendActivationData",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendActivationDataRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "resendAuthenticationData",
+  "verb": "POST",
+  "path": "/api/user/resendData",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendAuthenticationDataRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "resetWallet",
+  "verb": "POST",
+  "path": "/api/wallet/deleteWallet",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ResetWalletRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "resubmitCustomerData",
+  "verb": "POST",
+  "path": "/api/external/kyc/v2/resubmit-data-dkyc",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-MOBILE"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACTION"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACT-FGP"
+   },
+   {
+    "param": "p4",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DkycResubmissionRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "resubmitKYC",
+  "verb": "POST",
+  "path": "/api/external/kyc/v3/resubmit-customer-dkyc",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-MOBILE"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACTION"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACT-FGP"
+   },
+   {
+    "param": "p4",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/CustomerData;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "retrieveMessageNonSecurely",
+  "verb": "POST",
+  "path": "/api/notifications",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/RetrieveRNSMessageRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "retrieveMessageSecurely",
+  "verb": "POST",
+  "path": "/api/rm/notifications",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/RetrieveRNSMessageRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "robiBaseSetPinAndRegister",
+  "verb": "POST",
+  "path": "/api/dfs/user/register-and-set-pin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/SetPinRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "robiOtpVerifyAndUpdateProfile",
+  "verb": "PUT",
+  "path": "/api/dfs/user/verify-update-profile",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/RobiOtpVerifyRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "saveNpsbBeneficiary",
+  "verb": "POST",
+  "path": "/api/dfs/npsb-beneficiary/save",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/NpsbBeneficiarySaveRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "sellDpo",
+  "verb": "POST",
+  "path": "/api/external/dpo/sale",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoSaleRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "sellDpoByRange",
+  "verb": "POST",
+  "path": "/api/external/dpo/sale/range",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoSaleByRangeRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "sendActivationOtpForBaseConversion",
+  "verb": "POST",
+  "path": "/api/user/check-account/v2",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BaseConversionActivationOtpRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "sendActivationOtpForRobiBase",
+  "verb": "POST",
+  "path": "/api/user/check-account",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivationOtpForRobiBaseRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "sendRequisition",
+  "verb": "POST",
+  "path": "/api/external/requisition",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/RequisitionRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "serviceRequest",
+  "verb": "POST",
+  "path": "/api/wallet/requestCardService",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ServiceRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "setNewPassword",
+  "verb": "POST",
+  "path": "/wallet/setNewPin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/SetNewPasswordRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "setNewPasswordV2",
+  "verb": "POST",
+  "path": "/wallet/setNewPin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/SetNewPasswordRequestV2;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "setPin",
+  "verb": "POST",
+  "path": "/api/dfs/user/ussd/set-pin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/SetPinRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "startSession",
+  "verb": "POST",
+  "path": "/api/wallet/session/start",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/SessionStartRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "syncCardDownload",
+  "verb": "POST",
+  "path": "/secure-filter/wallet/downloadCard",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CardDownloadRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "topUp",
+  "verb": "POST",
+  "path": "/api/dfs/topUp",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/TopUpRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "triggerSession",
+  "verb": "POST",
+  "path": "/api/wallet/trigger-session",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/TriggerSessionRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "triggerSessionLongPolling",
+  "verb": "POST",
+  "path": "/api/map/triggerSessionLongPolling",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/TriggerSessionRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateAtc",
+  "verb": "POST",
+  "path": "/secure-filter/api/atc/update",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/AtcUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateDeviceInfo",
+  "verb": "POST",
+  "path": "/api/device/update-device-info",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateKycDataAsReceived",
+  "verb": "POST",
+  "path": "/api/external/kyc/changestatus",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/KycDataStatusUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateMnoInfo",
+  "verb": "PUT",
+  "path": "/api/dfs/user/update-mnp-info",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoInfoUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateMobileNumber",
+  "verb": "POST",
+  "path": "/api/wallet/updateMobileNumber",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateMobileNumberRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateNpsbBeneficiary",
+  "verb": "PUT",
+  "path": "/api/dfs/npsb-beneficiary/update",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/NpsbBeneficiaryUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateProfitStatus",
+  "verb": "PUT",
+  "path": "/api/dfs/user/update-account-info/{userId}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "userId"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ProfitStatusUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateUserBasicInfo",
+  "verb": "PUT",
+  "path": "/api/dfs/user/v2/update-basic-info",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateBasicInfoRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "updateWalletInfo",
+  "verb": "POST",
+  "path": "/api/wallet/update-wallet-info",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInfoUpdateRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "uploadRegistrationDocument",
+  "verb": "POST",
+  "path": "/api/external/files/upload-dkyc-file",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-MOBILE"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACTION"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-USER-ACT-FGP"
+   },
+   {
+    "param": "p4",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-DKYC-IMAGE-HASH"
+   },
+   {
+    "param": "p5",
+    "type": "Lretrofit/mime/TypedOutput;",
+    "ann": "Part",
+    "value": "file"
+   },
+   {
+    "param": "p6",
+    "type": "Ljava/lang/String;",
+    "ann": "Part",
+    "value": "metadata"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "uploadRegistrationDocument",
+  "verb": "POST",
+  "path": "/api/external/files/uploadFile",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lretrofit/mime/TypedFile;",
+    "ann": "Part",
+    "value": "file"
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Part",
+    "value": "metadata"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "validateAccount",
+  "verb": "POST",
+  "path": "/api/external/kyc/check-account-validation",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/AccountValidationRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "verifyAuthCode",
+  "verb": "POST",
+  "path": "/api/wallet/verify-authCode/device-change",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyAuthCodeRequest;",
+    "ann": "Body",
+    "value": null
+   },
+   {
+    "param": "p2",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserId"
+   },
+   {
+    "param": "p3",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-UserName"
+   },
+   {
+    "param": "p4",
+    "type": "Ljava/lang/String;",
+    "ann": "Header",
+    "value": "X-KM-AUTH-SESSION"
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "verifyBill",
+  "verb": "POST",
+  "path": "/api/dfs/payment/verify/{verifyPath}",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Ljava/lang/String;",
+    "ann": "Path",
+    "value": "verifyPath"
+   },
+   {
+    "param": "p2",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BillPayVerifyRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "verifyBiometricPin",
+  "verb": "POST",
+  "path": "/api/biometric/verify-pin",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricVerifyPinRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ },
+ {
+  "name": "wipeTransactionCredentialsForSoftSE",
+  "verb": "POST",
+  "path": "/api/wallet/wipeSoftSe",
+  "params": [
+   {
+    "param": "p1",
+    "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/WipeSoftSESUKRequest;",
+    "ann": "Body",
+    "value": null
+   }
+  ],
+  "ret": "V",
+  "resp": ""
+ }
+]

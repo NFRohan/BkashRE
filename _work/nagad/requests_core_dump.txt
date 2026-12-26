@@ -1,0 +1,661 @@
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest; (super Ljava/lang/Object;) =====
+  FIELD private username Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getUsername()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest;->username Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setUsername(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest;->username Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest; (super Ljava/lang/Object;) =====
+  FIELD private signature Ljava/lang/String;
+  FIELD private username Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getSignature()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;->signature Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getUsername()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;->username Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setSignature(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;->signature Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setUsername(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;->username Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest; (super Ljava/lang/Object;) =====
+  FIELD private email Ljava/lang/String;
+  FIELD private token Ljava/lang/String;
+  FIELD private walletPin Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getEmail()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;->email Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getToken()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;->token Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getWalletPin()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;->walletPin Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setEmail(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;->email Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setToken(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;->token Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setWalletPin(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;->walletPin Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest; (super Ljava/lang/Object;) =====
+  FIELD private aspId Ljava/lang/String;
+  FIELD private mpaId Ljava/lang/String;
+  FIELD private password Ljava/lang/String;
+  FIELD private username Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getAspId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->aspId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMpaId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->mpaId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getPassword()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->password Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getUsername()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->username Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setAspId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->aspId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMpaId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->mpaId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setPassword(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->password Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setUsername(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;->username Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/LogoutRequest; (super Ljava/lang/Object;) =====
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest; (super Ljava/lang/Object;) =====
+  FIELD private osFirmwireBuild Ljava/lang/String;
+  FIELD private osVersion Ljava/lang/String;
+  FIELD private rooted Ljava/lang/Boolean;
+  FIELD private userId Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getOsFirmwireBuild()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->osFirmwireBuild Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getOsVersion()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->osVersion Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRooted()Ljava/lang/Boolean;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->rooted Ljava/lang/Boolean;
+      0004: return-object          v0
+
+  METHOD public getUserId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->userId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setOsFirmwireBuild(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->osFirmwireBuild Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setOsVersion(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->osVersion Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRooted(Ljava/lang/Boolean;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->rooted Ljava/lang/Boolean;
+      0004: return-void            
+
+  METHOD public setUserId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;->userId Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest; (super Ljava/lang/Object;) =====
+  FIELD private address Ljava/lang/String;
+  FIELD private aspAdditionalData Lcom/konasl/konapayment/sdk/map/client/model/AspAdditionalData;
+  FIELD private aspId Ljava/lang/String;
+  FIELD private customerSegment Ljava/lang/String;
+  FIELD private dateOfBirth Ljava/lang/String;
+  FIELD private email Ljava/lang/String;
+  FIELD private fatherName Ljava/lang/String;
+  FIELD private gender Ljava/lang/String;
+  FIELD private interestBearingAccount Ljava/lang/String;
+  FIELD private kycTrackingNo Ljava/lang/String;
+  FIELD private locale Ljava/lang/String;
+  FIELD private mnoName Ljava/lang/String;
+  FIELD private motherName Ljava/lang/String;
+  FIELD private msisdn Ljava/lang/String;
+  FIELD private name Ljava/lang/String;
+  FIELD private nationality Ljava/lang/String;
+  FIELD private paymentPin Ljava/lang/String;
+  FIELD private photoId Ljava/lang/String;
+  FIELD private photoIdType Ljava/lang/String;
+  FIELD private recommenderCode Ljava/lang/String;
+  FIELD private registeredBy Ljava/lang/String;
+  FIELD private registrationPurpose Ljava/lang/String;
+  FIELD private registrationUserId Ljava/lang/String;
+  FIELD private tcidList Ljava/util/List;
+  FIELD private userType Ljava/lang/String;
+  FIELD private username Ljava/lang/String;
+  FIELD private verificationData Ljava/lang/String;
+  FIELD private walletPin Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getAddress()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->address Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getAspAdditionalData()Lcom/konasl/konapayment/sdk/map/client/model/AspAdditionalData;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->aspAdditionalData Lcom/konasl/konapayment/sdk/map/client/model/AspAdditionalData;
+      0004: return-object          v0
+
+  METHOD public getAspId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->aspId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getCustomerSegment()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->customerSegment Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getDateOfBirth()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->dateOfBirth Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getEmail()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->email Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getFatherName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->fatherName Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getGender()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->gender Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getInterestBearingAccount()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->interestBearingAccount Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getKycTrackingNo()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->kycTrackingNo Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getLocale()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->locale Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMnoName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->mnoName Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMotherName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->motherName Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMsisdn()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->msisdn Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->name Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getNationality()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->nationality Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getPaymentPin()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->paymentPin Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getPhotoId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->photoId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getPhotoIdType()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->photoIdType Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRecommenderCode()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->recommenderCode Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRegisteredBy()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->registeredBy Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRegistrationPurpose()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->registrationPurpose Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRegistrationUserId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->registrationUserId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getTcidList()Ljava/util/List;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->tcidList Ljava/util/List;
+      0004: return-object          v0
+
+  METHOD public getUserType()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->userType Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getUsername()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->username Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getVerificationData()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->verificationData Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getWalletPin()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->walletPin Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setAddress(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->address Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setAspAdditionalData(Lcom/konasl/konapayment/sdk/map/client/model/AspAdditionalData;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->aspAdditionalData Lcom/konasl/konapayment/sdk/map/client/model/AspAdditionalData;
+      0004: return-void            
+
+  METHOD public setAspId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->aspId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setCustomerSegment(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->customerSegment Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setDateOfBirth(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->dateOfBirth Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setEmail(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->email Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setFatherName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->fatherName Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setGender(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->gender Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setInterestBearingAccount(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->interestBearingAccount Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setKycTrackingNo(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->kycTrackingNo Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setLocale(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->locale Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMnoName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->mnoName Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMotherName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->motherName Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMsisdn(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->msisdn Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->name Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setNationality(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->nationality Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setPaymentPin(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->paymentPin Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setPhotoId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->photoId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setPhotoIdType(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->photoIdType Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRecommenderCode(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->recommenderCode Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRegisteredBy(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->registeredBy Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRegistrationPurpose(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->registrationPurpose Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRegistrationUserId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->registrationUserId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setTcidList(Ljava/util/List;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->tcidList Ljava/util/List;
+      0004: return-void            
+
+  METHOD public setUserType(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->userType Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setUsername(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->username Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setVerificationData(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->verificationData Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setWalletPin(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;->walletPin Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest; (super Ljava/lang/Object;) =====
+  FIELD private activationCode Ljava/lang/String;
+  FIELD private activationId Ljava/lang/String;
+  FIELD private csr Ljava/lang/String;
+  FIELD private deviceFingerPrint Ljava/lang/String;
+  FIELD private deviceInfo Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;
+  FIELD private email Ljava/lang/String;
+  FIELD private mnoName Ljava/lang/String;
+  FIELD private msisdn Ljava/lang/String;
+  FIELD private osFirmwireBuild Ljava/lang/String;
+  FIELD private osVersion Ljava/lang/String;
+  FIELD private paymentPin Ljava/lang/String;
+  FIELD private proposedRnsId Ljava/lang/String;
+  FIELD private reInitialization Z
+  FIELD private rnsProviderType Ljava/lang/String;
+  FIELD private rooted Ljava/lang/Boolean;
+  FIELD private userId Ljava/lang/String;
+  FIELD private wspId Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getActivationCode()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->activationCode Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getActivationId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->activationId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getCsr()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->csr Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getDeviceFingerPrint()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->deviceFingerPrint Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getEmail()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->email Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMnoName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->mnoName Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMsisdn()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->msisdn Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getOsFirmwireBuild()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->osFirmwireBuild Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getOsVersion()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->osVersion Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getPaymentPin()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->paymentPin Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getProposedRnsId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->proposedRnsId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRnsProviderType()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->rnsProviderType Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRooted()Ljava/lang/Boolean;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->rooted Ljava/lang/Boolean;
+      0004: return-object          v0
+
+  METHOD public getUserId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->userId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getWspId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->wspId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public isReInitialization()Z
+      0000: iget-boolean           v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->reInitialization Z
+      0004: return                 v0
+
+  METHOD public setActivationCode(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->activationCode Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setActivationId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->activationId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setCsr(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->csr Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setDeviceFingerPrint(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->deviceFingerPrint Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setDeviceInfo(Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->deviceInfo Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;
+      0004: return-void            
+
+  METHOD public setEmail(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->email Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMnoName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->mnoName Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMsisdn(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->msisdn Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setOsFirmwireBuild(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->osFirmwireBuild Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setOsVersion(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->osVersion Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setPaymentPin(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->paymentPin Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setProposedRnsId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->proposedRnsId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setReInitialization(Z)V
+      0000: iput-boolean           v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->reInitialization Z
+      0004: return-void            
+
+  METHOD public setRnsProviderType(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->rnsProviderType Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRooted(Ljava/lang/Boolean;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->rooted Ljava/lang/Boolean;
+      0004: return-void            
+
+  METHOD public setUserId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->userId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setWspId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;->wspId Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest; (super Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;) =====
+  FIELD private address Ljava/lang/String;
+  FIELD private mpaId Ljava/lang/String;
+  FIELD private name Ljava/lang/String;
+  FIELD private phone Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;-><init>()V
+      0006: return-void            
+
+  METHOD public getAddress()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->address Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMpaId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->mpaId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->name Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getPhone()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->phone Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setAddress(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->address Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMpaId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->mpaId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->name Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setPhone(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/RegisterUserIdentityRequest;->phone Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyUserRegistrationRequest; (super Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;) =====
+  FIELD private activationCode Ljava/lang/String;
+  FIELD private activationId Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;-><init>()V
+      0006: return-void            
+
+  METHOD public getActivationCode()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyUserRegistrationRequest;->activationCode Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getActivationId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyUserRegistrationRequest;->activationId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setActivationCode(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyUserRegistrationRequest;->activationCode Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setActivationId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyUserRegistrationRequest;->activationId Ljava/lang/String;
+      0004: return-void            

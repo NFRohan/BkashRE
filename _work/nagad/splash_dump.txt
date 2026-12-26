@@ -1,0 +1,327 @@
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/dfs/ui/splash/SplashActivity; (super Lcom/konasl/dfs/ui/DfsAppCompatActivity;) =====
+  FIELD public static final v0 Lcom/konasl/dfs/ui/splash/SplashActivity$a;
+  FIELD private t0 LCCBP/Y8;
+  FIELD public u0 LCCBP/Jt0;
+
+  METHOD static constructor <clinit>()V
+      0000: new-instance           v0, Lcom/konasl/dfs/ui/splash/SplashActivity$a;
+      0004: const/4                v1, 0
+      0006: invoke-direct          v0, v1, Lcom/konasl/dfs/ui/splash/SplashActivity$a;-><init>(LCCBP/Zx;)V
+      000c: sput-object            v0, Lcom/konasl/dfs/ui/splash/SplashActivity;->v0 Lcom/konasl/dfs/ui/splash/SplashActivity$a;
+      0010: return-void            
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Lcom/konasl/dfs/ui/DfsAppCompatActivity;-><init>()V
+      0006: return-void            
+
+  METHOD public static synthetic T(Lcom/konasl/dfs/ui/splash/SplashActivity; Z)V
+      0000: invoke-static          v0, v1, Lcom/konasl/dfs/ui/splash/SplashActivity;->Z(Lcom/konasl/dfs/ui/splash/SplashActivity; Z)V
+      0006: return-void            
+
+  METHOD private final U()Ljava/lang/String;
+      0000: const-string           v0, ""
+      0004: return-object          v0
+
+  METHOD private final V()Ljava/lang/String;
+      0000: sget-object            v0, Lcom/konasl/dfs/DfsApplication;->l Lcom/konasl/dfs/DfsApplication$a;
+      0004: invoke-virtual         v0, Lcom/konasl/dfs/DfsApplication$a;->getInstance()Lcom/konasl/dfs/DfsApplication;
+      000a: move-result-object     v0
+      000c: invoke-virtual         v0, Lcom/konasl/dfs/DfsApplication;->getApplicationType()Lcom/konasl/konapayment/sdk/enums/c;
+      0012: move-result-object     v0
+      0014: sget-object            v1, Lcom/konasl/konapayment/sdk/enums/c;->b Lcom/konasl/konapayment/sdk/enums/c;
+      0018: const/16               v2, 32
+      001c: if-ne                  v0, v1, +01dh
+      0020: new-instance           v0, Ljava/lang/StringBuilder;
+      0024: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      002a: invoke-direct          v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->W()Ljava/lang/String;
+      0030: move-result-object     v1
+      0032: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0038: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+      003e: invoke-direct          v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->U()Ljava/lang/String;
+      0044: move-result-object     v1
+      0046: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      004c: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0052: move-result-object     v0
+      0054: return-object          v0
+      0056: new-instance           v0, Ljava/lang/StringBuilder;
+      005a: invoke-direct          v0, Ljava/lang/StringBuilder;-><init>()V
+      0060: const-string           v1, "V "
+      0064: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      006a: invoke-direct          v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->W()Ljava/lang/String;
+      0070: move-result-object     v1
+      0072: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      0078: invoke-virtual         v0, v2, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+      007e: invoke-direct          v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->U()Ljava/lang/String;
+      0084: move-result-object     v1
+      0086: invoke-virtual         v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+      008c: invoke-virtual         v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+      0092: move-result-object     v0
+      0094: return-object          v0
+
+  METHOD private final W()Ljava/lang/String;
+      0000: invoke-virtual         v3, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+      0006: move-result-object     v0
+      0008: invoke-virtual         v3, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+      000e: move-result-object     v1
+      0010: const/4                v2, 0
+      0012: invoke-virtual         v0, v1, v2, Landroid/content/pm/PackageManager;->getPackageInfo(Ljava/lang/String; I)Landroid/content/pm/PackageInfo;
+      0018: move-result-object     v0
+      001a: iget-object            v0, v0, Landroid/content/pm/PackageInfo;->versionName Ljava/lang/String;
+      001e: if-nez                 v0, +004h
+      0022: const-string           v0, ""
+      0026: return-object          v0
+
+  METHOD private final X()V
+      0000: sget-object            v0, Lcom/konasl/dfs/DfsApplication;->l Lcom/konasl/dfs/DfsApplication$a;
+      0004: invoke-virtual         v0, Lcom/konasl/dfs/DfsApplication$a;->getInstance()Lcom/konasl/dfs/DfsApplication;
+      000a: move-result-object     v1
+      000c: invoke-virtual         v1, Lcom/konasl/dfs/DfsApplication;->getFlavorName()Ljava/lang/String;
+      0012: move-result-object     v1
+      0014: const/4                v2, 1
+      0016: if-eqz                 v1, +011h
+      001a: sget-object            v3, LCCBP/JJ;->a LCCBP/JJ$a;
+      001e: invoke-virtual         v3, LCCBP/JJ$a;->getFLAVOR_CUSTOMER()Ljava/lang/String;
+      0024: move-result-object     v3
+      0026: invoke-static          v1, v3, v2, LCCBP/Su0;->equals(Ljava/lang/String; Ljava/lang/String; Z)Z
+      002c: move-result            v1
+      002e: invoke-static          v1, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+      0034: move-result-object     v1
+      0036: goto                   +2h
+      0038: const/4                v1, 0
+      003a: invoke-static          v1, LCCBP/HS;->checkNotNull(Ljava/lang/Object;)V
+      0040: invoke-virtual         v1, Ljava/lang/Boolean;->booleanValue()Z
+      0046: move-result            v1
+      0048: if-nez                 v1, +01fh
+      004c: invoke-virtual         v0, Lcom/konasl/dfs/DfsApplication$a;->getInstance()Lcom/konasl/dfs/DfsApplication;
+      0052: move-result-object     v0
+      0054: invoke-virtual         v0, Lcom/konasl/dfs/DfsApplication;->getFlavorName()Ljava/lang/String;
+      005a: move-result-object     v0
+      005c: sget-object            v1, LCCBP/JJ;->a LCCBP/JJ$a;
+      0060: invoke-virtual         v1, LCCBP/JJ$a;->getMERCHANT()Ljava/lang/String;
+      0066: move-result-object     v1
+      0068: invoke-static          v0, v1, v2, LCCBP/Su0;->equals(Ljava/lang/String; Ljava/lang/String; Z)Z
+      006e: move-result            v0
+      0070: if-eqz                 v0, +003h
+      0074: goto                   +9h
+      0076: new-instance           v0, Landroid/content/Intent;
+      007a: const-class            v1, Lcom/konasl/dfs/ui/login/LoginActivity;
+      007e: invoke-direct          v0, v4, v1, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+      0084: goto                   +20h
+      0086: invoke-static          LCCBP/pA;->getInstance()LCCBP/pA;
+      008c: move-result-object     v0
+      008e: invoke-virtual         v0, LCCBP/pA;->getLocalDataRepository()LCCBP/lY;
+      0094: move-result-object     v0
+      0096: invoke-interface       v0, LCCBP/lY;->getApplicationState()Lcom/konasl/dfs/sdk/enums/ApplicationState;
+      009c: move-result-object     v0
+      009e: sget-object            v1, Lcom/konasl/dfs/sdk/enums/ApplicationState;->VOID Lcom/konasl/dfs/sdk/enums/ApplicationState;
+      00a2: if-ne                  v0, v1, +00ah
+      00a6: new-instance           v0, Landroid/content/Intent;
+      00aa: const-class            v1, Lcom/konasl/dfs/customer/ui/checkuserstatus/CheckUserStatusActivity;
+      00ae: invoke-direct          v0, v4, v1, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+      00b4: goto                   +8h
+      00b6: new-instance           v0, Landroid/content/Intent;
+      00ba: const-class            v1, Lcom/konasl/dfs/customer/ui/login/CustomerLoginActivity;
+      00be: invoke-direct          v0, v4, v1, Landroid/content/Intent;-><init>(Landroid/content/Context; Ljava/lang/Class;)V
+      00c4: invoke-virtual         v4, v0, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+      00ca: invoke-virtual         v4, Landroid/app/Activity;->finish()V
+      00d0: return-void            
+
+  METHOD private final Y()V
+      0000: sget-object            v0, LCCBP/tw;->a LCCBP/tw$a;
+      0004: const-string           v1, "3WMqG64bnmrcL/ReAGSFAybkJSSerfcoJUeKZORlFei1tyXYm8CmIScRgV4IFjNP"
+      0008: const-string           v2, "fFK28AcqotqcWPmllNMf7D11rXmBxPXC"
+      000c: invoke-virtual         v0, v1, v2, LCCBP/tw$a;->decryptConfigProperty(Ljava/lang/String; Ljava/lang/String;)Ljava/lang/String;
+      0012: move-result-object     v0
+      0014: invoke-static          v3, v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->getInstance(Landroid/content/Context; Ljava/lang/String;)Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;
+      001a: move-result-object     v0
+      001c: invoke-virtual         v0, v3, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->setActionListener(Lkonashield/security/konasl/com/konashield/security/KonaShieldActionListener;)V
+      0022: invoke-virtual         v0, Lkonashield/security/konasl/com/konashield/security/KonaShieldManager;->runRootingCheck()I
+      0028: invoke-virtual         v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->subscribeToShowNextScreenEvent()V
+      002e: goto                   +4h
+      0030: invoke-virtual         v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->subscribeToShowNextScreenEvent()V
+      0036: return-void            
+
+  METHOD private static final Z(Lcom/konasl/dfs/ui/splash/SplashActivity; Z)V
+      0000: invoke-virtual         v1, Lcom/konasl/dfs/ui/splash/SplashActivity;->getSplashViewModel()LCCBP/Jt0;
+      0006: move-result-object     v2
+      0008: invoke-virtual         v2, LCCBP/Jt0;->getShowNextScreenEvent$dfs_channel_app_prodCustomerRelease()LCCBP/Zs0;
+      000e: move-result-object     v2
+      0010: invoke-virtual         v2, Landroidx/lifecycle/LiveData;->getValue()Ljava/lang/Object;
+      0016: move-result-object     v2
+      0018: sget-object            v0, Ljava/lang/Boolean;->TRUE Ljava/lang/Boolean;
+      001c: invoke-static          v2, v0, LCCBP/HS;->areEqual(Ljava/lang/Object; Ljava/lang/Object;)Z
+      0022: move-result            v2
+      0024: if-eqz                 v2, +005h
+      0028: invoke-virtual         v1, Lcom/konasl/dfs/ui/splash/SplashActivity;->showNextScreen()V
+      002e: return-void            
+
+  METHOD public static final synthetic access$openNextScreen(Lcom/konasl/dfs/ui/splash/SplashActivity;)V
+      0000: invoke-direct          v0, Lcom/konasl/dfs/ui/splash/SplashActivity;->X()V
+      0006: return-void            
+
+  METHOD protected attachBaseContext(Landroid/content/Context;)V
+      0000: new-instance           v0, LCCBP/fA;
+      0004: invoke-static          v3, LCCBP/HS;->checkNotNull(Ljava/lang/Object;)V
+      000a: invoke-direct          v0, v3, LCCBP/fA;-><init>(Landroid/content/Context;)V
+      0010: invoke-virtual         v2, v0, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->setPreferenceRepository(LCCBP/Yf0;)V
+      0016: invoke-virtual         v2, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->getPreferenceRepository()LCCBP/Yf0;
+      001c: move-result-object     v0
+      001e: invoke-interface       v0, LCCBP/Yf0;->getCurrentLanguage()Ljava/lang/String;
+      0024: move-result-object     v0
+      0026: sget-object            v1, LCCBP/KA;->a LCCBP/KA$a;
+      002a: invoke-virtual         v1, v3, v0, LCCBP/KA$a;->changeLanguage(Landroid/content/Context; Ljava/lang/String;)Landroid/content/Context;
+      0030: move-result-object     v3
+      0032: invoke-super           v2, v3, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->attachBaseContext(Landroid/content/Context;)V
+      0038: return-void            
+
+  METHOD public final getSplashViewModel()LCCBP/Jt0;
+      0000: iget-object            v0, v1, Lcom/konasl/dfs/ui/splash/SplashActivity;->u0 LCCBP/Jt0;
+      0004: if-eqz                 v0, +003h
+      0008: return-object          v0
+      000a: const-string           v0, "splashViewModel"
+      000e: invoke-static          v0, LCCBP/HS;->throwUninitializedPropertyAccessException(Ljava/lang/String;)V
+      0014: const/4                v0, 0
+      0016: return-object          v0
+
+  METHOD protected onCreate(Landroid/os/Bundle;)V
+      0000: invoke-super           v3, v4, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->onCreate(Landroid/os/Bundle;)V
+      0006: sget                   v4, LCCBP/Si0;->activity_splash I
+      000a: invoke-static          v3, v4, Landroidx/databinding/e;->setContentView(Landroid/app/Activity; I)Landroidx/databinding/ViewDataBinding;
+      0010: move-result-object     v4
+      0012: const-string           v0, "setContentView(this, R.layout.activity_splash)"
+      0016: invoke-static          v4, v0, LCCBP/HS;->checkNotNullExpressionValue(Ljava/lang/Object; Ljava/lang/String;)V
+      001c: check-cast             v4, LCCBP/Y8;
+      0020: iput-object            v4, v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->t0 LCCBP/Y8;
+      0024: invoke-static          v3, Landroidx/lifecycle/r;->of(Landroidx/fragment/app/d;)Landroidx/lifecycle/q;
+      002a: move-result-object     v4
+      002c: const-class            v0, LCCBP/Jt0;
+      0030: invoke-virtual         v4, v0, Landroidx/lifecycle/q;->get(Ljava/lang/Class;)Landroidx/lifecycle/o;
+      0036: move-result-object     v4
+      0038: check-cast             v4, LCCBP/Jt0;
+      003c: invoke-virtual         v3, v4, Lcom/konasl/dfs/ui/splash/SplashActivity;->setSplashViewModel(LCCBP/Jt0;)V
+      0042: invoke-static          v3, Lbutterknife/ButterKnife;->bind(Landroid/app/Activity;)Lbutterknife/Unbinder;
+      0048: invoke-direct          v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->Y()V
+      004e: iget-object            v4, v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->t0 LCCBP/Y8;
+      0052: const/4                v0, 0
+      0054: const-string           v1, "viewDataBinding"
+      0058: if-nez                 v4, +006h
+      005c: invoke-static          v1, LCCBP/HS;->throwUninitializedPropertyAccessException(Ljava/lang/String;)V
+      0062: move-object            v4, v0
+      0064: iget-object            v4, v4, LCCBP/Y8;->C Landroid/widget/TextView;
+      0068: sget                   v2, LCCBP/jj0;->splash_app_copy_right I
+      006c: invoke-virtual         v3, v2, Landroid/content/Context;->getString(I)Ljava/lang/String;
+      0072: move-result-object     v2
+      0074: invoke-static          v2, LCCBP/vD0;->fromHtml(Ljava/lang/String;)Landroid/text/Spanned;
+      007a: move-result-object     v2
+      007c: invoke-virtual         v4, v2, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+      0082: invoke-virtual         v3, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->getPreferenceRepository()LCCBP/Yf0;
+      0088: move-result-object     v4
+      008a: invoke-interface       v4, LCCBP/Yf0;->getCurrentLanguage()Ljava/lang/String;
+      0090: move-result-object     v4
+      0092: const-string           v2, "bn"
+      0096: invoke-virtual         v4, v2, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+      009c: move-result            v4
+      009e: if-eqz                 v4, +015h
+      00a2: iget-object            v4, v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->t0 LCCBP/Y8;
+      00a6: if-nez                 v4, +006h
+      00aa: invoke-static          v1, LCCBP/HS;->throwUninitializedPropertyAccessException(Ljava/lang/String;)V
+      00b0: move-object            v4, v0
+      00b2: iget-object            v4, v4, LCCBP/Y8;->C Landroid/widget/TextView;
+      00b6: sget                   v2, LCCBP/oi0;->kongshomj I
+      00ba: invoke-static          v3, v2, LCCBP/gn0;->getFont(Landroid/content/Context; I)Landroid/graphics/Typeface;
+      00c0: move-result-object     v2
+      00c2: invoke-virtual         v4, v2, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+      00c8: iget-object            v4, v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->t0 LCCBP/Y8;
+      00cc: if-nez                 v4, +006h
+      00d0: invoke-static          v1, LCCBP/HS;->throwUninitializedPropertyAccessException(Ljava/lang/String;)V
+      00d6: move-object            v4, v0
+      00d8: iget-object            v4, v4, LCCBP/Y8;->A Landroid/widget/TextView;
+      00dc: invoke-direct          v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->V()Ljava/lang/String;
+      00e2: move-result-object     v2
+      00e4: invoke-virtual         v4, v2, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+      00ea: invoke-virtual         v3, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->statusBarColorSetFor35upSdk()V
+      00f0: iget-object            v4, v3, Lcom/konasl/dfs/ui/splash/SplashActivity;->t0 LCCBP/Y8;
+      00f4: if-nez                 v4, +006h
+      00f8: invoke-static          v1, LCCBP/HS;->throwUninitializedPropertyAccessException(Ljava/lang/String;)V
+      00fe: goto                   +2h
+      0100: move-object            v0, v4
+      0102: iget-object            v4, v0, LCCBP/Y8;->E Landroid/widget/RelativeLayout;
+      0106: const-string           v0, "viewDataBinding.parentView"
+      010a: invoke-static          v4, v0, LCCBP/HS;->checkNotNullExpressionValue(Ljava/lang/Object; Ljava/lang/String;)V
+      0110: invoke-virtual         v3, v4, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->adjustBottomMarginFor35upSdk(Landroid/view/View;)V
+      0116: return-void            
+
+  METHOD public onDebugDetected()V
+      0000: return-void            
+
+  METHOD public onEmulatorDetected()V
+      0000: return-void            
+
+  METHOD public onHookApplicationInstalled()V
+      0000: return-void            
+
+  METHOD public onHookDetected()V
+      0000: return-void            
+
+  METHOD public onMalwareScanPerformed(Ljava/util/List;)V
+      0000: return-void            
+
+  METHOD public onRootDetected()V
+      0000: new-instance           v0, Ljava/util/HashMap;
+      0004: invoke-direct          v0, Ljava/util/HashMap;-><init>()V
+      000a: invoke-static          Lcom/konasl/konapayment/sdk/d;->getInstance()Lcom/konasl/konapayment/sdk/d;
+      0010: move-result-object     v1
+      0012: invoke-virtual         v1, Lcom/konasl/konapayment/sdk/d;->getApplicationContext()Landroid/content/Context;
+      0018: move-result-object     v1
+      001a: invoke-static          v1, Lcom/konasl/konapayment/sdk/utils/g;->getDeviceId(Landroid/content/Context;)Ljava/lang/String;
+      0020: move-result-object     v1
+      0022: const-string           v2, "device_id"
+      0026: invoke-interface       v0, v2, v1, Ljava/util/Map;->put(Ljava/lang/Object; Ljava/lang/Object;)Ljava/lang/Object;
+      002c: sget-object            v1, LCCBP/AJ;->B1 LCCBP/AJ;
+      0030: invoke-virtual         v3, v0, v1, Lcom/konasl/dfs/ui/DfsAppCompatActivity;->logEvent(Ljava/util/HashMap; LCCBP/AJ;)V
+      0036: return-void            
+
+  METHOD public onShieldInitialized()V
+      0000: return-void            
+
+  METHOD public onTamperDetected()V
+      0000: return-void            
+
+  METHOD public onUsbDebugOn()V
+      0000: return-void            
+
+  METHOD public final setSplashViewModel(LCCBP/Jt0;)V
+      0000: const-string           v0, "<set-?>"
+      0004: invoke-static          v2, v0, LCCBP/HS;->checkNotNullParameter(Ljava/lang/Object; Ljava/lang/String;)V
+      000a: iput-object            v2, v1, Lcom/konasl/dfs/ui/splash/SplashActivity;->u0 LCCBP/Jt0;
+      000e: return-void            
+
+  METHOD public final showNextScreen()V
+      0000: sget-object            v0, Lcom/konasl/dfs/DfsApplication;->l Lcom/konasl/dfs/DfsApplication$a;
+      0004: invoke-virtual         v0, Lcom/konasl/dfs/DfsApplication$a;->getInstance()Lcom/konasl/dfs/DfsApplication;
+      000a: move-result-object     v0
+      000c: invoke-virtual         v0, Lcom/konasl/dfs/DfsApplication;->getApplicationType()Lcom/konasl/konapayment/sdk/enums/c;
+      0012: move-result-object     v0
+      0014: sget-object            v1, Lcom/konasl/konapayment/sdk/enums/c;->b Lcom/konasl/konapayment/sdk/enums/c;
+      0018: if-ne                  v0, v1, +00fh
+      001c: sget-object            v0, LCCBP/bO;->a LCCBP/bO;
+      0020: new-instance           v1, Lcom/konasl/dfs/ui/splash/SplashActivity$b;
+      0024: invoke-direct          v1, v4, Lcom/konasl/dfs/ui/splash/SplashActivity$b;-><init>(Lcom/konasl/dfs/ui/splash/SplashActivity;)V
+      002a: const-wide/16          v2, 2000
+      002e: invoke-virtual         v0, v4, v2, v3, v1, LCCBP/bO;->awaitResult(Landroid/content/Context; J LCCBP/CL;)V
+      0034: goto                   +4h
+      0036: invoke-direct          v4, Lcom/konasl/dfs/ui/splash/SplashActivity;->X()V
+      003c: return-void            
+
+  METHOD public final subscribeToShowNextScreenEvent()V
+      0000: invoke-virtual         v2, Lcom/konasl/dfs/ui/splash/SplashActivity;->getSplashViewModel()LCCBP/Jt0;
+      0006: move-result-object     v0
+      0008: invoke-virtual         v0, LCCBP/Jt0;->getShowNextScreenEvent$dfs_channel_app_prodCustomerRelease()LCCBP/Zs0;
+      000e: move-result-object     v0
+      0010: new-instance           v1, LCCBP/It0;
+      0014: invoke-direct          v1, v2, LCCBP/It0;-><init>(Lcom/konasl/dfs/ui/splash/SplashActivity;)V
+      001a: invoke-virtual         v0, v2, v1, LCCBP/Zs0;->observe(LCCBP/lX; LCCBP/na0;)V
+      0020: return-void            

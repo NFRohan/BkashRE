@@ -1,0 +1,248 @@
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest; (super Ljava/lang/Object;) =====
+  FIELD private functionCallIdentifier J
+  FIELD private validityPeriod J
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getFunctionCallIdentifier()J
+      0000: iget-wide              v0, v2, Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;->functionCallIdentifier J
+      0004: return-wide            v0
+
+  METHOD public getValidityPeriod()J
+      0000: iget-wide              v0, v2, Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;->validityPeriod J
+      0004: return-wide            v0
+
+  METHOD public setFunctionCallIdentifier(J)V
+      0000: iput-wide              v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;->functionCallIdentifier J
+      0004: return-void            
+
+  METHOD public setValidityPeriod(J)V
+      0000: iput-wide              v1, v0, Lcom/konasl/konapayment/sdk/map/client/common/BaseRequest;->validityPeriod J
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation; (super Ljava/lang/Object;) =====
+  FIELD private deviceId Ljava/lang/String;
+  FIELD private manufacturer Ljava/lang/String;
+  FIELD private mfgFingerPrint Ljava/lang/String;
+  FIELD private model Ljava/lang/String;
+  FIELD private nfcSupport Z
+  FIELD private osName Ljava/lang/String;
+  FIELD private processorName Ljava/lang/String;
+  FIELD private processorNumber Ljava/lang/String;
+  FIELD private processorSpeed Ljava/lang/String;
+  FIELD private product Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getDeviceId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->deviceId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getManufacturer()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->manufacturer Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getMfgFingerPrint()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->mfgFingerPrint Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getModel()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->model Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getNfcSupport()Z
+      0000: iget-boolean           v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->nfcSupport Z
+      0004: return                 v0
+
+  METHOD public getOsName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->osName Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getProcessorName()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->processorName Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getProcessorNumber()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->processorNumber Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getProcessorSpeed()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->processorSpeed Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getProduct()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->product Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setDeviceId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->deviceId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setManufacturer(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->manufacturer Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setMfgFingerPrint(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->mfgFingerPrint Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setModel(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->model Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setNfcSupport(Z)V
+      0000: iput-boolean           v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->nfcSupport Z
+      0004: return-void            
+
+  METHOD public setOsName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->osName Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setProcessorName(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->processorName Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setProcessorNumber(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->processorNumber Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setProcessorSpeed(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->processorSpeed Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setProduct(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/DeviceInformation;->product Ljava/lang/String;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData; (super Ljava/lang/Object;) =====
+  FIELD private authenticatorInterceptor LCCBP/jf;
+  FIELD private baseUrl Ljava/lang/String;
+  FIELD private caCertificate Ljava/io/InputStream;
+  FIELD private context Landroid/content/Context;
+  FIELD private credentialService Lcom/konasl/konapayment/sdk/map/client/dao/a;
+  FIELD private deviceFingerPrint [B
+  FIELD private interceptor LCCBP/BS;
+  FIELD private mpaId Ljava/lang/String;
+  FIELD private requestInterceptor LCCBP/BS;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getAuthenticatorInterceptor()LCCBP/jf;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->authenticatorInterceptor LCCBP/jf;
+      0004: return-object          v0
+
+  METHOD public getBaseUrl()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->baseUrl Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getCaCertificate()Ljava/io/InputStream;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->caCertificate Ljava/io/InputStream;
+      0004: return-object          v0
+
+  METHOD public getContext()Landroid/content/Context;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->context Landroid/content/Context;
+      0004: return-object          v0
+
+  METHOD public getCredentialService()Lcom/konasl/konapayment/sdk/map/client/dao/a;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->credentialService Lcom/konasl/konapayment/sdk/map/client/dao/a;
+      0004: return-object          v0
+
+  METHOD public getDeviceFingerPrint()[B
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->deviceFingerPrint [B
+      0004: return-object          v0
+
+  METHOD public getInterceptor()LCCBP/BS;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->interceptor LCCBP/BS;
+      0004: return-object          v0
+
+  METHOD public getMpaId()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->mpaId Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRequestInterceptor()LCCBP/BS;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->requestInterceptor LCCBP/BS;
+      0004: return-object          v0
+
+  METHOD public setAuthenticatorInterceptor(LCCBP/jf;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->authenticatorInterceptor LCCBP/jf;
+      0004: return-void            
+
+  METHOD public setBaseUrl(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->baseUrl Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setCaCertificate(Ljava/io/InputStream;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->caCertificate Ljava/io/InputStream;
+      0004: return-void            
+
+  METHOD public setContext(Landroid/content/Context;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->context Landroid/content/Context;
+      0004: return-void            
+
+  METHOD public setCredentialService(Lcom/konasl/konapayment/sdk/map/client/dao/a;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->credentialService Lcom/konasl/konapayment/sdk/map/client/dao/a;
+      0004: return-void            
+
+  METHOD public setDeviceFingerPrint([B)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->deviceFingerPrint [B
+      0004: return-void            
+
+  METHOD public setInterceptor(LCCBP/BS;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->interceptor LCCBP/BS;
+      0004: return-void            
+
+  METHOD public setMpaId(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->mpaId Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRequestInterceptor(LCCBP/BS;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/MapSdkInitData;->requestInterceptor LCCBP/BS;
+      0004: return-void            
+
+########## classes2.dex ##########
+
+===== CLASS Lcom/konasl/konapayment/sdk/map/client/model/TokenPair; (super Ljava/lang/Object;) =====
+  FIELD private authToken Ljava/lang/String;
+  FIELD private refreshToken Ljava/lang/String;
+  FIELD private session Ljava/lang/String;
+
+  METHOD public constructor <init>()V
+      0000: invoke-direct          v0, Ljava/lang/Object;-><init>()V
+      0006: return-void            
+
+  METHOD public getAuthToken()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/TokenPair;->authToken Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getRefreshToken()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/TokenPair;->refreshToken Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public getSession()Ljava/lang/String;
+      0000: iget-object            v0, v1, Lcom/konasl/konapayment/sdk/map/client/model/TokenPair;->session Ljava/lang/String;
+      0004: return-object          v0
+
+  METHOD public setAuthToken(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/TokenPair;->authToken Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setRefreshToken(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/TokenPair;->refreshToken Ljava/lang/String;
+      0004: return-void            
+
+  METHOD public setSession(Ljava/lang/String;)V
+      0000: iput-object            v1, v0, Lcom/konasl/konapayment/sdk/map/client/model/TokenPair;->session Ljava/lang/String;
+      0004: return-void            

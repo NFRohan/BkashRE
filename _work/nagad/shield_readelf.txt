@@ -1,0 +1,126 @@
+﻿ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          8208 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         8
+  Size of section headers:           64 (bytes)
+  Number of section headers:         23
+  Section header string table index: 22
+
+Section Headers:
+  [Nr] Name              Type             Address           Offset
+       Size              EntSize          Flags  Link  Info  Align
+  [ 0]                   NULL             0000000000000000  00000000
+       0000000000000000  0000000000000000           0     0     0
+  [ 1] .note.androi[...] NOTE             0000000000000200  00000200
+       0000000000000098  0000000000000000   A       0     0     4
+  [ 2] .note.gnu.bu[...] NOTE             0000000000000298  00000298
+       0000000000000024  0000000000000000   A       0     0     4
+  [ 3] .dynsym           DYNSYM           00000000000002c0  000002c0
+       00000000000001b0  0000000000000018   A       8     1     8
+  [ 4] .gnu.version      VERSYM           0000000000000470  00000470
+       0000000000000024  0000000000000002   A       3     0     2
+  [ 5] .gnu.version_r    VERNEED          0000000000000494  00000494
+       0000000000000020  0000000000000000   A       8     1     4
+  [ 6] .gnu.hash         GNU_HASH         00000000000004b8  000004b8
+       0000000000000064  0000000000000000   A       3     0     8
+  [ 7] .hash             HASH             000000000000051c  0000051c
+       0000000000000098  0000000000000004   A       3     0     4
+  [ 8] .dynstr           STRTAB           00000000000005b4  000005b4
+       0000000000000303  0000000000000000   A       0     0     1
+  [ 9] .rela.dyn         RELA             00000000000008b8  000008b8
+       0000000000000138  0000000000000018   A       3     0     8
+  [10] .rela.plt         RELA             00000000000009f0  000009f0
+       0000000000000108  0000000000000018  AI       3    19     8
+  [11] .rodata           PROGBITS         0000000000000af8  00000af8
+       000000000000040d  0000000000000001 AMS       0     0     1
+  [12] .eh_frame_hdr     PROGBITS         0000000000000f08  00000f08
+       000000000000008c  0000000000000000   A       0     0     4
+  [13] .eh_frame         PROGBITS         0000000000000f98  00000f98
+       00000000000002c0  0000000000000000   A       0     0     8
+  [14] .text             PROGBITS         0000000000001258  00001258
+       0000000000000814  0000000000000000  AX       0     0     4
+  [15] .plt              PROGBITS         0000000000001a70  00001a70
+       00000000000000d0  0000000000000000  AX       0     0     16
+  [16] .data.rel.ro      PROGBITS         0000000000005b40  00001b40
+       0000000000000058  0000000000000000  WA       0     0     8
+  [17] .fini_array       FINI_ARRAY       0000000000005b98  00001b98
+       0000000000000010  0000000000000000  WA       0     0     8
+  [18] .dynamic          DYNAMIC          0000000000005ba8  00001ba8
+       00000000000001c0  0000000000000010  WA       8     0     8
+  [19] .got.plt          PROGBITS         0000000000005d68  00001d68
+       0000000000000070  0000000000000000  WA       0     0     8
+  [20] .relro_padding    NOBITS           0000000000005dd8  00001dd8
+       0000000000000228  0000000000000000  WA       0     0     1
+  [21] .comment          PROGBITS         0000000000000000  00001dd8
+       0000000000000153  0000000000000001  MS       0     0     1
+  [22] .shstrtab         STRTAB           0000000000000000  00001f2b
+       00000000000000e5  0000000000000000           0     0     1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+
+Relocation section '.rela.dyn' at offset 0x8b8 contains 13 entries:
+  Offset          Info           Type           Sym. Value    Sym. Name + Addend
+000000005b40  000000000403 R_AARCH64_RELATIV                    5b40
+000000005b48  000000000403 R_AARCH64_RELATIV                    c67
+000000005b50  000000000403 R_AARCH64_RELATIV                    bb5
+000000005b58  000000000403 R_AARCH64_RELATIV                    c94
+000000005b60  000000000403 R_AARCH64_RELATIV                    c53
+000000005b68  000000000403 R_AARCH64_RELATIV                    c70
+000000005b70  000000000403 R_AARCH64_RELATIV                    b52
+000000005b78  000000000403 R_AARCH64_RELATIV                    d85
+000000005b80  000000000403 R_AARCH64_RELATIV                    d5f
+000000005b88  000000000403 R_AARCH64_RELATIV                    e98
+000000005b90  000000000403 R_AARCH64_RELATIV                    de5
+000000005b98  000000000403 R_AARCH64_RELATIV                    1270
+000000005ba0  000000000403 R_AARCH64_RELATIV                    1258
+
+Relocation section '.rela.plt' at offset 0x9f0 contains 11 entries:
+  Offset          Info           Type           Sym. Value    Sym. Name + Addend
+000000005d80  000100000402 R_AARCH64_JUMP_SL 0000000000000000 __cxa_finalize@LIBC + 0
+000000005d88  000200000402 R_AARCH64_JUMP_SL 0000000000000000 __cxa_atexit@LIBC + 0
+000000005d90  000e00000402 R_AARCH64_JUMP_SL 00000000000013c4 _ZN7_JNIEnv22Call[...] + 0
+000000005d98  000300000402 R_AARCH64_JUMP_SL 0000000000000000 __android_log_print + 0
+000000005da0  000400000402 R_AARCH64_JUMP_SL 0000000000000000 __stack_chk_fail@LIBC + 0
+000000005da8  000800000402 R_AARCH64_JUMP_SL 0000000000001460 _Z13getNewJString[...] + 0
+000000005db0  000500000402 R_AARCH64_JUMP_SL 0000000000000000 strlen@LIBC + 0
+000000005db8  001000000402 R_AARCH64_JUMP_SL 0000000000001630 _ZN7_JNIEnv23Call[...] + 0
+000000005dc0  000600000402 R_AARCH64_JUMP_SL 0000000000000000 fopen@LIBC + 0
+000000005dc8  000c00000402 R_AARCH64_JUMP_SL 0000000000001934 _ZN7_JNIEnv16Call[...] + 0
+000000005dd0  001100000402 R_AARCH64_JUMP_SL 00000000000019d0 _ZN7_JNIEnv14Call[...] + 0
+
+Symbol table '.dynsym' contains 18 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_f[...]@LIBC (2)
+     2: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_print
+     4: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __stack[...]@LIBC (2)
+     5: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (2)
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fopen@LIBC (2)
+     7: 00000000000012a8   100 FUNC    GLOBAL DEFAULT   14 _Z23convertCharT[...]
+     8: 0000000000001460   276 FUNC    GLOBAL DEFAULT   14 _Z13getNewJStrin[...]
+     9: 00000000000016cc    48 FUNC    GLOBAL DEFAULT   14 Java_konashield_[...]
+    10: 00000000000016fc   208 FUNC    GLOBAL DEFAULT   14 Java_konashield_[...]
+    11: 00000000000017cc   360 FUNC    GLOBAL DEFAULT   14 onRootDetected
+    12: 0000000000001934   156 FUNC    WEAK   DEFAULT   14 _ZN7_JNIEnv16Cal[...]
+    13: 000000000000130c   184 FUNC    GLOBAL DEFAULT   14 _Z18getStringFro[...]
+    14: 00000000000013c4   156 FUNC    WEAK   DEFAULT   14 _ZN7_JNIEnv22Cal[...]
+    15: 0000000000001574   188 FUNC    GLOBAL DEFAULT   14 Java_konashield_[...]
+    16: 0000000000001630   156 FUNC    WEAK   DEFAULT   14 _ZN7_JNIEnv23Cal[...]
+    17: 00000000000019d0   156 FUNC    WEAK   DEFAULT   14 _ZN7_JNIEnv14Cal[...]

@@ -1,0 +1,1443 @@
+### biometricLogin
+.method public abstract biometricLogin(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/LoginApiCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-User-AspId"
+        .end annotation
+    .end param
+    .param p2    # Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/LoginApiCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/LoginBaseResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/biometric/login"
+    .end annotation
+.end method
+
+### changeDevice
+.method public abstract changeDevice(Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserId"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequest;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/ChangeDeviceResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/changeDevice"
+    .end annotation
+.end method
+
+### changeDeviceV2
+.method public abstract changeDeviceV2(Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequestV2;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequestV2;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserId"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChangeDeviceRequestV2;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/ChangeDeviceResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/changeDevice"
+    .end annotation
+.end method
+
+### checkAccountStatus
+.method public abstract checkAccountStatus(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "msisdn"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/CheckAccountStatusResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/user/check-user-status-for-log-in"
+    .end annotation
+.end method
+
+### checkOtp
+.method public abstract checkOtp(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "userId"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "event"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "authCode"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/user/check-otp"
+    .end annotation
+.end method
+
+### checkRegistrationId
+.method public abstract checkRegistrationId(Lcom/konasl/konapayment/sdk/map/client/model/CheckRegistrationIdRequest;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/CheckRegistrationIdRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserId"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/CheckRegistrationIdRequest;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/user/checkRegistrationId"
+    .end annotation
+.end method
+
+### checkUssdOtp
+.method public abstract checkUssdOtp(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "msisdn"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "ussdOtp"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/user/check-ussd-otp"
+    .end annotation
+.end method
+
+### customerSelfRegistration
+.method public abstract customerSelfRegistration(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-MOBILE"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-ACTION"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-ACT-FGP"
+        .end annotation
+    .end param
+    .param p4    # Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/UserRegistrationResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/kyc/v2/register-dkyc-customer"
+    .end annotation
+.end method
+
+### deLinkAccount
+.method public abstract deLinkAccount(Lcom/konasl/konapayment/sdk/map/client/model/requests/DeLinkAccountRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/DeLinkAccountRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/DeLinkAccountRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/DeLinkAccountResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/account/delink"
+    .end annotation
+.end method
+
+### fetchNewXAuthToken
+.method public abstract fetchNewXAuthToken(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-REFRESH-TOKEN"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/refreshToken"
+    .end annotation
+.end method
+
+### generateBlinkOtp
+.method public abstract generateBlinkOtp(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "mobileNumber"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "deviceType"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/user-info/blink/send-otp"
+    .end annotation
+.end method
+
+### generateGpOtp
+.method public abstract generateGpOtp(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "mobileNumber"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "deviceType"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/user-info/gp/send-otp"
+    .end annotation
+.end method
+
+### generateMnoOtp
+.method public abstract generateMnoOtp(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "mobileNumber"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "deviceType"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "operator"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/SendMnoOtpResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/user-info/send-otp"
+    .end annotation
+.end method
+
+### generateMobileNumberChangeToken
+.method public abstract generateMobileNumberChangeToken(Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyMobileNumberRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyMobileNumberRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyMobileNumberRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/verifyMobileNumber"
+    .end annotation
+.end method
+
+### generateRobiOtp
+.method public abstract generateRobiOtp(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "mobileNumber"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "deviceType"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/dfs/user/robi/send-otp"
+    .end annotation
+.end method
+
+### generateSecurityToken
+.method public abstract generateSecurityToken(Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequest;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserId"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequest;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/regenerate-authCode/device-change"
+    .end annotation
+.end method
+
+### generateSecurityTokenV2
+.method public abstract generateSecurityTokenV2(Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequestV2;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequestV2;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserId"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserName"
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-AUTH-SESSION"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateDeviceChangeTokenRequestV2;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/regenerate-authCode/device-change"
+    .end annotation
+.end method
+
+### generateSetPassToken
+.method public abstract generateSetPassToken(Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/generate-set-pass-token"
+    .end annotation
+.end method
+
+### generateSetPassTokenV2
+.method public abstract generateSetPassTokenV2(Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequestV2;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequestV2;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/GenerateSetPassTokenRequestV2;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/generate-set-pass-token"
+    .end annotation
+.end method
+
+### getBalanceList
+.method public abstract getBalanceList(Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/BalanceInquiryResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/getBalanceList"
+    .end annotation
+.end method
+
+### getBiometricLoginNonce
+.method public abstract getBiometricLoginNonce(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-User-AspId"
+        .end annotation
+    .end param
+    .param p2    # Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricLoginNonceRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/BiometricLoginNonceResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/biometric/login/nonce"
+    .end annotation
+.end method
+
+### getChildAccountList
+.method public abstract getChildAccountList(Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/ChildAccountListResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/partner"
+    .end annotation
+.end method
+
+### getConnectedCardSeTokenList
+.method public abstract getConnectedCardSeTokenList(Lcom/konasl/konapayment/sdk/map/client/model/requests/CardSeTokenListRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/CardSeTokenListRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/CardSeTokenListRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/CardSeTokenListResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/card-copy/get-connected-cardse-token"
+    .end annotation
+.end method
+
+### getDpsAccountList
+.method public abstract getDpsAccountList(Ljava/lang/String;Ljava/lang/String;IILcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "ownerAccNo"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "status"
+        .end annotation
+    .end param
+    .param p3    # I
+        .annotation runtime Lretrofit/http/Query;
+            value = "page"
+        .end annotation
+    .end param
+    .param p4    # I
+        .annotation runtime Lretrofit/http/Query;
+            value = "pageSize"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "II",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/DpsAccountListResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/dfs/scheme/all"
+    .end annotation
+.end method
+
+### getFeeCommissionBalance
+.method public abstract getFeeCommissionBalance(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "mobileNo"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "destinationMobileNo"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "amount"
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "transactionType"
+        .end annotation
+    .end param
+    .param p5    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "merchantId"
+        .end annotation
+    .end param
+    .param p6    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "productId"
+        .end annotation
+    .end param
+    .param p7    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "depositAccNo"
+        .end annotation
+    .end param
+    .param p8    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "m2MType"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/FeeCommissionResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/dfs/user/get-fee-commission"
+    .end annotation
+.end method
+
+### getLinkedAccountList
+.method public abstract getLinkedAccountList(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "merchantId"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/LinkedAccountListResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/account/search"
+    .end annotation
+.end method
+
+### getNewXAuthTokenSynchronously
+.method public abstract getNewXAuthTokenSynchronously(Ljava/lang/String;)Lretrofit/client/Response;
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-REFRESH-TOKEN"
+        .end annotation
+    .end param
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/refreshToken"
+    .end annotation
+.end method
+
+### getSpecificDpsAccountInfo
+.method public abstract getSpecificDpsAccountInfo(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Path;
+            value = "ownerAccNo"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Path;
+            value = "dpsNumber"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/DpsAccountResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/dfs/scheme/{ownerAccNo}/{dpsNumber}"
+    .end annotation
+.end method
+
+### getTaggedDhList
+.method public abstract getTaggedDhList(Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/ChildAccountListResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/partner/tagged-distributor-list"
+    .end annotation
+.end method
+
+### getTaggedMerchantList
+.method public abstract getTaggedMerchantList(Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ChildAccountListRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/MerchantAccountListResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/merchant/tagged-merchant-list"
+    .end annotation
+.end method
+
+### getTokenForOcr
+.method public abstract getTokenForOcr(Lcom/konasl/konapayment/sdk/map/client/model/requests/TokenForOcrRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/TokenForOcrRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/TokenForOcrRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/TokenForOcrResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/ocr/getToken"
+    .end annotation
+.end method
+
+### getUserAccountInfo
+.method public abstract getUserAccountInfo(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Path;
+            value = "mobileNo"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/UserAccountResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/user/account/{mobileNo}"
+    .end annotation
+.end method
+
+### getpProductFeeCommissionWithBalance
+.method public abstract getpProductFeeCommissionWithBalance(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "ownerAccNo"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "dpsNumber"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/ProductFeeCommissionResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/dfs/scheme/balance/app"
+    .end annotation
+.end method
+
+### initializeWallet
+.method public abstract initializeWallet(Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-AUTH-TOKEN"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-AUTH-SESSION"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/WalletInitializationRequest;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/WalletInitializationResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/initializeWallet"
+    .end annotation
+.end method
+
+### inquiryChildBalanceInfo
+.method public abstract inquiryChildBalanceInfo(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "parentMobileNo"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Query;
+            value = "childMobileNos"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/BalanceInquiryResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/GET;
+        value = "/api/dfs/user/get-child-balance"
+    .end annotation
+.end method
+
+### inquiryTransactionLog
+.method public abstract inquiryTransactionLog(Lcom/konasl/konapayment/sdk/map/client/model/requests/TransactionLogInquiryRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/TransactionLogInquiryRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/TransactionLogInquiryRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/TransactionLogInquiryResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/Headers;
+        value = {
+            "requestType: POST"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/secure-filter/api/service/transactionLog"
+    .end annotation
+.end method
+
+### linkAccount
+.method public abstract linkAccount(Lcom/konasl/konapayment/sdk/map/client/model/requests/LinkAccountRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/LinkAccountRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/LinkAccountRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/LinkAccountResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/account/link"
+    .end annotation
+.end method
+
+### login
+.method public abstract login(Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/LoginApiCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/LoginRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/LoginApiCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/LoginBaseResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/login"
+    .end annotation
+.end method
+
+### passwordAuthenticate
+.method public abstract passwordAuthenticate(Lcom/konasl/konapayment/sdk/map/client/model/requests/PasswordAuthenticateRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/PasswordAuthenticateRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/PasswordAuthenticateRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/BaseResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/login"
+    .end annotation
+.end method
+
+### registerBiometric
+.method public abstract registerBiometric(Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricRegistrationRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricRegistrationRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/BiometricRegistrationRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/biometric/registration"
+    .end annotation
+.end method
+
+### registerDFSUser
+.method public abstract registerDFSUser(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-MOBILE"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-ACTION"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-ACT-FGP"
+        .end annotation
+    .end param
+    .param p4    # Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/UserRegistrationResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/kyc/v2/register-dkyc-customer"
+    .end annotation
+.end method
+
+### registerDFSUserPhysical
+.method public abstract registerDFSUserPhysical(Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/UserRegistrationResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/user/register"
+    .end annotation
+.end method
+
+### registerWalletUser
+.method public abstract registerWalletUser(Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserId"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/UserRegistrationRequest;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/UserRegistrationResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/user/register"
+    .end annotation
+.end method
+
+### resendActivationData
+.method public abstract resendActivationData(Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendActivationDataRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendActivationDataRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendActivationDataRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/user/resendActivationData"
+    .end annotation
+.end method
+
+### resendAuthenticationData
+.method public abstract resendAuthenticationData(Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendAuthenticationDataRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendAuthenticationDataRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ResendAuthenticationDataRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/user/resendData"
+    .end annotation
+.end method
+
+### robiOtpVerifyAndUpdateProfile
+.method public abstract robiOtpVerifyAndUpdateProfile(Lcom/konasl/konapayment/sdk/map/client/model/requests/RobiOtpVerifyRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/RobiOtpVerifyRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/RobiOtpVerifyRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/PUT;
+        value = "/api/dfs/user/verify-update-profile"
+    .end annotation
+.end method
+
+### sendActivationOtpForBaseConversion
+.method public abstract sendActivationOtpForBaseConversion(Lcom/konasl/konapayment/sdk/map/client/model/requests/BaseConversionActivationOtpRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/BaseConversionActivationOtpRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/BaseConversionActivationOtpRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/CheckAccountResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/user/check-account/v2"
+    .end annotation
+.end method
+
+### sendActivationOtpForRobiBase
+.method public abstract sendActivationOtpForRobiBase(Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivationOtpForRobiBaseRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivationOtpForRobiBaseRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/ActivationOtpForRobiBaseRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/CheckAccountResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/user/check-account"
+    .end annotation
+.end method
+
+### sendRequisition
+.method public abstract sendRequisition(Lcom/konasl/konapayment/sdk/map/client/model/requests/RequisitionRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/RequisitionRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/RequisitionRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/requisition"
+    .end annotation
+.end method
+
+### updateDeviceInfo
+.method public abstract updateDeviceInfo(Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/UpdateDeviceInfoRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/common/ApiGateWayResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/device/update-device-info"
+    .end annotation
+.end method
+
+### uploadRegistrationDocument
+.method public abstract uploadRegistrationDocument(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lretrofit/mime/TypedOutput;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-MOBILE"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-ACTION"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-USER-ACT-FGP"
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-DKYC-IMAGE-HASH"
+        .end annotation
+    .end param
+    .param p5    # Lretrofit/mime/TypedOutput;
+        .annotation runtime Lretrofit/http/Part;
+            value = "file"
+        .end annotation
+    .end param
+    .param p6    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Part;
+            value = "metadata"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lretrofit/mime/TypedOutput;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/RegistrationDocumentUploadResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/Multipart;
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/files/upload-dkyc-file"
+    .end annotation
+.end method
+
+### uploadRegistrationDocument
+.method public abstract uploadRegistrationDocument(Lretrofit/mime/TypedFile;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lretrofit/mime/TypedFile;
+        .annotation runtime Lretrofit/http/Part;
+            value = "file"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Part;
+            value = "metadata"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lretrofit/mime/TypedFile;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/RegistrationDocumentUploadResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/Multipart;
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/files/uploadFile"
+    .end annotation
+.end method
+
+### validateAccount
+.method public abstract validateAccount(Lcom/konasl/konapayment/sdk/map/client/model/requests/AccountValidationRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/AccountValidationRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/AccountValidationRequest;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/AccountValidationResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/external/kyc/check-account-validation"
+    .end annotation
+.end method
+
+### verifyAuthCode
+.method public abstract verifyAuthCode(Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyAuthCodeRequest;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V
+    .param p1    # Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyAuthCodeRequest;
+        .annotation runtime Lretrofit/http/Body;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserId"
+        .end annotation
+    .end param
+    .param p3    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-UserName"
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation runtime Lretrofit/http/Header;
+            value = "X-KM-AUTH-SESSION"
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/konasl/konapayment/sdk/map/client/model/requests/VerifyAuthCodeRequest;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback<",
+            "Lcom/konasl/konapayment/sdk/map/client/model/responses/LoginBaseResponse;",
+            ">;)V"
+        }
+    .end annotation
+
+    .annotation runtime Lretrofit/http/POST;
+        value = "/api/wallet/verify-authCode/device-change"
+    .end annotation
+.end method
