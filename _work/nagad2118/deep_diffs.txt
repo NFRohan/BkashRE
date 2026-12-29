@@ -1,0 +1,67 @@
+===== Lcom/konasl/dfs/BuildConfig; -> Lcom/konasl/dfs/BuildConfig; (lines 22 vs 22) =====
+--- Lcom/konasl/dfs/BuildConfig;
++++ Lcom/konasl/dfs/BuildConfig;
+@@ -2,7 +2,7 @@
+ .super LT;
+-.field public static final API_GATEWAY_URL:LT; = "9Eu7+WhOzQSVHjwh+bBQKYan1pZ1K9Ac6SiXKr22iS8="
+-.field public static final APK_BUILD_TIMESTAMP:J = 0x1a2a85084faL
++.field public static final API_GATEWAY_URL:LT; = "m1UV0VgY4W0SN5JF7F9zQ3R72EtQZJlUFZLliU4qf8M="
++.field public static final APK_BUILD_TIMESTAMP:J = 0x1a2b1436eb4L
+ .field public static final APPLICATION_ID:LT; = "com.konasl.nagad"
+-.field public static final APPLICATION_SIGNATURE:LT; = "3WMqG64bnmrcL/ReAGSFAybkJSSerfcoJUeKZORlFei1tyXYm8CmIScRgV4IFjNP"
+-.field public static final ASP_ID:LT; = "7Is1YrbRT0OBC7aee++c2g=="
++.field public static final APPLICATION_SIGNATURE:LT; = "aofpGj49zDdLnmZ7iH0tipz7ldBSFaKck114aWaToH6bxOsdR/bUXN0O7k3GKoLP"
++.field public static final ASP_ID:LT; = "6eaJofS9pNpx2v/U+GTBNw=="
+ .field public static final BUILD_TYPE:LT; = "release"
+@@ -12,7 +12,7 @@
+ .field public static final FLAVOR_conf:LT; = "prod"
+-.field public static final LOCK_KEY:LT; = "fFK28AcqotqcWPmllNMf7D11rXmBxPXC"
+-.field public static final MQTT_PUSH_URL:LT; = "m80aQruBRvJ4MCVwTawZ24x4usCbCQ97ikmQCjWd608="
++.field public static final LOCK_KEY:LT; = "dfEBhw9BcDZqzll0v/hkey8YVwm6L1yD"
++.field public static final MQTT_PUSH_URL:LT; = "6YBS7sohSN5wwmYI7RdMBeM/hSZmCzQGf4TZlulV28o="
+ .field public static final PRIVACY_POLICY_URL:LT; = "https://nagad.com.bd/privacy-policy/"
+-.field public static final VERSION_CODE:I = 0x845
+-.field public static final VERSION_NAME:LT; = "2.1.17.03"
++.field public static final VERSION_CODE:I = 0x846
++.field public static final VERSION_NAME:LT; = "2.1.18.01"
+ .method public constructor <init>()V
+===== Lcom/konasl/dfs/DataBinderMapperImpl; -> Lcom/konasl/dfs/DataBinderMapperImpl; (lines 7837 vs 7834) =====
+--- Lcom/konasl/dfs/DataBinderMapperImpl;
++++ Lcom/konasl/dfs/DataBinderMapperImpl;
+@@ -7732,7 +7732,4 @@
+ new-instance v0, LT;
+-const/4 v1, 0x4
++const/4 v1, 0x3
+ invoke-direct {v0, v1}, LT;-><init>(I)V
+-new-instance v1, LT;
+-invoke-direct {v1}, LT;-><init>()V
+-invoke-virtual {v0, v1}, LT;->add(LT;)Z
+ new-instance v1, LT;
+===== Lcom/konasl/dfs/DfsApplication; -> Lcom/konasl/dfs/DfsApplication; (lines 685 vs 685) =====
+--- Lcom/konasl/dfs/DfsApplication;
++++ Lcom/konasl/dfs/DfsApplication;
+@@ -167,10 +167,10 @@
+ sget-object v0, LT;->a:LT;
+-const-string v1, "9Eu7+WhOzQSVHjwh+bBQKYan1pZ1K9Ac6SiXKr22iS8="
+-const-string v2, "fFK28AcqotqcWPmllNMf7D11rXmBxPXC"
++const-string v1, "m1UV0VgY4W0SN5JF7F9zQ3R72EtQZJlUFZLliU4qf8M="
++const-string v2, "dfEBhw9BcDZqzll0v/hkey8YVwm6L1yD"
+ invoke-virtual {v0, v1, v2}, LT;->decryptConfigProperty(LT;LT;)LT;
+ move-result-object v1
+-const-string v3, "m80aQruBRvJ4MCVwTawZ24x4usCbCQ97ikmQCjWd608="
++const-string v3, "6YBS7sohSN5wwmYI7RdMBeM/hSZmCzQGf4TZlulV28o="
+ invoke-virtual {v0, v3, v2}, LT;->decryptConfigProperty(LT;LT;)LT;
+ move-result-object v3
+-const-string v4, "7Is1YrbRT0OBC7aee++c2g=="
++const-string v4, "6eaJofS9pNpx2v/U+GTBNw=="
+ invoke-virtual {v0, v4, v2}, LT;->decryptConfigProperty(LT;LT;)LT;
+===== Lcom/konasl/dfs/ui/splash/SplashActivity; -> Lcom/konasl/dfs/ui/splash/SplashActivity; (lines 388 vs 388) =====
+--- Lcom/konasl/dfs/ui/splash/SplashActivity;
++++ Lcom/konasl/dfs/ui/splash/SplashActivity;
+@@ -154,4 +154,4 @@
+ sget-object v0, LT;->a:LT;
+-const-string v1, "3WMqG64bnmrcL/ReAGSFAybkJSSerfcoJUeKZORlFei1tyXYm8CmIScRgV4IFjNP"
+-const-string v2, "fFK28AcqotqcWPmllNMf7D11rXmBxPXC"
++const-string v1, "aofpGj49zDdLnmZ7iH0tipz7ldBSFaKck114aWaToH6bxOsdR/bUXN0O7k3GKoLP"
++const-string v2, "dfEBhw9BcDZqzll0v/hkey8YVwm6L1yD"
+ invoke-virtual {v0, v1, v2}, LT;->decryptConfigProperty(LT;LT;)LT;

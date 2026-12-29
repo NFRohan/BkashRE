@@ -1,0 +1,22 @@
+﻿import hashlib, sys
+sys.stdout.reconfigure(encoding="utf-8", errors="ignore")
+import nagad_login_wire as nlw
+plain_dto = '{"cardId":null,"mpaId":"MPA-TEST-123","par":"OLDPAR","purpose":"DEVICE_CHANGE","serviceId":null}'
+ck = bytes(range(16))
+sign_der = nlw.load_sign_cert_der()
+si = nlw.parse_x509_certificate_der(sign_der)
+ps_sign = bytes([0x42])*(si["key_size_bytes"]-3-16)
+env_sign = nlw.pkcs7_build_enveloped_data(plain_dto.encode(), sign_der, content_key=ck, rsa_padding=ps_sign)
+print("sign_envelope_len", len(env_sign))
+print("SELFTEST_PKCS7_SIGN_CERT_DER_SHA256 =", hashlib.sha256(env_sign).hexdigest())
+print("sign_cert_envelope_prefix", env_sign[:24].hex())
+ct = nlw.xu_encrypt_data(b"hello nagad", ck)
+print("des3 ct", ct.hex())
+print("SELFTEST_DES3_VECTOR_SHA256 =", hashlib.sha256(ct).hexdigest())
+key = nlw.RsaKey(nlw.SELFTEST_P*nlw.SELFTEST_Q, 65537, pow(65537,-1,(nlw.SELFTEST_P-1)*(nlw.SELFTEST_Q-1)), nlw.SELFTEST_P, nlw.SELFTEST_Q)
+tc = nlw.build_test_certificate_der(key, common_name="Kona Test Signer", serial=0x42)
+ps_test = bytes([0x33])*(key.size_bytes-3-16)
+env_test = nlw.pkcs7_build_enveloped_data(plain_dto.encode(), tc, content_key=ck, rsa_padding=ps_test)
+print("test_env_len", len(env_test))
+print("SELFTEST_PKCS7_TEST_CERT_DER_SHA256 =", hashlib.sha256(env_test).hexdigest())
+print("test_cert_len", len(tc), "test_cert_sha", hashlib.sha256(tc).hexdigest())

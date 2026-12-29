@@ -1,0 +1,70 @@
+Retrofit distinct paths: 214
+  OUTSIDE MobilePlatformDao: POST /api/doOnlineTransaction <- dex2/com/konasl/konapayment/sdk/map/client/dao/RemotePaymentGatewayDao::doOnlineTransaction (line 22)
+  OUTSIDE MobilePlatformDao: POST {url} <- dex1/CCBP/jR0::a (line 36)
+  OUTSIDE MobilePlatformDao: POST {url} <- dex1/CCBP/jR0::a (line 69)
+  OUTSIDE MobilePlatformDao: GET {url} <- dex1/CCBP/jR0::b (line 99)
+
+Retrofit paths not in MobilePlatformDao: ['/api/doOnlineTransaction', '{url}']
+
+Endpoint-ish literals not present verbatim as a Retrofit path:
+  /dfs/recharge/mpgs/redirect-authentication <- dex2/com/konasl/dfs/ui/addmoney/mpgs/AuthenticatorActivity.smali:30
+  [STR] , balance= <- dex2/com/konasl/dfs/model/DpsPushContent.smali:1405, dex2/com/konasl/dfs/model/EcomPaymentPushContent.smali:1705, dex2/com/konasl/dfs/model/MfiPushContent.smali:798, dex2/com/konasl/dfs/model/NPSBPushContent.smali:1042, dex2/com/konasl/dfs/model/SystemDisbursementPushContent.smali:1018
+  [STR] , currentBalance= <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1366
+  [STR] , fullBalanceYN= <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1342
+  [STR] , minBalance= <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1358
+  [STR] , requestedBalance= <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1350
+  [STR] , txNewBalance= <- dex2/CCBP/eD0.smali:865
+  [STR] BALANCE_ENQUIRY <- dex2/com/konasl/konapayment/sdk/card/TransactionPurpose.smali:556
+  [STR] BALANCE_ENQUIRY_CANCEL <- dex2/com/konasl/konapayment/sdk/card/TransactionPurpose.smali:580
+  [STR] BALANCE_INQUIRY <- dex2/CCBP/Dz0.smali:238
+  [STR] BALANCE_INQUIRY_FAILURE <- dex2/CCBP/fH.smali:2370
+  [STR] BALANCE_INQUIRY_PROGRESS <- dex2/CCBP/fH.smali:2348
+  [STR] BALANCE_INQUIRY_SUCCESS <- dex2/CCBP/fH.smali:2359
+  [STR] BALANCE_REFUND <- dex2/com/konasl/konapayment/sdk/map/client/enums/PushNotificationType.smali:1999
+  [STR] DISPLAYABLE_TX_NEW_BALANCE <- dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbNagadToBankActivity.smali:6728, dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbNagadToCardActivity.smali:5025, dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbNagadToMfsActivity.smali:6258, dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbPininputActivity.smali:8846
+  [STR] Did not find balanced marker at \' <- dex2/CCBP/Gy0.smali:520
+  [STR] EV_TAP_CHECK_BALANCE <- dex2/CCBP/CJ.smali:1525
+  [STR] FEE_COMMISSION_BALANCE_UPDATED <- dex2/CCBP/fH.smali:2623
+  [STR] GET_FEE_COMMISSION_BALANCE_FAILED <- dex2/CCBP/fH.smali:3107
+  [STR] GET_FEE_COMMISSION_BALANCE_SUCCESS <- dex2/CCBP/fH.smali:3096
+  [STR] Intent(this, MyBillsActi\u2026wBalanceTrxType.EMI.name) <- dex1/com/konasl/dfs/customer/ui/billpay/billerlist/MfiCategoryActivity.smali:595
+  [STR] KEY_BALANCE <- dex2/CCBP/fl$a.smali:114, dex2/CCBP/fl.3.smali:3085
+  [STR] MINIMUM_BALANCE <- dex2/com/konasl/konapayment/sdk/map/client/enums/PushNotificationType.smali:3490
+  [STR] PRIORITY_BALANCED_POWER_ACCURACY <- dex1/com/google/android/gms/location/LocationRequest.smali:452
+  [STR] The tag for view_balance_inquiry_button is invalid. Received:  <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19659
+  [STR] The tag for view_balance_inquiry_button_v2 is invalid. Received:  <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19586
+  [STR] Unbalanced enter/exit <- dex2/CCBP/Ye$a.smali:949
+  [STR] Unbalanced trace call  <- dex1/CCBP/tW.smali:318
+  [STR] WhiteBalance <- dex1/CCBP/AH.smali:1717, dex2/com/yalantis/ucrop/util/ImageHeaderParser.smali:228
+  [STR] availableBalance <- dex2/CCBP/fl$a.smali:60, dex2/com/sslwireless/sslcommerzlibrary/model/response/SSLCConfirmBNPLServiceResponse$BNPLServiceData.smali:26, dex2/com/sslwireless/sslcommerzlibrary/model/response/SSLCPayLaterResponse$Data.smali:26
+  [STR] basicCardBalance <- dex2/CCBP/Fz.1.smali:197, dex2/com/konasl/dfs/sdk/dao/DfsDatabase_Impl$a.smali:934, dex2/com/konasl/dfs/sdk/dao/DfsDatabase_Impl$a.smali:950
+  [STR] context.getString(R.stri\u2026.tx_type_minimum_balance) <- dex2/CCBP/c70$a.smali:6888
+  [STR] context.getString(R.string.tx_type_balance_freeze) <- dex2/CCBP/c70$a.smali:7230, dex2/CCBP/LA$a.smali:28694
+  [STR] formatAsDisplayBalanceWi\u2026e.totalAmount.toString()) <- dex2/com/konasl/dfs/ui/dps/transaction/DpsTransactionActivity.smali:3392
+  [STR] formatAsDisplayBalanceWi\u2026noBundleInfo.bundlePrice) <- dex2/CCBP/pz0.1.smali:8316
+  [STR] formattedBalance <- dex2/CCBP/NO.smali:6031, dex2/com/konasl/dfs/ui/dps/details/DpsAccountDetailsActivity.smali:3824
+  [STR] getString(R.string.dashb\u2026rent_balance_button_text) <- dex2/CCBP/NO.smali:5044, dex2/CCBP/NO.smali:8070, dex2/CCBP/NO.smali:8256, dex2/com/konasl/dfs/ui/dps/details/DpsAccountDetailsActivity.smali:5888, dex2/com/konasl/dfs/ui/dps/details/DpsAccountDetailsActivity.smali:6054
+  [STR] https://api-cardpay.sslcommerz.com/api/v1/ <- dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:525, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:1716, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:5828, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:6222
+  [STR] https://api-schema-cardpay.sslcommerz.com/api/v1/ <- dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:548, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:1741, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:5851, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:6245
+  [STR] https://dev-api-cardpay.sslcommerz.com/api/v1/ <- dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:531, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:1722, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:5834, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:6228
+  [STR] https://dev-api-schema-cardpay.sslcommerz.com/api/v1/ <- dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:554, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:1747, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:5857, dex2/com/sslwireless/native_sdk/view/activity/CCBPNativeSdkMainActivity.smali:6251
+  [STR] layout/view_balance_inquiry_button_0 <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19617
+  [STR] layout/view_balance_inquiry_button_v2_0 <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19544
+  [STR] txNewBalance <- dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbPininputActivity.smali:1380, dex2/CCBP/eD0.smali:55
+  [STR] v2_custom_tap_check_balance <- dex2/CCBP/CJ.smali:1521
+  [STR] view_balance_inquiry_button <- dex2/CCBP/d6.1.smali:46, dex2/CCBP/vt.2.smali:41
+  [STR] view_balance_inquiry_button_v2 <- dex2/CCBP/xt.2.smali:37
+
+All balance-related Retrofit paths:
+  GET /api/bk-ofc/transaction-summary/v2/ <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getTransactionSummary (line 3010)
+  GET /api/dfs/bill-payment/receipt <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getSpecificBillReceipt (line 2855)
+  GET /api/dfs/bill-payment/receipt/all <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getBillerReceiptList (line 1730)
+  GET /api/dfs/scheme/balance/app <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getpProductFeeCommissionWithBalance (line 3152)
+  GET /api/dfs/user/get-child-balance <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::inquiryChildBalanceInfo (line 3271)
+  GET /api/dfs/user/get-fee-commission <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getFeeCommissionBalance (line 2203)
+  GET /api/dfs/user/get-limits/app/{par} <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getLimit (line 2244)
+  GET /api/dfs/user/get-transaction-history <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::inquiryDfsTransactionLog (line 3292)
+  GET /api/dfs/user/get-txn-details <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getTransactionDetails (line 2989)
+  GET /api/external/kyc/registration-history <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getRegInfoDetails (line 2654)
+  GET /api/external/kyc/registration-summary <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getRegSummary (line 2688)
+  POST /api/getBalanceList <- dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao::getBalanceList (line 1532)

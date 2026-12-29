@@ -1,0 +1,1218 @@
+{
+  "targets": [
+    {
+      "line": 7,
+      "sig": ".method public abstract DfsNPSBFundTransfer(Lcom/konasl/konapayment/sdk/map/client/model/requests/DfsNPSBFTRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "DfsNPSBFundTransfer",
+      "verb": "POST",
+      "path": "/secure-filter/api/dfs/app/npsb-transfer",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DfsNPSBFTRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": true
+      }
+    },
+    {
+      "line": 231,
+      "sig": ".method public abstract b2bToChild(Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "b2bToChild",
+      "verb": "POST",
+      "path": "/api/dfs/b2b-to-child",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 251,
+      "sig": ".method public abstract b2bToParent(Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "b2bToParent",
+      "verb": "POST",
+      "path": "/api/dfs/b2b-to-parent",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 271,
+      "sig": ".method public abstract b2mToChild(Lcom/konasl/konapayment/sdk/map/client/model/requests/B2mRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "b2mToChild",
+      "verb": "POST",
+      "path": "/api/dfs/app/b2m/child",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/B2mRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 317,
+      "sig": ".method public abstract cashIn(Lcom/konasl/konapayment/sdk/map/client/model/requests/CashInRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "cashIn",
+      "verb": "POST",
+      "path": "/api/dfs/cash-in",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CashInRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 337,
+      "sig": ".method public abstract cashOut(Lcom/konasl/konapayment/sdk/map/client/model/requests/CashOutRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "cashOut",
+      "verb": "POST",
+      "path": "/api/dfs/cash-out",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CashOutRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 924,
+      "sig": ".method public abstract dmoCreate(Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoCreateRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "dmoCreate",
+      "verb": "POST",
+      "path": "/api/dfs/dmo/create",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoCreateRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 944,
+      "sig": ".method public abstract dmoRedeem(Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoRedeemRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "dmoRedeem",
+      "verb": "POST",
+      "path": "/api/dfs/dmo/redeem",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoRedeemRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 1024,
+      "sig": ".method public abstract dpoRedeem(Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoRedeemRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "dpoRedeem",
+      "verb": "POST",
+      "path": "/api/dfs/dpo/redeem",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoRedeemRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 1517,
+      "sig": ".method public abstract getBalanceList(Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getBalanceList",
+      "verb": "POST",
+      "path": "/api/getBalanceList",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/BalanceInquiryResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "balanceList",
+          "name": "balanceList",
+          "json": "balanceList",
+          "type": "Ljava/util/List;",
+          "owner": "BalanceInquiryResponse"
+        },
+        {
+          "path": "balanceList.availableBalance",
+          "name": "availableBalance",
+          "json": "availableBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "BalanceInfo"
+        },
+        {
+          "path": "balanceList.balance",
+          "name": "balance",
+          "json": "balance",
+          "type": "Ljava/lang/String;",
+          "owner": "BalanceInfo"
+        },
+        {
+          "path": "balanceList.lastLoadedBlc",
+          "name": "lastLoadedBlc",
+          "json": "lastLoadedBlc",
+          "type": "Ljava/lang/String;",
+          "owner": "BalanceInfo"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 1691,
+      "sig": ".method public abstract getBillerReceiptList(Ljava/lang/String;Ljava/lang/String;IILjava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getBillerReceiptList",
+      "verb": "GET",
+      "path": "/api/dfs/bill-payment/receipt/all",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/BillerReceiptListResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "par"
+        },
+        {
+          "p": "2",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "month"
+        },
+        {
+          "p": "3",
+          "type": "I",
+          "annotation": "Query",
+          "value": "page"
+        },
+        {
+          "p": "4",
+          "type": "I",
+          "annotation": "Query",
+          "value": "pageSize"
+        },
+        {
+          "p": "5",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "productType"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "content.cardAvailableBalance",
+          "name": "cardAvailableBalance",
+          "json": "cardAvailableBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "BillerReceiptListResponse$BillReceiptData"
+        },
+        {
+          "path": "content.cardBalance",
+          "name": "cardBalance",
+          "json": "cardBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "BillerReceiptListResponse$BillReceiptData"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 1782,
+      "sig": ".method public abstract getCheckOfferList(Lcom/konasl/konapayment/sdk/map/client/model/requests/CheckOfferListRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getCheckOfferList",
+      "verb": "POST",
+      "path": "/api/external/mno/check-offer/list",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/CheckOfferListResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/CheckOfferListRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "offers.airTimeBalance",
+          "name": "airTimeBalance",
+          "json": "airTimeBalance",
+          "type": "Ljava/lang/Double;",
+          "owner": "CheckOfferListItem"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 2145,
+      "sig": ".method public abstract getFeeCommissionBalance(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getFeeCommissionBalance",
+      "verb": "GET",
+      "path": "/api/dfs/user/get-fee-commission",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/FeeCommissionResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "mobileNo"
+        },
+        {
+          "p": "2",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "destinationMobileNo"
+        },
+        {
+          "p": "3",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "amount"
+        },
+        {
+          "p": "4",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "transactionType"
+        },
+        {
+          "p": "5",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "merchantId"
+        },
+        {
+          "p": "6",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "productId"
+        },
+        {
+          "p": "7",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "depositAccNo"
+        },
+        {
+          "p": "8",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "m2MType"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "currentBalance",
+          "name": "currentBalance",
+          "json": "currentBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "FeeCommissionResponse"
+        },
+        {
+          "path": "updatedAvailableBalance",
+          "name": "updatedAvailableBalance",
+          "json": "updatedAvailableBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "FeeCommissionResponse"
+        },
+        {
+          "path": "updatedBalance",
+          "name": "updatedBalance",
+          "json": "updatedBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "FeeCommissionResponse"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 2228,
+      "sig": ".method public abstract getLimit(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getLimit",
+      "verb": "GET",
+      "path": "/api/dfs/user/get-limits/app/{par}",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/LimitInquiryResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Path",
+          "value": "par"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "balanceList",
+          "name": "balanceList",
+          "json": "balanceList",
+          "type": "Ljava/util/List;",
+          "owner": "LimitInquiryResponse"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 2338,
+      "sig": ".method public abstract getMnoBundle(Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getMnoBundle",
+      "verb": "POST",
+      "path": "/api/external/mno/v2/bundle/mobile-app/list",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/MnoBundleResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "content.airtimeBalance",
+          "name": "airtimeBalance",
+          "json": "airtimeBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "MnoBundleInfo"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 2378,
+      "sig": ".method public abstract getMyOfferList(Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getMyOfferList",
+      "verb": "POST",
+      "path": "/api/external/mno/v2/my-offer/mobile-app/list",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/MnoBundleResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "content.airtimeBalance",
+          "name": "airtimeBalance",
+          "json": "airtimeBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "MnoBundleInfo"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 2967,
+      "sig": ".method public abstract getTransactionDetails(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getTransactionDetails",
+      "verb": "GET",
+      "path": "/api/dfs/user/get-txn-details",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/DfsTransactionDetailsResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "txnId"
+        },
+        {
+          "p": "2",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "approvalDate"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "content.cardBalance",
+          "name": "cardBalance",
+          "json": "cardBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "DfsTransactionLog"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 2994,
+      "sig": ".method public abstract getTransactionSummary(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getTransactionSummary",
+      "verb": "GET",
+      "path": "/api/bk-ofc/transaction-summary/v2/",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TransactionSummaryResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "par"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "monthly.lastBalance",
+          "name": "lastBalance",
+          "json": "lastBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionSummaryData"
+        },
+        {
+          "path": "monthly.startBalance",
+          "name": "startBalance",
+          "json": "startBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionSummaryData"
+        },
+        {
+          "path": "today.lastBalance",
+          "name": "lastBalance",
+          "json": "lastBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionSummaryData"
+        },
+        {
+          "path": "today.startBalance",
+          "name": "startBalance",
+          "json": "startBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionSummaryData"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3130,
+      "sig": ".method public abstract getpProductFeeCommissionWithBalance(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "getpProductFeeCommissionWithBalance",
+      "verb": "GET",
+      "path": "/api/dfs/scheme/balance/app",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/ProductFeeCommissionResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "ownerAccNo"
+        },
+        {
+          "p": "2",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "dpsNumber"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3229,
+      "sig": ".method public abstract initiateRecharge(Lcom/konasl/konapayment/sdk/map/client/model/requests/InitiateRechargeRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "initiateRecharge",
+      "verb": "POST",
+      "path": "/api/dfs/ecom/recharge/initiate",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/InitiateRechargeResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/InitiateRechargeRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "merchantBalance",
+          "name": "merchantBalance",
+          "json": "merchantBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "InitiateRechargeResponse"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3249,
+      "sig": ".method public abstract inquiryChildBalanceInfo(Ljava/lang/String;Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "inquiryChildBalanceInfo",
+      "verb": "GET",
+      "path": "/api/dfs/user/get-child-balance",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/BalanceInquiryResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "parentMobileNo"
+        },
+        {
+          "p": "2",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "childMobileNos"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "balanceList",
+          "name": "balanceList",
+          "json": "balanceList",
+          "type": "Ljava/util/List;",
+          "owner": "BalanceInquiryResponse"
+        },
+        {
+          "path": "balanceList.availableBalance",
+          "name": "availableBalance",
+          "json": "availableBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "BalanceInfo"
+        },
+        {
+          "path": "balanceList.balance",
+          "name": "balance",
+          "json": "balance",
+          "type": "Ljava/lang/String;",
+          "owner": "BalanceInfo"
+        },
+        {
+          "path": "balanceList.lastLoadedBlc",
+          "name": "lastLoadedBlc",
+          "json": "lastLoadedBlc",
+          "type": "Ljava/lang/String;",
+          "owner": "BalanceInfo"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3276,
+      "sig": ".method public abstract inquiryDfsTransactionLog(Ljava/lang/String;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "inquiryDfsTransactionLog",
+      "verb": "GET",
+      "path": "/api/dfs/user/get-transaction-history",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/DfsTransactionLogInquiryResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Ljava/lang/String;",
+          "annotation": "Query",
+          "value": "searchParams"
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "content.cardBalance",
+          "name": "cardBalance",
+          "json": "cardBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "DfsTransactionLog"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3383,
+      "sig": ".method public abstract m2bTransaction(Lcom/konasl/konapayment/sdk/map/client/model/requests/M2BRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "m2bTransaction",
+      "verb": "POST",
+      "path": "/api/dfs/app/m2b/parent",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/M2BRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3403,
+      "sig": ".method public abstract m2mTransaction(Lcom/konasl/konapayment/sdk/map/client/model/requests/M2MRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "m2mTransaction",
+      "verb": "POST",
+      "path": "/api/dfs/app/m2m",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/M2MRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3423,
+      "sig": ".method public abstract makeBanglaQRPayment(Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "makeBanglaQRPayment",
+      "verb": "POST",
+      "path": "/secure-filter/api/dfs/app/external-purchase",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": true
+      }
+    },
+    {
+      "line": 3443,
+      "sig": ".method public abstract makeDonation(Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "makeDonation",
+      "verb": "POST",
+      "path": "/api/dfs/app/donation",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3463,
+      "sig": ".method public abstract makePayment(Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "makePayment",
+      "verb": "POST",
+      "path": "/secure-filter/api/dfs/app/purchase",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": true
+      }
+    },
+    {
+      "line": 3503,
+      "sig": ".method public abstract notifyRecharge(Lcom/konasl/konapayment/sdk/map/client/model/requests/NotifyRechargeRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "notifyRecharge",
+      "verb": "POST",
+      "path": "/api/dfs/ecom/recharge/notify",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/NotifyRechargeResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/NotifyRechargeRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "merchantBalance",
+          "name": "merchantBalance",
+          "json": "merchantBalance",
+          "type": "Ljava/lang/String;",
+          "owner": "NotifyRechargeResponse"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3523,
+      "sig": ".method public abstract p2pTransaction(Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "p2pTransaction",
+      "verb": "POST",
+      "path": "/api/dfs/p2p",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3563,
+      "sig": ".method public abstract payBill(Lcom/konasl/konapayment/sdk/map/client/model/requests/BillPayRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "payBill",
+      "verb": "POST",
+      "path": "/secure-filter/api/dfs/app/bill-pay",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/BillPayRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": true
+      }
+    },
+    {
+      "line": 3583,
+      "sig": ".method public abstract performDMO2(Lcom/konasl/konapayment/sdk/map/client/model/requests/Dmo2Request;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "performDMO2",
+      "verb": "POST",
+      "path": "/api/dfs/app/dmo2",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/Dmo2Request;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3758,
+      "sig": ".method public abstract referralTransaction(Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "referralTransaction",
+      "verb": "POST",
+      "path": "/api/dfs/refer-with-transaction",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 3778,
+      "sig": ".method public abstract referralTransaction(Lcom/konasl/konapayment/sdk/map/client/model/requests/ReferRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "referralTransaction",
+      "verb": "POST",
+      "path": "/api/dfs/app/agent-referral",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/ReferRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": false,
+        "rns_secure": false
+      }
+    },
+    {
+      "line": 4659,
+      "sig": ".method public abstract topUp(Lcom/konasl/konapayment/sdk/map/client/model/requests/TopUpRequest;Lcom/konasl/konapayment/sdk/map/client/model/responses/callback/ApiGateWayCallback;)V",
+      "name": "topUp",
+      "verb": "POST",
+      "path": "/api/dfs/topUp",
+      "resp": "com/konasl/konapayment/sdk/map/client/model/responses/TxResponse",
+      "params": [
+        {
+          "p": "1",
+          "type": "Lcom/konasl/konapayment/sdk/map/client/model/requests/TopUpRequest;",
+          "annotation": "Body",
+          "value": null
+        }
+      ],
+      "headers": [],
+      "bal_fields": [
+        {
+          "path": "otherAmounts.FROM_ACC_BLC",
+          "name": "fromAccountBalance",
+          "json": "FROM_ACC_BLC",
+          "type": "Ljava/lang/String;",
+          "owner": "TransactionDetails"
+        }
+      ],
+      "wire": {
+        "auth_exempt_b": false,
+        "pkcs7_list": true,
+        "rns_secure": false
+      }
+    }
+  ]
+}

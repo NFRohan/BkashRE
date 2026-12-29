@@ -1,0 +1,22 @@
+===== Lcom/konasl/dfs/DfsApplication; -> Lcom/konasl/dfs/DfsApplication; =====
+--- 
++++ 
+@@ -168,2 +168,2 @@
+-    const-string v1, "9Eu7+WhOzQSVHjwh+bBQKYan1pZ1K9Ac6SiXKr22iS8="
+-    const-string v2, "fFK28AcqotqcWPmllNMf7D11rXmBxPXC"
++    const-string v1, "m1UV0VgY4W0SN5JF7F9zQ3R72EtQZJlUFZLliU4qf8M="
++    const-string v2, "dfEBhw9BcDZqzll0v/hkey8YVwm6L1yD"
+@@ -172 +172 @@
+-    const-string v3, "m80aQruBRvJ4MCVwTawZ24x4usCbCQ97ikmQCjWd608="
++    const-string v3, "6YBS7sohSN5wwmYI7RdMBeM/hSZmCzQGf4TZlulV28o="
+@@ -175 +175 @@
+-    const-string v4, "7Is1YrbRT0OBC7aee++c2g=="
++    const-string v4, "6eaJofS9pNpx2v/U+GTBNw=="
+===== Lcom/konasl/dfs/ui/splash/SplashActivity; -> Lcom/konasl/dfs/ui/splash/SplashActivity; =====
+--- 
++++ 
+@@ -155,2 +155,2 @@
+-    const-string v1, "3WMqG64bnmrcL/ReAGSFAybkJSSerfcoJUeKZORlFei1tyXYm8CmIScRgV4IFjNP"
+-    const-string v2, "fFK28AcqotqcWPmllNMf7D11rXmBxPXC"
++    const-string v1, "aofpGj49zDdLnmZ7iH0tipz7ldBSFaKck114aWaToH6bxOsdR/bUXN0O7k3GKoLP"
++    const-string v2, "dfEBhw9BcDZqzll0v/hkey8YVwm6L1yD"

@@ -1,0 +1,715 @@
+line    7 POST /secure-filter/api/dfs/app/npsb-transfer -> TxResponse | DfsNPSBFundTransfer | bal_fields=1 | auth_exempt=False pkcs7=False rns=True | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/DfsNPSBFTRequest; @Body(None)  [BODY DTO]
+  - accountTypeCode -> JSON `accountTypeCode` : Ljava/lang/String;
+  - destinationAccountInfo -> JSON `destinationAccountInfo` : Lcom/konasl/konapayment/sdk/map/client/model/NPSBReceiverAccountInfo;
+      (NPSBReceiverAccountInfo)
+  - fromAccMobileNo -> JSON `fromAccMobileNo` : Ljava/lang/String;
+  - npsbTransferMode -> JSON `npsbTransferMode` : Lcom/konasl/konapayment/sdk/map/client/enums/NpsbTransferMode;
+  - refId -> JSON `refId` : Ljava/lang/String;
+  - transferType -> JSON `transferType` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userId -> JSON `userId` : Ljava/lang/String;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line  231 POST /api/dfs/b2b-to-child -> TxResponse | b2bToChild | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - fromAccountNo -> JSON `fromAccountNo` : Ljava/lang/String;
+  - level -> JSON `level` : I
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line  251 POST /api/dfs/b2b-to-parent -> TxResponse | b2bToParent | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/B2bRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - fromAccountNo -> JSON `fromAccountNo` : Ljava/lang/String;
+  - level -> JSON `level` : I
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line  271 POST /api/dfs/app/b2m/child -> TxResponse | b2mToChild | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/B2mRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - fromAccountNo -> JSON `fromAccountNo` : Ljava/lang/String;
+  - level -> JSON `level` : I
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line  317 POST /api/dfs/cash-in -> TxResponse | cashIn | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/CashInRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line  337 POST /api/dfs/cash-out -> TxResponse | cashOut | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/CashOutRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line  924 POST /api/dfs/dmo/create -> TxResponse | dmoCreate | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoCreateRequest; @Body(None)  [BODY DTO]
+  - fromAccountType -> JSON `fromAccountType` : Ljava/lang/String;
+  - fromMobileNo -> JSON `fromMobileNo` : Ljava/lang/String;
+  - redeemerMobileNo -> JSON `redeemerMobileNo` : Ljava/lang/String;
+  - senderMobileNo -> JSON `senderMobileNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line  944 POST /api/dfs/dmo/redeem -> TxResponse | dmoRedeem | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/DmoRedeemRequest; @Body(None)  [BODY DTO]
+  - otp -> JSON `otp` : Ljava/lang/String;
+  - redeemerMobileNo -> JSON `redeemerMobileNo` : Ljava/lang/String;
+  - refCode -> JSON `refCode` : Ljava/lang/String;
+  - toAccountType -> JSON `toAccountType` : Ljava/lang/String;
+  - toMobileNo -> JSON `toMobileNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 1024 POST /api/dfs/dpo/redeem -> TxResponse | dpoRedeem | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/DpoRedeemRequest; @Body(None)  [BODY DTO]
+  - otp -> JSON `otp` : Ljava/lang/String;
+  - redeemerMobileNo -> JSON `redeemerMobileNo` : Ljava/lang/String;
+  - secret -> JSON `secret` : Ljava/lang/String;
+  - toAccountType -> JSON `toAccountType` : Ljava/lang/String;
+  - toMobileNo -> JSON `toMobileNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 1517 POST /api/getBalanceList -> BalanceInquiryResponse | getBalanceList | bal_fields=4 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/BalanceInquiryRequest; @Body(None)  [BODY DTO]
+  - parList -> JSON `parList` : Ljava/util/List; [list]
+    BAL balanceList : Ljava/util/List;  (owner=BalanceInquiryResponse, JSON=balanceList)
+    BAL balanceList.availableBalance : Ljava/lang/String;  (owner=BalanceInfo, JSON=availableBalance)
+    BAL balanceList.balance : Ljava/lang/String;  (owner=BalanceInfo, JSON=balance)
+    BAL balanceList.lastLoadedBlc : Ljava/lang/String;  (owner=BalanceInfo, JSON=lastLoadedBlc)
+    -- response schema (fields in Gson order) --
+    - balanceList -> JSON `balanceList` : Ljava/util/List; [list]
+        (BalanceInfo)
+      - availableBalance -> JSON `availableBalance` : Ljava/lang/String;
+      - balance -> JSON `balance` : Ljava/lang/String;
+      - currencyCode -> JSON `currencyCode` : Ljava/lang/String;
+      - lastLoadedBlc -> JSON `lastLoadedBlc` : Ljava/lang/String;
+      - lastLoadedDatetime -> JSON `lastLoadedDatetime` : Ljava/lang/String;
+      - mobile -> JSON `mobile` : Ljava/lang/String;
+      - par -> JSON `par` : Ljava/lang/String;
+      - roleCode -> JSON `roleCode` : Ljava/lang/String;
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 1691 GET  /api/dfs/bill-payment/receipt/all -> BillerReceiptListResponse | getBillerReceiptList | bal_fields=2 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Query(par)
+    p2 Ljava/lang/String; @Query(month)
+    p3 I @Query(page)
+    p4 I @Query(pageSize)
+    p5 Ljava/lang/String; @Query(productType)
+    BAL content.cardAvailableBalance : Ljava/lang/String;  (owner=BillerReceiptListResponse$BillReceiptData, JSON=cardAvailableBalance)
+    BAL content.cardBalance : Ljava/lang/String;  (owner=BillerReceiptListResponse$BillReceiptData, JSON=cardBalance)
+    -- response schema (fields in Gson order) --
+    - content -> JSON `content` : Ljava/util/List; [list]
+        (BillerReceiptListResponse$BillReceiptData)
+      - accountId1 -> JSON `accountId1` : Ljava/lang/String;
+      - accountType -> JSON `accountType` : Ljava/lang/String;
+      - approvalCode -> JSON `approvalCode` : Ljava/lang/String;
+      - approvalDate -> JSON `approvalDate` : Ljava/lang/Long;
+      - beneficiaryAccNo -> JSON `beneficiaryAccNo` : Ljava/lang/String;
+      - cancelTxnId -> JSON `cancelTxnId` : Ljava/lang/String;
+      - cancelable -> JSON `cancelable` : Z
+      - cancellationDatetime -> JSON `cancellationDatetime` : Ljava/lang/String;
+      - cardAvailableBalance -> JSON `cardAvailableBalance` : Ljava/lang/String;
+      - cardBalance -> JSON `cardBalance` : Ljava/lang/String;
+      - currencyCode -> JSON `currencyCode` : Ljava/lang/String;
+      - externalServiceStatus -> JSON `externalServiceStatus` : Ljava/lang/String;
+      - merchantLogoUrl -> JSON `merchantLogoUrl` : Ljava/lang/String;
+      - merchantName -> JSON `merchantName` : Ljava/lang/String;
+      - mti -> JSON `mti` : Ljava/lang/String;
+      - nrNumber -> JSON `nrNumber` : Ljava/lang/String;
+      - par -> JSON `par` : Ljava/lang/String;
+      - posEntryMode -> JSON `posEntryMode` : Ljava/lang/String;
+      - processingCode -> JSON `processingCode` : Ljava/lang/String;
+      - productName -> JSON `productName` : Ljava/lang/String;
+      - productNumber -> JSON `productNumber` : Ljava/lang/String;
+      - responseCode -> JSON `responseCode` : Ljava/lang/String;
+      - reversible -> JSON `reversible` : Z
+      - rrNumber -> JSON `rrNumber` : Ljava/lang/String;
+      - status -> JSON `status` : Ljava/lang/String;
+      - targetAccType -> JSON `targetAccType` : Ljava/lang/String;
+      - targetPar -> JSON `targetPar` : Ljava/lang/String;
+      - targetUserId -> JSON `targetUserId` : Ljava/lang/String;
+      - trType -> JSON `trType` : Ljava/lang/String;
+      - transactionAmount -> JSON `transactionAmount` : Ljava/lang/String;
+      - transactionCategory -> JSON `transactionCategory` : Ljava/lang/String;
+      - transactionDateTime -> JSON `transactionDateTime` : Ljava/lang/Long;
+      - transactionDescription -> JSON `transactionDescription` : Ljava/lang/String;
+      - transactionId -> JSON `transactionId` : Ljava/lang/String;
+      - transactionStatus -> JSON `transactionStatus` : Ljava/lang/String;
+      - transactionType -> JSON `transactionType` : Ljava/lang/String;
+      - txnSubType -> JSON `txnSubType` : Ljava/lang/String;
+      - txnUniqueId -> JSON `txnUniqueId` : Ljava/lang/String;
+      - userId -> JSON `userId` : Ljava/lang/String;
+    - first -> JSON `first` : Z
+    - last -> JSON `last` : Z
+    - number -> JSON `number` : I
+    - numberOfElements -> JSON `numberOfElements` : I
+    - size -> JSON `size` : I
+    - totalElements -> JSON `totalElements` : I
+    - totalPages -> JSON `totalPages` : I
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 1782 POST /api/external/mno/check-offer/list -> CheckOfferListResponse | getCheckOfferList | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/CheckOfferListRequest; @Body(None)  [BODY DTO]
+  - amount -> JSON `amount` : Ljava/lang/Double;
+  - mobileOperatorCode -> JSON `mobileOperatorCode` : Ljava/lang/String;
+  - msisdn -> JSON `msisdn` : Ljava/lang/String;
+  - requesterUserId -> JSON `requesterUserId` : Ljava/lang/String;
+    BAL offers.airTimeBalance : Ljava/lang/Double;  (owner=CheckOfferListItem, JSON=airTimeBalance)
+    -- response schema (fields in Gson order) --
+    - expiresAt -> JSON `expiresAt` : Ljava/lang/String;
+    - offers -> JSON `offers` : Ljava/util/List; [list]
+        (CheckOfferListItem)
+      - airTimeBalance -> JSON `airTimeBalance` : Ljava/lang/Double;
+      - bundleId -> JSON `bundleId` : Ljava/lang/String;
+      - bundleType -> JSON `bundleType` : Ljava/lang/String;
+      - dataSize -> JSON `dataSize` : Ljava/lang/String;
+      - description -> JSON `description` : Ljava/lang/String;
+      - marketPrice -> JSON `marketPrice` : Ljava/lang/Double;
+      - mobileOperatorAccountType -> JSON `mobileOperatorAccountType` : Ljava/lang/String;
+      - mobileOperatorCode -> JSON `mobileOperatorCode` : Ljava/lang/String;
+      - offerId -> JSON `offerId` : Ljava/lang/String;
+      - price -> JSON `price` : Ljava/lang/Double;
+      - priorityOrder -> JSON `priorityOrder` : Ljava/lang/Integer;
+      - provisionRef -> JSON `provisionRef` : Ljava/lang/String;
+      - smsCount -> JSON `smsCount` : Ljava/lang/Integer;
+      - sourceCategory -> JSON `sourceCategory` : Ljava/lang/String;
+      - talkTimeAllocation -> JSON `talkTimeAllocation` : Ljava/lang/String;
+      - transactionId -> JSON `transactionId` : Ljava/lang/String;
+      - validity -> JSON `validity` : Ljava/lang/String;
+    - sessionId -> JSON `sessionId` : Ljava/lang/String;
+
+line 2145 GET  /api/dfs/user/get-fee-commission -> FeeCommissionResponse | getFeeCommissionBalance | bal_fields=3 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Query(mobileNo)
+    p2 Ljava/lang/String; @Query(destinationMobileNo)
+    p3 Ljava/lang/String; @Query(amount)
+    p4 Ljava/lang/String; @Query(transactionType)
+    p5 Ljava/lang/String; @Query(merchantId)
+    p6 Ljava/lang/String; @Query(productId)
+    p7 Ljava/lang/String; @Query(depositAccNo)
+    p8 Ljava/lang/String; @Query(m2MType)
+    BAL currentBalance : Ljava/lang/String;  (owner=FeeCommissionResponse, JSON=currentBalance)
+    BAL updatedAvailableBalance : Ljava/lang/String;  (owner=FeeCommissionResponse, JSON=updatedAvailableBalance)
+    BAL updatedBalance : Ljava/lang/String;  (owner=FeeCommissionResponse, JSON=updatedBalance)
+    -- response schema (fields in Gson order) --
+    - commission -> JSON `commission` : Ljava/lang/String;
+    - currentBalance -> JSON `currentBalance` : Ljava/lang/String;
+    - fee -> JSON `fee` : Ljava/lang/String;
+    - feeExcludingVat -> JSON `feeExcludingVat` : D
+    - updatedAvailableBalance -> JSON `updatedAvailableBalance` : Ljava/lang/String;
+    - updatedBalance -> JSON `updatedBalance` : Ljava/lang/String;
+    - vat -> JSON `vat` : D
+
+line 2228 GET  /api/dfs/user/get-limits/app/{par} -> LimitInquiryResponse | getLimit | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Path(par)
+    BAL balanceList : Ljava/util/List;  (owner=LimitInquiryResponse, JSON=balanceList)
+    -- response schema (fields in Gson order) --
+    - accLimits -> JSON `accLimits` : Ljava/util/HashMap; [map]
+    - balanceList -> JSON `balanceList` : Ljava/util/List; [list]
+    - dailyLimits -> JSON `dailyLimits` : Ljava/util/HashMap; [map]
+    - monthlyLimits -> JSON `monthlyLimits` : Ljava/util/HashMap; [map]
+    - par -> JSON `par` : Ljava/lang/String;
+    - perTxnLimits -> JSON `perTxnLimits` : Ljava/util/HashMap; [map]
+    - weeklyLimits -> JSON `weeklyLimits` : Ljava/util/HashMap; [map]
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 2338 POST /api/external/mno/v2/bundle/mobile-app/list -> MnoBundleResponse | getMnoBundle | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest; @Body(None)  [BODY DTO]
+  - mobileOperatorCode -> JSON `mobileOperatorCode` : Ljava/lang/String;
+  - msisdn -> JSON `msisdn` : Ljava/lang/String;
+    BAL content.airtimeBalance : Ljava/lang/String;  (owner=MnoBundleInfo, JSON=airtimeBalance)
+    -- response schema (fields in Gson order) --
+    - content -> JSON `content` : Ljava/util/List; [list]
+        (MnoBundleInfo)
+      - airtimeBalance -> JSON `airtimeBalance` : Ljava/lang/String;
+      - bundleId -> JSON `bundleId` : Ljava/lang/String;
+      - bundleOfferType -> JSON `bundleOfferType` : Ljava/lang/String;
+      - bundlePrice -> JSON `bundlePrice` : Ljava/lang/Object;
+      - bundleType -> JSON `bundleType` : Ljava/lang/String;
+      - dataSize -> JSON `dataSize` : Ljava/lang/String;
+      - description -> JSON `description` : Ljava/lang/String;
+      - marketPrice -> JSON `marketPrice` : Ljava/lang/Object;
+      - message -> JSON `message` : Ljava/lang/String;
+      - mobileOperatorAccountType -> JSON `mobileOperatorAccountType` : Ljava/lang/String;
+      - mobileOperatorCode -> JSON `mobileOperatorCode` : Ljava/lang/String;
+      - nagadExclusive -> JSON `nagadExclusive` : I
+      - provisionRef -> JSON `provisionRef` : Ljava/lang/String;
+      - smsCount -> JSON `smsCount` : Ljava/lang/String;
+      - status -> JSON `status` : Ljava/lang/String;
+      - talkTimeAllocation -> JSON `talkTimeAllocation` : Ljava/lang/String;
+      - talkTimeUnit -> JSON `talkTimeUnit` : Ljava/lang/String;
+      - validity -> JSON `validity` : Ljava/lang/String;
+
+line 2378 POST /api/external/mno/v2/my-offer/mobile-app/list -> MnoBundleResponse | getMyOfferList | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/MnoBundleRequest; @Body(None)  [BODY DTO]
+  - mobileOperatorCode -> JSON `mobileOperatorCode` : Ljava/lang/String;
+  - msisdn -> JSON `msisdn` : Ljava/lang/String;
+    BAL content.airtimeBalance : Ljava/lang/String;  (owner=MnoBundleInfo, JSON=airtimeBalance)
+    -- response schema (fields in Gson order) --
+    - content -> JSON `content` : Ljava/util/List; [list]
+        (MnoBundleInfo)
+      - airtimeBalance -> JSON `airtimeBalance` : Ljava/lang/String;
+      - bundleId -> JSON `bundleId` : Ljava/lang/String;
+      - bundleOfferType -> JSON `bundleOfferType` : Ljava/lang/String;
+      - bundlePrice -> JSON `bundlePrice` : Ljava/lang/Object;
+      - bundleType -> JSON `bundleType` : Ljava/lang/String;
+      - dataSize -> JSON `dataSize` : Ljava/lang/String;
+      - description -> JSON `description` : Ljava/lang/String;
+      - marketPrice -> JSON `marketPrice` : Ljava/lang/Object;
+      - message -> JSON `message` : Ljava/lang/String;
+      - mobileOperatorAccountType -> JSON `mobileOperatorAccountType` : Ljava/lang/String;
+      - mobileOperatorCode -> JSON `mobileOperatorCode` : Ljava/lang/String;
+      - nagadExclusive -> JSON `nagadExclusive` : I
+      - provisionRef -> JSON `provisionRef` : Ljava/lang/String;
+      - smsCount -> JSON `smsCount` : Ljava/lang/String;
+      - status -> JSON `status` : Ljava/lang/String;
+      - talkTimeAllocation -> JSON `talkTimeAllocation` : Ljava/lang/String;
+      - talkTimeUnit -> JSON `talkTimeUnit` : Ljava/lang/String;
+      - validity -> JSON `validity` : Ljava/lang/String;
+
+line 2967 GET  /api/dfs/user/get-txn-details -> DfsTransactionDetailsResponse | getTransactionDetails | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Query(txnId)
+    p2 Ljava/lang/String; @Query(approvalDate)
+    BAL content.cardBalance : Ljava/lang/String;  (owner=DfsTransactionLog, JSON=cardBalance)
+    -- response schema (fields in Gson order) --
+    - content -> JSON `content` : Ljava/util/List; [list]
+        (DfsTransactionLog)
+      - accountId1 -> JSON `accountId1` : Ljava/lang/String;
+      - accountType -> JSON `accountType` : Ljava/lang/String;
+      - approvalCode -> JSON `approvalCode` : Ljava/lang/String;
+      - cardBalance -> JSON `cardBalance` : Ljava/lang/String;
+      - clawbackType -> JSON `clawbackType` : Ljava/lang/String;
+      - currencyCode -> JSON `currencyCode` : Ljava/lang/String;
+      - disbursementTitle -> JSON `disbursementTitle` : Ljava/lang/String;
+      - disputeMerchantName -> JSON `disputeMerchantName` : Ljava/lang/String;
+      - executionTime -> JSON `executionTime` : J
+      - feeExcludingVat -> JSON `feeExcludingVat` : D
+      - merchantName -> JSON `merchantName` : Ljava/lang/String;
+      - mti -> JSON `mti` : Ljava/lang/String;
+      - narration -> JSON `narration` : Ljava/lang/String;
+      - nrNumber -> JSON `nrNumber` : Ljava/lang/String;
+      - par -> JSON `par` : Ljava/lang/String;
+      - posEntryMode -> JSON `posEntryMode` : Ljava/lang/String;
+      - processingCode -> JSON `processingCode` : Ljava/lang/String;
+      - productId -> JSON `productId` : Ljava/lang/String;
+      - productName -> JSON `productName` : Ljava/lang/String;
+      - recipientMobileNo -> JSON `recipientMobileNo` : Ljava/lang/String;
+      - refAccountBrand -> JSON `refAccountBrand` : Ljava/lang/String;
+      - refAccountNo -> JSON `refAccountNo` : Ljava/lang/String;
+      - refTransactionId -> JSON `refTransactionId` : Ljava/lang/String;
+      - responseCode -> JSON `responseCode` : Ljava/lang/String;
+      - rrNumber -> JSON `rrNumber` : Ljava/lang/String;
+      - senderMobileNo -> JSON `senderMobileNo` : Ljava/lang/String;
+      - targetAccType -> JSON `targetAccType` : Ljava/lang/String;
+      - targetAccountNo -> JSON `targetAccountNo` : Ljava/lang/String;
+      - targetPar -> JSON `targetPar` : Ljava/lang/String;
+      - targetUserId -> JSON `targetUserId` : Ljava/lang/String;
+      - titleTypeConfigKey -> JSON `titleTypeConfigKey` : Ljava/lang/String;
+      - trType -> JSON `trType` : Ljava/lang/String;
+      - transactionAmount -> JSON `transactionAmount` : Ljava/lang/String;
+      - transactionCategory -> JSON `transactionCategory` : Ljava/lang/String;
+      - transactionDateTime -> JSON `transactionDateTime` : Ljava/lang/String;
+      - transactionId -> JSON `transactionId` : Ljava/lang/String;
+      - transactionStatus -> JSON `transactionStatus` : Ljava/lang/String;
+      - transactionSubCategory -> JSON `transactionSubCategory` : Ljava/lang/String;
+      - transactionType -> JSON `transactionType` : Ljava/lang/String;
+      - txnSubType -> JSON `txnSubType` : Ljava/lang/String;
+      - userId -> JSON `userId` : Ljava/lang/String;
+      - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+      - vat -> JSON `vat` : D
+    - first -> JSON `first` : Z
+    - last -> JSON `last` : Z
+    - number -> JSON `number` : Ljava/lang/String;
+    - numberOfElements -> JSON `numberOfElements` : Ljava/lang/String;
+    - size -> JSON `size` : Ljava/lang/String;
+    - totalElements -> JSON `totalElements` : Ljava/lang/String;
+    - totalPages -> JSON `totalPages` : Ljava/lang/String;
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 2994 GET  /api/bk-ofc/transaction-summary/v2/ -> TransactionSummaryResponse | getTransactionSummary | bal_fields=4 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Query(par)
+    BAL monthly.lastBalance : Ljava/lang/String;  (owner=TransactionSummaryData, JSON=lastBalance)
+    BAL monthly.startBalance : Ljava/lang/String;  (owner=TransactionSummaryData, JSON=startBalance)
+    BAL today.lastBalance : Ljava/lang/String;  (owner=TransactionSummaryData, JSON=lastBalance)
+    BAL today.startBalance : Ljava/lang/String;  (owner=TransactionSummaryData, JSON=startBalance)
+    -- response schema (fields in Gson order) --
+    - lastRefreshDateTime -> JSON `lastRefreshDateTime` : J
+    - monthly -> JSON `monthly` : Ljava/util/List; [list]
+        (TransactionSummaryData)
+      - lastBalance -> JSON `lastBalance` : Ljava/lang/String;
+      - month -> JSON `month` : Ljava/lang/String;
+      - startBalance -> JSON `startBalance` : Ljava/lang/String;
+      - totalCommission -> JSON `totalCommission` : Ljava/lang/String;
+      - totalCredit -> JSON `totalCredit` : Ljava/lang/String;
+      - totalDebit -> JSON `totalDebit` : Ljava/lang/String;
+      - totalFee -> JSON `totalFee` : Ljava/lang/String;
+      - totalTransactionAmt -> JSON `totalTransactionAmt` : Ljava/lang/String;
+      - totalTransactionCnt -> JSON `totalTransactionCnt` : I
+      - txnItems -> JSON `txnItems` : Ljava/util/List; [list]
+          (TransactionSummaryData$TxnItemsData)
+    - today -> JSON `today` : Lcom/konasl/konapayment/sdk/map/client/model/responses/TransactionSummaryData;
+        (TransactionSummaryData)
+      - lastBalance -> JSON `lastBalance` : Ljava/lang/String;
+      - month -> JSON `month` : Ljava/lang/String;
+      - startBalance -> JSON `startBalance` : Ljava/lang/String;
+      - totalCommission -> JSON `totalCommission` : Ljava/lang/String;
+      - totalCredit -> JSON `totalCredit` : Ljava/lang/String;
+      - totalDebit -> JSON `totalDebit` : Ljava/lang/String;
+      - totalFee -> JSON `totalFee` : Ljava/lang/String;
+      - totalTransactionAmt -> JSON `totalTransactionAmt` : Ljava/lang/String;
+      - totalTransactionCnt -> JSON `totalTransactionCnt` : I
+      - txnItems -> JSON `txnItems` : Ljava/util/List; [list]
+          (TransactionSummaryData$TxnItemsData)
+
+line 3130 GET  /api/dfs/scheme/balance/app -> ProductFeeCommissionResponse | getpProductFeeCommissionWithBalance | bal_fields=0 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Query(ownerAccNo)
+    p2 Ljava/lang/String; @Query(dpsNumber)
+    -- response schema (fields in Gson order) --
+    - closingFee -> JSON `closingFee` : Ljava/lang/String;
+    - encashmentAmount -> JSON `encashmentAmount` : Ljava/lang/String;
+    - installmentPaidAmt -> JSON `installmentPaidAmt` : Ljava/lang/String;
+    - installmentPaidCnt -> JSON `installmentPaidCnt` : Ljava/lang/String;
+    - maturedAmount -> JSON `maturedAmount` : Ljava/lang/String;
+    - profit -> JSON `profit` : Ljava/lang/String;
+    - totalAmount -> JSON `totalAmount` : Ljava/lang/String;
+    - totalInstallmentCnt -> JSON `totalInstallmentCnt` : Ljava/lang/String;
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 3229 POST /api/dfs/ecom/recharge/initiate -> InitiateRechargeResponse | initiateRecharge | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/InitiateRechargeRequest; @Body(None)  [BODY DTO]
+  - amount -> JSON `amount` : D
+  - emailId -> JSON `emailId` : Ljava/lang/String;
+  - fromUserAccNo -> JSON `fromUserAccNo` : Ljava/lang/String;
+  - fromUserAccNoType -> JSON `fromUserAccNoType` : Ljava/lang/String;
+  - fromUserId -> JSON `fromUserId` : Ljava/lang/String;
+  - fromUserType -> JSON `fromUserType` : Ljava/lang/String;
+  - maId -> JSON `maId` : Ljava/lang/String;
+  - merchantId -> JSON `merchantId` : Ljava/lang/String;
+  - rechargeIntegration -> JSON `rechargeIntegration` : Ljava/lang/String;
+  - requestReferenceId -> JSON `requestReferenceId` : Ljava/lang/String;
+  - toUserAccNo -> JSON `toUserAccNo` : Ljava/lang/String;
+  - toUserAccNoType -> JSON `toUserAccNoType` : Ljava/lang/String;
+  - toUserType -> JSON `toUserType` : Ljava/lang/String;
+    BAL merchantBalance : Ljava/lang/String;  (owner=InitiateRechargeResponse, JSON=merchantBalance)
+    -- response schema (fields in Gson order) --
+    - amount -> JSON `amount` : Ljava/lang/String;
+    - cardActivationMessage -> JSON `cardActivationMessage` : Ljava/lang/String;
+    - customerMobileNo -> JSON `customerMobileNo` : Ljava/lang/String;
+    - issuerReqDateTime -> JSON `issuerReqDateTime` : Ljava/lang/String;
+    - issuerReqId -> JSON `issuerReqId` : Ljava/lang/String;
+    - issuerTxnDateTime -> JSON `issuerTxnDateTime` : Ljava/lang/String;
+    - issuerTxnId -> JSON `issuerTxnId` : Ljava/lang/String;
+    - maxAmount -> JSON `maxAmount` : Ljava/lang/String;
+    - merchantAggregatorId -> JSON `merchantAggregatorId` : Ljava/lang/String;
+    - merchantBalance -> JSON `merchantBalance` : Ljava/lang/String;
+    - merchantCredential -> JSON `merchantCredential` : Lcom/konasl/konapayment/sdk/map/client/model/responses/MerchantCredential;
+        (MerchantCredential)
+      - storeId -> JSON `storeId` : Ljava/lang/String;
+      - storePassword -> JSON `storePassword` : Ljava/lang/String;
+    - merchantId -> JSON `merchantId` : Ljava/lang/String;
+    - merchantMobileNo -> JSON `merchantMobileNo` : Ljava/lang/String;
+    - rechargeId -> JSON `rechargeId` : Ljava/lang/String;
+    - referenceNo -> JSON `referenceNo` : Ljava/lang/String;
+    - requestDateTime -> JSON `requestDateTime` : Ljava/lang/String;
+    - signature -> JSON `signature` : Ljava/lang/String;
+    - status -> JSON `status` : Ljava/lang/String;
+    - statusCode -> JSON `statusCode` : Ljava/lang/String;
+    - txnLimitMessage -> JSON `txnLimitMessage` : Ljava/lang/String;
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 3249 GET  /api/dfs/user/get-child-balance -> BalanceInquiryResponse | inquiryChildBalanceInfo | bal_fields=4 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Query(parentMobileNo)
+    p2 Ljava/lang/String; @Query(childMobileNos)
+    BAL balanceList : Ljava/util/List;  (owner=BalanceInquiryResponse, JSON=balanceList)
+    BAL balanceList.availableBalance : Ljava/lang/String;  (owner=BalanceInfo, JSON=availableBalance)
+    BAL balanceList.balance : Ljava/lang/String;  (owner=BalanceInfo, JSON=balance)
+    BAL balanceList.lastLoadedBlc : Ljava/lang/String;  (owner=BalanceInfo, JSON=lastLoadedBlc)
+    -- response schema (fields in Gson order) --
+    - balanceList -> JSON `balanceList` : Ljava/util/List; [list]
+        (BalanceInfo)
+      - availableBalance -> JSON `availableBalance` : Ljava/lang/String;
+      - balance -> JSON `balance` : Ljava/lang/String;
+      - currencyCode -> JSON `currencyCode` : Ljava/lang/String;
+      - lastLoadedBlc -> JSON `lastLoadedBlc` : Ljava/lang/String;
+      - lastLoadedDatetime -> JSON `lastLoadedDatetime` : Ljava/lang/String;
+      - mobile -> JSON `mobile` : Ljava/lang/String;
+      - par -> JSON `par` : Ljava/lang/String;
+      - roleCode -> JSON `roleCode` : Ljava/lang/String;
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 3276 GET  /api/dfs/user/get-transaction-history -> DfsTransactionLogInquiryResponse | inquiryDfsTransactionLog | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Ljava/lang/String; @Query(searchParams)
+    BAL content.cardBalance : Ljava/lang/String;  (owner=DfsTransactionLog, JSON=cardBalance)
+    -- response schema (fields in Gson order) --
+    - content -> JSON `content` : Ljava/util/List; [list]
+        (DfsTransactionLog)
+      - accountId1 -> JSON `accountId1` : Ljava/lang/String;
+      - accountType -> JSON `accountType` : Ljava/lang/String;
+      - approvalCode -> JSON `approvalCode` : Ljava/lang/String;
+      - cardBalance -> JSON `cardBalance` : Ljava/lang/String;
+      - clawbackType -> JSON `clawbackType` : Ljava/lang/String;
+      - currencyCode -> JSON `currencyCode` : Ljava/lang/String;
+      - disbursementTitle -> JSON `disbursementTitle` : Ljava/lang/String;
+      - disputeMerchantName -> JSON `disputeMerchantName` : Ljava/lang/String;
+      - executionTime -> JSON `executionTime` : J
+      - feeExcludingVat -> JSON `feeExcludingVat` : D
+      - merchantName -> JSON `merchantName` : Ljava/lang/String;
+      - mti -> JSON `mti` : Ljava/lang/String;
+      - narration -> JSON `narration` : Ljava/lang/String;
+      - nrNumber -> JSON `nrNumber` : Ljava/lang/String;
+      - par -> JSON `par` : Ljava/lang/String;
+      - posEntryMode -> JSON `posEntryMode` : Ljava/lang/String;
+      - processingCode -> JSON `processingCode` : Ljava/lang/String;
+      - productId -> JSON `productId` : Ljava/lang/String;
+      - productName -> JSON `productName` : Ljava/lang/String;
+      - recipientMobileNo -> JSON `recipientMobileNo` : Ljava/lang/String;
+      - refAccountBrand -> JSON `refAccountBrand` : Ljava/lang/String;
+      - refAccountNo -> JSON `refAccountNo` : Ljava/lang/String;
+      - refTransactionId -> JSON `refTransactionId` : Ljava/lang/String;
+      - responseCode -> JSON `responseCode` : Ljava/lang/String;
+      - rrNumber -> JSON `rrNumber` : Ljava/lang/String;
+      - senderMobileNo -> JSON `senderMobileNo` : Ljava/lang/String;
+      - targetAccType -> JSON `targetAccType` : Ljava/lang/String;
+      - targetAccountNo -> JSON `targetAccountNo` : Ljava/lang/String;
+      - targetPar -> JSON `targetPar` : Ljava/lang/String;
+      - targetUserId -> JSON `targetUserId` : Ljava/lang/String;
+      - titleTypeConfigKey -> JSON `titleTypeConfigKey` : Ljava/lang/String;
+      - trType -> JSON `trType` : Ljava/lang/String;
+      - transactionAmount -> JSON `transactionAmount` : Ljava/lang/String;
+      - transactionCategory -> JSON `transactionCategory` : Ljava/lang/String;
+      - transactionDateTime -> JSON `transactionDateTime` : Ljava/lang/String;
+      - transactionId -> JSON `transactionId` : Ljava/lang/String;
+      - transactionStatus -> JSON `transactionStatus` : Ljava/lang/String;
+      - transactionSubCategory -> JSON `transactionSubCategory` : Ljava/lang/String;
+      - transactionType -> JSON `transactionType` : Ljava/lang/String;
+      - txnSubType -> JSON `txnSubType` : Ljava/lang/String;
+      - userId -> JSON `userId` : Ljava/lang/String;
+      - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+      - vat -> JSON `vat` : D
+    - first -> JSON `first` : Z
+    - last -> JSON `last` : Z
+    - number -> JSON `number` : Ljava/lang/String;
+    - numberOfElements -> JSON `numberOfElements` : Ljava/lang/String;
+    - size -> JSON `size` : Ljava/lang/String;
+    - totalElements -> JSON `totalElements` : Ljava/lang/String;
+    - totalPages -> JSON `totalPages` : Ljava/lang/String;
+    - devMessage -> JSON `devMessage` : Ljava/lang/String;
+    - message -> JSON `message` : Ljava/lang/String;
+    - reason -> JSON `reason` : Ljava/lang/String;
+
+line 3383 POST /api/dfs/app/m2b/parent -> TxResponse | m2bTransaction | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/M2BRequest; @Body(None)  [BODY DTO]
+  - fromAccountNo -> JSON `fromAccountNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3403 POST /api/dfs/app/m2m -> TxResponse | m2mTransaction | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/M2MRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - fromMerchantType -> JSON `fromMerchantType` : Ljava/lang/String;
+  - m2MType -> JSON `m2MType` : Ljava/lang/String;
+  - toMerchantType -> JSON `toMerchantType` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3423 POST /secure-filter/api/dfs/app/external-purchase -> TxResponse | makeBanglaQRPayment | bal_fields=1 | auth_exempt=False pkcs7=False rns=True | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest; @Body(None)  [BODY DTO]
+  - counterNo -> JSON `counterNo` : Ljava/lang/String;
+  - customerMobileNo -> JSON `customerMobileNo` : Ljava/lang/String;
+  - donationType -> JSON `donationType` : Ljava/lang/String;
+  - merchantMobileNo -> JSON `merchantMobileNo` : Ljava/lang/String;
+  - poiMethod -> JSON `poiMethod` : Ljava/lang/String;
+  - qrCodeInfo -> JSON `qrCodeInfo` : Lcom/google/gson/JsonElement;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userId -> JSON `userId` : Ljava/lang/String;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3443 POST /api/dfs/app/donation -> TxResponse | makeDonation | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest; @Body(None)  [BODY DTO]
+  - counterNo -> JSON `counterNo` : Ljava/lang/String;
+  - customerMobileNo -> JSON `customerMobileNo` : Ljava/lang/String;
+  - donationType -> JSON `donationType` : Ljava/lang/String;
+  - merchantMobileNo -> JSON `merchantMobileNo` : Ljava/lang/String;
+  - poiMethod -> JSON `poiMethod` : Ljava/lang/String;
+  - qrCodeInfo -> JSON `qrCodeInfo` : Lcom/google/gson/JsonElement;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userId -> JSON `userId` : Ljava/lang/String;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3463 POST /secure-filter/api/dfs/app/purchase -> TxResponse | makePayment | bal_fields=1 | auth_exempt=False pkcs7=False rns=True | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/PaymentRequest; @Body(None)  [BODY DTO]
+  - counterNo -> JSON `counterNo` : Ljava/lang/String;
+  - customerMobileNo -> JSON `customerMobileNo` : Ljava/lang/String;
+  - donationType -> JSON `donationType` : Ljava/lang/String;
+  - merchantMobileNo -> JSON `merchantMobileNo` : Ljava/lang/String;
+  - poiMethod -> JSON `poiMethod` : Ljava/lang/String;
+  - qrCodeInfo -> JSON `qrCodeInfo` : Lcom/google/gson/JsonElement;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userId -> JSON `userId` : Ljava/lang/String;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3503 POST /api/dfs/ecom/recharge/notify -> NotifyRechargeResponse | notifyRecharge | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/NotifyRechargeRequest; @Body(None)  [BODY DTO]
+  - amount -> JSON `amount` : D
+  - bankTranId -> JSON `bankTranId` : Ljava/lang/String;
+  - cardBrand -> JSON `cardBrand` : Ljava/lang/String;
+  - cardIssuer -> JSON `cardIssuer` : Ljava/lang/String;
+  - cardIssuerCountry -> JSON `cardIssuerCountry` : Ljava/lang/String;
+  - cardIssuerCountryCode -> JSON `cardIssuerCountryCode` : Ljava/lang/String;
+  - cardNo -> JSON `cardNo` : Ljava/lang/String;
+  - cardType -> JSON `cardType` : Ljava/lang/String;
+  - fromUserAccNo -> JSON `fromUserAccNo` : Ljava/lang/String;
+  - fromUserAccNoType -> JSON `fromUserAccNoType` : Ljava/lang/String;
+  - fromUserId -> JSON `fromUserId` : Ljava/lang/String;
+  - fromUserType -> JSON `fromUserType` : Ljava/lang/String;
+  - merchantId -> JSON `merchantId` : Ljava/lang/String;
+  - rechargeId -> JSON `rechargeId` : Ljava/lang/String;
+  - requestDateTime -> JSON `requestDateTime` : Ljava/lang/String;
+  - sessionKey -> JSON `sessionKey` : Ljava/lang/String;
+  - status -> JSON `status` : Ljava/lang/String;
+  - toUserAccNo -> JSON `toUserAccNo` : Ljava/lang/String;
+  - toUserAccNoType -> JSON `toUserAccNoType` : Ljava/lang/String;
+  - toUserType -> JSON `toUserType` : Ljava/lang/String;
+  - tranDate -> JSON `tranDate` : Ljava/lang/String;
+  - tranId -> JSON `tranId` : Ljava/lang/String;
+  - valId -> JSON `valId` : Ljava/lang/String;
+  - validatedOn -> JSON `validatedOn` : Ljava/lang/String;
+  - valueA -> JSON `valueA` : Ljava/lang/String;
+  - valueB -> JSON `valueB` : Ljava/lang/String;
+  - valueC -> JSON `valueC` : Ljava/lang/String;
+  - valueD -> JSON `valueD` : Ljava/lang/String;
+    BAL merchantBalance : Ljava/lang/String;  (owner=NotifyRechargeResponse, JSON=merchantBalance)
+    -- response schema (fields in Gson order) --
+    - issuerTxnDt -> JSON `issuerTxnDt` : Ljava/lang/String;
+    - issuerTxnId -> JSON `issuerTxnId` : Ljava/lang/String;
+    - merchantBalance -> JSON `merchantBalance` : Ljava/lang/String;
+    - rechargeId -> JSON `rechargeId` : Ljava/lang/String;
+    - referenceNo -> JSON `referenceNo` : Ljava/lang/String;
+    - requestDateTime -> JSON `requestDateTime` : Ljava/lang/String;
+
+line 3523 POST /api/dfs/p2p -> TxResponse | p2pTransaction | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3563 POST /secure-filter/api/dfs/app/bill-pay -> TxResponse | payBill | bal_fields=1 | auth_exempt=False pkcs7=False rns=True | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/BillPayRequest; @Body(None)  [BODY DTO]
+  - billPaymentMethod -> JSON `billPaymentMethod` : Ljava/lang/String;
+  - favouriteProductId -> JSON `favouriteProductId` : J
+  - fromAccType -> JSON `fromAccType` : Ljava/lang/String;
+  - merchantId -> JSON `merchantId` : Ljava/lang/String;
+  - productAttributeMap -> JSON `productAttributeMap` : Ljava/util/Map; [map]
+  - productId -> JSON `productId` : Ljava/lang/String;
+  - productName -> JSON `productName` : Ljava/lang/String;
+  - productType -> JSON `productType` : Ljava/lang/String;
+  - purchasePath -> JSON `purchasePath` : Ljava/lang/String;
+  - referenceMessage -> JSON `referenceMessage` : Ljava/lang/String;
+  - referenceMobileNo -> JSON `referenceMobileNo` : Ljava/lang/String;
+  - saveBillReferenceName -> JSON `saveBillReferenceName` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - txnAdditionalData -> JSON `txnAdditionalData` : Ljava/util/Map; [map]
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3583 POST /api/dfs/app/dmo2 -> TxResponse | performDMO2 | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/Dmo2Request; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3758 POST /api/dfs/refer-with-transaction -> TxResponse | referralTransaction | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/P2pRequest; @Body(None)  [BODY DTO]
+  - destinationAccountNo -> JSON `destinationAccountNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - userRefMessage -> JSON `userRefMessage` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 3778 POST /api/dfs/app/agent-referral -> TxResponse | referralTransaction | bal_fields=1 | auth_exempt=False pkcs7=False rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/ReferRequest; @Body(None)  [BODY DTO]
+  - refererNo -> JSON `refererNo` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - txnSubType -> JSON `txnSubType` : Ljava/lang/String;
+  - functionCallIdentifier -> JSON `functionCallIdentifier` : J
+  - validityPeriod -> JSON `validityPeriod` : J
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+line 4659 POST /api/dfs/topUp -> TxResponse | topUp | bal_fields=1 | auth_exempt=False pkcs7=True rns=False | @Headers=[]
+    p1 Lcom/konasl/konapayment/sdk/map/client/model/requests/TopUpRequest; @Body(None)  [BODY DTO]
+  - destinationMno -> JSON `destinationMno` : Ljava/lang/String;
+  - destinationMobileNo -> JSON `destinationMobileNo` : Ljava/lang/String;
+  - provisionRef -> JSON `provisionRef` : Ljava/lang/String;
+  - role -> JSON `role` : Ljava/lang/String;
+  - txData -> JSON `txData` : Lcom/google/gson/JsonElement;
+  - ussdAccountType -> JSON `ussdAccountType` : Ljava/lang/String;
+    BAL otherAmounts.FROM_ACC_BLC : Ljava/lang/String;  (owner=TransactionDetails, JSON=FROM_ACC_BLC)
+
+== Balance-ish string literals (non-exhaustive context) ==
+  ', balance=' <- dex2/com/konasl/dfs/model/DpsPushContent.smali:1405, dex2/com/konasl/dfs/model/EcomPaymentPushContent.smali:1705, dex2/com/konasl/dfs/model/MfiPushContent.smali:798, dex2/com/konasl/dfs/model/NPSBPushContent.smali:1042
+  ', currentBalance=' <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1366
+  ', fullBalanceYN=' <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1342
+  ', minBalance=' <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1358
+  ', requestedBalance=' <- dex2/com/konasl/dfs/model/MinimumPushContent.smali:1350
+  ', txNewBalance=' <- dex2/CCBP/eD0.smali:865
+  'BALANCE_ENQUIRY' <- dex2/com/konasl/konapayment/sdk/card/TransactionPurpose.smali:556
+  'BALANCE_ENQUIRY_CANCEL' <- dex2/com/konasl/konapayment/sdk/card/TransactionPurpose.smali:580
+  'BALANCE_INQUIRY' <- dex2/CCBP/Dz0.smali:238
+  'BALANCE_INQUIRY_FAILURE' <- dex2/CCBP/fH.smali:2370
+  'BALANCE_INQUIRY_PROGRESS' <- dex2/CCBP/fH.smali:2348
+  'BALANCE_INQUIRY_SUCCESS' <- dex2/CCBP/fH.smali:2359
+  'BALANCE_REFUND' <- dex2/com/konasl/konapayment/sdk/map/client/enums/PushNotificationType.smali:1999
+  'DISPLAYABLE_TX_NEW_BALANCE' <- dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbNagadToBankActivity.smali:6728, dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbNagadToCardActivity.smali:5025, dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbNagadToMfsActivity.smali:6258, dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbPininputActivity.smali:8846
+  "Did not find balanced marker at \\'" <- dex2/CCBP/Gy0.smali:520
+  'EV_TAP_CHECK_BALANCE' <- dex2/CCBP/CJ.smali:1525
+  'FEE_COMMISSION_BALANCE_UPDATED' <- dex2/CCBP/fH.smali:2623
+  'GET_FEE_COMMISSION_BALANCE_FAILED' <- dex2/CCBP/fH.smali:3107
+  'GET_FEE_COMMISSION_BALANCE_SUCCESS' <- dex2/CCBP/fH.smali:3096
+  'Intent(this, MyBillsActi\\u2026wBalanceTrxType.EMI.name)' <- dex1/com/konasl/dfs/customer/ui/billpay/billerlist/MfiCategoryActivity.smali:595
+  'KEY_BALANCE' <- dex2/CCBP/fl$a.smali:114, dex2/CCBP/fl.3.smali:3085
+  'MINIMUM_BALANCE' <- dex2/com/konasl/konapayment/sdk/map/client/enums/PushNotificationType.smali:3490
+  'PRIORITY_BALANCED_POWER_ACCURACY' <- dex1/com/google/android/gms/location/LocationRequest.smali:452
+  'The tag for view_balance_inquiry_button is invalid. Received: ' <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19659
+  'The tag for view_balance_inquiry_button_v2 is invalid. Received: ' <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19586
+  'Unbalanced enter/exit' <- dex2/CCBP/Ye$a.smali:949
+  'Unbalanced trace call ' <- dex1/CCBP/tW.smali:318
+  'WhiteBalance' <- dex1/CCBP/AH.smali:1717, dex2/com/yalantis/ucrop/util/ImageHeaderParser.smali:228
+  'availableBalance' <- dex2/CCBP/fl$a.smali:60
+  'basicCardBalance' <- dex2/CCBP/Fz.1.smali:197, dex2/com/konasl/dfs/sdk/dao/DfsDatabase_Impl$a.smali:934, dex2/com/konasl/dfs/sdk/dao/DfsDatabase_Impl$a.smali:950
+  'context.getString(R.stri\\u2026.tx_type_minimum_balance)' <- dex2/CCBP/c70$a.smali:6888
+  'context.getString(R.string.tx_type_balance_freeze)' <- dex2/CCBP/c70$a.smali:7230, dex2/CCBP/LA$a.smali:28694
+  'formatAsDisplayBalanceWi\\u2026e.totalAmount.toString())' <- dex2/com/konasl/dfs/ui/dps/transaction/DpsTransactionActivity.smali:3392
+  'formatAsDisplayBalanceWi\\u2026noBundleInfo.bundlePrice)' <- dex2/CCBP/pz0.1.smali:8316
+  'formattedBalance' <- dex2/CCBP/NO.smali:6031, dex2/com/konasl/dfs/ui/dps/details/DpsAccountDetailsActivity.smali:3824
+  'getString(R.string.dashb\\u2026rent_balance_button_text)' <- dex2/CCBP/NO.smali:5044, dex2/CCBP/NO.smali:8070, dex2/CCBP/NO.smali:8256, dex2/com/konasl/dfs/ui/dps/details/DpsAccountDetailsActivity.smali:5888
+  'layout/view_balance_inquiry_button_0' <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19617
+  'layout/view_balance_inquiry_button_v2_0' <- dex1/com/konasl/dfs/DataBinderMapperImpl.smali:19544
+  'txNewBalance' <- dex1/com/konasl/dfs/customer/ui/billpay/npsb/ui/NpsbPininputActivity.smali:1380, dex2/CCBP/eD0.smali:55
+  'v2_custom_tap_check_balance' <- dex2/CCBP/CJ.smali:1521
+  'view_balance_inquiry_button' <- dex2/CCBP/d6.1.smali:46, dex2/CCBP/vt.2.smali:41
+  'view_balance_inquiry_button_v2' <- dex2/CCBP/xt.2.smali:37
