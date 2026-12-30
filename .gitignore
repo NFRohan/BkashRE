@@ -19,3 +19,7 @@ _work/nagad2118/classes2.dex
 
 # Live-flow captures with real account tokens - NEVER commit
 _work/nagad/live_capture*.json
+
+# OTP watcher input (<OTP> <UID>) - NEVER commit
+_work/nagad/_otp_input.txt
+_otp_input.txt

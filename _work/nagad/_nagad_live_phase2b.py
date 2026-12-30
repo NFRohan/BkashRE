@@ -205,6 +205,7 @@ class PinnedClient:
     def __init__(self, timeout=30.0):
         self.timeout = timeout
         self.cookies = {}
+        self._prewarmed = None
 
     def connect_pinned(self):
         import ssl
@@ -223,32 +224,73 @@ class PinnedClient:
                                % (got, nlw.PIN_SHA256))
         return conn
 
+    def prewarm(self):
+        """Open + pin-verify the TLS connection now; the next call() reuses it.
+
+        Used by --wait-otp so the verify request does not pay the TCP/TLS
+        handshake after the OTP arrives inside the 30 s window.
+        """
+        if self._prewarmed is None:
+            self._prewarmed = self.connect_pinned()
+        return self._prewarmed
+
+    def close_prewarmed(self):
+        conn, self._prewarmed = self._prewarmed, None
+        if conn is not None:
+            try:
+                conn.close()
+            except Exception:
+                pass
+
+    def _send_on(self, conn, method, path, headers, body_text):
+        hdrs = list(headers)
+        if self.cookies:
+            hdrs.append(("Cookie", "; ".join(
+                "%s=%s" % (k, v) for k, v in self.cookies.items())))
+        body_bytes = body_text.encode("utf-8") if body_text is not None else None
+        conn.putrequest(method, path, skip_host=False, skip_accept_encoding=True)
+        for k, v in hdrs:
+            conn.putheader(k, str(v))
+        if body_bytes is not None:
+            conn.putheader("Content-Length", str(len(body_bytes)))
+        conn.endheaders(body_bytes)
+        resp = conn.getresponse()
+        data = resp.read()
+        resp_headers = resp.getheaders()
+        for k, v in resp_headers:
+            if k.lower() == "set-cookie":
+                pair = v.split(";", 1)[0]
+                if "=" in pair:
+                    n, val = pair.split("=", 1)
+                    self.cookies[n.strip()] = val.strip()
+        return resp.status, resp_headers, data.decode("utf-8", "replace")
+
     def call(self, method, path, headers, body_text=None):
-        conn = self.connect_pinned()
+        import http.client
+        conn = self._prewarmed
+        self._prewarmed = None
+        reused = conn is not None
+        if conn is None:
+            conn = self.connect_pinned()
         try:
-            hdrs = list(headers)
-            if self.cookies:
-                hdrs.append(("Cookie", "; ".join(
-                    "%s=%s" % (k, v) for k, v in self.cookies.items())))
-            body_bytes = body_text.encode("utf-8") if body_text is not None else None
-            conn.putrequest(method, path, skip_host=False, skip_accept_encoding=True)
-            for k, v in hdrs:
-                conn.putheader(k, str(v))
-            if body_bytes is not None:
-                conn.putheader("Content-Length", str(len(body_bytes)))
-            conn.endheaders(body_bytes)
-            resp = conn.getresponse()
-            data = resp.read()
-            resp_headers = resp.getheaders()
-            for k, v in resp_headers:
-                if k.lower() == "set-cookie":
-                    pair = v.split(";", 1)[0]
-                    if "=" in pair:
-                        n, val = pair.split("=", 1)
-                        self.cookies[n.strip()] = val.strip()
-            return resp.status, resp_headers, data.decode("utf-8", "replace")
+            try:
+                return self._send_on(conn, method, path, headers, body_text)
+            except (http.client.HTTPException, OSError):
+                if not reused:
+                    raise
+                # pre-warmed connection was closed while idle (e.g. F5 timeout):
+                # nothing was sent, retry once on a fresh pinned connection.
+                try:
+                    conn.close()
+                except Exception:
+                    pass
+                conn = self.connect_pinned()
+                return self._send_on(conn, method, path, headers, body_text)
         finally:
-            conn.close()
+            try:
+                conn.close()
+            except Exception:
+                pass
 
 
 def _print_plan_step(label, plan, masked=False):
@@ -379,8 +421,10 @@ def run_live(args, capture, state_path):
             ws["verify_auth_token"] = ws.get("verify_auth_token") or ""
     else:
         if args.wait_otp:
-            # pre-warmed mode: TLS is already up; poll the file for "<OTP> <UID>"
+            # pre-warmed mode: open + pin-verify TLS NOW, then poll the file for
+            # "<OTP> <UID>"; the verify call below reuses this connection.
             import time as _t
+            client.prewarm()
             print("\n[wait-otp] connection pre-warmed; polling %s for '<OTP> <UID>'..." % args.wait_otp)
             deadline = _t.time() + 150.0
             otp = uid = None
@@ -396,6 +440,7 @@ def run_live(args, capture, state_path):
                     break
                 _t.sleep(0.2)
             if not otp:
+                client.close_prewarmed()
                 print("[wait-otp] timeout (150s) without valid '<OTP> <UID>'; stopping.")
                 return 0
             args.otp, args.uid = otp, uid

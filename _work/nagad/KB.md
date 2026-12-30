@@ -5,6 +5,8 @@ APK at `D:\Github\BkashRE\Nagad\...apkmirror.com.apk`, extracts at `_work\nagad\
 This file is the single source of truth for the Nagad target (same conventions as the bKash `_work\KB.md`:
 numbered sections, [S]/[D]/[U] markers, cited evidence, corrections as notes — never rewrites).
 
+**Operator how-to:** [`RUNBOOK.md`](RUNBOOK.md) — condensed guide to driving the harness (normative run protocol: §N8.8; see §N12 for the pre-warm fix note).
+
 ## N1. Triage recon (2026-12-26, GLM) [S]
 
 ### N1.1 App profile [S]
@@ -1140,3 +1142,12 @@ All 20 routes return `TxResponse`; the balance-bearing path is `TxResponse.txInf
 - Route map / schema / caller artifacts: `_work/nagad2118/wp8_balance_map.out` + `_wp8_balance_map.py` (33 confirmed routes); `wp8_deep_audit.out/.json` + `_wp8_deep_audit.py` (44 candidates audited, security flags, false positives); `wp8_schema.out/.json` + `_wp8_schema_out.py` (full request/response DTO field order, types, `@SerializedName` and balance fields for all 33 + scheme false positive); `wp8_callers.out` + `_wp8_callers.py` (436-line direct call-site inventory); `wp8_endpoint_surface.out` + `_wp8_endpoint_surface.py` (214 distinct Retrofit paths and outside-DAO sweep); reusable smali xref/cleaner `_wp8_xref.py`, `_wp8_clean.py`.
 - Ground truth: `_work/nagad2118/smali2118/dex2/com/konasl/konapayment/sdk/map/client/dao/MobilePlatformDao.smali`; interceptors `interceptor/b.smali`, `KonaPaymentRequestHeaderInterceptor.smali`; header provider `com/konasl/dfs/provider/ApiRequestHeaderProviderImpl.smali`; DTOs `BalanceInquiryRequest.smali`, `BalanceInquiryResponse.smali`, `BalanceInfo.smali`, `TxResponse.smali`, `TransactionDetails.smali`; adapter `MobilePlatFormDaoSecureCommunicationAdapterImpl.smali`.
 - Static conclusions are `[S]`. Live server behavior for any of these routes (which fields are actually populated, whether dormant routes are enabled server-side, exact response values) remains `[U]` and requires owner-authorized live calls; no live call was made for this route-surface audit.
+
+---
+
+## N12. Operator runbook + `--wait-otp` pre-warm fix (2026-12-30) [S]
+
+- **Runbook added:** [`_work/nagad/RUNBOOK.md`](RUNBOOK.md) — consolidated operator guide for driving the harness: chain overview, file map, ground rules, offline checks, the exact live one-shot commands (KB §N8.8 protocol), failure/resume instructions, error-code table, and certification status. Root `README.md` added as the repo index (bKash + Nagad tracks, key docs, selftest commands). `_work/nagad/_otp_input.txt` (and repo-root `_otp_input.txt`) added to `.gitignore` so the OTP watcher file can never be committed.
+- **Correction to §N8.8 item 3 (pre-warm was claimed, not implemented):** inspection of `_nagad_live_phase2b.py` showed `PinnedClient.__init__` did not connect — `call()` opened a fresh pinned socket per request — so `--wait-otp` paid the TCP/TLS handshake only after the OTP file appeared. Fixed 2026-12-30: `PinnedClient.prewarm()` (`_nagad_live_phase2b.py:227`) opens + pin-verifies the TLS connection before polling; `call()` (`:268`) consumes and reuses that connection for the verify request; `close_prewarmed()` (`:237`) closes it on poll timeout; `_send_on()` (`:245`) holds the unchanged request/cookie logic.
+- **Stale-connection safety:** if the pre-warmed (reused) connection was closed by the peer while idle, `call()` catches the connection error before any response is read, closes it, and retries **once** on a fresh pinned connection; a non-reused connection failure still propagates without retry (no silent double-send on a live request). Offline mock-socket test: 4/4 cases pass (prewarm reuse + cookie parse, stale retry, non-reused failure propagation, close_prewarmed). `nagad_login_wire.py selftest` remains **321/321** (wire harness untouched); `_nagad_live_phase2b.py` dry-run verified unchanged.
+- **Wire status unchanged:** pre-flight remains COMPLETE; the one-shot stays cleared (KB §N10, §N10.9).
